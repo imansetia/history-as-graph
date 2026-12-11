@@ -27,6 +27,7 @@ dan tes `tests/test_smoke_rl.py` (lulus).
 - `shortestPath((a)-[:CHILD_OF|MARRIED*1..6]-(b))` didukung beserta `length(p)`, `nodes(p)`, `relationships(p)`, dan list comprehension (`tests/test_gallery.py::test_g4_shortest_family_paths`, Q-06). Catatan: pisahkan `MATCH (a ...)` dan `MATCH (b ...)` dengan `WHERE a <> b` sebelum `MATCH p = shortestPath(...)` (menggabungkan keduanya + `shortestPath` dalam satu `MATCH` memicu `ShortestPathCommonEndNodes`).
 - Akses properti dinamis (`keys(n)`, `n[k]`, `keys(r)`, `r[k]`, `substring(...)`), `UNION ALL`, dan `collect({...})` map projection didukung penuh (`tests/test_gallery.py::test_g7_disputed_and_low_both_eras`, `test_g2_active_europe_treaties_on_1914_06_28`).
 - `relate.viz` di wheel sudah diperiksa (T-07): hanya wrapper opsional ke `neo4j-viz` (+ `IPython.display`) untuk render notebook/HTML statis; frontend memakai Cytoscape.js 3.35.1 vendored (D-07).
-- Belum diverifikasi: perilaku `relate` CLI terhadap file yang sedang dibuka server; `MERGE` (Q-06).
+- CLI `relate v1.6.0` (dipasang via `https://relatedb.ai/install.ps1`, diverifikasi ed25519 + SHA-256) diuji pada T-08 terhadap `data/history.rl` (`--read-only --mode table -c "..."` dan `--load data/history.rl`) saat `python -m hag.serve` berjalan: perintah one-shot `--read-only` berhasil antar-request karena server membuka/menutup `.rl` per request; `--load` memuat ke `:memory:` lalu langsung melepas file `.rl`. Catatan `--param`: nilai tanggal `1755-02-13` harus di-quote JSON atau ditulis langsung `date('1755-02-13')` di Cypher.
+- Belum diverifikasi: `MERGE` (Q-06, tidak dipakai di v1).
 
 
