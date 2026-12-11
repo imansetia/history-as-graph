@@ -102,7 +102,7 @@ Semua memakai predikat setengah terbuka; traversal dibatasi (`*1..6`).
 
 | ID | Era | Pertanyaan | Param | Hasil yang diharapkan (diuji) |
 |---|---|---|---|---|
-| G1 | keduanya | Dunia pada tanggal X: penguasa + sekutu yang berlaku | `$era`, `$d` | Eropa: 1913-06-28 ≠ 1914-08-04. Nusantara: 1755-02-12 → PB III memerintah Mataram; 1755-02-13 → PB III–Surakarta + HB I–Yogyakarta |
+| G1 | keduanya | Dunia pada tanggal X: penguasa + sekutu yang berlaku | `$era`, `$d` | Eropa (Inggris): 1910-05-05 → Edward VII; 1910-05-06 → George V (Edward VII wafat 6 Mei 1910). Nusantara: 1755-02-12 → PB III memerintah Mataram; 1755-02-13 → PB III–Surakarta + HB I–Yogyakarta |
 | G2 | europe | Perjanjian yang berlaku + penandatangannya | `$d`=1914-06-28 | London 1839, Dual Alliance 1879, Triple Alliance 1882, Franco-Russian 1894, Entente Cordiale 1904, Anglo-Russian 1907; **tanpa** Three Emperors' League |
 | G3 | europe | Penguasa & pewaris per negara | `$d`=1914-06-27 | Austria-Hungaria: Franz Joseph I / Franz Ferdinand |
 | G4 | europe | Jalur keluarga terpendek dua penguasa (`CHILD_OF\|MARRIED`) | `$a`,`$b` | George V–Wilhelm II lewat Victoria; George V–Nicholas II lewat Christian IX, tidak lewat Victoria |
