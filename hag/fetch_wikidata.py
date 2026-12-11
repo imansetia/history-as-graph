@@ -25,14 +25,14 @@ USER_AGENT = "history-as-graph/0.1 (+https://github.com/imansetia/history-as-gra
 SPARQL_DIR = Path(__file__).resolve().parent / "sparql"
 DEFAULT_OUTPUT = Path(__file__).resolve().parent.parent / "data" / "frozen" / "europe.json"
 
-# Verified via Wikidata EntityData (office P39 QID -> Country QID)
-OFFICE_TO_COUNTRY: dict[str, str] = {
-    "Q111722535": "Q174193",  # monarch of the UK of Great Britain and Ireland -> UK of GB & Ireland
-    "Q501503": "Q43287",      # German Emperor -> German Empire
-    "Q2618625": "Q34266",     # Emperor of all the Russias -> Russian Empire
-    "Q166877": "Q28513",      # Emperor of Austria -> Austria-Hungary
-    "Q271148": "Q172579",     # Monarch of Italy -> Kingdom of Italy
-    "Q191954": "Q70802",      # President of the French Republic -> French Third Republic
+# Verified via Wikidata EntityData (office P39 QID -> chronological Country QIDs)
+OFFICE_TO_COUNTRIES: dict[str, tuple[str, ...]] = {
+    "Q111722535": ("Q174193",),           # monarch of UK of GB & Ireland -> UK of GB & Ireland
+    "Q501503": ("Q43287",),               # German Emperor -> German Empire
+    "Q2618625": ("Q34266",),              # Emperor of all the Russias -> Russian Empire
+    "Q166877": ("Q131964", "Q28513"),     # Emperor of Austria -> Austrian Empire, Austria-Hungary
+    "Q271148": ("Q172579",),              # Monarch of Italy -> Kingdom of Italy
+    "Q191954": ("Q58326", "Q70802"),      # President of the French Republic -> French Second & Third Republics
 }
 
 # Extra seed Person needed by curated HEIR_TO (nephew of Franz Joseph I, not a direct child of a ruler)
@@ -251,6 +251,166 @@ def _values_clause(qids: list[str]) -> str:
     return " ".join(f"wd:{q}" for q in qids)
 
 
+def _split_ruled_tenure(
+    pq: str,
+    oq: str,
+    raw_from: str,
+    raw_from_prec: str,
+    raw_to: str | None,
+    raw_to_prec: str | None,
+    country_nodes: list[dict[str, Any]],
+) -> tuple[list[dict[str, Any]], int]:
+    """Intersect a P39 tenure with chronological Country lifespans for an office.
+
+    Returns (ruled_edges, dropped_uncovered_parts).
+    For any country followed by a successor in the office chain, its window ends at
+    min(country.to, next_country.from) so cross-transition tenures split cleanly at
+    the successor's start date. For the terminal country (no successor), `to` is kept
+    as recorded in Wikidata (though tenures starting on/after country.to are excluded).
+    """
+    ordered = sorted(country_nodes, key=lambda c: c.get("from") or "")
+    raw_start = date.fromisoformat(raw_from)
+    raw_end = date.fromisoformat(raw_to) if raw_to is not None else None
+
+    segments: list[dict[str, Any]] = []
+    for i, c in enumerate(ordered):
+        c_from: str | None = c.get("from")
+        c_from_prec: str | None = c.get("from_precision")
+        c_to: str | None = c.get("to")
+        c_to_prec: str | None = c.get("to_precision")
+
+        if c_to is not None and raw_start >= date.fromisoformat(c_to):
+            continue
+
+        win_end_iso: str | None = None
+        win_end_prec: str | None = None
+        cut_reason = ""
+        if i + 1 < len(ordered):
+            next_c = ordered[i + 1]
+            next_from: str | None = next_c.get("from")
+            next_from_prec: str | None = next_c.get("from_precision")
+            if next_from and c_to:
+                if date.fromisoformat(next_from) <= date.fromisoformat(c_to):
+                    win_end_iso = next_from
+                    win_end_prec = next_from_prec
+                    cut_reason = f"successor {next_c['name']} start ({next_from})"
+                else:
+                    win_end_iso = c_to
+                    win_end_prec = c_to_prec
+                    cut_reason = f"{c['name']} end ({c_to})"
+            elif next_from:
+                win_end_iso = next_from
+                win_end_prec = next_from_prec
+                cut_reason = f"successor {next_c['name']} start ({next_from})"
+            elif c_to:
+                win_end_iso = c_to
+                win_end_prec = c_to_prec
+                cut_reason = f"{c['name']} end ({c_to})"
+
+        seg_from, seg_from_prec = raw_from, raw_from_prec
+        if c_from is not None and date.fromisoformat(c_from) > raw_start:
+            seg_from, seg_from_prec = c_from, c_from_prec or raw_from_prec
+
+        seg_to, seg_to_prec = raw_to, raw_to_prec
+        if win_end_iso is not None and (raw_end is None or date.fromisoformat(win_end_iso) < raw_end):
+            seg_to, seg_to_prec = win_end_iso, win_end_prec
+
+        if seg_to is not None and date.fromisoformat(seg_to) <= date.fromisoformat(seg_from):
+            continue
+
+        edge: dict[str, Any] = {
+            "type": "RULED",
+            "src": pq,
+            "dst": c["id"],
+            "position": oq,
+            "from": seg_from,
+            "from_precision": seg_from_prec,
+            "to": seg_to,
+            "source": _wiki_url(pq),
+            "certainty": "high",
+        }
+        if seg_to is not None and seg_to_prec is not None:
+            edge["to_precision"] = seg_to_prec
+        if seg_from != raw_from:
+            edge["from_note"] = (
+                f"Split at {c['name']} start ({seg_from}); original Wikidata P39 start: {raw_from}"
+            )
+        if seg_to != raw_to:
+            edge["to_note"] = (
+                f"Split at {cut_reason}; original Wikidata P39 end: {raw_to or 'none'}"
+            )
+        segments.append(edge)
+
+    if not segments:
+        return [], 1
+
+    dropped_parts = 0
+    if date.fromisoformat(segments[0]["from"]) > raw_start:
+        dropped_parts += 1
+    for j in range(len(segments) - 1):
+        prev_to = segments[j].get("to")
+        if prev_to is not None and date.fromisoformat(prev_to) < date.fromisoformat(segments[j + 1]["from"]):
+            dropped_parts += 1
+    last_to = segments[-1].get("to")
+    if last_to is not None and (raw_end is None or date.fromisoformat(last_to) < raw_end):
+        dropped_parts += 1
+
+    return segments, dropped_parts
+
+
+def _flag_anachronistic_signed(
+    edge: dict[str, Any],
+    country_nodes_by_id: dict[str, dict[str, Any]],
+    ruled_by_person: dict[str, list[dict[str, Any]]],
+    person_labels: dict[str, str],
+) -> bool:
+    """Flag a SIGNED edge as disputed with an explanatory note if signatory is anachronistic."""
+    sig = edge["src"]
+    signed_iso = edge["date"]
+    signed_d = date.fromisoformat(signed_iso)
+
+    if sig in country_nodes_by_id:
+        c = country_nodes_by_id[sig]
+        c_from = c.get("from")
+        c_to = c.get("to")
+        outside = (c_from is not None and signed_d < date.fromisoformat(c_from)) or (
+            c_to is not None and signed_d >= date.fromisoformat(c_to)
+        )
+        if outside:
+            if c_from and c_to:
+                span = f"{c_from}..{c_to}"
+            elif c_from:
+                span = f"from {c_from}"
+            else:
+                span = f"until {c_to}"
+            edge["certainty"] = "disputed"
+            edge["note"] = (
+                f"Signatory per Wikidata P1891; {c['name']} exists {span}, "
+                f"treaty signed {signed_iso}"
+            )
+            return True
+    elif sig in ruled_by_person:
+        tenures = ruled_by_person[sig]
+        active = any(
+            date.fromisoformat(r["from"]) <= signed_d
+            and (r.get("to") is None or signed_d < date.fromisoformat(r["to"]))
+            for r in tenures
+        )
+        if not active:
+            spans = ", ".join(
+                f"{r['from']}..{r.get('to') or 'present'}"
+                for r in sorted(tenures, key=lambda x: x["from"])
+            )
+            pname = person_labels.get(sig, sig)
+            edge["certainty"] = "disputed"
+            edge["note"] = (
+                f"Signatory per Wikidata P1891; {pname} RULED {spans}, "
+                f"treaty signed {signed_iso}"
+            )
+            return True
+    return False
+
+
 def fetch_europe(output_path: Path = DEFAULT_OUTPUT) -> dict[str, Any]:
     client = SparqlClient()
     dropped: dict[str, int] = defaultdict(int)
@@ -262,22 +422,23 @@ def fetch_europe(output_path: Path = DEFAULT_OUTPUT) -> dict[str, Any]:
         "05_countries.rq",
         "06_treaties.rq",
     ]
+    office_countries = {cq for cqs in OFFICE_TO_COUNTRIES.values() for cq in cqs}
 
     # 0. Verify all hardcoded office, country, and treaty QIDs via EntityData
     verified_entities: dict[str, str] = {}
-    for qid in sorted(set(OFFICE_TO_COUNTRY) | set(OFFICE_TO_COUNTRY.values()) | set(TREATY_KINDS)):
+    for qid in sorted(set(OFFICE_TO_COUNTRIES) | office_countries | set(TREATY_KINDS)):
         verified_entities[qid] = client.verify_entity_label(qid)
 
     # 1. Fetch rulers holding the 6 major power offices overlapping 1815-1918
-    q1 = _load_rq("01_rulers.rq").replace("__OFFICES__", _values_clause(sorted(OFFICE_TO_COUNTRY)))
+    q1 = _load_rq("01_rulers.rq").replace("__OFFICES__", _values_clause(sorted(OFFICE_TO_COUNTRIES)))
     ruler_rows = client.query(q1)
 
     ruler_qids: set[str] = set()
-    ruled_edges_map: dict[tuple[str, str, str, str], dict[str, Any]] = {}
+    raw_ruled: dict[tuple[str, str, str], tuple[str, str, str, str, str | None, str | None]] = {}
     for row in ruler_rows:
         pq = _qid(row["person"]["value"])
         oq = _qid(row["office"]["value"])
-        if not pq or not oq or oq not in OFFICE_TO_COUNTRY:
+        if not pq or not oq or oq not in OFFICE_TO_COUNTRIES:
             continue
         from_iso, from_prec = _parse_wd_time(row["start"]["value"], row["startPrec"]["value"])
         if from_iso is None or from_prec is None:
@@ -295,23 +456,10 @@ def fetch_europe(output_path: Path = DEFAULT_OUTPUT) -> dict[str, Any]:
                 continue
 
         ruler_qids.add(pq)
-        cq = OFFICE_TO_COUNTRY[oq]
-        edge: dict[str, Any] = {
-            "type": "RULED",
-            "src": pq,
-            "dst": cq,
-            "position": oq,
-            "from": from_iso,
-            "from_precision": from_prec,
-            "to": to_iso,
-            "source": _wiki_url(pq),
-            "certainty": "high",
-        }
-        if to_iso is not None and to_prec is not None:
-            edge["to_precision"] = to_prec
-        key = (pq, cq, oq, from_iso)
-        if key not in ruled_edges_map:
-            ruled_edges_map[key] = edge
+        rkey = (pq, oq, from_iso)
+        existing_raw = raw_ruled.get(rkey)
+        if existing_raw is None or (existing_raw[4] is None and to_iso is not None):
+            raw_ruled[rkey] = (pq, oq, from_iso, from_prec, to_iso, to_prec)
 
     # 2. Expand rulers (+ extra seed persons) to parents, grandparents, spouses, children
     seed_persons = sorted(ruler_qids | set(EXTRA_SEED_PERSONS))
@@ -464,8 +612,8 @@ def fetch_europe(output_path: Path = DEFAULT_OUTPUT) -> dict[str, Any]:
             if sig:
                 treaty_signatories[tq].add(sig)
 
-    # Countries = 6 major powers + Treaty of London (Q1160895) P1891 signatories
-    country_qids = sorted(set(OFFICE_TO_COUNTRY.values()) | treaty_signatories.get("Q1160895", set()))
+    # Countries = 6 major powers (incl. predecessor/successor polities) + London 1839 P1891 signatories
+    country_qids = sorted(office_countries | treaty_signatories.get("Q1160895", set()))
 
     # Verify labels for any extra London 1839 signatory countries via EntityData
     for cq in country_qids:
@@ -504,6 +652,7 @@ def fetch_europe(output_path: Path = DEFAULT_OUTPUT) -> dict[str, Any]:
 
     # Country nodes
     kept_countries: set[str] = set()
+    country_nodes_by_id: dict[str, dict[str, Any]] = {}
     for cq in country_qids:
         name = country_labels.get(cq) or verified_entities.get(cq)
         if not name:
@@ -535,6 +684,7 @@ def fetch_europe(output_path: Path = DEFAULT_OUTPUT) -> dict[str, Any]:
                 node["to_certainty"] = t_cert
                 node["to_note"] = t_note
         nodes.append(node)
+        country_nodes_by_id[cq] = node
 
     # Dynasty nodes
     kept_dynasties: set[str] = set()
@@ -643,11 +793,38 @@ def fetch_europe(output_path: Path = DEFAULT_OUTPUT) -> dict[str, Any]:
                     }
                 )
 
+    # Split RULED tenures across Country lifespans
+    dropped.setdefault("ruled_outside_country_lifespan", 0)
+    ruled_edges_map: dict[tuple[str, str, str, str], dict[str, Any]] = {}
+    for pq, oq, from_iso, from_prec, to_iso, to_prec in raw_ruled.values():
+        if pq not in kept_persons:
+            continue
+        office_country_nodes = [
+            country_nodes_by_id[cq]
+            for cq in OFFICE_TO_COUNTRIES[oq]
+            if cq in country_nodes_by_id
+        ]
+        segments, dropped_parts = _split_ruled_tenure(
+            pq, oq, from_iso, from_prec, to_iso, to_prec, office_country_nodes
+        )
+        if dropped_parts:
+            dropped["ruled_outside_country_lifespan"] += dropped_parts
+        for seg in segments:
+            key = (seg["src"], seg["dst"], seg["position"], seg["from"])
+            if key not in ruled_edges_map:
+                ruled_edges_map[key] = seg
+
+    ruled_by_person: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for edge in ruled_edges_map.values():
+        ruled_by_person[edge["src"]].append(edge)
+
+    # Flag anachronistic SIGNED edges (keep them per Wikidata P1891, mark disputed + note)
+    for s_edge in signed_edges:
+        _flag_anachronistic_signed(s_edge, country_nodes_by_id, ruled_by_person, person_labels)
+
     # Assemble edges (only referencing kept nodes)
     edges: list[dict[str, Any]] = []
-    for edge in ruled_edges_map.values():
-        if edge["src"] in kept_persons and edge["dst"] in kept_countries:
-            edges.append(edge)
+    edges.extend(ruled_edges_map.values())
     for pq, dq in sorted(member_of_pairs):
         if pq in kept_persons and dq in kept_dynasties:
             edges.append(
@@ -682,7 +859,7 @@ def fetch_europe(output_path: Path = DEFAULT_OUTPUT) -> dict[str, Any]:
             "endpoints_used": client.used_endpoints,
             "fetched_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "queries": rq_files,
-            "office_to_country": OFFICE_TO_COUNTRY,
+            "office_to_countries": {k: list(v) for k, v in OFFICE_TO_COUNTRIES.items()},
             "extra_seed_persons": list(EXTRA_SEED_PERSONS),
             "verified_entities": verified_entities,
             "dropped": dict(sorted(dropped.items())),
