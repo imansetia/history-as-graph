@@ -1,0 +1,27 @@
+# AGENTS.md — aturan untuk agen eksekutor (PyCharm Air)
+
+Kamu mengeksekusi proyek ini. Auditor (Claude) memeriksa hasilmu terhadap `docs/`. Kamu tidak bisa bertanya balik
+dengan cepat, jadi: **baca `docs/` dulu, kerjakan `docs/03-tasks.md` berurutan, jangan melebar.**
+
+## Wajib dibaca berurutan
+1. `docs/00-context.md` — apa, kenapa, tenggat
+2. `docs/01-requirements.md` — apa yang harus benar (ada ID R-xx)
+3. `docs/02-design.md` — keputusan arsitektur, skema DRAFT
+4. `docs/03-tasks.md` — urutan kerja + definition of done
+5. `docs/relate-facts.md` — fakta Relate yang sudah DIVERIFIKASI (jangan menebak API)
+6. `docs/04-audit-checklist.md` — apa yang akan diperiksa auditor
+
+## Aturan keras
+- **Jangan mengarang data sejarah.** Setiap node/edge Nusantara wajib punya `source` dan `certainty`. Jika tidak
+  punya sumber, jangan dimasukkan; tulis di `docs/open-questions.md`.
+- Data Eropa hanya dari JSON beku hasil Wikidata di `data/frozen/`. Runtime tidak boleh memanggil jaringan.
+- Satu-satunya store: `data/history.rl` (file tunggal). Jangan ganti ke direktori/in-memory tanpa catatan di `docs/decisions.md`.
+- Relate: satu penulis; koneksi terikat ke thread pembukanya; `.rl` hanya bisa dibuka satu proses sekaligus (lihat `docs/relate-facts.md`).
+- Semua versi dipin (`requirements.txt`). Jangan tambah dependensi tanpa alasan tertulis di `docs/decisions.md`.
+- Scope fence: JANGAN kerjakan share link, ekspor PNG, dark mode, mode presentasi, tombol Laporkan salah.
+- Sebelum setiap commit: `python -m pytest -q` harus hijau. Commit kecil, pesan jelas.
+- Jika spec ambigu atau bertabrakan dengan file riset: berhenti di task itu, tulis pertanyaan di `docs/open-questions.md`,
+  lanjut ke task lain yang tidak bergantung. Jangan memutuskan diam-diam.
+
+## Format laporan tiap task selesai (tempel di `docs/progress.md`)
+`T-xx | status | commit | bukti (perintah + output singkat) | penyimpangan dari spec (jika ada)`
