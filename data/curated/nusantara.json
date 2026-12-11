@@ -1,0 +1,496 @@
+{
+  "era": "nusantara",
+  "nodes": [
+    {
+      "label": "Country",
+      "id": "Q159766",
+      "name": "VOC",
+      "aliases": [
+        "Dutch East India Company",
+        "Perusahaan Hindia Timur Belanda"
+      ],
+      "type": "company-state",
+      "to": "1800-01-01",
+      "to_precision": "day",
+      "to_note": "VOC bubar 31 Des 1799 / 1 Jan 1800",
+      "source": "https://www.wikidata.org/wiki/Q159766",
+      "certainty": "high"
+    },
+    {
+      "label": "Country",
+      "id": "Q1853386",
+      "name": "Praja Mangkunegaran",
+      "aliases": [
+        "Mangkunegaran"
+      ],
+      "type": "state",
+      "sovereignty": "VOC protectorate (de facto)",
+      "from": "1757-01-01",
+      "from_precision": "year",
+      "to": "1946-01-01",
+      "to_precision": "year",
+      "source": "https://www.wikidata.org/wiki/Q1853386",
+      "certainty": "high"
+    },
+    {
+      "label": "Country",
+      "id": "Q2114397",
+      "name": "Kesultanan Yogyakarta",
+      "aliases": [
+        "Yogyakarta Sultanate",
+        "Kesultanan Ngayogyakarta Hadiningrat"
+      ],
+      "type": "state",
+      "sovereignty": "VOC protectorate (de facto)",
+      "from": "1755-01-01",
+      "from_precision": "year",
+      "source": "https://www.wikidata.org/wiki/Q2114397",
+      "certainty": "high"
+    },
+    {
+      "label": "Country",
+      "id": "Q2122499",
+      "name": "Kasunanan Surakarta",
+      "aliases": [
+        "Surakarta Sunanate",
+        "Kesunanan Surakarta"
+      ],
+      "type": "state",
+      "sovereignty": "VOC protectorate (de facto)",
+      "from": "1745-02-17",
+      "from_precision": "day",
+      "from_certainty": "disputed",
+      "from_note": "17 Feb 1745 (Wikidata Q2122499 / redirect Q65286028) vs 20 Feb 1745 (EN Wikipedia, Hadeging Nagari Surakarta) vs 9 Feb 1746 (RoyalArk)",
+      "to": "1946-06-16",
+      "to_precision": "day",
+      "source": "https://www.wikidata.org/wiki/Q2122499",
+      "certainty": "high"
+    },
+    {
+      "label": "Country",
+      "id": "Q402145",
+      "name": "Kesultanan Mataram",
+      "aliases": [
+        "Mataram Sultanate",
+        "Mataram"
+      ],
+      "type": "state",
+      "to": "1755-02-13",
+      "to_precision": "day",
+      "source": "https://www.wikidata.org/wiki/Q402145",
+      "certainty": "high"
+    },
+    {
+      "label": "Person",
+      "id": "Q108104533",
+      "name": "Pangeran Arya Mangkunegara",
+      "aliases": [
+        "Mangkunegara of Kartasura",
+        "Pangeran Mangkunagara"
+      ],
+      "born": "1703-01-01",
+      "born_precision": "year",
+      "died": "1738-01-01",
+      "died_precision": "year",
+      "died_certainty": "disputed",
+      "died_note": "1738 (riset & Wikidata Q108104533) vs 1796 (klaim lain di Wikidata Q108104533)",
+      "source": "https://www.wikidata.org/wiki/Q108104533",
+      "certainty": "high"
+    },
+    {
+      "label": "Person",
+      "id": "Q1135417",
+      "name": "Hamengkubuwono I",
+      "aliases": [
+        "Hamengkubuwana I",
+        "Pangeran Mangkubumi",
+        "Raden Mas Sujana"
+      ],
+      "born": "1717-08-06",
+      "born_precision": "day",
+      "born_certainty": "disputed",
+      "born_note": "6 Agu 1717 (Wikidata Q1135417) vs 16 Agu 1717 (lead EN Wikipedia Hamengkubuwono I) vs 5 Agu 1717 (infobox EN Wikipedia)",
+      "died": "1792-03-24",
+      "died_precision": "day",
+      "source": "https://www.wikidata.org/wiki/Q1135417",
+      "certainty": "high"
+    },
+    {
+      "label": "Person",
+      "id": "Q126894661",
+      "name": "Nicolaas Hartingh",
+      "born": "1718-01-01",
+      "born_precision": "year",
+      "died": "1766-12-25",
+      "died_precision": "day",
+      "source": "https://www.wikidata.org/wiki/Q126894661",
+      "certainty": "high"
+    },
+    {
+      "label": "Person",
+      "id": "Q1903767",
+      "name": "Pakubuwono II",
+      "aliases": [
+        "Pakubuwana II"
+      ],
+      "born": "1710-01-01",
+      "born_precision": "year",
+      "born_certainty": "disputed",
+      "born_note": "1710 (tahun saja, Wikidata Q1903767) vs 8 Des 1711 (EN Wikipedia)",
+      "died": "1749-12-20",
+      "died_precision": "day",
+      "source": "https://www.wikidata.org/wiki/Q1903767",
+      "certainty": "high"
+    },
+    {
+      "label": "Person",
+      "id": "Q2099707",
+      "name": "Pakubuwono III",
+      "aliases": [
+        "Pakubuwana III",
+        "Raden Mas Suryadi"
+      ],
+      "born": "1732-02-24",
+      "born_precision": "day",
+      "died": "1788-09-26",
+      "died_precision": "day",
+      "source": "https://www.wikidata.org/wiki/Q2099707",
+      "certainty": "high"
+    },
+    {
+      "label": "Person",
+      "id": "Q2292120",
+      "name": "Jacob Mossel",
+      "born": "1704-11-28",
+      "born_precision": "day",
+      "died": "1761-05-15",
+      "died_precision": "day",
+      "source": "https://www.wikidata.org/wiki/Q2292120",
+      "certainty": "high"
+    },
+    {
+      "label": "Person",
+      "id": "Q2509252",
+      "name": "Hamengkubuwono II",
+      "aliases": [
+        "Hamengkubuwana II",
+        "Raden Mas Sundoro",
+        "Adipati Anom Bendoro Raden Mas Sundoro"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q2509252",
+      "certainty": "high"
+    },
+    {
+      "label": "Person",
+      "id": "Q669258",
+      "name": "Mangkunegara I",
+      "aliases": [
+        "Mangkunagara I",
+        "Raden Mas Said",
+        "Pangeran Sambernyawa"
+      ],
+      "born": "1725-04-07",
+      "born_precision": "day",
+      "born_certainty": "disputed",
+      "born_note": "7 Apr 1725 (Wikidata Q669258 preferred & teks EN Wikipedia Mangkunegara I) vs 7 Apr 1726 (infobox EN Wikipedia)",
+      "died": "1795-12-28",
+      "died_precision": "day",
+      "source": "https://www.wikidata.org/wiki/Q669258",
+      "certainty": "high"
+    },
+    {
+      "label": "Person",
+      "id": "Q748484",
+      "name": "Amangkurat IV",
+      "aliases": [
+        "Amangkurat IV of Mataram"
+      ],
+      "died": "1726-04-20",
+      "died_precision": "day",
+      "source": "https://www.wikidata.org/wiki/Q748484",
+      "certainty": "high"
+    },
+    {
+      "label": "Person",
+      "id": "cur:gkr-bendara",
+      "name": "Gusti Kanjeng Ratu Bendara",
+      "aliases": [
+        "GKR Bendara"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Mangkunegara_I",
+      "certainty": "high"
+    },
+    {
+      "label": "Treaty",
+      "id": "Q2978493",
+      "name": "Perjanjian Giyanti",
+      "aliases": [
+        "Treaty of Giyanti",
+        "Palihan Nagari",
+        "Jantiharjo"
+      ],
+      "signed": "1755-02-13",
+      "signed_precision": "day",
+      "from": "1755-02-13",
+      "from_precision": "day",
+      "to": null,
+      "to_note": "Partisi permanen Kesultanan Mataram; tidak ada tanggal berakhir",
+      "kind": "partition",
+      "source": "https://www.wikidata.org/wiki/Q2978493",
+      "certainty": "high"
+    },
+    {
+      "label": "Treaty",
+      "id": "cur:perjanjian-salatiga",
+      "name": "Perjanjian Salatiga",
+      "signed": "1757-03-17",
+      "signed_precision": "day",
+      "signed_certainty": "disputed",
+      "signed_note": "16 Mar 1757 menurut sumber lain",
+      "from": "1757-03-17",
+      "from_precision": "day",
+      "from_certainty": "disputed",
+      "from_note": "16 Mar 1757 menurut sumber lain",
+      "to": null,
+      "to_note": "Pembentukan Praja Mangkunegaran; tidak ada tanggal berakhir",
+      "date_javanese": "Sabtu Legi, 5 Jumadil Awal AJ 1684",
+      "kind": "partition",
+      "source": "https://en.wikipedia.org/wiki/Mangkunegaran",
+      "certainty": "high"
+    }
+  ],
+  "edges": [
+    {
+      "type": "CHILD_OF",
+      "src": "Q108104533",
+      "dst": "Q748484",
+      "parent_role": "father",
+      "source": "https://www.wikidata.org/wiki/Q748484",
+      "certainty": "high"
+    },
+    {
+      "type": "CHILD_OF",
+      "src": "Q1135417",
+      "dst": "Q748484",
+      "parent_role": "father",
+      "source": "https://www.wikidata.org/wiki/Q1135417",
+      "certainty": "high"
+    },
+    {
+      "type": "CHILD_OF",
+      "src": "Q1903767",
+      "dst": "Q748484",
+      "parent_role": "father",
+      "source": "https://www.wikidata.org/wiki/Q1903767",
+      "certainty": "high"
+    },
+    {
+      "type": "CHILD_OF",
+      "src": "Q2099707",
+      "dst": "Q1903767",
+      "parent_role": "father",
+      "source": "https://www.wikidata.org/wiki/Q2099707",
+      "certainty": "high"
+    },
+    {
+      "type": "CHILD_OF",
+      "src": "Q2509252",
+      "dst": "Q1135417",
+      "parent_role": "father",
+      "source": "https://www.wikidata.org/wiki/Q1135417",
+      "certainty": "high"
+    },
+    {
+      "type": "CHILD_OF",
+      "src": "Q669258",
+      "dst": "Q108104533",
+      "parent_role": "father",
+      "source": "https://www.wikidata.org/wiki/Q669258",
+      "certainty": "high"
+    },
+    {
+      "type": "CHILD_OF",
+      "src": "cur:gkr-bendara",
+      "dst": "Q1135417",
+      "parent_role": "father",
+      "source": "https://en.wikipedia.org/wiki/Mangkunegara_I",
+      "certainty": "high"
+    },
+    {
+      "type": "HEIR_TO",
+      "src": "Q2509252",
+      "dst": "Q2114397",
+      "from": "1755-02-13",
+      "from_precision": "day",
+      "to": null,
+      "to_note": "Naik takhta sebagai Sultan Hamengkubuwono II pada 1792 setelah HB I wafat 24 Mar 1792",
+      "basis": "Perjanjian Giyanti Pasal 1",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Giyanti",
+      "certainty": "high"
+    },
+    {
+      "type": "MARRIED",
+      "src": "Q669258",
+      "dst": "cur:gkr-bendara",
+      "from": "1747-01-01",
+      "from_precision": "year",
+      "to": "1764-01-01",
+      "to_precision": "year",
+      "to_note": "Bercerai 1763 (EN Wikipedia Mangkunegara I); interval setengah terbuka [1747-01-01, 1764-01-01)",
+      "source": "https://en.wikipedia.org/wiki/Mangkunegara_I",
+      "certainty": "high"
+    },
+    {
+      "type": "RULED",
+      "src": "Q1135417",
+      "dst": "Q2114397",
+      "from": "1755-02-13",
+      "from_precision": "day",
+      "from_certainty": "disputed",
+      "from_note": "Traktat Giyanti 13 Feb 1755 (D-06); Wikidata P39 Q1135417 mencatat 3 Feb 1755; penobatan EN Wikipedia 13 Mar 1755",
+      "to": "1792-03-24",
+      "to_precision": "day",
+      "source": "https://en.wikipedia.org/wiki/Hamengkubuwono_I",
+      "certainty": "high"
+    },
+    {
+      "type": "RULED",
+      "src": "Q1903767",
+      "dst": "Q402145",
+      "from": "1726-01-01",
+      "from_precision": "year",
+      "to": "1749-12-20",
+      "to_precision": "day",
+      "to_note": "Penyerahan kedaulatan Mataram ke VOC 11 Des 1749; pelantikan PB III 15 Des 1749; PB II wafat 20 Des 1749",
+      "source": "https://www.wikidata.org/wiki/Q1903767",
+      "certainty": "high"
+    },
+    {
+      "type": "RULED",
+      "src": "Q2099707",
+      "dst": "Q2122499",
+      "from": "1755-02-13",
+      "from_precision": "day",
+      "to": "1788-09-26",
+      "to_precision": "day",
+      "source": "https://en.wikipedia.org/wiki/Pakubuwono_III",
+      "certainty": "high"
+    },
+    {
+      "type": "RULED",
+      "src": "Q2099707",
+      "dst": "Q402145",
+      "from": "1749-12-15",
+      "from_precision": "day",
+      "to": "1755-02-13",
+      "to_precision": "day",
+      "source": "https://en.wikipedia.org/wiki/Pakubuwono_III",
+      "certainty": "high"
+    },
+    {
+      "type": "RULED",
+      "src": "Q669258",
+      "dst": "Q1853386",
+      "from": "1757-03-17",
+      "from_precision": "day",
+      "from_certainty": "disputed",
+      "from_note": "16 vs 17 Mar 1757 menurut sumber berbeda; Wikidata Q669258 hanya mencatat tahun 1757 (D-06)",
+      "to": "1795-12-28",
+      "to_precision": "day",
+      "source": "https://en.wikipedia.org/wiki/Mangkunegara_I",
+      "certainty": "high"
+    },
+    {
+      "type": "RULED",
+      "src": "Q748484",
+      "dst": "Q402145",
+      "from": "1719-05-05",
+      "from_precision": "day",
+      "to": "1726-04-20",
+      "to_precision": "day",
+      "source": "https://www.wikidata.org/wiki/Q748484",
+      "certainty": "high"
+    },
+    {
+      "type": "SIGNED",
+      "src": "Q1135417",
+      "dst": "Q2978493",
+      "date": "1755-02-13",
+      "date_precision": "day",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Giyanti",
+      "certainty": "high"
+    },
+    {
+      "type": "SIGNED",
+      "src": "Q1135417",
+      "dst": "cur:perjanjian-salatiga",
+      "date": "1757-03-17",
+      "date_precision": "day",
+      "date_certainty": "disputed",
+      "date_note": "16 Mar 1757 menurut sumber lain",
+      "note": "Diwakili Patih Danurejo menurut Edgepedia (belum dikonfirmasi sumber primer/sekunder kuat)",
+      "source": "https://en.wikipedia.org/wiki/Mangkunegaran",
+      "certainty": "low"
+    },
+    {
+      "type": "SIGNED",
+      "src": "Q126894661",
+      "dst": "Q2978493",
+      "date": "1755-02-13",
+      "date_precision": "day",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Giyanti",
+      "certainty": "high"
+    },
+    {
+      "type": "SIGNED",
+      "src": "Q159766",
+      "dst": "Q2978493",
+      "date": "1755-02-13",
+      "date_precision": "day",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Giyanti",
+      "certainty": "high"
+    },
+    {
+      "type": "SIGNED",
+      "src": "Q159766",
+      "dst": "cur:perjanjian-salatiga",
+      "date": "1757-03-17",
+      "date_precision": "day",
+      "date_certainty": "disputed",
+      "date_note": "16 Mar 1757 menurut sumber lain",
+      "source": "https://en.wikipedia.org/wiki/Mangkunegaran",
+      "certainty": "high"
+    },
+    {
+      "type": "SIGNED",
+      "src": "Q2099707",
+      "dst": "Q2978493",
+      "date": "1755-02-13",
+      "date_precision": "day",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Giyanti",
+      "certainty": "high"
+    },
+    {
+      "type": "SIGNED",
+      "src": "Q2099707",
+      "dst": "cur:perjanjian-salatiga",
+      "date": "1757-03-17",
+      "date_precision": "day",
+      "date_certainty": "disputed",
+      "date_note": "16 Mar 1757 menurut sumber lain",
+      "source": "https://en.wikipedia.org/wiki/Mangkunegaran",
+      "certainty": "high"
+    },
+    {
+      "type": "SIGNED",
+      "src": "Q669258",
+      "dst": "cur:perjanjian-salatiga",
+      "date": "1757-03-17",
+      "date_precision": "day",
+      "date_certainty": "disputed",
+      "date_note": "16 Mar 1757 menurut sumber lain",
+      "source": "https://en.wikipedia.org/wiki/Mangkunegaran",
+      "certainty": "high"
+    }
+  ]
+}
