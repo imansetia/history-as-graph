@@ -155,9 +155,9 @@ All 7 queries are registered in [`queries/gallery.json`](queries/gallery.json), 
 
 - **Europe 6-great-powers cutoff ([Q-07](docs/open-questions.md)):** Only the six major WWI-era offices/polities were seeded, so France before 1848 (French monarchs) and Prussia before 1871 have no `RULED` edges in the dataset.
 - **Nusantara scope:** Covers only the core Mataram partition (Mataram → Surakarta, Yogyakarta, Mangkunegaran, plus VOC) for 1740–1800. Other Nusantara polities and `War`/`Battle` nodes are out of scope for v1.
-- **Missing maternal lines:** Mothers are recorded only when explicitly sourced; several Nusantara figures have only paternal `CHILD_OF` links.
+- **Missing maternal lines:** Mothers are recorded only when explicitly sourced. In the Nusantara era none are, so every `CHILD_OF` link there is paternal (`parent_role: "father"`).
 - **Dropped undatable Wikidata marriages:** 32 `MARRIED` statements returned by Wikidata lacked a start date (`P580`) and were dropped during fetch (along with 1 person lacking an English label).
-- **Anachronistic Wikidata signatories preserved as `disputed`:** 3 `SIGNED` edges from Wikidata link a treaty to a polity whose lifespan does not overlap the treaty date; they are flagged `certainty: "disputed"` with explanatory notes rather than silently deleted.
+- **Anachronistic Wikidata signatories preserved as `disputed`:** 3 `SIGNED` edges from Wikidata name a signatory that did not exist or was not in office on the treaty date (two polities, one president); they are flagged `certainty: "disputed"` with explanatory notes rather than silently deleted.
 - **Frozen data & dense 1914 layout:** Data is frozen at build time (not live-synced with Wikidata). On `1914-06-28`, the Europe snapshot reaches 132 nodes / 176 edges (including 2-generation ancestors), making the canvas denser than the Nusantara view—use zoom/pan or query **G4** to highlight family paths.
 
 ## Project Structure
