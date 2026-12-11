@@ -19,5 +19,6 @@ dan tes `tests/test_smoke_rl.py` (lulus).
   Contoh dari blog: `relate --database :memory: "<cypher>"`. Dipakai juri untuk memeriksa `.rl`: `relate --database data/history.rl "<cypher>"`
   (bentuk tepatnya HARUS dicek dengan `relate --help` / `relate agent-context` setelah terpasang; jangan ditulis di README sebelum dicoba).
 - Pola query "dunia pada tanggal X" (sudah dites): `WHERE r.from <= date($d) AND (r.to IS NULL OR date($d) < r.to)` — interval setengah terbuka `[from, to)`.
+- Properti list string (mis. `aliases`) tersimpan lewat parameter Cypher dan terbaca kembali identik setelah `close()` + reopen `read_only=True` (`tests/test_relate_props.py`, Q-06).
 - Ada `relate.viz` di wheel (belum diperiksa) — cek sebelum menulis visualisasi sendiri; UI graf boleh memakai library JS biasa.
 - Belum diverifikasi: ukuran `.rl` untuk ribuan node, waktu buka per request, perilaku `relate` CLI terhadap file yang sedang dibuka server.

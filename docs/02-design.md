@@ -71,6 +71,23 @@ Ditunda: `War`, `Battle`, `Place`, `FOUGHT_IN`, `SIBLING_OF` (diturunkan dari or
 
 Indeks/constraint: `id` unik per label (cek sintaks constraint Relate; jika tidak didukung, cek di build + tes).
 
+### Format JSON
+Format bersama untuk `data/curated/nusantara.json`, `data/curated/europe_curated.json`, dan `data/frozen/europe.json`:
+```json
+{
+  "era": "europe | nusantara",
+  "nodes": [
+    {"label": "Person", "id": "Q1135417", "name": "...", "source": "...", "certainty": "high"}
+  ],
+  "edges": [
+    {"type": "RULED", "src": "<id>", "dst": "<id>", "source": "...", "certainty": "high"}
+  ]
+}
+```
+- Tanggal disimpan sebagai string ISO `"YYYY-MM-DD"` (`hag.build` mengubahnya ke Cypher `date()`). Presisi tahun → 1 Jan (`YYYY-01-01`).
+- Ujung edge memakai `"src"` / `"dst"` (bukan `"from"` / `"to"`, karena itu nama properti tanggal).
+- `"era"` ditulis sekali di level file; `hag.build` mengisikannya ke setiap node dan edge.
+
 ## Semantik tanggal
 - Interval setengah terbuka `[from, to)`. `to = null` = tidak diketahui/berlanjut. **Semua query memakai `date($d) < r.to`**
   (query di file riset memakai `<=` dan harus diubah).
