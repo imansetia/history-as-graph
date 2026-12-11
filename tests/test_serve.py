@@ -61,6 +61,13 @@ def test_api_eras(server_url):
         "1914-06-28",
     ]
 
+    for era in data:
+        assert isinstance(era.get("label_en"), str) and era["label_en"].strip()
+        assert isinstance(era.get("label_id"), str) and era["label_id"].strip()
+        for kd in era["key_dates"]:
+            assert isinstance(kd.get("label_en"), str) and kd["label_en"].strip()
+            assert isinstance(kd.get("label_id"), str) and kd["label_id"].strip()
+
     nus = by_id["nusantara"]
     assert nus["min"] == "1740-01-01"
     assert nus["max"] == "1800-12-31"
@@ -162,6 +169,9 @@ def test_api_gallery_list_and_g1_execution(server_url):
     for item in gallery:
         assert item["cypher"].strip()
         assert "file" not in item
+        assert isinstance(item.get("title_en"), str) and item["title_en"].strip()
+        assert isinstance(item.get("question_en"), str) and item["question_en"].strip()
+        assert isinstance(item.get("expected_en"), str) and item["expected_en"].strip()
 
     status_g1, rows = _get_json(f"{base_url}/api/gallery/g1?era=europe&d=1914-06-28")
     assert status_g1 == 200

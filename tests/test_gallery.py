@@ -33,6 +33,9 @@ def test_gallery_manifest_has_7_entries_and_cypher_files():
         assert entry["title"].strip()
         assert entry["question"].strip()
         assert entry["expected"].strip()
+        assert isinstance(entry.get("title_en"), str) and entry["title_en"].strip()
+        assert isinstance(entry.get("question_en"), str) and entry["question_en"].strip()
+        assert isinstance(entry.get("expected_en"), str) and entry["expected_en"].strip()
 
 
 def test_g1_europe_boundaries_and_1815(db):

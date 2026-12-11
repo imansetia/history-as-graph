@@ -1,29 +1,254 @@
 (function () {
   "use strict";
 
-  const MONTH_SHORT_ID = [
-    "Jan", "Feb", "Mar", "Apr", "Mei", "Jun",
-    "Jul", "Agu", "Sep", "Okt", "Nov", "Des"
-  ];
-  const MONTH_LONG_ID = [
-    "Januari", "Februari", "Maret", "April", "Mei", "Juni",
-    "Juli", "Agustus", "September", "Oktober", "November", "Desember"
-  ];
   const MS_PER_DAY = 86400000;
   const SLIDER_DEBOUNCE_MS = 250;
+  const DENSE_GRAPH_NODE_THRESHOLD = 40;
+  const LANG_STORAGE_KEY = "hag_lang";
+
+  const I18N = {
+    en: {
+      subtitle: "Explore dated historical graphs from a local Relate store",
+      aria_select_era: "Select era",
+      aria_language: "Language",
+      aria_date_controls: "Date controls",
+      aria_date_slider: "Scrub date",
+      aria_graph_view: "Graph view",
+      aria_graph_canvas: "Historical graph canvas",
+      aria_legend: "Graph legend",
+      aria_node_detail: "Entity details",
+      aria_gallery: "Cypher query gallery",
+      aria_gallery_list: "Gallery query list",
+      active_date: "Active date",
+      pick_date: "Pick date",
+      loading: "Loading…",
+      key_dates: "Key dates:",
+      graph_title: "Relationship Graph",
+      show_ancestors: "Show ancestors (2 generations)",
+      clear_highlight: "Clear highlight",
+      fit_view: "Fit view",
+      relayout: "Re-layout",
+      legend_nodes: "Nodes:",
+      legend_roles: "Roles:",
+      legend_edges: "Edges:",
+      legend_disputed: "Disputed / low",
+      role_core: "Core (rulers, heirs, polities, treaties)",
+      role_signer: "Signatory",
+      role_ancestor: "Ancestor (dense graphs: zoom / hover for label)",
+      inspector_title: "Entity Details",
+      inspector_empty:
+        "Click a node on the graph to inspect its properties, aliases, source, certainty level, and conflict notes.",
+      gallery_title: "Cypher Query Gallery",
+      gallery_meta: "7 verified queries run directly against the Relate store",
+      gallery_empty:
+        "Select a query on the left to inspect its parameters, Cypher text, and results.",
+      loading_graph: "Loading graph…",
+      load_failed: "Failed to load: {msg}",
+      init_failed: "Initialization failed: {msg}",
+      request_failed: "Request failed ({status})",
+      loading_node: "Loading entity details…",
+      aliases_heading: "Other names / titles",
+      conflict_heading: "Conflict / uncertainty notes",
+      note_field: "note",
+      properties_heading: "Properties",
+      relations_heading: "Relationships ({count})",
+      no_relations: "No recorded relationships.",
+      range_label: "Range: {from} – {to}",
+      ongoing_unknown: "ongoing / unknown",
+      date_label: "Date: {date}",
+      basis_label: "Basis: {val}",
+      parent_role_label: "Parent role: {val}",
+      position_label: "Position: {val}",
+      treaty_label: "Treaty: {val}",
+      source_prefix: "Source: ",
+      expected_prefix: "Expected result: {text}",
+      run_query: "Run query",
+      view_cypher: "View Cypher query",
+      running_query: "Running query…",
+      path_highlighted: "Path highlighted on graph ({matched}/{total} figures visible on active date).",
+      path_not_visible: "Figures on this path do not appear in the active date/era snapshot.",
+      rows_summary: "{count} result rows",
+      no_matching_rows: "No matching rows.",
+      g7_summary: "{entities} entities ({rows} disputed field/fact rows)",
+      g7_col_entity: "Entity",
+      g7_col_type: "Type",
+      g7_col_fields: "Disputed field(s)",
+      g7_col_notes: "Conflict note(s)",
+      g7_col_source: "Source",
+      bool_yes: "Yes",
+      bool_no: "No",
+      stats_edges_all: "{shown} edges",
+      stats_edges_part: "{shown}/{total} edges",
+      stats_line: "{shown} shown · {total} total ({edges})",
+      era_both: "both",
+      months_short: [
+        "Jan", "Feb", "Mar", "Apr", "May", "Jun",
+        "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"
+      ],
+      months_long: [
+        "January", "February", "March", "April", "May", "June",
+        "July", "August", "September", "October", "November", "December"
+      ],
+      prop_labels: {
+        born: "Born",
+        died: "Died",
+        from: "From",
+        to: "To",
+        signed: "Signed",
+        date: "Date",
+        era: "Era",
+        source: "Source",
+        title: "Title",
+        type: "Type"
+      }
+    },
+    id: {
+      subtitle: "Eksplorasi graf sejarah bertanggal dari store Relate lokal",
+      aria_select_era: "Pilih era",
+      aria_language: "Bahasa",
+      aria_date_controls: "Kontrol tanggal",
+      aria_date_slider: "Geser tanggal",
+      aria_graph_view: "Tampilan graf",
+      aria_graph_canvas: "Kanvas graf sejarah",
+      aria_legend: "Legenda graf",
+      aria_node_detail: "Detail entitas",
+      aria_gallery: "Galeri query Cypher",
+      aria_gallery_list: "Daftar query galeri",
+      active_date: "Tanggal aktif",
+      pick_date: "Pilih tanggal",
+      loading: "Memuat…",
+      key_dates: "Tanggal kunci:",
+      graph_title: "Graf Relasi",
+      show_ancestors: "Tampilkan leluhur (2 generasi)",
+      clear_highlight: "Hapus sorotan",
+      fit_view: "Sesuaikan",
+      relayout: "Tata ulang",
+      legend_nodes: "Node:",
+      legend_roles: "Peran:",
+      legend_edges: "Relasi:",
+      legend_disputed: "Disputed / low",
+      role_core: "Inti (penguasa, pewaris, negara, traktat)",
+      role_signer: "Penandatangan",
+      role_ancestor: "Leluhur (graf padat: zoom / hover untuk label)",
+      inspector_title: "Detail Entitas",
+      inspector_empty:
+        "Klik salah satu node pada graf untuk melihat properti, nama lain, sumber, tingkat kepastian, dan catatan konflik tanggal.",
+      gallery_title: "Galeri Query Cypher",
+      gallery_meta: "7 query teruji langsung terhadap store Relate",
+      gallery_empty:
+        "Pilih salah satu query di sebelah kiri untuk melihat parameter, teks Cypher, dan hasilnya.",
+      loading_graph: "Memuat graf…",
+      load_failed: "Gagal memuat: {msg}",
+      init_failed: "Gagal inisialisasi: {msg}",
+      request_failed: "Request gagal ({status})",
+      loading_node: "Memuat detail entitas…",
+      aliases_heading: "Nama / gelar lain",
+      conflict_heading: "Catatan konflik / ketidakpastian",
+      note_field: "catatan",
+      properties_heading: "Properti",
+      relations_heading: "Relasi ({count})",
+      no_relations: "Tidak ada relasi tercatat.",
+      range_label: "Rentang: {from} – {to}",
+      ongoing_unknown: "berlanjut / tidak diketahui",
+      date_label: "Tanggal: {date}",
+      basis_label: "Dasar: {val}",
+      parent_role_label: "Peran orang tua: {val}",
+      position_label: "Jabatan: {val}",
+      treaty_label: "Perjanjian: {val}",
+      source_prefix: "Sumber: ",
+      expected_prefix: "Hasil yang diharapkan: {text}",
+      run_query: "Jalankan query",
+      view_cypher: "Lihat teks Cypher",
+      running_query: "Menjalankan query…",
+      path_highlighted: "Jalur disorot pada graf ({matched}/{total} tokoh tampil pada tanggal aktif).",
+      path_not_visible: "Tokoh pada jalur ini belum muncul di snapshot tanggal/era aktif saat ini.",
+      rows_summary: "{count} baris hasil",
+      no_matching_rows: "Tidak ada baris yang cocok.",
+      g7_summary: "{entities} entitas ({rows} baris field/fakta yang diperdebatkan)",
+      g7_col_entity: "Entitas",
+      g7_col_type: "Tipe",
+      g7_col_fields: "Field diperdebatkan",
+      g7_col_notes: "Catatan konflik",
+      g7_col_source: "Sumber",
+      bool_yes: "Ya",
+      bool_no: "Tidak",
+      stats_edges_all: "{shown} relasi",
+      stats_edges_part: "{shown}/{total} relasi",
+      stats_line: "{shown} ditampilkan · {total} total ({edges})",
+      era_both: "keduanya",
+      months_short: [
+        "Jan", "Feb", "Mar", "Apr", "Mei", "Jun",
+        "Jul", "Agu", "Sep", "Okt", "Nov", "Des"
+      ],
+      months_long: [
+        "Januari", "Februari", "Maret", "April", "Mei", "Juni",
+        "Juli", "Agustus", "September", "Oktober", "November", "Desember"
+      ],
+      prop_labels: {
+        born: "Lahir",
+        died: "Wafat",
+        from: "Mulai",
+        to: "Hingga",
+        signed: "Ditandatangani",
+        date: "Tanggal",
+        era: "Era",
+        source: "Sumber",
+        title: "Judul",
+        type: "Tipe"
+      }
+    }
+  };
+
+  function normalizeLang(raw) {
+    if (typeof raw !== "string") return null;
+    const lowered = raw.trim().toLowerCase();
+    return lowered === "en" || lowered === "id" ? lowered : null;
+  }
+
+  function readStoredLang() {
+    try {
+      return normalizeLang(window.localStorage.getItem(LANG_STORAGE_KEY));
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function writeStoredLang(lang) {
+    try {
+      window.localStorage.setItem(LANG_STORAGE_KEY, lang);
+    } catch (_) {
+      // ignore storage restrictions
+    }
+  }
+
+  function resolveInitialLang() {
+    const fromUrl = normalizeLang(new URLSearchParams(window.location.search).get("lang"));
+    if (fromUrl) {
+      writeStoredLang(fromUrl);
+      return fromUrl;
+    }
+    return readStoredLang() || "en";
+  }
 
   const state = {
+    lang: resolveInitialLang(),
     eras: [],
     currentEra: null,
     currentDate: null,
+    currentNode: null,
     gallery: [],
     activeGalleryId: null,
+    activeGalleryInputs: {},
+    activeGalleryRows: null,
+    activeGalleryError: null,
+    activeGalleryMatchInfo: null,
     cy: null,
     graphRequestSeq: 0,
     graphAbort: null,
     sliderTimer: null,
     highlightedIds: null,
     rawGraphData: null,
+    lastGraphCounts: null,
     showAncestors: false,
     nodePositions: new Map(),
     activeLayout: null
@@ -31,6 +256,7 @@
 
   const els = {
     eraSwitcher: document.getElementById("era-switcher"),
+    langSwitcher: document.getElementById("lang-switcher"),
     activeDateDisplay: document.getElementById("active-date-display"),
     activeDateIso: document.getElementById("active-date-iso"),
     dateInput: document.getElementById("date-input"),
@@ -49,6 +275,49 @@
     galleryList: document.getElementById("gallery-list"),
     galleryDetail: document.getElementById("gallery-detail")
   };
+
+  function dict() {
+    return I18N[state.lang] || I18N.en;
+  }
+
+  function t(key, vars) {
+    const table = dict();
+    const raw = table[key] !== undefined ? table[key] : I18N.en[key] || key;
+    if (!vars) return raw;
+    return String(raw).replace(/\{(\w+)\}/g, (_, k) =>
+      vars[k] !== undefined && vars[k] !== null ? String(vars[k]) : ""
+    );
+  }
+
+  function eraLabel(era) {
+    if (!era) return "";
+    if (state.lang === "en") return era.label_en || era.label || era.id;
+    return era.label_id || era.label || era.id;
+  }
+
+  function keyDateLabel(kd) {
+    if (!kd) return "";
+    if (state.lang === "en") return kd.label_en || kd.label || kd.date;
+    return kd.label_id || kd.label || kd.date;
+  }
+
+  function galleryField(entry, base) {
+    if (!entry) return "";
+    if (state.lang === "en") return entry[`${base}_en`] || entry[base] || "";
+    return entry[base] || entry[`${base}_en`] || "";
+  }
+
+  function galleryEraBadgeText(eraCode) {
+    if (eraCode === "both") return t("era_both");
+    const found = state.eras.find((e) => e.id === eraCode);
+    if (found) return eraLabel(found).split(" (")[0];
+    return eraCode;
+  }
+
+  function propDisplayLabel(key) {
+    const map = dict().prop_labels || {};
+    return map[key] || key;
+  }
 
   function parseIsoUtc(iso) {
     const parts = String(iso).split("-").map(Number);
@@ -75,7 +344,8 @@
     if (!iso || typeof iso !== "string") return "—";
     const parts = iso.split("-").map(Number);
     if (parts.length !== 3 || parts.some(Number.isNaN)) return iso;
-    return `${parts[2]} ${MONTH_LONG_ID[parts[1] - 1]} ${parts[0]}`;
+    const months = dict().months_long;
+    return `${parts[2]} ${months[parts[1] - 1]} ${parts[0]}`;
   }
 
   function formatDateWithPrecision(iso, precision) {
@@ -86,10 +356,11 @@
     if (precision === "year") {
       return `c. ${year}`;
     }
+    const months = dict().months_short;
     if (precision === "month") {
-      return `${MONTH_SHORT_ID[month - 1]} ${year}`;
+      return `${months[month - 1]} ${year}`;
     }
-    return `${day} ${MONTH_SHORT_ID[month - 1]} ${year}`;
+    return `${day} ${months[month - 1]} ${year}`;
   }
 
   function isHttpUrl(val) {
@@ -124,7 +395,7 @@
     const res = await fetch(url, { signal });
     const data = await res.json().catch(() => ({ error: `HTTP ${res.status}` }));
     if (!res.ok) {
-      throw new Error(data.error || `Request gagal (${res.status})`);
+      throw new Error(data.error || t("request_failed", { status: res.status }));
     }
     return data;
   }
@@ -215,7 +486,7 @@
         }
       },
       {
-        selector: 'node[role = "inti"]',
+        selector: 'node[styleRole = "inti"]',
         style: {
           "width": 36,
           "height": 36,
@@ -232,7 +503,7 @@
         }
       },
       {
-        selector: 'node[role = "inti"][label = "Country"]',
+        selector: 'node[styleRole = "inti"][label = "Country"]',
         style: {
           "width": 46,
           "height": 34,
@@ -240,7 +511,7 @@
         }
       },
       {
-        selector: 'node[role = "inti"][label = "Treaty"]',
+        selector: 'node[styleRole = "inti"][label = "Treaty"]',
         style: {
           "width": 34,
           "height": 34,
@@ -248,7 +519,7 @@
         }
       },
       {
-        selector: 'node[role = "penandatangan"]',
+        selector: 'node[styleRole = "penandatangan"]',
         style: {
           "width": 28,
           "height": 28,
@@ -259,7 +530,22 @@
         }
       },
       {
-        selector: 'node[role = "leluhur"]',
+        selector: 'node[styleRole = "normal"]',
+        style: {
+          "width": 28,
+          "height": 28,
+          "opacity": 1,
+          "font-size": 14.5,
+          "font-weight": 600,
+          "color": "#1f2428",
+          "min-zoomed-font-size": 0,
+          "text-outline-width": 2.5,
+          "text-background-opacity": 0.93,
+          "z-index": 6
+        }
+      },
+      {
+        selector: 'node[styleRole = "leluhur"]',
         style: {
           "width": 19,
           "height": 19,
@@ -638,6 +924,23 @@
     }
   }
 
+  function updateGraphStats() {
+    const c = state.lastGraphCounts;
+    if (!c) {
+      els.graphStats.textContent = t("loading");
+      return;
+    }
+    const edgeSummary =
+      c.shownEdges === c.totalEdges
+        ? t("stats_edges_all", { shown: c.shownEdges })
+        : t("stats_edges_part", { shown: c.shownEdges, total: c.totalEdges });
+    els.graphStats.textContent = t("stats_line", {
+      shown: c.shownNodes,
+      total: c.totalNodes,
+      edges: edgeSummary
+    });
+  }
+
   function applyGraphView(opts) {
     const data = state.rawGraphData;
     if (!data || !state.cy) return;
@@ -649,6 +952,7 @@
     }
     saveCurrentPositions();
 
+    const isDenseGraph = data.nodes.length > DENSE_GRAPH_NODE_THRESHOLD;
     const roleById = classifyNodeRoles(data.nodes, data.edges);
     const highlightSet = new Set(state.highlightedIds || []);
 
@@ -675,6 +979,7 @@
     for (const item of visibleNodes) {
       const n = item.node;
       const role = item.role;
+      const styleRole = isDenseGraph ? role : role === "leluhur" ? "normal" : role;
       const uncertain =
         n.certainty === "disputed" ||
         n.certainty === "low" ||
@@ -689,7 +994,8 @@
           label: n.label,
           name: n.name,
           certainty: n.certainty,
-          role
+          role,
+          styleRole
         },
         position: initialPositionFor(n.id, visibleEdges),
         classes: uncertain ? "uncertain" : ""
@@ -704,7 +1010,7 @@
       const touchesAncestor =
         roleById.get(e.source) === "leluhur" || roleById.get(e.target) === "leluhur";
       const classes = [];
-      if (touchesAncestor) classes.push("ancestry-edge");
+      if (isDenseGraph && touchesAncestor) classes.push("ancestry-edge");
       if (uncertain) classes.push("uncertain");
       elements.push({
         group: "edges",
@@ -726,13 +1032,13 @@
       state.cy.add(elements);
     });
 
-    const totalNodes = data.nodes.length;
-    const shownNodes = visibleNodes.length;
-    const totalEdges = data.edges.length;
-    const shownEdges = visibleEdges.length;
-    const edgeSummary =
-      shownEdges === totalEdges ? `${shownEdges} relasi` : `${shownEdges}/${totalEdges} relasi`;
-    els.graphStats.textContent = `${shownNodes} ditampilkan · ${totalNodes} total (${edgeSummary})`;
+    state.lastGraphCounts = {
+      shownNodes: visibleNodes.length,
+      totalNodes: data.nodes.length,
+      shownEdges: visibleEdges.length,
+      totalEdges: data.edges.length
+    };
+    updateGraphStats();
 
     runLayout({
       forceRandomize: Boolean(options.forceRandomize),
@@ -761,7 +1067,7 @@
     }
     const controller = new AbortController();
     state.graphAbort = controller;
-    els.graphStatus.textContent = "Memuat graf…";
+    els.graphStatus.textContent = t("loading_graph");
 
     try {
       const qs = new URLSearchParams({ era: eraId, date: dateIso });
@@ -771,7 +1077,7 @@
       els.graphStatus.textContent = "";
     } catch (err) {
       if (err.name === "AbortError") return;
-      els.graphStatus.textContent = `Gagal memuat: ${err.message}`;
+      els.graphStatus.textContent = t("load_failed", { msg: err.message });
     }
   }
 
@@ -803,11 +1109,32 @@
     }, SLIDER_DEBOUNCE_MS);
   }
 
+  function updateEraSwitcherLabels() {
+    for (const btn of els.eraSwitcher.querySelectorAll(".era-btn")) {
+      const era = state.eras.find((e) => e.id === btn.dataset.era);
+      if (era) {
+        btn.textContent = eraLabel(era);
+      }
+    }
+  }
+
+  function updateKeyDateLabels() {
+    const era = state.currentEra;
+    if (!era) return;
+    for (const btn of els.keyDates.querySelectorAll(".key-date-btn")) {
+      const kd = era.key_dates.find((item) => item.date === btn.dataset.date);
+      if (kd) {
+        btn.textContent = `${kd.date} · ${keyDateLabel(kd)}`;
+      }
+    }
+  }
+
   function selectEra(eraId) {
     const era = state.eras.find((e) => e.id === eraId);
     if (!era) return;
     state.currentEra = era;
     state.rawGraphData = null;
+    state.lastGraphCounts = null;
     state.nodePositions.clear();
     state.showAncestors = era.id === "nusantara";
     els.toggleAncestors.checked = state.showAncestors;
@@ -827,7 +1154,7 @@
 
     els.keyDates.innerHTML = "";
     for (const kd of era.key_dates) {
-      const btn = createEl("button", "key-date-btn", `${kd.date} · ${kd.label}`);
+      const btn = createEl("button", "key-date-btn", `${kd.date} · ${keyDateLabel(kd)}`);
       btn.type = "button";
       btn.dataset.date = kd.date;
       btn.addEventListener("click", () => {
@@ -845,7 +1172,7 @@
     const notes = [];
     if (obj.note) {
       notes.push({
-        field: "catatan",
+        field: t("note_field"),
         certainty: obj.certainty || null,
         text: obj.note
       });
@@ -863,7 +1190,13 @@
     return notes;
   }
 
+  function renderEmptyNodePanel() {
+    els.nodePanel.innerHTML = "";
+    els.nodePanel.appendChild(createEl("p", "empty-hint", t("inspector_empty")));
+  }
+
   function renderNodeDetail(node) {
+    state.currentNode = node;
     els.nodePanel.innerHTML = "";
 
     const header = createEl("div", "node-header");
@@ -880,7 +1213,7 @@
 
     if (Array.isArray(node.aliases) && node.aliases.length > 0) {
       const aliasBlock = createEl("div", "panel-block");
-      aliasBlock.appendChild(createEl("h3", "", "Nama / gelar lain"));
+      aliasBlock.appendChild(createEl("h3", "", t("aliases_heading")));
       const ul = createEl("ul", "alias-list");
       for (const alias of node.aliases) {
         ul.appendChild(createEl("li", "alias-chip", alias));
@@ -892,7 +1225,7 @@
     const notes = collectConflictNotes(node);
     if (notes.length > 0) {
       const noteBlock = createEl("div", "panel-block");
-      noteBlock.appendChild(createEl("h3", "", "Catatan konflik / ketidakpastian"));
+      noteBlock.appendChild(createEl("h3", "", t("conflict_heading")));
       for (const item of notes) {
         const box = createEl("div", "note-box");
         const title = item.certainty ? `${item.field} (${item.certainty})` : item.field;
@@ -904,7 +1237,7 @@
     }
 
     const propBlock = createEl("div", "panel-block");
-    propBlock.appendChild(createEl("h3", "", "Properti"));
+    propBlock.appendChild(createEl("h3", "", t("properties_heading")));
     const table = createEl("table", "prop-table");
     const tbody = document.createElement("tbody");
 
@@ -924,7 +1257,7 @@
 
     for (const key of rowsToRender) {
       const tr = document.createElement("tr");
-      tr.appendChild(createEl("th", "", key));
+      tr.appendChild(createEl("th", "", propDisplayLabel(key)));
       const td = document.createElement("td");
       const val = node[key];
 
@@ -954,10 +1287,10 @@
 
     const edges = Array.isArray(node.edges) ? node.edges : [];
     const edgeBlock = createEl("div", "panel-block");
-    edgeBlock.appendChild(createEl("h3", "", `Relasi (${edges.length})`));
+    edgeBlock.appendChild(createEl("h3", "", t("relations_heading", { count: edges.length })));
 
     if (edges.length === 0) {
-      edgeBlock.appendChild(createEl("p", "empty-hint", "Tidak ada relasi tercatat."));
+      edgeBlock.appendChild(createEl("p", "empty-hint", t("no_relations")));
     } else {
       const ul = createEl("ul", "edge-list");
       for (const edge of edges) {
@@ -998,30 +1331,34 @@
             : "—";
           const toText = edge.to
             ? formatDateWithPrecision(edge.to, edge.to_precision)
-            : "berlanjut / tidak diketahui";
-          meta.appendChild(createEl("div", "", `Rentang: ${fromText} – ${toText}`));
+            : t("ongoing_unknown");
+          meta.appendChild(createEl("div", "", t("range_label", { from: fromText, to: toText })));
         } else if (edge.date) {
           meta.appendChild(
-            createEl("div", "", `Tanggal: ${formatDateWithPrecision(edge.date, edge.date_precision)}`)
+            createEl(
+              "div",
+              "",
+              t("date_label", { date: formatDateWithPrecision(edge.date, edge.date_precision) })
+            )
           );
         }
 
         if (edge.basis) {
-          meta.appendChild(createEl("div", "", `Dasar: ${edge.basis}`));
+          meta.appendChild(createEl("div", "", t("basis_label", { val: edge.basis })));
         }
         if (edge.parent_role) {
-          meta.appendChild(createEl("div", "", `Peran orang tua: ${edge.parent_role}`));
+          meta.appendChild(createEl("div", "", t("parent_role_label", { val: edge.parent_role })));
         }
         if (edge.position) {
-          meta.appendChild(createEl("div", "", `Jabatan: ${edge.position}`));
+          meta.appendChild(createEl("div", "", t("position_label", { val: edge.position })));
         }
         if (edge.treaty_id) {
-          meta.appendChild(createEl("div", "", `Perjanjian: ${edge.treaty_id}`));
+          meta.appendChild(createEl("div", "", t("treaty_label", { val: edge.treaty_id })));
         }
 
         if (edge.source) {
           const srcDiv = createEl("div", "");
-          srcDiv.appendChild(document.createTextNode("Sumber: "));
+          srcDiv.appendChild(document.createTextNode(t("source_prefix")));
           srcDiv.appendChild(renderSourceValue(edge.source));
           meta.appendChild(srcDiv);
         }
@@ -1045,12 +1382,13 @@
 
   async function loadNodeDetail(nodeId) {
     els.nodePanel.innerHTML = "";
-    els.nodePanel.appendChild(createEl("p", "empty-hint", "Memuat detail entitas…"));
+    els.nodePanel.appendChild(createEl("p", "empty-hint", t("loading_node")));
     try {
       const qs = new URLSearchParams({ id: nodeId });
       const node = await apiGet(`/api/node?${qs.toString()}`);
       renderNodeDetail(node);
     } catch (err) {
+      state.currentNode = null;
       els.nodePanel.innerHTML = "";
       els.nodePanel.appendChild(createEl("div", "error-banner", err.message));
     }
@@ -1063,14 +1401,17 @@
       btn.type = "button";
       btn.dataset.gid = item.id;
       btn.setAttribute("role", "tab");
+      const active = item.id === state.activeGalleryId;
+      btn.classList.toggle("active", active);
+      btn.setAttribute("aria-selected", active ? "true" : "false");
 
       const top = createEl("div", "gallery-item-top");
       top.appendChild(createEl("span", "gallery-item-id", item.id.toUpperCase()));
-      top.appendChild(createEl("span", "gallery-item-era", item.era));
+      top.appendChild(createEl("span", "gallery-item-era", galleryEraBadgeText(item.era)));
       btn.appendChild(top);
 
-      btn.appendChild(createEl("span", "gallery-item-title", item.title));
-      btn.appendChild(createEl("span", "gallery-item-question", item.question));
+      btn.appendChild(createEl("span", "gallery-item-title", galleryField(item, "title")));
+      btn.appendChild(createEl("span", "gallery-item-question", galleryField(item, "question")));
 
       btn.addEventListener("click", () => selectGalleryQuery(item.id));
       els.galleryList.appendChild(btn);
@@ -1113,7 +1454,7 @@
       return frag;
     }
     if (typeof val === "boolean") {
-      frag.appendChild(document.createTextNode(val ? "Ya" : "Tidak"));
+      frag.appendChild(document.createTextNode(val ? t("bool_yes") : t("bool_no")));
       return frag;
     }
     frag.appendChild(document.createTextNode(String(val)));
@@ -1155,7 +1496,7 @@
       createEl(
         "p",
         "result-summary",
-        `${grouped.length} entitas (${rows.length} baris field/fakta yang diperdebatkan)`
+        t("g7_summary", { entities: grouped.length, rows: rows.length })
       )
     );
 
@@ -1163,7 +1504,14 @@
     const table = createEl("table", "result-table");
     const thead = document.createElement("thead");
     const htr = document.createElement("tr");
-    for (const heading of ["Entitas", "Tipe", "Field diperdebatkan", "Catatan konflik", "Sumber"]) {
+    const headings = [
+      t("g7_col_entity"),
+      t("g7_col_type"),
+      t("g7_col_fields"),
+      t("g7_col_notes"),
+      t("g7_col_source")
+    ];
+    for (const heading of headings) {
       htr.appendChild(createEl("th", "", heading));
     }
     thead.appendChild(htr);
@@ -1212,9 +1560,9 @@
   }
 
   function renderGenericTable(rows, container) {
-    container.appendChild(createEl("p", "result-summary", `${rows.length} baris hasil`));
+    container.appendChild(createEl("p", "result-summary", t("rows_summary", { count: rows.length })));
     if (rows.length === 0) {
-      container.appendChild(createEl("p", "empty-hint", "Tidak ada baris yang cocok."));
+      container.appendChild(createEl("p", "empty-hint", t("no_matching_rows")));
       return;
     }
 
@@ -1245,10 +1593,44 @@
     container.appendChild(wrap);
   }
 
-  function selectGalleryQuery(gid) {
-    const entry = state.gallery.find((g) => g.id === gid);
-    if (!entry) return;
-    state.activeGalleryId = entry.id;
+  function renderGalleryResults(entry, resultBox) {
+    resultBox.innerHTML = "";
+    if (state.activeGalleryError) {
+      resultBox.appendChild(createEl("div", "error-banner", state.activeGalleryError));
+      return;
+    }
+    const rows = state.activeGalleryRows;
+    if (!rows) return;
+
+    if (entry.id === "g4" && state.activeGalleryMatchInfo) {
+      const info = state.activeGalleryMatchInfo;
+      const noteText =
+        info.matchedCount > 0
+          ? t("path_highlighted", { matched: info.matchedCount, total: info.totalInPath })
+          : t("path_not_visible");
+      resultBox.appendChild(createEl("p", "path-note", noteText));
+    }
+
+    if (entry.id === "g7") {
+      renderG7GroupedTable(rows, resultBox);
+    } else {
+      renderGenericTable(rows, resultBox);
+    }
+  }
+
+  function renderGalleryDetail(entry, opts) {
+    const options = opts || {};
+    const preserveInputs = Boolean(options.preserveInputs);
+    const reExecute = options.reExecute !== false;
+
+    const existingDetails = els.galleryDetail.querySelector(".cypher-details");
+    const wasCypherOpen = preserveInputs && existingDetails ? existingDetails.open : false;
+    const savedValues = {};
+    if (preserveInputs) {
+      for (const [pname, control] of Object.entries(state.activeGalleryInputs || {})) {
+        savedValues[pname] = control.value;
+      }
+    }
 
     for (const btn of els.galleryList.querySelectorAll(".gallery-item")) {
       const active = btn.dataset.gid === entry.id;
@@ -1258,11 +1640,15 @@
 
     els.galleryDetail.innerHTML = "";
     els.galleryDetail.appendChild(
-      createEl("h3", "", `${entry.id.toUpperCase()} — ${entry.title}`)
+      createEl("h3", "", `${entry.id.toUpperCase()} — ${galleryField(entry, "title")}`)
     );
-    els.galleryDetail.appendChild(createEl("p", "gallery-question", entry.question));
+    els.galleryDetail.appendChild(createEl("p", "gallery-question", galleryField(entry, "question")));
     els.galleryDetail.appendChild(
-      createEl("p", "gallery-expected", `Hasil yang diharapkan: ${entry.expected}`)
+      createEl(
+        "p",
+        "gallery-expected",
+        t("expected_prefix", { text: galleryField(entry, "expected") })
+      )
     );
 
     const form = createEl("form", "param-form");
@@ -1282,18 +1668,18 @@
         for (const era of state.eras) {
           const opt = document.createElement("option");
           opt.value = era.id;
-          opt.textContent = era.label;
+          opt.textContent = eraLabel(era);
           control.appendChild(opt);
         }
-        control.value = spec.default;
+        control.value = savedValues[pname] !== undefined ? savedValues[pname] : spec.default;
       } else if (spec.type === "date") {
         control = document.createElement("input");
         control.type = "date";
-        control.value = spec.default;
+        control.value = savedValues[pname] !== undefined ? savedValues[pname] : spec.default;
       } else {
         control = document.createElement("input");
         control.type = "text";
-        control.value = spec.default;
+        control.value = savedValues[pname] !== undefined ? savedValues[pname] : spec.default;
       }
       control.id = inputId;
       control.name = pname;
@@ -1301,14 +1687,16 @@
       field.appendChild(control);
       form.appendChild(field);
     }
+    state.activeGalleryInputs = inputs;
 
-    const submitBtn = createEl("button", "btn btn-primary", "Jalankan query");
+    const submitBtn = createEl("button", "btn btn-primary", t("run_query"));
     submitBtn.type = "submit";
     form.appendChild(submitBtn);
     els.galleryDetail.appendChild(form);
 
     const cypherDetails = createEl("details", "cypher-details");
-    cypherDetails.appendChild(createEl("summary", "", "Lihat teks Cypher"));
+    cypherDetails.open = wasCypherOpen;
+    cypherDetails.appendChild(createEl("summary", "", t("view_cypher")));
     const pre = createEl("pre", "cypher-code");
     pre.appendChild(createEl("code", "", entry.cypher));
     cypherDetails.appendChild(pre);
@@ -1319,7 +1707,10 @@
 
     async function executeCurrent() {
       resultBox.innerHTML = "";
-      resultBox.appendChild(createEl("p", "empty-hint", "Menjalankan query…"));
+      resultBox.appendChild(createEl("p", "empty-hint", t("running_query")));
+      state.activeGalleryRows = null;
+      state.activeGalleryError = null;
+      state.activeGalleryMatchInfo = null;
 
       const qs = new URLSearchParams();
       for (const [pname, control] of Object.entries(inputs)) {
@@ -1329,26 +1720,22 @@
 
       try {
         const rows = await apiGet(`/api/gallery/${encodeURIComponent(entry.id)}${queryPart}`);
-        resultBox.innerHTML = "";
+        if (state.activeGalleryId !== entry.id) return;
+        state.activeGalleryRows = rows;
 
         if (entry.id === "g4" && rows.length > 0 && Array.isArray(rows[0].node_ids)) {
           const matchedCount = applyHighlight(rows[0].node_ids);
-          const totalInPath = rows[0].node_ids.length;
-          const noteText =
-            matchedCount > 0
-              ? `Jalur disorot pada graf (${matchedCount}/${totalInPath} tokoh tampil pada tanggal aktif).`
-              : "Tokoh pada jalur ini belum muncul di snapshot tanggal/era aktif saat ini.";
-          resultBox.appendChild(createEl("p", "path-note", noteText));
+          state.activeGalleryMatchInfo = {
+            matchedCount,
+            totalInPath: rows[0].node_ids.length
+          };
         }
 
-        if (entry.id === "g7") {
-          renderG7GroupedTable(rows, resultBox);
-        } else {
-          renderGenericTable(rows, resultBox);
-        }
+        renderGalleryResults(entry, resultBox);
       } catch (err) {
-        resultBox.innerHTML = "";
-        resultBox.appendChild(createEl("div", "error-banner", err.message));
+        if (state.activeGalleryId !== entry.id) return;
+        state.activeGalleryError = err.message;
+        renderGalleryResults(entry, resultBox);
       }
     }
 
@@ -1357,10 +1744,83 @@
       executeCurrent();
     });
 
-    executeCurrent();
+    if (reExecute) {
+      executeCurrent();
+    } else {
+      renderGalleryResults(entry, resultBox);
+    }
+  }
+
+  function selectGalleryQuery(gid) {
+    const entry = state.gallery.find((g) => g.id === gid);
+    if (!entry) return;
+    state.activeGalleryId = entry.id;
+    state.activeGalleryRows = null;
+    state.activeGalleryError = null;
+    state.activeGalleryMatchInfo = null;
+    renderGalleryDetail(entry, { preserveInputs: false, reExecute: true });
+  }
+
+  function applyStaticLanguageUi() {
+    document.documentElement.lang = state.lang;
+
+    if (els.langSwitcher) {
+      for (const btn of els.langSwitcher.querySelectorAll(".lang-btn")) {
+        const active = btn.dataset.lang === state.lang;
+        btn.classList.toggle("active", active);
+        btn.setAttribute("aria-pressed", active ? "true" : "false");
+      }
+    }
+
+    for (const el of document.querySelectorAll("[data-i18n]")) {
+      const key = el.getAttribute("data-i18n");
+      if (key) el.textContent = t(key);
+    }
+
+    for (const el of document.querySelectorAll("[data-i18n-aria]")) {
+      const key = el.getAttribute("data-i18n-aria");
+      if (key) el.setAttribute("aria-label", t(key));
+    }
+  }
+
+  function setLanguage(nextLang) {
+    const normalized = normalizeLang(nextLang);
+    if (!normalized) return;
+    state.lang = normalized;
+    writeStoredLang(normalized);
+
+    applyStaticLanguageUi();
+    updateEraSwitcherLabels();
+    if (state.currentDate) {
+      els.activeDateDisplay.textContent = formatDisplayDateLong(state.currentDate);
+    }
+    updateKeyDateLabels();
+    updateGraphStats();
+
+    if (state.currentNode) {
+      renderNodeDetail(state.currentNode);
+    } else {
+      renderEmptyNodePanel();
+    }
+
+    if (state.gallery.length > 0) {
+      renderGalleryList();
+      const activeEntry = state.gallery.find((g) => g.id === state.activeGalleryId);
+      if (activeEntry) {
+        renderGalleryDetail(activeEntry, { preserveInputs: true, reExecute: false });
+      }
+    }
   }
 
   function bindGlobalEvents() {
+    if (els.langSwitcher) {
+      for (const btn of els.langSwitcher.querySelectorAll(".lang-btn")) {
+        btn.addEventListener("click", () => {
+          setLanguage(btn.dataset.lang);
+        });
+      }
+    }
+
     els.dateSlider.addEventListener("input", () => {
       if (!state.currentEra) return;
       const offset = Number(els.dateSlider.value);
@@ -1400,6 +1860,7 @@
   }
 
   async function bootstrap() {
+    applyStaticLanguageUi();
     initCytoscape();
     bindGlobalEvents();
 
@@ -1414,7 +1875,7 @@
 
       els.eraSwitcher.innerHTML = "";
       for (const era of eras) {
-        const btn = createEl("button", "era-btn", era.label);
+        const btn = createEl("button", "era-btn", eraLabel(era));
         btn.type = "button";
         btn.dataset.era = era.id;
         btn.addEventListener("click", () => selectEra(era.id));
@@ -1430,7 +1891,7 @@
         selectGalleryQuery(gallery[0].id);
       }
     } catch (err) {
-      els.graphStatus.textContent = `Gagal inisialisasi: ${err.message}`;
+      els.graphStatus.textContent = t("init_failed", { msg: err.message });
     }
   }
 

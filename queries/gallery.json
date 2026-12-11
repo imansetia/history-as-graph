@@ -4,7 +4,9 @@
     "file": "g1-world-at.cypher",
     "era": "both",
     "title": "Dunia pada tanggal X",
+    "title_en": "World on date X",
     "question": "Siapa penguasa tiap negara dan siapa sekutunya pada tanggal tertentu?",
+    "question_en": "Who ruled each polity and who were their allies on a given date?",
     "params": {
       "era": {
         "type": "era",
@@ -15,42 +17,51 @@
         "default": "1914-06-28"
       }
     },
-    "expected": "Eropa (Inggris): 1910-05-05 -> Edward VII; 1910-05-06 -> George V. Nusantara: 1755-02-12 -> PB III memerintah Mataram; 1755-02-13 -> PB III-Surakarta + HB I-Yogyakarta."
+    "expected": "Eropa (Inggris): 1910-05-05 -> Edward VII; 1910-05-06 -> George V. Nusantara: 1755-02-12 -> PB III memerintah Mataram; 1755-02-13 -> PB III-Surakarta + HB I-Yogyakarta.",
+    "expected_en": "Europe (UK): 1910-05-05 -> Edward VII; 1910-05-06 -> George V. Nusantara: 1755-02-12 -> PB III rules Mataram; 1755-02-13 -> PB III-Surakarta + HB I-Yogyakarta."
   },
   {
     "id": "g2",
     "file": "g2-treaties-active.cypher",
     "era": "europe",
     "title": "Perjanjian Eropa yang berlaku",
+    "title_en": "Active European treaties",
     "question": "Perjanjian apa saja yang berlaku di Eropa pada tanggal tertentu beserta penandatangan dan status kepastiannya?",
+    "question_en": "Which European treaties were active on a given date, along with their signatories and certainty levels?",
     "params": {
       "d": {
         "type": "date",
         "default": "1914-06-28"
       }
     },
-    "expected": "Pada 1914-06-28: London 1839, Dual Alliance 1879, Triple Alliance 1882, Franco-Russian 1894, Entente Cordiale 1904, Anglo-Russian 1907; tanpa League of the Three Emperors."
+    "expected": "Pada 1914-06-28: London 1839, Dual Alliance 1879, Triple Alliance 1882, Franco-Russian 1894, Entente Cordiale 1904, Anglo-Russian 1907; tanpa League of the Three Emperors.",
+    "expected_en": "On 1914-06-28: Treaty of London 1839, Dual Alliance 1879, Triple Alliance 1882, Franco-Russian 1894, Entente Cordiale 1904, Anglo-Russian 1907; excluding League of the Three Emperors."
   },
   {
     "id": "g3",
     "file": "g3-rulers-heirs.cypher",
     "era": "europe",
     "title": "Penguasa dan pewaris takhta",
+    "title_en": "Rulers and heirs apparent",
     "question": "Siapa penguasa dan pewaris takhta (HEIR_TO) tiap negara Eropa pada tanggal tertentu?",
+    "question_en": "Who were the ruler and heir apparent (HEIR_TO) of each European country on a given date?",
     "params": {
       "d": {
         "type": "date",
         "default": "1914-06-27"
       }
     },
-    "expected": "Pada 1914-06-27: Austria-Hungaria dipimpin Franz Joseph I dengan pewaris Archduke Franz Ferdinand."
+    "expected": "Pada 1914-06-27: Austria-Hungaria dipimpin Franz Joseph I dengan pewaris Archduke Franz Ferdinand.",
+    "expected_en": "On 1914-06-27: Austria-Hungary is ruled by Franz Joseph I with heir Archduke Franz Ferdinand."
   },
   {
     "id": "g4",
     "file": "g4-family-path.cypher",
     "era": "europe",
     "title": "Jalur keluarga terpendek",
+    "title_en": "Shortest family path",
     "question": "Bagaimana jalur kekerabatan terpendek (CHILD_OF atau MARRIED, maks 6 hop) antara dua tokoh?",
+    "question_en": "What is the shortest kinship path (CHILD_OF or MARRIED, max 6 hops) between two historical figures?",
     "params": {
       "a": {
         "type": "qid",
@@ -61,38 +72,48 @@
         "default": "Q2677"
       }
     },
-    "expected": "George V-Wilhelm II melewati Victoria (Q9439); George V-Nicholas II panjang 4 dan tidak melewati Victoria."
+    "expected": "George V-Wilhelm II melewati Victoria (Q9439); George V-Nicholas II panjang 4 dan tidak melewati Victoria.",
+    "expected_en": "George V-Wilhelm II passes through Victoria (Q9439); George V-Nicholas II has length 4 and does not pass through Victoria."
   },
   {
     "id": "g5",
     "file": "g5-giyanti-family.cypher",
     "era": "nusantara",
     "title": "Keluarga penandatangan Giyanti",
+    "title_en": "Family behind the Treaty of Giyanti",
     "question": "Siapa paman Pakubuwono III lewat kakeknya (Amangkurat IV) dan siapa yang menandatangani Perjanjian Giyanti?",
+    "question_en": "Who were Pakubuwono III's uncles via his grandfather (Amangkurat IV), and which one signed the Treaty of Giyanti?",
     "params": {},
-    "expected": "Dua paman Pakubuwono III (ayah Pakubuwono II, kakek Amangkurat IV): Hamengkubuwono I / Mangkubumi (menandatangani Giyanti) dan Pangeran Arya Mangkunegara."
+    "expected": "Dua paman Pakubuwono III (ayah Pakubuwono II, kakek Amangkurat IV): Hamengkubuwono I / Mangkubumi (menandatangani Giyanti) dan Pangeran Arya Mangkunegara.",
+    "expected_en": "Pakubuwono III's two uncles (father Pakubuwono II, grandfather Amangkurat IV): Hamengkubuwono I / Mangkubumi (signed Giyanti) and Pangeran Arya Mangkunegara."
   },
   {
     "id": "g6",
     "file": "g6-said-mangkubumi.cypher",
     "era": "nusantara",
     "title": "Raden Mas Said terhadap Mangkubumi",
+    "title_en": "Raden Mas Said's ties to Mangkubumi",
     "question": "Apa hubungan ganda Raden Mas Said (Mangkunegara I) terhadap Mangkubumi (Hamengkubuwono I)?",
+    "question_en": "What are the two kinship ties between Raden Mas Said (Mangkunegara I) and Mangkubumi (Hamengkubuwono I)?",
     "params": {},
-    "expected": "Keponakan (cucu Amangkurat IV lewat Pangeran Arya Mangkunegara) sekaligus menantu (menikahi GKR Bendara, putri Hamengkubuwono I)."
+    "expected": "Keponakan (cucu Amangkurat IV lewat Pangeran Arya Mangkunegara) sekaligus menantu (menikahi GKR Bendara, putri Hamengkubuwono I).",
+    "expected_en": "Both nephew (grandson of Amangkurat IV via Pangeran Arya Mangkunegara) and son-in-law (married to GKR Bendara, daughter of Hamengkubuwono I)."
   },
   {
     "id": "g7",
     "file": "g7-disputed.cypher",
     "era": "both",
     "title": "Fakta dan tanggal yang dipersengketakan",
+    "title_en": "Disputed facts and dates",
     "question": "Fakta atau field apa saja yang berstatus low/disputed di suatu era beserta catatan konflik dan sumbernya?",
+    "question_en": "Which facts or fields are marked low/disputed in an era, together with their conflict notes and sources?",
     "params": {
       "era": {
         "type": "era",
         "default": "nusantara"
       }
     },
-    "expected": "Nusantara memuat konflik tanggal lahir HB I dan tanggal Salatiga; Eropa memuat 3 edge SIGNED disputed; setiap baris mencantumkan source."
+    "expected": "Nusantara memuat konflik tanggal lahir HB I dan tanggal Salatiga; Eropa memuat 3 edge SIGNED disputed; setiap baris mencantumkan source.",
+    "expected_en": "Nusantara lists HB I's birth date and Salatiga date conflicts; Europe lists 3 disputed SIGNED edges; every row includes a source."
   }
 ]

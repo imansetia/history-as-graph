@@ -71,6 +71,13 @@ a:hover {
   color: var(--text-muted);
 }
 
+.header-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
 .era-switcher {
   display: inline-flex;
   gap: 6px;
@@ -99,6 +106,45 @@ a:hover {
 .era-btn.active {
   background: var(--accent);
   color: #ffffff;
+}
+
+.lang-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  background: var(--surface-muted);
+  padding: 4px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+.lang-btn {
+  border: 0;
+  background: transparent;
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.lang-btn:hover {
+  background: rgba(29, 78, 137, 0.08);
+  color: var(--text);
+}
+
+.lang-btn.active {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.lang-sep {
+  color: var(--border-strong);
+  font-size: 12px;
+  user-select: none;
 }
 
 /* Timeline Bar */

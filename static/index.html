@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,105 +10,112 @@
   <header class="topbar">
     <div class="brand">
       <h1>History as Graph</h1>
-      <p class="subtitle">Eksplorasi graf sejarah bertanggal dari store Relate lokal</p>
+      <p class="subtitle" data-i18n="subtitle">Explore dated historical graphs from a local Relate store</p>
     </div>
-    <nav class="era-switcher" id="era-switcher" aria-label="Pilih era"></nav>
+    <div class="header-controls">
+      <nav class="era-switcher" id="era-switcher" data-i18n-aria="aria_select_era" aria-label="Select era"></nav>
+      <div class="lang-switcher" id="lang-switcher" role="group" data-i18n-aria="aria_language" aria-label="Language">
+        <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+        <span class="lang-sep" aria-hidden="true">|</span>
+        <button type="button" class="lang-btn" data-lang="id" aria-pressed="false">ID</button>
+      </div>
+    </div>
   </header>
 
-  <section class="timeline-bar" aria-label="Kontrol tanggal">
+  <section class="timeline-bar" data-i18n-aria="aria_date_controls" aria-label="Date controls">
     <div class="timeline-head">
       <div class="active-date-wrap">
-        <span class="active-date-label">Tanggal aktif</span>
+        <span class="active-date-label" data-i18n="active_date">Active date</span>
         <strong id="active-date-display" class="active-date-value">—</strong>
         <span id="active-date-iso" class="active-date-iso"></span>
       </div>
       <div class="date-controls">
-        <label class="date-input-label" for="date-input">Pilih tanggal</label>
+        <label class="date-input-label" for="date-input" data-i18n="pick_date">Pick date</label>
         <input type="date" id="date-input" class="date-input">
-        <span id="graph-stats" class="graph-stats">Memuat…</span>
+        <span id="graph-stats" class="graph-stats" data-i18n="loading">Loading…</span>
       </div>
     </div>
 
     <div class="slider-row">
       <span id="slider-min-label" class="slider-bound">—</span>
-      <input type="range" id="date-slider" class="date-slider" aria-label="Geser tanggal">
+      <input type="range" id="date-slider" class="date-slider" data-i18n-aria="aria_date_slider" aria-label="Scrub date">
       <span id="slider-max-label" class="slider-bound">—</span>
     </div>
 
     <div class="key-dates-row">
-      <span class="key-dates-caption">Tanggal kunci:</span>
+      <span class="key-dates-caption" data-i18n="key_dates">Key dates:</span>
       <div id="key-dates" class="key-dates"></div>
     </div>
   </section>
 
   <main class="workspace">
-    <section class="graph-section" aria-label="Tampilan graf">
+    <section class="graph-section" data-i18n-aria="aria_graph_view" aria-label="Graph view">
       <div class="section-bar">
-        <h2 class="section-title">Graf Relasi</h2>
+        <h2 class="section-title" data-i18n="graph_title">Relationship Graph</h2>
         <div class="graph-actions">
           <span id="graph-status" class="status-pill" aria-live="polite"></span>
           <label class="toggle-control" for="toggle-ancestors">
             <input type="checkbox" id="toggle-ancestors">
-            <span>Tampilkan leluhur (2 generasi)</span>
+            <span data-i18n="show_ancestors">Show ancestors (2 generations)</span>
           </label>
-          <button type="button" id="btn-clear-highlight" class="btn btn-subtle" hidden>Hapus sorotan</button>
-          <button type="button" id="btn-fit" class="btn btn-subtle">Sesuaikan</button>
-          <button type="button" id="btn-relayout" class="btn btn-subtle">Tata ulang</button>
+          <button type="button" id="btn-clear-highlight" class="btn btn-subtle" data-i18n="clear_highlight" hidden>Clear highlight</button>
+          <button type="button" id="btn-fit" class="btn btn-subtle" data-i18n="fit_view">Fit view</button>
+          <button type="button" id="btn-relayout" class="btn btn-subtle" data-i18n="relayout">Re-layout</button>
         </div>
       </div>
 
-      <div id="cy" class="graph-canvas" role="region" aria-label="Kanvas graf sejarah"></div>
+      <div id="cy" class="graph-canvas" role="region" data-i18n-aria="aria_graph_canvas" aria-label="Historical graph canvas"></div>
 
-      <div class="legend" aria-label="Legenda graf">
+      <div class="legend" data-i18n-aria="aria_legend" aria-label="Graph legend">
         <div class="legend-group">
-          <span class="legend-heading">Node:</span>
+          <span class="legend-heading" data-i18n="legend_nodes">Nodes:</span>
           <span class="legend-item"><span class="swatch node-person"></span>Person</span>
           <span class="legend-item"><span class="swatch node-country"></span>Country</span>
           <span class="legend-item"><span class="swatch node-treaty"></span>Treaty</span>
           <span class="legend-item"><span class="swatch node-dynasty"></span>Dynasty</span>
-          <span class="legend-item"><span class="swatch node-disputed"></span>Disputed / low</span>
+          <span class="legend-item"><span class="swatch node-disputed"></span><span data-i18n="legend_disputed">Disputed / low</span></span>
         </div>
         <div class="legend-group">
-          <span class="legend-heading">Peran:</span>
-          <span class="legend-item"><span class="role-swatch role-core"></span>Inti (penguasa, pewaris, negara, traktat)</span>
-          <span class="legend-item"><span class="role-swatch role-signer"></span>Penandatangan</span>
-          <span class="legend-item"><span class="role-swatch role-ancestor"></span>Leluhur (zoom / hover untuk label)</span>
+          <span class="legend-heading" data-i18n="legend_roles">Roles:</span>
+          <span class="legend-item"><span class="role-swatch role-core"></span><span data-i18n="role_core">Core (rulers, heirs, polities, treaties)</span></span>
+          <span class="legend-item"><span class="role-swatch role-signer"></span><span data-i18n="role_signer">Signatory</span></span>
+          <span class="legend-item"><span class="role-swatch role-ancestor"></span><span data-i18n="role_ancestor">Ancestor (dense graphs: zoom / hover for label)</span></span>
         </div>
         <div class="legend-group">
-          <span class="legend-heading">Relasi:</span>
+          <span class="legend-heading" data-i18n="legend_edges">Edges:</span>
           <span class="legend-item"><span class="line-swatch edge-ruled"></span>RULED</span>
           <span class="legend-item"><span class="line-swatch edge-heir"></span>HEIR_TO</span>
           <span class="legend-item"><span class="line-swatch edge-allied"></span>ALLIED_WITH</span>
           <span class="legend-item"><span class="line-swatch edge-married"></span>MARRIED</span>
           <span class="legend-item"><span class="line-swatch edge-child"></span>CHILD_OF</span>
           <span class="legend-item"><span class="line-swatch edge-signed"></span>SIGNED</span>
-          <span class="legend-item"><span class="line-swatch edge-disputed"></span>Disputed / low</span>
+          <span class="legend-item"><span class="line-swatch edge-disputed"></span><span data-i18n="legend_disputed">Disputed / low</span></span>
         </div>
       </div>
     </section>
 
-    <aside class="inspector-section" aria-label="Detail node">
+    <aside class="inspector-section" data-i18n-aria="aria_node_detail" aria-label="Entity details">
       <div class="section-bar">
-        <h2 class="section-title">Detail Entitas</h2>
+        <h2 class="section-title" data-i18n="inspector_title">Entity Details</h2>
       </div>
       <div id="node-panel" class="node-panel">
-        <p class="empty-hint">
-          Klik salah satu node pada graf untuk melihat properti, nama lain, sumber, tingkat kepastian, dan catatan konflik tanggal.
+        <p class="empty-hint" data-i18n="inspector_empty">
+          Click a node on the graph to inspect its properties, aliases, source, certainty level, and conflict notes.
         </p>
       </div>
     </aside>
   </main>
 
-  <section class="gallery-section" aria-label="Galeri query Cypher">
+  <section class="gallery-section" data-i18n-aria="aria_gallery" aria-label="Cypher query gallery">
     <div class="section-bar">
-      <h2 class="section-title">Galeri Query Cypher</h2>
-      <span class="section-meta">7 query teruji langsung terhadap store Relate</span>
+      <h2 class="section-title" data-i18n="gallery_title">Cypher Query Gallery</h2>
+      <span class="section-meta" data-i18n="gallery_meta">7 verified queries run directly against the Relate store</span>
     </div>
 
     <div class="gallery-layout">
-      <div id="gallery-list" class="gallery-list" role="tablist" aria-label="Daftar query galeri"></div>
+      <div id="gallery-list" class="gallery-list" role="tablist" data-i18n-aria="aria_gallery_list" aria-label="Gallery query list"></div>
       <div id="gallery-detail" class="gallery-detail">
-        <p class="empty-hint">Pilih salah satu query di sebelah kiri untuk melihat parameter, teks Cypher, dan hasilnya.</p>
+        <p class="empty-hint" data-i18n="gallery_empty">Select a query on the left to inspect its parameters, Cypher text, and results.</p>
       </div>
     </div>
   </section>
