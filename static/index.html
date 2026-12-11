@@ -47,6 +47,10 @@
         <h2 class="section-title">Graf Relasi</h2>
         <div class="graph-actions">
           <span id="graph-status" class="status-pill" aria-live="polite"></span>
+          <label class="toggle-control" for="toggle-ancestors">
+            <input type="checkbox" id="toggle-ancestors">
+            <span>Tampilkan leluhur (2 generasi)</span>
+          </label>
           <button type="button" id="btn-clear-highlight" class="btn btn-subtle" hidden>Hapus sorotan</button>
           <button type="button" id="btn-fit" class="btn btn-subtle">Sesuaikan</button>
           <button type="button" id="btn-relayout" class="btn btn-subtle">Tata ulang</button>
@@ -63,6 +67,12 @@
           <span class="legend-item"><span class="swatch node-treaty"></span>Treaty</span>
           <span class="legend-item"><span class="swatch node-dynasty"></span>Dynasty</span>
           <span class="legend-item"><span class="swatch node-disputed"></span>Disputed / low</span>
+        </div>
+        <div class="legend-group">
+          <span class="legend-heading">Peran:</span>
+          <span class="legend-item"><span class="role-swatch role-core"></span>Inti (penguasa, pewaris, negara, traktat)</span>
+          <span class="legend-item"><span class="role-swatch role-signer"></span>Penandatangan</span>
+          <span class="legend-item"><span class="role-swatch role-ancestor"></span>Leluhur (zoom / hover untuk label)</span>
         </div>
         <div class="legend-group">
           <span class="legend-heading">Relasi:</span>

@@ -22,7 +22,11 @@
     graphRequestSeq: 0,
     graphAbort: null,
     sliderTimer: null,
-    highlightedIds: null
+    highlightedIds: null,
+    rawGraphData: null,
+    showAncestors: false,
+    nodePositions: new Map(),
+    activeLayout: null
   };
 
   const els = {
@@ -36,6 +40,7 @@
     keyDates: document.getElementById("key-dates"),
     graphStats: document.getElementById("graph-stats"),
     graphStatus: document.getElementById("graph-status"),
+    toggleAncestors: document.getElementById("toggle-ancestors"),
     btnClearHighlight: document.getElementById("btn-clear-highlight"),
     btnFit: document.getElementById("btn-fit"),
     btnRelayout: document.getElementById("btn-relayout"),
@@ -124,6 +129,34 @@
     return data;
   }
 
+  function classifyNodeRoles(nodes, edges) {
+    const coreIds = new Set();
+    const signedIds = new Set();
+
+    for (const e of edges) {
+      if (e.type === "RULED" || e.type === "HEIR_TO") {
+        coreIds.add(e.source);
+      }
+      if (e.type === "SIGNED") {
+        signedIds.add(e.source);
+      }
+    }
+
+    const roleById = new Map();
+    for (const n of nodes) {
+      if (n.label === "Country" || n.label === "Treaty" || coreIds.has(n.id)) {
+        roleById.set(n.id, "inti");
+      } else if (n.label === "Person" && signedIds.has(n.id)) {
+        roleById.set(n.id, "penandatangan");
+      } else if (n.label === "Person") {
+        roleById.set(n.id, "leluhur");
+      } else {
+        roleById.set(n.id, "inti");
+      }
+    }
+    return roleById;
+  }
+
   function buildCytoscapeStyle() {
     return [
       {
@@ -131,16 +164,19 @@
         style: {
           "label": "data(name)",
           "font-family": "system-ui, -apple-system, Segoe UI, sans-serif",
-          "font-size": 11.5,
+          "font-size": 12,
           "color": "#1f2428",
           "text-valign": "bottom",
           "text-halign": "center",
-          "text-margin-y": 4,
+          "text-margin-y": 5,
           "text-wrap": "wrap",
-          "text-max-width": 110,
+          "text-max-width": 125,
+          "text-outline-color": "#fcfbf8",
+          "text-outline-width": 2,
           "text-background-color": "#fcfbf8",
-          "text-background-opacity": 0.85,
+          "text-background-opacity": 0.9,
           "text-background-padding": 2,
+          "text-background-shape": "roundrectangle",
           "border-width": 2,
           "width": 28,
           "height": 28
@@ -159,10 +195,7 @@
         style: {
           "shape": "round-rectangle",
           "background-color": "#e6f4ee",
-          "border-color": "#1e6b52",
-          "width": 38,
-          "height": 30,
-          "font-weight": "bold"
+          "border-color": "#1e6b52"
         }
       },
       {
@@ -170,9 +203,7 @@
         style: {
           "shape": "diamond",
           "background-color": "#f4eaf7",
-          "border-color": "#6e3b7a",
-          "width": 34,
-          "height": 34
+          "border-color": "#6e3b7a"
         }
       },
       {
@@ -180,9 +211,67 @@
         style: {
           "shape": "hexagon",
           "background-color": "#fbf3e6",
-          "border-color": "#9a6324",
-          "width": 32,
-          "height": 32
+          "border-color": "#9a6324"
+        }
+      },
+      {
+        selector: 'node[role = "inti"]',
+        style: {
+          "width": 36,
+          "height": 36,
+          "border-width": 2.5,
+          "font-size": 17,
+          "font-weight": "bold",
+          "color": "#111827",
+          "min-zoomed-font-size": 0,
+          "text-max-width": 130,
+          "text-outline-width": 3,
+          "text-background-opacity": 0.95,
+          "text-background-padding": 3,
+          "z-index": 12
+        }
+      },
+      {
+        selector: 'node[role = "inti"][label = "Country"]',
+        style: {
+          "width": 46,
+          "height": 34,
+          "font-size": 17.5
+        }
+      },
+      {
+        selector: 'node[role = "inti"][label = "Treaty"]',
+        style: {
+          "width": 34,
+          "height": 34,
+          "font-size": 15
+        }
+      },
+      {
+        selector: 'node[role = "penandatangan"]',
+        style: {
+          "width": 28,
+          "height": 28,
+          "font-size": 14.5,
+          "font-weight": 600,
+          "min-zoomed-font-size": 0,
+          "z-index": 7
+        }
+      },
+      {
+        selector: 'node[role = "leluhur"]',
+        style: {
+          "width": 19,
+          "height": 19,
+          "border-width": 1.5,
+          "opacity": 0.65,
+          "font-size": 12.5,
+          "font-weight": "normal",
+          "color": "#475569",
+          "min-zoomed-font-size": 7.5,
+          "text-outline-width": 1.5,
+          "text-background-opacity": 0.85,
+          "z-index": 2
         }
       },
       {
@@ -194,12 +283,27 @@
         }
       },
       {
+        selector: "node.hovered",
+        style: {
+          "opacity": 1,
+          "min-zoomed-font-size": 0,
+          "font-weight": "bold",
+          "color": "#111827",
+          "z-index": 24
+        }
+      },
+      {
         selector: "node:selected",
         style: {
+          "opacity": 1,
+          "min-zoomed-font-size": 0,
+          "font-weight": "bold",
+          "color": "#111827",
           "border-width": 4,
           "border-color": "#1d4e89",
           "overlay-opacity": 0.12,
-          "overlay-color": "#1d4e89"
+          "overlay-color": "#1d4e89",
+          "z-index": 25
         }
       },
       {
@@ -277,29 +381,40 @@
         }
       },
       {
+        selector: "edge.ancestry-edge",
+        style: {
+          "opacity": 0.52
+        }
+      },
+      {
         selector: "edge.uncertain",
         style: {
           "line-style": "dashed",
           "line-dash-pattern": [6, 4],
           "line-color": "#c2410c",
           "target-arrow-color": "#c2410c",
-          "width": 2.6
+          "width": 2.6,
+          "opacity": 1
         }
       },
       {
         selector: ".dimmed",
         style: {
-          "opacity": 0.18
+          "opacity": 0.16
         }
       },
       {
         selector: "node.highlighted",
         style: {
           "opacity": 1,
+          "min-zoomed-font-size": 0,
+          "font-size": 13.5,
+          "font-weight": "bold",
+          "color": "#111827",
           "border-width": 4,
           "border-color": "#b91c1c",
           "background-color": "#fee2e2",
-          "z-index": 20
+          "z-index": 30
         }
       },
       {
@@ -309,7 +424,7 @@
           "width": 4,
           "line-color": "#b91c1c",
           "target-arrow-color": "#b91c1c",
-          "z-index": 20
+          "z-index": 30
         }
       }
     ];
@@ -328,36 +443,152 @@
       const nodeId = evt.target.id();
       loadNodeDetail(nodeId);
     });
+
+    state.cy.on("mouseover", "node", (evt) => {
+      evt.target.addClass("hovered");
+    });
+
+    state.cy.on("mouseout", "node", (evt) => {
+      evt.target.removeClass("hovered");
+    });
   }
 
-  function runLayout() {
+  function saveCurrentPositions() {
+    if (!state.cy) return;
+    state.cy.nodes().forEach((n) => {
+      const pos = n.position();
+      if (Number.isFinite(pos.x) && Number.isFinite(pos.y)) {
+        state.nodePositions.set(n.id(), { x: pos.x, y: pos.y });
+      }
+    });
+  }
+
+  function deterministicJitter(id) {
+    let hash = 0;
+    for (let i = 0; i < id.length; i += 1) {
+      hash = (hash * 31 + id.charCodeAt(i)) | 0;
+    }
+    const angle = (Math.abs(hash) % 360) * (Math.PI / 180);
+    const radius = 55 + (Math.abs(hash >> 8) % 40);
+    return { x: Math.cos(angle) * radius, y: Math.sin(angle) * radius };
+  }
+
+  function initialPositionFor(nodeId, edges) {
+    if (state.nodePositions.has(nodeId)) {
+      const p = state.nodePositions.get(nodeId);
+      return { x: p.x, y: p.y };
+    }
+    let sx = 0;
+    let sy = 0;
+    let count = 0;
+    for (const e of edges) {
+      let other = null;
+      if (e.source === nodeId) other = e.target;
+      else if (e.target === nodeId) other = e.source;
+      if (other && state.nodePositions.has(other)) {
+        const p = state.nodePositions.get(other);
+        sx += p.x;
+        sy += p.y;
+        count += 1;
+      }
+    }
+    const jitter = deterministicJitter(nodeId);
+    if (count > 0) {
+      return { x: sx / count + jitter.x, y: sy / count + jitter.y };
+    }
+    return { x: jitter.x * 2, y: jitter.y * 2 };
+  }
+
+  function fitGraphViewport(preferCore) {
     if (!state.cy || state.cy.elements().length === 0) return;
+
+    const highlighted = state.cy.elements(".highlighted");
+    if (highlighted.length > 0) {
+      state.cy.fit(highlighted, 42);
+      return;
+    }
+
+    const totalVisible = state.cy.nodes().length;
+    const coreNodes = state.cy.nodes('[role = "inti"]');
+    if (preferCore && state.showAncestors && coreNodes.length > 0 && totalVisible > 20) {
+      state.cy.fit(coreNodes, 28);
+    } else {
+      state.cy.fit(state.cy.elements(), 24);
+    }
+  }
+
+  function runLayout(opts) {
+    if (!state.cy || state.cy.elements().length === 0) return;
+    if (state.activeLayout) {
+      state.activeLayout.stop();
+      state.activeLayout = null;
+    }
+    const options = opts || {};
+    const forceRandomize = Boolean(options.forceRandomize);
+    const animate = Boolean(options.animate);
+    const knownCount = options.knownCount || 0;
     const nodeCount = state.cy.nodes().length;
-    const isSmall = nodeCount <= 30;
+    const preserveExisting =
+      !forceRandomize && knownCount >= Math.ceil(nodeCount * 0.4) && knownCount > 0;
+
+    let nodeRepulsion = 11000;
+    let idealEdgeLength = 85;
+    let nodeOverlap = 30;
+    let componentSpacing = 44;
+    let gravity = 1.0;
+    if (nodeCount <= 16) {
+      nodeRepulsion = 16000;
+      idealEdgeLength = 100;
+      nodeOverlap = 68;
+      componentSpacing = 52;
+      gravity = 1.0;
+    } else if (nodeCount <= 40) {
+      nodeRepulsion = 9500;
+      idealEdgeLength = 78;
+      nodeOverlap = 68;
+      componentSpacing = 36;
+      gravity = 1.3;
+    }
+
     const layout = state.cy.layout({
       name: "cose",
-      animate: false,
-      fit: true,
-      padding: 32,
-      nodeOverlap: isSmall ? 32 : 20,
-      nodeRepulsion: isSmall ? 20000 : 12000,
-      idealEdgeLength: isSmall ? 115 : 90,
+      randomize: !preserveExisting,
+      animate: animate && preserveExisting ? "end" : false,
+      animationDuration: animate && preserveExisting ? 220 : 0,
+      fit: false,
+      padding: 20,
+      nodeOverlap,
+      nodeRepulsion,
+      idealEdgeLength,
       edgeElasticity: 100,
-      componentSpacing: isSmall ? 70 : 50,
-      numIter: 500
+      componentSpacing,
+      gravity,
+      numIter: preserveExisting ? 300 : 600,
+      stop: () => {
+        if (state.activeLayout === layout) {
+          state.activeLayout = null;
+        }
+        saveCurrentPositions();
+        fitGraphViewport(true);
+      }
     });
+    state.activeLayout = layout;
     layout.run();
   }
 
-  function applyHighlight(nodeIds) {
-    if (!state.cy) return;
-    clearHighlight(false);
-    if (!Array.isArray(nodeIds) || nodeIds.length === 0) return;
+  function decorateHighlightClasses() {
+    if (!state.cy) return 0;
+    state.cy.elements().removeClass("dimmed highlighted");
+    const nodeIds = state.highlightedIds;
+    if (!Array.isArray(nodeIds) || nodeIds.length === 0) {
+      els.btnClearHighlight.hidden = true;
+      return 0;
+    }
 
-    state.highlightedIds = nodeIds;
     const idSet = new Set(nodeIds);
     const matchedNodes = state.cy.nodes().filter((n) => idSet.has(n.id()));
     if (matchedNodes.length === 0) {
+      els.btnClearHighlight.hidden = true;
       return 0;
     }
 
@@ -374,44 +605,107 @@
       return pairSet.has(key);
     });
     pathEdges.removeClass("dimmed").addClass("highlighted");
-    state.cy.fit(matchedNodes.union(pathEdges), 50);
     els.btnClearHighlight.hidden = false;
+    state.cy.fit(matchedNodes.union(pathEdges), 42);
     return matchedNodes.length;
   }
 
+  function applyHighlight(nodeIds) {
+    if (!state.cy) return 0;
+    if (!Array.isArray(nodeIds) || nodeIds.length === 0) {
+      clearHighlight(false);
+      return 0;
+    }
+    state.highlightedIds = nodeIds;
+    if (state.rawGraphData) {
+      applyGraphView({ forceRandomize: false, animate: false });
+    }
+    return decorateHighlightClasses();
+  }
+
   function clearHighlight(refit) {
+    const hadHighlight = Boolean(state.highlightedIds);
     state.highlightedIds = null;
     els.btnClearHighlight.hidden = true;
     if (!state.cy) return;
+    if (hadHighlight && !state.showAncestors && state.rawGraphData) {
+      applyGraphView({ forceRandomize: false, animate: false });
+      return;
+    }
     state.cy.elements().removeClass("dimmed highlighted");
     if (refit) {
-      state.cy.fit(undefined, 28);
+      fitGraphViewport(true);
     }
   }
 
-  function renderGraphData(data) {
-    const elements = [];
+  function applyGraphView(opts) {
+    const data = state.rawGraphData;
+    if (!data || !state.cy) return;
+    const options = opts || {};
+
+    if (state.activeLayout) {
+      state.activeLayout.stop();
+      state.activeLayout = null;
+    }
+    saveCurrentPositions();
+
+    const roleById = classifyNodeRoles(data.nodes, data.edges);
+    const highlightSet = new Set(state.highlightedIds || []);
+
+    const visibleNodeIds = new Set();
+    const visibleNodes = [];
     for (const n of data.nodes) {
+      const role = roleById.get(n.id) || "inti";
+      const keep = state.showAncestors || role !== "leluhur" || highlightSet.has(n.id);
+      if (keep) {
+        visibleNodeIds.add(n.id);
+        visibleNodes.push({ node: n, role });
+      }
+    }
+
+    const visibleEdges = [];
+    for (const e of data.edges) {
+      if (visibleNodeIds.has(e.source) && visibleNodeIds.has(e.target)) {
+        visibleEdges.push(e);
+      }
+    }
+
+    let knownCount = 0;
+    const elements = [];
+    for (const item of visibleNodes) {
+      const n = item.node;
+      const role = item.role;
       const uncertain =
         n.certainty === "disputed" ||
         n.certainty === "low" ||
         Boolean(n.field_disputed);
+      if (state.nodePositions.has(n.id)) {
+        knownCount += 1;
+      }
       elements.push({
         group: "nodes",
         data: {
           id: n.id,
           label: n.label,
           name: n.name,
-          certainty: n.certainty
+          certainty: n.certainty,
+          role
         },
+        position: initialPositionFor(n.id, visibleEdges),
         classes: uncertain ? "uncertain" : ""
       });
     }
-    for (const e of data.edges) {
+
+    for (const e of visibleEdges) {
       const uncertain =
         e.certainty === "disputed" ||
         e.certainty === "low" ||
         Boolean(e.field_disputed);
+      const touchesAncestor =
+        roleById.get(e.source) === "leluhur" || roleById.get(e.target) === "leluhur";
+      const classes = [];
+      if (touchesAncestor) classes.push("ancestry-edge");
+      if (uncertain) classes.push("uncertain");
       elements.push({
         group: "edges",
         data: {
@@ -423,7 +717,7 @@
           to: e.to,
           certainty: e.certainty
         },
-        classes: uncertain ? "uncertain" : ""
+        classes: classes.join(" ")
       });
     }
 
@@ -431,12 +725,33 @@
       state.cy.elements().remove();
       state.cy.add(elements);
     });
-    runLayout();
-    els.graphStats.textContent = `${data.nodes.length} node · ${data.edges.length} relasi`;
+
+    const totalNodes = data.nodes.length;
+    const shownNodes = visibleNodes.length;
+    const totalEdges = data.edges.length;
+    const shownEdges = visibleEdges.length;
+    const edgeSummary =
+      shownEdges === totalEdges ? `${shownEdges} relasi` : `${shownEdges}/${totalEdges} relasi`;
+    els.graphStats.textContent = `${shownNodes} ditampilkan · ${totalNodes} total (${edgeSummary})`;
+
+    runLayout({
+      forceRandomize: Boolean(options.forceRandomize),
+      animate: Boolean(options.animate),
+      knownCount
+    });
 
     if (state.highlightedIds) {
-      applyHighlight(state.highlightedIds);
+      decorateHighlightClasses();
     }
+  }
+
+  function renderGraphData(data) {
+    const isInitialForEra = state.rawGraphData === null;
+    state.rawGraphData = data;
+    applyGraphView({
+      forceRandomize: isInitialForEra,
+      animate: !isInitialForEra
+    });
   }
 
   async function fetchGraph(eraId, dateIso) {
@@ -492,6 +807,10 @@
     const era = state.eras.find((e) => e.id === eraId);
     if (!era) return;
     state.currentEra = era;
+    state.rawGraphData = null;
+    state.nodePositions.clear();
+    state.showAncestors = era.id === "nusantara";
+    els.toggleAncestors.checked = state.showAncestors;
     clearHighlight(false);
 
     for (const btn of els.eraSwitcher.querySelectorAll(".era-btn")) {
@@ -1061,12 +1380,18 @@
       scheduleGraphFetch(state.currentEra.id, clamped, true);
     });
 
+    els.toggleAncestors.addEventListener("change", () => {
+      state.showAncestors = els.toggleAncestors.checked;
+      applyGraphView({ forceRandomize: false, animate: true });
+    });
+
     els.btnFit.addEventListener("click", () => {
-      if (state.cy) state.cy.fit(undefined, 28);
+      fitGraphViewport(true);
     });
 
     els.btnRelayout.addEventListener("click", () => {
-      runLayout();
+      state.nodePositions.clear();
+      applyGraphView({ forceRandomize: true, animate: false });
     });
 
     els.btnClearHighlight.addEventListener("click", () => {
