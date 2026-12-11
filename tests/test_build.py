@@ -415,7 +415,8 @@ def test_invalid_input_fails_and_preserves_existing_store(tmp_path: Path, monkey
     # CLI main() must return exit code 1 and keep existing .rl intact
     from hag import build as build_mod
 
-    monkeypatch.setattr(build_mod, "ERA_SOURCES", bad_sources)
+    real_build = build_mod.build
+    monkeypatch.setattr(build_mod, "build", lambda out_p=build_mod.DEFAULT_OUTPUT: real_build(out_p, bad_sources))
     assert build_mod.main([str(out)]) == 1
     assert out.read_bytes() == original_bytes
 

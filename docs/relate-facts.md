@@ -23,7 +23,7 @@ dan tes `tests/test_smoke_rl.py` (lulus).
 - Constraint unik per label (`CREATE CONSTRAINT <nama> IF NOT EXISTS FOR (n:<Label>) REQUIRE n.id IS UNIQUE`) didukung dan di-enforce (`IntegrityError` bila duplikat; `tests/test_build.py::test_property_types_era_and_unique_constraints`, Q-06).
 - Akhiran `.rl` menentukan mode bundel file tunggal: path tanpa akhiran `.rl` (mis. `history.rl.tmp`) dibuat sebagai store direktori; file sementara untuk build atomik wajib berakhiran `.rl` (mis. `history.tmp.rl`; `tests/test_build.py::test_build_idempotent_reopen_readonly_and_cleanup`).
 - `CREATE (n:<Label> $props) SET n.<f> = date($d)` dan `CREATE (a)-[r:<TYPE> $props]->(b) SET r.<f> = date($d)` didukung dalam transaksi eksplisit (`autocommit = False` → `commit()`); nilai tanggal kembali sebagai `datetime.date` (`tests/test_build.py::test_property_types_era_and_unique_constraints`, `test_ruled_boundary_dates_and_null_to_not_stored`).
-- Ukuran & waktu buka `read_only=True` (data Eropa penuh: 434 node, 920 edge): `.rl` = 648 KB (663.552 B); `open_db(read_only=True)` + query G1 + `close()` rata-rata 5× = 14,6 ms (< 300 ms; pengukuran ulang penuh Eropa+Nusantara setelah T-03).
+- Ukuran & waktu buka `read_only=True` pada `data/history.rl` penuh (Eropa + Nusantara: 451 node, 943 edge): `.rl` = 676,0 KB (692.224 B); `open_db(read_only=True)` + query G1 + `close()` rata-rata 5× = 15,65 ms (< 300 ms; diuji di `tests/test_build.py::test_real_history_rl_europe_and_nusantara_boundaries`).
 - Ada `relate.viz` di wheel (belum diperiksa) — cek sebelum menulis visualisasi sendiri; UI graf boleh memakai library JS biasa.
 - Belum diverifikasi: perilaku `relate` CLI terhadap file yang sedang dibuka server; `shortestPath` / `MERGE` (Q-06, cek di T-06).
 
