@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>History as Graph</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>History as Graph</h1>
+      <p class="subtitle">Eksplorasi graf sejarah bertanggal dari store Relate lokal</p>
+    </div>
+    <nav class="era-switcher" id="era-switcher" aria-label="Pilih era"></nav>
+  </header>
+
+  <section class="timeline-bar" aria-label="Kontrol tanggal">
+    <div class="timeline-head">
+      <div class="active-date-wrap">
+        <span class="active-date-label">Tanggal aktif</span>
+        <strong id="active-date-display" class="active-date-value">—</strong>
+        <span id="active-date-iso" class="active-date-iso"></span>
+      </div>
+      <div class="date-controls">
+        <label class="date-input-label" for="date-input">Pilih tanggal</label>
+        <input type="date" id="date-input" class="date-input">
+        <span id="graph-stats" class="graph-stats">Memuat…</span>
+      </div>
+    </div>
+
+    <div class="slider-row">
+      <span id="slider-min-label" class="slider-bound">—</span>
+      <input type="range" id="date-slider" class="date-slider" aria-label="Geser tanggal">
+      <span id="slider-max-label" class="slider-bound">—</span>
+    </div>
+
+    <div class="key-dates-row">
+      <span class="key-dates-caption">Tanggal kunci:</span>
+      <div id="key-dates" class="key-dates"></div>
+    </div>
+  </section>
+
+  <main class="workspace">
+    <section class="graph-section" aria-label="Tampilan graf">
+      <div class="section-bar">
+        <h2 class="section-title">Graf Relasi</h2>
+        <div class="graph-actions">
+          <span id="graph-status" class="status-pill" aria-live="polite"></span>
+          <button type="button" id="btn-clear-highlight" class="btn btn-subtle" hidden>Hapus sorotan</button>
+          <button type="button" id="btn-fit" class="btn btn-subtle">Sesuaikan</button>
+          <button type="button" id="btn-relayout" class="btn btn-subtle">Tata ulang</button>
+        </div>
+      </div>
+
+      <div id="cy" class="graph-canvas" role="region" aria-label="Kanvas graf sejarah"></div>
+
+      <div class="legend" aria-label="Legenda graf">
+        <div class="legend-group">
+          <span class="legend-heading">Node:</span>
+          <span class="legend-item"><span class="swatch node-person"></span>Person</span>
+          <span class="legend-item"><span class="swatch node-country"></span>Country</span>
+          <span class="legend-item"><span class="swatch node-treaty"></span>Treaty</span>
+          <span class="legend-item"><span class="swatch node-dynasty"></span>Dynasty</span>
+          <span class="legend-item"><span class="swatch node-disputed"></span>Disputed / low</span>
+        </div>
+        <div class="legend-group">
+          <span class="legend-heading">Relasi:</span>
+          <span class="legend-item"><span class="line-swatch edge-ruled"></span>RULED</span>
+          <span class="legend-item"><span class="line-swatch edge-heir"></span>HEIR_TO</span>
+          <span class="legend-item"><span class="line-swatch edge-allied"></span>ALLIED_WITH</span>
+          <span class="legend-item"><span class="line-swatch edge-married"></span>MARRIED</span>
+          <span class="legend-item"><span class="line-swatch edge-child"></span>CHILD_OF</span>
+          <span class="legend-item"><span class="line-swatch edge-signed"></span>SIGNED</span>
+          <span class="legend-item"><span class="line-swatch edge-disputed"></span>Disputed / low</span>
+        </div>
+      </div>
+    </section>
+
+    <aside class="inspector-section" aria-label="Detail node">
+      <div class="section-bar">
+        <h2 class="section-title">Detail Entitas</h2>
+      </div>
+      <div id="node-panel" class="node-panel">
+        <p class="empty-hint">
+          Klik salah satu node pada graf untuk melihat properti, nama lain, sumber, tingkat kepastian, dan catatan konflik tanggal.
+        </p>
+      </div>
+    </aside>
+  </main>
+
+  <section class="gallery-section" aria-label="Galeri query Cypher">
+    <div class="section-bar">
+      <h2 class="section-title">Galeri Query Cypher</h2>
+      <span class="section-meta">7 query teruji langsung terhadap store Relate</span>
+    </div>
+
+    <div class="gallery-layout">
+      <div id="gallery-list" class="gallery-list" role="tablist" aria-label="Daftar query galeri"></div>
+      <div id="gallery-detail" class="gallery-detail">
+        <p class="empty-hint">Pilih salah satu query di sebelah kiri untuk melihat parameter, teks Cypher, dan hasilnya.</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="/vendor/cytoscape.min.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

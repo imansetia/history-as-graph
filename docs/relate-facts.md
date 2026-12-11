@@ -26,7 +26,7 @@ dan tes `tests/test_smoke_rl.py` (lulus).
 - Ukuran & waktu buka `read_only=True` pada `data/history.rl` penuh (Eropa + Nusantara: 451 node, 943 edge): `.rl` = 676,0 KB (692.224 B); `open_db(read_only=True)` + query G1 + `close()` rata-rata 5× = 15,65 ms (< 300 ms; diuji di `tests/test_build.py::test_real_history_rl_europe_and_nusantara_boundaries`).
 - `shortestPath((a)-[:CHILD_OF|MARRIED*1..6]-(b))` didukung beserta `length(p)`, `nodes(p)`, `relationships(p)`, dan list comprehension (`tests/test_gallery.py::test_g4_shortest_family_paths`, Q-06). Catatan: pisahkan `MATCH (a ...)` dan `MATCH (b ...)` dengan `WHERE a <> b` sebelum `MATCH p = shortestPath(...)` (menggabungkan keduanya + `shortestPath` dalam satu `MATCH` memicu `ShortestPathCommonEndNodes`).
 - Akses properti dinamis (`keys(n)`, `n[k]`, `keys(r)`, `r[k]`, `substring(...)`), `UNION ALL`, dan `collect({...})` map projection didukung penuh (`tests/test_gallery.py::test_g7_disputed_and_low_both_eras`, `test_g2_active_europe_treaties_on_1914_06_28`).
-- Ada `relate.viz` di wheel (belum diperiksa) — cek sebelum menulis visualisasi sendiri; UI graf boleh memakai library JS biasa.
+- `relate.viz` di wheel sudah diperiksa (T-07): hanya wrapper opsional ke `neo4j-viz` (+ `IPython.display`) untuk render notebook/HTML statis; frontend memakai Cytoscape.js 3.35.1 vendored (D-07).
 - Belum diverifikasi: perilaku `relate` CLI terhadap file yang sedang dibuka server; `MERGE` (Q-06).
 
 
