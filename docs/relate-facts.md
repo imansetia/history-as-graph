@@ -20,5 +20,10 @@ dan tes `tests/test_smoke_rl.py` (lulus).
   (bentuk tepatnya HARUS dicek dengan `relate --help` / `relate agent-context` setelah terpasang; jangan ditulis di README sebelum dicoba).
 - Pola query "dunia pada tanggal X" (sudah dites): `WHERE r.from <= date($d) AND (r.to IS NULL OR date($d) < r.to)` — interval setengah terbuka `[from, to)`.
 - Properti list string (mis. `aliases`) tersimpan lewat parameter Cypher dan terbaca kembali identik setelah `close()` + reopen `read_only=True` (`tests/test_relate_props.py`, Q-06).
+- Constraint unik per label (`CREATE CONSTRAINT <nama> IF NOT EXISTS FOR (n:<Label>) REQUIRE n.id IS UNIQUE`) didukung dan di-enforce (`IntegrityError` bila duplikat; `tests/test_build.py::test_property_types_era_and_unique_constraints`, Q-06).
+- Akhiran `.rl` menentukan mode bundel file tunggal: path tanpa akhiran `.rl` (mis. `history.rl.tmp`) dibuat sebagai store direktori; file sementara untuk build atomik wajib berakhiran `.rl` (mis. `history.tmp.rl`; `tests/test_build.py::test_build_idempotent_reopen_readonly_and_cleanup`).
+- `CREATE (n:<Label> $props) SET n.<f> = date($d)` dan `CREATE (a)-[r:<TYPE> $props]->(b) SET r.<f> = date($d)` didukung dalam transaksi eksplisit (`autocommit = False` → `commit()`); nilai tanggal kembali sebagai `datetime.date` (`tests/test_build.py::test_property_types_era_and_unique_constraints`, `test_ruled_boundary_dates_and_null_to_not_stored`).
+- Ukuran & waktu buka `read_only=True` (data Eropa penuh: 434 node, 920 edge): `.rl` = 648 KB (663.552 B); `open_db(read_only=True)` + query G1 + `close()` rata-rata 5× = 14,6 ms (< 300 ms; pengukuran ulang penuh Eropa+Nusantara setelah T-03).
 - Ada `relate.viz` di wheel (belum diperiksa) — cek sebelum menulis visualisasi sendiri; UI graf boleh memakai library JS biasa.
-- Belum diverifikasi: ukuran `.rl` untuk ribuan node, waktu buka per request, perilaku `relate` CLI terhadap file yang sedang dibuka server.
+- Belum diverifikasi: perilaku `relate` CLI terhadap file yang sedang dibuka server; `shortestPath` / `MERGE` (Q-06, cek di T-06).
+
