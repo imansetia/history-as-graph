@@ -84,9 +84,10 @@ Format bersama untuk `data/curated/nusantara.json`, `data/curated/europe_curated
   ]
 }
 ```
-- Tanggal disimpan sebagai string ISO `"YYYY-MM-DD"` (`hag.build` mengubahnya ke Cypher `date()`). Presisi tahun → 1 Jan (`YYYY-01-01`).
+- Tanggal disimpan sebagai string ISO `"YYYY-MM-DD"` (`hag.build` mengubahnya ke Cypher `date()`). Presisi `year` → `YYYY-01-01`; presisi `month` → `YYYY-MM-01`.
 - Ujung edge memakai `"src"` / `"dst"` (bukan `"from"` / `"to"`, karena itu nama properti tanggal).
 - `"era"` ditulis sekali di level file; `hag.build` mengisikannya ke setiap node dan edge.
+- Satu era bisa terdiri dari beberapa file (`europe` = `data/frozen/europe.json` + `data/curated/europe_curated.json`); validator (`python -m hag.validate <file1> <file2> ...`) dan `hag.build` menggabungkan dan memperlakukannya sebagai satu graf (`era` sama, `id` node unik lintas file).
 
 ## Semantik tanggal
 - Interval setengah terbuka `[from, to)`. `to = null` = tidak diketahui/berlanjut. **Semua query memakai `date($d) < r.to`**

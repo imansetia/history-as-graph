@@ -361,3 +361,199 @@ def test_cli_exit_codes(tmp_path: Path):
     )
     assert bad.returncode == 1
     assert "source" in bad.stderr
+
+
+def _europe_pair() -> tuple[dict, dict]:
+    """Two-file Europe fixture: frozen nodes + curated HEIR_TO referencing them."""
+    frozen = {
+        "era": "europe",
+        "nodes": [
+            {
+                "label": "Person",
+                "id": "Q43063",
+                "name": "Archduke Franz Ferdinand",
+                "born": "1863-12-18",
+                "born_precision": "day",
+                "died": "1914-06-28",
+                "died_precision": "day",
+                "source": "test fixture",
+                "certainty": "high",
+            },
+            {
+                "label": "Country",
+                "id": "Q28513",
+                "name": "Austria-Hungary",
+                "type": "state",
+                "from": "1867-03-30",
+                "from_precision": "day",
+                "to": "1918-10-31",
+                "to_precision": "day",
+                "source": "test fixture",
+                "certainty": "high",
+            },
+        ],
+        "edges": [],
+    }
+    curated = {
+        "era": "europe",
+        "nodes": [],
+        "edges": [
+            {
+                "type": "HEIR_TO",
+                "src": "Q43063",
+                "dst": "Q28513",
+                "from": "1896-05-19",
+                "from_precision": "day",
+                "to": "1914-06-28",
+                "to_precision": "day",
+                "source": "test fixture",
+                "certainty": "high",
+            },
+        ],
+    }
+    return frozen, curated
+
+
+def test_multifile_valid_cross_reference():
+    frozen, curated = _europe_pair()
+    assert validate(frozen, curated) == []
+
+
+def test_curated_alone_fails_unknown_endpoints():
+    _, curated = _europe_pair()
+    errors = validate(curated)
+    assert any("'src'" in e for e in errors)
+    assert any("'dst'" in e for e in errors)
+
+
+def test_multifile_era_mismatch_rejected():
+    frozen, _ = _europe_pair()
+    nusantara = _sample_valid_doc()
+    errors = validate(frozen, nusantara, names=["europe.json", "nusantara.json"])
+    assert any("nusantara.json" in e and "'era'" in e for e in errors)
+
+
+def test_multifile_duplicate_node_id_rejected():
+    frozen, curated = _europe_pair()
+    curated["nodes"].append(deepcopy(frozen["nodes"][0]))
+    errors = validate(frozen, curated, names=["europe.json", "europe_curated.json"])
+    assert any(
+        "europe_curated.json" in e and "duplicate" in e and "europe.json" in e
+        for e in errors
+    )
+
+
+def test_cli_multifile_pass_and_single_curated_fail(tmp_path: Path):
+    frozen, curated = _europe_pair()
+    frozen_path = tmp_path / "europe.json"
+    curated_path = tmp_path / "europe_curated.json"
+    frozen_path.write_text(json.dumps(frozen), encoding="utf-8")
+    curated_path.write_text(json.dumps(curated), encoding="utf-8")
+
+    repo_root = Path(__file__).resolve().parent.parent
+
+    ok = subprocess.run(
+        [sys.executable, "-m", "hag.validate", str(frozen_path), str(curated_path)],
+        cwd=repo_root,
+        capture_output=True,
+        text=True,
+    )
+    assert ok.returncode == 0
+
+    bad = subprocess.run(
+        [sys.executable, "-m", "hag.validate", str(curated_path)],
+        cwd=repo_root,
+        capture_output=True,
+        text=True,
+    )
+    assert bad.returncode == 1
+    assert "europe_curated.json edges[0]" in bad.stderr
+
+
+def test_precision_date_consistency():
+    # Edge from: 1757-03-17 with year precision -> rejected
+    doc_bad_year = _sample_valid_doc()
+    doc_bad_year["edges"][1]["from"] = "1757-03-17"
+    doc_bad_year["edges"][1]["from_precision"] = "year"
+    assert any("YYYY-01-01" in e for e in validate(doc_bad_year))
+
+    # Edge from: 1757-01-01 with year precision -> valid
+    doc_ok_year = _sample_valid_doc()
+    doc_ok_year["edges"][1]["from"] = "1757-01-01"
+    doc_ok_year["edges"][1]["from_precision"] = "year"
+    assert validate(doc_ok_year) == []
+
+    # Edge from: 1914-06-15 with month precision -> rejected; 1914-06-01 -> valid
+    doc_bad_month = _sample_valid_doc()
+    doc_bad_month["edges"][1]["from"] = "1757-06-15"
+    doc_bad_month["edges"][1]["from_precision"] = "month"
+    assert any("YYYY-MM-01" in e for e in validate(doc_bad_month))
+
+    doc_ok_month = _sample_valid_doc()
+    doc_ok_month["edges"][1]["from"] = "1757-06-01"
+    doc_ok_month["edges"][1]["from_precision"] = "month"
+    assert validate(doc_ok_month) == []
+
+    # Also check month precision on Europe date 1914-06-15 and Person/Treaty/Country node fields
+    frozen, curated = _europe_pair()
+    curated["edges"][0]["from"] = "1914-06-15"
+    curated["edges"][0]["from_precision"] = "month"
+    assert any("YYYY-MM-01" in e for e in validate(frozen, curated))
+
+    doc_node_prec = _sample_valid_doc()
+    doc_node_prec["nodes"][0]["born"] = "1732-02-24"
+    doc_node_prec["nodes"][0]["born_precision"] = "year"
+    doc_node_prec["nodes"][1]["from"] = "1740-05-10"
+    doc_node_prec["nodes"][1]["from_precision"] = "month"
+    doc_node_prec["nodes"].append({
+        "label": "Treaty",
+        "id": "cur:t-prec",
+        "name": "Treaty Bad Precision",
+        "signed": "1755-02-13",
+        "signed_precision": "year",
+        "from": "1755-02-13",
+        "to": None,
+        "kind": "partition",
+        "source": "test fixture",
+        "certainty": "high",
+    })
+    errors = validate(doc_node_prec)
+    assert any("'born'" in e and "YYYY-01-01" in e for e in errors)
+    assert any("'from'" in e and "YYYY-MM-01" in e for e in errors)
+    assert any("'signed'" in e and "YYYY-01-01" in e for e in errors)
+
+
+def test_node_date_ordering():
+    # Treaty to < from -> rejected
+    doc_treaty = _sample_valid_doc()
+    doc_treaty["nodes"].append({
+        "label": "Treaty",
+        "id": "cur:t-bad",
+        "name": "Treaty Bad Order",
+        "signed": "1755-02-13",
+        "signed_precision": "day",
+        "from": "1755-02-13",
+        "to": "1755-02-01",
+        "kind": "partition",
+        "source": "test fixture",
+        "certainty": "high",
+    })
+    assert any("Treaty 'to'" in e and "strictly after" in e for e in validate(doc_treaty))
+
+    # Country to == from -> rejected
+    doc_country = _sample_valid_doc()
+    doc_country["nodes"][1]["from"] = "1755-02-13"
+    doc_country["nodes"][1]["to"] = "1755-02-13"
+    assert any("Country 'to'" in e and "strictly after" in e for e in validate(doc_country))
+
+    # Person died < born -> rejected; died == born -> valid
+    doc_person_bad = _sample_valid_doc()
+    doc_person_bad["nodes"][0]["born"] = "1732-02-24"
+    doc_person_bad["nodes"][0]["died"] = "1730-01-01"
+    assert any("Person 'died'" in e and "on or after" in e for e in validate(doc_person_bad))
+
+    doc_person_eq = _sample_valid_doc()
+    doc_person_eq["nodes"][0]["born"] = "1732-02-24"
+    doc_person_eq["nodes"][0]["died"] = "1732-02-24"
+    assert validate(doc_person_eq) == []
+

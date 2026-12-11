@@ -1,6 +1,7 @@
 """Validator for shared History as Graph JSON data files (R-02, R-03, R-06)."""
 from __future__ import annotations
 
+from collections.abc import Sequence
 from datetime import date
 import json
 from pathlib import Path
@@ -48,6 +49,30 @@ def _parse_iso_date(value: Any) -> date | None:
         return None
 
 
+def _fmt_ctx(doc_name: str, local_ctx: str) -> str:
+    return f"{doc_name} {local_ctx}" if doc_name else local_ctx
+
+
+def _check_date_precision(
+    item: dict[str, Any],
+    field: str,
+    parsed: date | None,
+    ctx: str,
+    errors: list[str],
+) -> None:
+    if parsed is None:
+        return
+    prec = item.get(f"{field}_precision")
+    if prec == "year" and (parsed.month != 1 or parsed.day != 1):
+        errors.append(
+            f"{ctx}: '{field}' ({item[field]}) must be YYYY-01-01 when '{field}_precision' is 'year'"
+        )
+    elif prec == "month" and parsed.day != 1:
+        errors.append(
+            f"{ctx}: '{field}' ({item[field]}) must be YYYY-MM-01 when '{field}_precision' is 'month'"
+        )
+
+
 def _check_common(item: dict[str, Any], ctx: str, errors: list[str]) -> None:
     if not _non_empty_str(item.get("source")):
         errors.append(f"{ctx}: 'source' must be a non-empty string")
@@ -70,17 +95,20 @@ def _check_common(item: dict[str, Any], ctx: str, errors: list[str]) -> None:
 def _validate_node(
     node: Any,
     idx: int,
+    doc_name: str,
     node_labels: dict[str, str | None],
+    node_origins: dict[str, str],
     errors: list[str],
 ) -> None:
-    ctx = f"nodes[{idx}]"
+    local_ctx = f"nodes[{idx}]"
     if not isinstance(node, dict):
-        errors.append(f"{ctx}: node must be an object")
+        errors.append(f"{_fmt_ctx(doc_name, local_ctx)}: node must be an object")
         return
 
     node_id = node.get("id")
     if isinstance(node_id, str) and node_id:
-        ctx = f"nodes[{idx}] ({node_id})"
+        local_ctx = f"nodes[{idx}] ({node_id})"
+    ctx = _fmt_ctx(doc_name, local_ctx)
 
     _check_common(node, ctx, errors)
 
@@ -93,9 +121,12 @@ def _validate_node(
         errors.append(f"{ctx}: 'id' must match ^Q\\d+$ or ^cur:[a-z0-9-]+$")
     else:
         if node_id in node_labels:
-            errors.append(f"{ctx}: duplicate node id '{node_id}'")
+            prev = node_origins.get(node_id)
+            detail = f" (already defined in {prev})" if prev and prev != doc_name else ""
+            errors.append(f"{ctx}: duplicate node id '{node_id}'{detail}")
         else:
             node_labels[node_id] = label if valid_label else None
+            node_origins[node_id] = doc_name
 
     if not _non_empty_str(node.get("name")):
         errors.append(f"{ctx}: 'name' must be a non-empty string")
@@ -106,28 +137,64 @@ def _validate_node(
             errors.append(f"{ctx}: 'aliases' must be a list of strings")
 
     if label == "Person":
-        for field in ("born", "died"):
-            if field in node and node[field] is not None and _parse_iso_date(node[field]) is None:
-                errors.append(f"{ctx}: '{field}' must be a valid ISO date YYYY-MM-DD")
+        born_date: date | None = None
+        died_date: date | None = None
+        if "born" in node and node["born"] is not None:
+            born_date = _parse_iso_date(node["born"])
+            if born_date is None:
+                errors.append(f"{ctx}: 'born' must be a valid ISO date YYYY-MM-DD")
+            _check_date_precision(node, "born", born_date, ctx, errors)
+        if "died" in node and node["died"] is not None:
+            died_date = _parse_iso_date(node["died"])
+            if died_date is None:
+                errors.append(f"{ctx}: 'died' must be a valid ISO date YYYY-MM-DD")
+            _check_date_precision(node, "died", died_date, ctx, errors)
+        if born_date is not None and died_date is not None and died_date < born_date:
+            errors.append(f"{ctx}: Person 'died' ({node['died']}) must be on or after 'born' ({node['born']})")
 
     elif label == "Country":
         if "type" in node and not _in_set(node["type"], COUNTRY_TYPES):
             errors.append(f"{ctx}: Country 'type' must be one of {sorted(COUNTRY_TYPES)}")
-        for field in ("from", "to"):
-            if field in node and node[field] is not None and _parse_iso_date(node[field]) is None:
-                errors.append(f"{ctx}: '{field}' must be a valid ISO date YYYY-MM-DD")
+        from_date: date | None = None
+        to_date: date | None = None
+        if "from" in node and node["from"] is not None:
+            from_date = _parse_iso_date(node["from"])
+            if from_date is None:
+                errors.append(f"{ctx}: 'from' must be a valid ISO date YYYY-MM-DD")
+            _check_date_precision(node, "from", from_date, ctx, errors)
+        if "to" in node and node["to"] is not None:
+            to_date = _parse_iso_date(node["to"])
+            if to_date is None:
+                errors.append(f"{ctx}: 'to' must be a valid ISO date YYYY-MM-DD")
+            _check_date_precision(node, "to", to_date, ctx, errors)
+        if from_date is not None and to_date is not None and to_date <= from_date:
+            errors.append(f"{ctx}: Country 'to' ({node['to']}) must be strictly after 'from' ({node['from']})")
 
     elif label == "Treaty":
-        if _parse_iso_date(node.get("signed")) is None:
+        signed_date = _parse_iso_date(node.get("signed"))
+        if signed_date is None:
             errors.append(f"{ctx}: Treaty 'signed' must be a valid ISO date YYYY-MM-DD")
         if node.get("signed_precision") is None:
             errors.append(f"{ctx}: Treaty requires 'signed_precision'")
-        if _parse_iso_date(node.get("from")) is None:
+        _check_date_precision(node, "signed", signed_date, ctx, errors)
+
+        from_date = _parse_iso_date(node.get("from"))
+        if from_date is None:
             errors.append(f"{ctx}: Treaty 'from' must be a valid ISO date YYYY-MM-DD")
+        _check_date_precision(node, "from", from_date, ctx, errors)
+
+        to_date = None
         if "to" not in node:
             errors.append(f"{ctx}: Treaty requires key 'to' (may be null)")
-        elif node["to"] is not None and _parse_iso_date(node["to"]) is None:
-            errors.append(f"{ctx}: Treaty 'to' must be null or a valid ISO date YYYY-MM-DD")
+        elif node["to"] is not None:
+            to_date = _parse_iso_date(node["to"])
+            if to_date is None:
+                errors.append(f"{ctx}: Treaty 'to' must be null or a valid ISO date YYYY-MM-DD")
+            _check_date_precision(node, "to", to_date, ctx, errors)
+            if from_date is not None and to_date is not None and to_date <= from_date:
+                errors.append(
+                    f"{ctx}: Treaty 'to' ({node['to']}) must be strictly after 'from' ({node.get('from')})"
+                )
         if not _in_set(node.get("kind"), TREATY_KINDS):
             errors.append(f"{ctx}: Treaty 'kind' must be one of {sorted(TREATY_KINDS)}")
 
@@ -135,19 +202,21 @@ def _validate_node(
 def _validate_edge(
     edge: Any,
     idx: int,
+    doc_name: str,
     node_labels: dict[str, str | None],
     errors: list[str],
 ) -> None:
-    ctx = f"edges[{idx}]"
+    local_ctx = f"edges[{idx}]"
     if not isinstance(edge, dict):
-        errors.append(f"{ctx}: edge must be an object")
+        errors.append(f"{_fmt_ctx(doc_name, local_ctx)}: edge must be an object")
         return
 
     edge_type = edge.get("type")
     src = edge.get("src")
     dst = edge.get("dst")
     if isinstance(edge_type, str) and edge_type:
-        ctx = f"edges[{idx}] ({edge_type} {src}->{dst})"
+        local_ctx = f"edges[{idx}] ({edge_type} {src}->{dst})"
+    ctx = _fmt_ctx(doc_name, local_ctx)
 
     _check_common(edge, ctx, errors)
 
@@ -158,9 +227,9 @@ def _validate_edge(
     src_exists = isinstance(src, str) and src in node_labels
     dst_exists = isinstance(dst, str) and dst in node_labels
     if not src_exists:
-        errors.append(f"{ctx}: 'src' ({src!r}) does not reference a node id in this file")
+        errors.append(f"{ctx}: 'src' ({src!r}) does not reference a known node id")
     if not dst_exists:
-        errors.append(f"{ctx}: 'dst' ({dst!r}) does not reference a node id in this file")
+        errors.append(f"{ctx}: 'dst' ({dst!r}) does not reference a known node id")
 
     if valid_type:
         allowed_src, allowed_dst = EDGE_ENDPOINTS[edge_type]
@@ -179,6 +248,7 @@ def _validate_edge(
             errors.append(f"{ctx}: '{edge_type}' requires valid ISO date 'from'")
         if edge.get("from_precision") is None:
             errors.append(f"{ctx}: '{edge_type}' requires 'from_precision'")
+        _check_date_precision(edge, "from", from_date, ctx, errors)
 
         to_raw = edge.get("to")
         if to_raw is not None:
@@ -187,60 +257,100 @@ def _validate_edge(
                 errors.append(f"{ctx}: 'to' must be null or a valid ISO date YYYY-MM-DD")
             if edge.get("to_precision") is None:
                 errors.append(f"{ctx}: 'to_precision' is required when 'to' is set")
+            _check_date_precision(edge, "to", to_date, ctx, errors)
             if from_date is not None and to_date is not None and to_date <= from_date:
                 errors.append(f"{ctx}: 'to' ({to_raw}) must be strictly after 'from' ({edge.get('from')})")
 
     elif edge_type == "SIGNED":
-        if _parse_iso_date(edge.get("date")) is None:
+        signed_date = _parse_iso_date(edge.get("date"))
+        if signed_date is None:
             errors.append(f"{ctx}: 'SIGNED' requires valid ISO date 'date'")
+        _check_date_precision(edge, "date", signed_date, ctx, errors)
 
     elif edge_type == "CHILD_OF":
         if "parent_role" in edge and not _in_set(edge["parent_role"], PARENT_ROLES):
             errors.append(f"{ctx}: CHILD_OF 'parent_role' must be one of {sorted(PARENT_ROLES)}")
 
 
-def validate(doc: Any) -> list[str]:
-    """Validate a shared JSON document and return a list of error strings (empty = valid)."""
+def validate(*docs: Any, names: Sequence[str] | None = None) -> list[str]:
+    """Validate one or more shared JSON documents as a single era graph.
+
+    Returns a list of error strings (empty = valid).
+    """
+    if not docs:
+        return ["at least one document is required"]
+    if names is not None and len(names) != len(docs):
+        raise ValueError("len(names) must match number of documents")
+
+    if names is not None:
+        doc_names = list(names)
+    elif len(docs) == 1:
+        doc_names = [""]
+    else:
+        doc_names = [f"doc[{i}]" for i in range(len(docs))]
+
     errors: list[str] = []
-    if not isinstance(doc, dict):
-        return ["document root must be a JSON object"]
+    expected_era: str | None = None
+    expected_era_origin = ""
+    valid_docs: list[tuple[str, list[Any], list[Any]]] = []
 
-    if not _in_set(doc.get("era"), ERAS):
-        errors.append(f"document 'era' must be one of {sorted(ERAS)}")
+    for doc_name, doc in zip(doc_names, docs):
+        doc_ctx = doc_name or "document"
+        if not isinstance(doc, dict):
+            errors.append(f"{doc_ctx}: document root must be a JSON object")
+            continue
 
-    nodes = doc.get("nodes")
-    edges = doc.get("edges")
-    if not isinstance(nodes, list):
-        errors.append("document 'nodes' must be a list")
-    if not isinstance(edges, list):
-        errors.append("document 'edges' must be a list")
-    if not isinstance(nodes, list) or not isinstance(edges, list):
-        return errors
+        era = doc.get("era")
+        if not _in_set(era, ERAS):
+            errors.append(f"{doc_ctx}: 'era' must be one of {sorted(ERAS)}")
+        elif expected_era is None:
+            expected_era = era
+            expected_era_origin = doc_ctx
+        elif era != expected_era:
+            errors.append(
+                f"{doc_ctx}: 'era' ({era!r}) does not match {expected_era!r} from {expected_era_origin}"
+            )
+
+        nodes = doc.get("nodes")
+        edges = doc.get("edges")
+        if not isinstance(nodes, list):
+            errors.append(f"{doc_ctx}: 'nodes' must be a list")
+        if not isinstance(edges, list):
+            errors.append(f"{doc_ctx}: 'edges' must be a list")
+        if isinstance(nodes, list) and isinstance(edges, list):
+            valid_docs.append((doc_name, nodes, edges))
 
     node_labels: dict[str, str | None] = {}
-    for i, node in enumerate(nodes):
-        _validate_node(node, i, node_labels, errors)
+    node_origins: dict[str, str] = {}
+    for doc_name, nodes, _ in valid_docs:
+        for i, node in enumerate(nodes):
+            _validate_node(node, i, doc_name, node_labels, node_origins, errors)
 
-    for i, edge in enumerate(edges):
-        _validate_edge(edge, i, node_labels, errors)
+    for doc_name, _, edges in valid_docs:
+        for i, edge in enumerate(edges):
+            _validate_edge(edge, i, doc_name, node_labels, errors)
 
     return errors
 
 
 def main(argv: list[str] | None = None) -> int:
     args = sys.argv[1:] if argv is None else argv
-    if len(args) != 1:
-        print("Usage: python -m hag.validate <file.json>", file=sys.stderr)
+    if not args:
+        print("Usage: python -m hag.validate <file.json> [<file.json> ...]", file=sys.stderr)
         return 1
 
-    path = Path(args[0])
-    try:
-        doc = json.loads(path.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError) as exc:
-        print(f"Error reading {path}: {exc}", file=sys.stderr)
-        return 1
+    docs: list[Any] = []
+    names: list[str] = []
+    for raw_path in args:
+        path = Path(raw_path)
+        try:
+            docs.append(json.loads(path.read_text(encoding="utf-8")))
+        except (OSError, json.JSONDecodeError) as exc:
+            print(f"Error reading {path}: {exc}", file=sys.stderr)
+            return 1
+        names.append(path.name)
 
-    errors = validate(doc)
+    errors = validate(*docs, names=names)
     if errors:
         for err in errors:
             print(err, file=sys.stderr)
