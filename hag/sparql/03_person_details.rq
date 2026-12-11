@@ -1,0 +1,42 @@
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX p: <http://www.wikidata.org/prop/>
+PREFIX psv: <http://www.wikidata.org/prop/statement/value/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+
+SELECT ?person ?label ?alias ?born ?bornPrec ?bornRank ?died ?diedPrec ?diedRank ?dynasty ?dynastyLabel WHERE {
+  VALUES ?person { __PERSONS__ }
+  OPTIONAL {
+    ?person rdfs:label ?label .
+    FILTER(LANG(?label) = "en")
+  }
+  OPTIONAL {
+    ?person skos:altLabel ?alias .
+    FILTER(LANG(?alias) = "en")
+  }
+  OPTIONAL {
+    ?person p:P569 ?bStmt .
+    ?bStmt wikibase:rank ?bornRank ;
+           psv:P569 ?bNode .
+    FILTER(?bornRank != wikibase:DeprecatedRank)
+    ?bNode wikibase:timeValue ?born ;
+           wikibase:timePrecision ?bornPrec .
+  }
+  OPTIONAL {
+    ?person p:P570 ?dStmt .
+    ?dStmt wikibase:rank ?diedRank ;
+           psv:P570 ?dNode .
+    FILTER(?diedRank != wikibase:DeprecatedRank)
+    ?dNode wikibase:timeValue ?died ;
+           wikibase:timePrecision ?diedPrec .
+  }
+  OPTIONAL {
+    ?person wdt:P53 ?dynasty .
+    OPTIONAL {
+      ?dynasty rdfs:label ?dynastyLabel .
+      FILTER(LANG(?dynastyLabel) = "en")
+    }
+  }
+}

@@ -1,0 +1,29 @@
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX p: <http://www.wikidata.org/prop/>
+PREFIX psv: <http://www.wikidata.org/prop/statement/value/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+
+SELECT ?country ?label ?start ?startPrec ?startRank ?end ?endPrec ?endRank WHERE {
+  VALUES ?country { __COUNTRIES__ }
+  OPTIONAL {
+    ?country rdfs:label ?label .
+    FILTER(LANG(?label) = "en")
+  }
+  OPTIONAL {
+    ?country p:P571 ?sStmt .
+    ?sStmt wikibase:rank ?startRank ;
+           psv:P571 ?sNode .
+    FILTER(?startRank != wikibase:DeprecatedRank)
+    ?sNode wikibase:timeValue ?start ;
+           wikibase:timePrecision ?startPrec .
+  }
+  OPTIONAL {
+    ?country p:P576 ?eStmt .
+    ?eStmt wikibase:rank ?endRank ;
+           psv:P576 ?eNode .
+    FILTER(?endRank != wikibase:DeprecatedRank)
+    ?eNode wikibase:timeValue ?end ;
+           wikibase:timePrecision ?endPrec .
+  }
+}

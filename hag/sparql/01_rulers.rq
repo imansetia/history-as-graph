@@ -1,0 +1,28 @@
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX p: <http://www.wikidata.org/prop/>
+PREFIX ps: <http://www.wikidata.org/prop/statement/>
+PREFIX pqv: <http://www.wikidata.org/prop/qualifier/value/>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?person ?office ?start ?startPrec ?end ?endPrec ?rank WHERE {
+  VALUES ?office { __OFFICES__ }
+  ?person p:P39 ?stmt .
+  ?stmt ps:P39 ?office ;
+        wikibase:rank ?rank .
+  FILTER(?rank != wikibase:DeprecatedRank)
+  ?stmt pqv:P580 ?startNode .
+  ?startNode wikibase:timeValue ?start ;
+             wikibase:timePrecision ?startPrec .
+  OPTIONAL {
+    ?stmt pqv:P582 ?endNode .
+    ?endNode wikibase:timeValue ?end ;
+             wikibase:timePrecision ?endPrec .
+  }
+  FILTER(?start < "1919-01-01T00:00:00Z"^^xsd:dateTime)
+  FILTER(
+    (BOUND(?end) && ?end >= "1815-01-01T00:00:00Z"^^xsd:dateTime)
+    || (!BOUND(?end) && ?start >= "1760-01-01T00:00:00Z"^^xsd:dateTime)
+  )
+}
+ORDER BY ?office ?start ?person

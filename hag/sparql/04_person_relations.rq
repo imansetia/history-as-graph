@@ -1,0 +1,36 @@
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX p: <http://www.wikidata.org/prop/>
+PREFIX ps: <http://www.wikidata.org/prop/statement/>
+PREFIX pqv: <http://www.wikidata.org/prop/qualifier/value/>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+
+SELECT ?rel ?s ?o ?start ?startPrec ?end ?endPrec WHERE {
+  VALUES ?s { __PERSONS__ }
+  {
+    ?s wdt:P22 ?o .
+    BIND("P22" AS ?rel)
+  } UNION {
+    ?s wdt:P25 ?o .
+    BIND("P25" AS ?rel)
+  } UNION {
+    ?s wdt:P40 ?o .
+    BIND("P40" AS ?rel)
+  } UNION {
+    ?s p:P26 ?stmt .
+    ?stmt ps:P26 ?o ;
+          wikibase:rank ?rank .
+    FILTER(?rank != wikibase:DeprecatedRank)
+    BIND("P26" AS ?rel)
+    OPTIONAL {
+      ?stmt pqv:P580 ?startNode .
+      ?startNode wikibase:timeValue ?start ;
+                 wikibase:timePrecision ?startPrec .
+    }
+    OPTIONAL {
+      ?stmt pqv:P582 ?endNode .
+      ?endNode wikibase:timeValue ?end ;
+               wikibase:timePrecision ?endPrec .
+    }
+  }
+}
