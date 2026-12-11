@@ -8,7 +8,8 @@
 
 **Dua era:**
 1. Eropa 1815–1918, dari Wikidata (diambil sekali, dibekukan ke JSON, lalu dimuat ke `.rl`).
-2. Nusantara, ±20 node, perpecahan Mataram (Perjanjian Giyanti 1755). Dikurasi manual; tiap fakta punya `certainty` dan `source`.
+2. Nusantara 1740–1800, perpecahan Mataram (Giyanti 13 Feb 1755, Salatiga 17 Mar 1757): Surakarta, Yogyakarta, Mangkunegaran, VOC;
+   8–10 orang. Dikurasi manual; tiap fakta punya `certainty` dan `source`.
 
 **Scope v1 (hanya ini):** loader Wikidata→JSON beku→.rl; 7 query galeri; satu halaman web (slider tanggal + graf +
 klik node menampilkan sumber) yang membaca dari Relate.
@@ -20,5 +21,5 @@ dan alasannya); store persisten yang bisa diperiksa juri; kode yang benar-benar 
 **Peran:** Eksekutor = agen di PyCharm Air (kode). Auditor/asisten = Claude (memeriksa terhadap spec, tidak mengeksekusi).
 Pemilik = mengambil keputusan konten dan submit.
 
-**Sumber yang MASIH harus masuk:** file riset + hasil survei pemilik (berisi skema data final dan 7 query galeri).
-Letakkan di `docs/research/`. Sampai file itu ada, skema di `02-design.md` berstatus DRAFT.
+**Riset:** `docs/research/History as Graph.html` (Eropa + Nusantara). Sudah direkonsiliasi pada T-01
+(`docs/research/T-01-laporan.md`); skema final dan 7 query galeri ada di `02-design.md`.

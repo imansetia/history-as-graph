@@ -3,3 +3,4 @@
 `T-xx | status | commit | bukti | penyimpangan`
 
 T-00 | selesai (2026-12-11) | – (tidak ada perubahan kode) | `python -m venv .venv`; `pip install -r requirements.txt` → relate-db 1.6.0, pytest 9.2.0; `python -m pytest -q` → 1 passed in 1.07s | Python 3.13.15 (Windows), sesuai syarat ≥3.11
+T-01 | selesai (2026-12-11) | – (hanya docs) | laporan `docs/research/T-01-laporan.md`; usulan disetujui pemilik (K-2..K-6) dan diterapkan ke 02-design, 00-context, 01-requirements (R-04, R-05, R-10), 03-tasks (T-03, T-05), AGENTS.md, decisions (D-05, D-06), open-questions (Q-02..Q-06), demo-script | riset dipakai dengan koreksi: interval `[from,to)`, N2 salah arah, `titles` list-of-map tidak diambil

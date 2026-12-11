@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="color-scheme" content="light dark"/>
+<link rel="icon" href="data:,"/>
+<title>History as Graph — Riset Eropa & Nusantara untuk Relate by Neo4j</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700;8..60,900&display=swap" rel="stylesheet">
+<style>
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2rem}
+  body{padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  :root{
+    --bg:#f2f3f5; --surface:#ffffff; --surface2:#e9ebef; --ink:#14181f; --muted:#5b6472; --line:#d6dae1;
+    --accent:#8a2432; --accent-ink:#fff; --teal:#0f766e; --gold:#9a6b12; --blue:#1d4ed8;
+    --chip:#eef0f4; --code-bg:#111827; --code-ink:#e5e7eb; --warn-bg:#fff7ed; --warn-line:#fdba74; --warn-ink:#7c2d12;
+    --ok-bg:#ecfdf5; --ok-line:#6ee7b7;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{--bg:#0d1117;--surface:#161b22;--surface2:#1c2330;--ink:#e6edf3;--muted:#9aa4b2;--line:#2b3444;--accent:#e05a6b;--accent-ink:#fff;--teal:#2dd4bf;--gold:#f0b429;--blue:#7aa7ff;--chip:#1f2735;--code-bg:#0b0f14;--code-ink:#e5e7eb;--warn-bg:#2a1a0e;--warn-line:#9a5a1a;--warn-ink:#fcd9a8;--ok-bg:#0d231c;--ok-line:#14532d}
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,sans-serif;line-height:1.6;font-size:16px}
+  a{color:var(--blue);word-break:break-word}
+  h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.05;margin:0}
+  h1{font-size:clamp(2.4rem,7vw,4.6rem);font-weight:900;letter-spacing:-.02em}
+  h2{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:700;margin-bottom:.6rem}
+  h3{font-size:1.15rem;font-weight:700}
+  p{margin:.6rem 0}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px 56px}
+  /* Hero */
+  .hero{padding:36px 0 8px;border-bottom:3px solid var(--ink)}
+  .kicker{font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600}
+  .hero p.lead{font-size:1.12rem;max-width:720px;color:var(--muted)}
+  .hero p.lead strong{color:var(--ink)}
+  .facts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}
+  .fact{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:.86rem;font-weight:600}
+  .fact span{color:var(--muted);font-weight:400}
+  .verdict{display:grid;grid-template-columns:1.2fr .8fr;gap:16px;margin:20px 0}
+  @media(max-width:760px){.verdict{grid-template-columns:1fr}}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
+  .card.accent{border-top:4px solid var(--accent)}
+  .card.teal{border-top:4px solid var(--teal)}
+  .warn{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);border-radius:14px;padding:16px 18px;margin:16px 0}
+  .warn strong{color:inherit}
+  section{padding:34px 0 6px;border-top:1px solid var(--line);margin-top:28px}
+  section:first-of-type{border-top:none}
+  .sec-head{max-width:760px;margin-bottom:16px}
+  .sec-head p{color:var(--muted)}
+  /* Graph demo */
+  .demo{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+  .demo-top{padding:16px 18px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+  .demo-top h3{font-family:"IBM Plex Sans",sans-serif}
+  .graph-wrap{overflow:hidden;background:radial-gradient(circle at 1px 1px,var(--line) 1px,transparent 0);background-size:22px 22px}
+  svg.graph{width:100%;height:auto;display:block}
+  .node{cursor:pointer}
+  .node circle{fill:var(--surface);stroke:var(--ink);stroke-width:1.6}
+  .node.ruler circle{stroke:var(--accent);stroke-width:2.6}
+  .node.selected circle{fill:var(--accent);stroke:var(--accent)}
+  .node.selected text{fill:#fff}
+  .node text{font-family:"IBM Plex Sans",sans-serif;font-size:11.5px;font-weight:600;fill:var(--ink);text-anchor:middle}
+  .node .sub{font-size:9.5px;font-weight:400;fill:var(--muted)}
+  .node.selected .sub{fill:#f3c1c7}
+  .edge{stroke:var(--muted);stroke-width:1.4}
+  .edge.married{stroke:var(--gold);stroke-dasharray:5 3}
+  .edge-label{font-family:"IBM Plex Mono",monospace;font-size:8.5px;fill:var(--muted);text-anchor:middle}
+  .detail{padding:16px 18px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:700px){.detail{grid-template-columns:1fr}}
+  .detail dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:.92rem}
+  .detail dt{color:var(--muted)} .detail dd{margin:0;font-weight:500}
+  .legend{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);padding:10px 18px;border-top:1px solid var(--line)}
+  .legend i{display:inline-block;width:22px;height:0;border-top:2px solid var(--muted);vertical-align:middle;margin-right:5px}
+  .legend i.m{border-top-style:dashed;border-color:var(--gold)}
+  /* Date explorer */
+  .presets{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+  .preset{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:9px 15px;font:inherit;font-size:.9rem;font-weight:600;cursor:pointer;min-height:40px}
+  .preset[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  input[type="range"]{width:100%;accent-color:var(--accent);min-height:36px}
+  .treaty-list{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+  @media(max-width:700px){.treaty-list{grid-template-columns:1fr}}
+  .treaty{border:1px solid var(--line);border-radius:12px;padding:13px 15px;background:var(--surface)}
+  .treaty.active{border-color:var(--teal);background:var(--ok-bg)}
+  .treaty .st{font-family:"IBM Plex Mono",monospace;font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+  .treaty.active .st{color:var(--teal)} .treaty:not(.active) .st{color:var(--muted)}
+  .treaty h4{margin:3px 0;font-size:1rem} .treaty p{margin:0;font-size:.88rem;color:var(--muted)}
+  /* Tables -> cards */
+  .tbl{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.93rem}
+  .tbl th,.tbl td{padding:11px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+  .tbl th{background:var(--surface2);font-size:.8rem;text-transform:uppercase;letter-spacing:.05em}
+  .tbl tr:last-child td{border-bottom:none}
+  code,.mono{font-family:"IBM Plex Mono",monospace;font-size:.86em}
+  .qid{font-family:"IBM Plex Mono",monospace;font-size:.8rem;background:var(--chip);border-radius:6px;padding:1px 6px;white-space:nowrap}
+  @media(max-width:700px){
+    .tbl,.tbl tbody,.tbl tr,.tbl td{display:block;width:100%}
+    .tbl thead{display:none}
+    .tbl tr{border-bottom:1px solid var(--line);padding:8px 0}
+    .tbl td{border-bottom:none;padding:5px 13px}
+    .tbl td::before{content:attr(data-l);display:block;font-size:.7rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:700}
+  }
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:820px){.grid2,.grid3{grid-template-columns:1fr}}
+  .grid2>*,.grid3>*,.verdict>*{min-width:0}
+  .src-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;min-width:0;overflow:hidden}
+  .src-card code,.src-card a,.card code{overflow-wrap:anywhere;word-break:break-word}
+  .card pre{overflow-wrap:anywhere}
+  .src-card h3{margin-bottom:4px} .src-card p{font-size:.92rem;color:var(--muted)}
+  .badge{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:2px 9px;margin-bottom:8px}
+  .b-main{background:var(--accent);color:#fff}.b-alt{background:var(--chip);color:var(--ink)}.b-fallback{background:var(--gold);color:#fff}
+  ul.tight{margin:.4rem 0;padding-left:1.15rem} ul.tight li{margin:.3rem 0}
+  /* Query gallery */
+  .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:0}
+  .tab{border:1px solid var(--line);border-bottom:none;background:var(--surface2);color:var(--ink);border-radius:10px 10px 0 0;padding:10px 14px;font:inherit;font-size:.88rem;font-weight:600;cursor:pointer;min-height:40px}
+  .tab[aria-selected="true"]{background:var(--code-bg);color:var(--code-ink)}
+  .codebox{background:var(--code-bg);color:var(--code-ink);border-radius:0 14px 14px 14px;padding:16px;position:relative}
+  .codebox pre{margin:0;overflow-x:auto;font-family:"IBM Plex Mono",monospace;font-size:.8rem;line-height:1.55;white-space:pre-wrap;word-break:break-word}
+  .copybtn{position:absolute;top:10px;right:10px;background:#1f2937;color:#fff;border:1px solid #374151;border-radius:8px;padding:7px 12px;font:inherit;font-size:.8rem;cursor:pointer;min-height:36px}
+  .note{font-size:.9rem;color:var(--muted)}
+  .status{display:inline-block;font-size:.75rem;font-weight:700;border-radius:999px;padding:2px 9px}
+  .s-live{background:#dcfce7;color:#166534}.s-index{background:#e0e7ff;color:#3730a3}.s-fail{background:#fee2e2;color:#991b1b}
+  @media(prefers-color-scheme:dark){.s-live{background:#14532d;color:#bbf7d0}.s-index{background:#312e81;color:#c7d2fe}.s-fail{background:#7f1d1d;color:#fecaca}}
+  .timeline{border-left:3px solid var(--line);margin-left:8px;padding-left:20px}
+  .timeline .step{position:relative;padding:0 0 16px}
+  .timeline .step::before{content:"";position:absolute;left:-27.5px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--bg)}
+  .timeline h4{margin:0 0 2px;font-size:1rem}.timeline p{margin:0;font-size:.92rem;color:var(--muted)}
+  .search{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit;margin-bottom:12px}
+  footer{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;font-size:.88rem;color:var(--muted)}
+  .src-list{font-size:.88rem;padding-left:1.2rem}.src-list li{margin:.45rem 0}
+  details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:6px 16px;margin:10px 0}
+  summary{cursor:pointer;font-weight:600;padding:8px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="kicker">Riset mendalam · 11 Desember 2026 · Untuk hackathon Relate by Neo4j</div>
+  <h1>History as Graph</h1>
+  <p class="lead">Dua era dimodelkan sebagai <strong>property graph</strong> di database embedded <strong>Relate</strong> (dialek Cypher): <strong>Eropa 1815–1918</strong> dan <strong>Nusantara 1740–1800 — perpecahan Mataram</strong>. Orang, dinasti, negara, perjanjian, dan perang sebagai node; pernikahan, keturunan, pemerintahan, aliansi, dan penandatanganan sebagai relasi <strong>bertanggal</strong>. Pertanyaan intinya: <strong>siapa berhubungan dengan siapa saat Perang Dunia I pecah — dan siapa paman/adik siapa di Perjanjian Giyanti 1755?</strong></p>
+  <div class="facts">
+    <div class="fact">Tenggat <span>· 12 Des 2026, 09.00 WIB (11 Des 18.00 PST)</span></div>
+    <div class="fact">Sumber utama <span>· Wikidata (CC0, tanpa kunci API)</span></div>
+    <div class="fact">Store Relate <span>· file </span><code>.rl</code></div>
+    <div class="fact">Ide asli <span>· repo jexp/relate-ideas</span></div>
+    <div class="fact">Era Nusantara <span>· Giyanti 13 Feb 1755 · Salatiga 17 Mar 1757</span></div>
+  </div>
+  <div class="verdict">
+    <div class="card accent">
+      <h3>Putusan riset: layak, datanya benar-benar ada</h3>
+      <p>Wilhelm II (Q2677) terverifikasi langsung: ayah, ibu, 2 istri bertanggal, 7 anak, dinasti Hohenzollern, dan jabatan German Emperor 15 Jun 1888–28 Nov 1918 — semua properti yang dibutuhkan proyek ini ada di Wikidata. Perjanjian London 1839 (<span class="qid">Q1160895</span>) juga terverifikasi dengan 7 penandatangan.</p>
+      <p><strong>Untuk Nusantara, putusannya berbeda:</strong> Wikidata cukup untuk kerangka inti perpecahan Mataram — 8 tokoh/entitas kunci punya QID dengan tanggal lahir/wafat dan relasi ayah–anak — tetapi <strong>tidak cukup sendirian</strong>. Perjanjian Giyanti ada (<span class="qid">Q2978493</span>, 13 Feb 1755) tanpa satu pun penandatangan, dan Perjanjian Salatiga tidak ditemukan di Wikidata. Lihat bagian <a href="#nusantara">Nusantara 1740–1800</a> di bawah.</p>
+      <p class="note">Sumber ide: <a href="https://github.com/jexp/relate-ideas/blob/main/Project/history-as-graph.md">github.com/jexp/relate-ideas — history-as-graph.md</a> · Hackathon: <a href="https://relate.devpost.com/">relate.devpost.com</a></p>
+    </div>
+    <div class="card teal">
+      <h3>Scope MVP yang direkomendasikan (±24 jam)</h3>
+      <ul class="tight">
+        <li><strong>Eropa:</strong> ±150–250 node <code>Person</code>, ±12–15 <code>Country</code>, ±10 <code>Dynasty</code>, ±12–18 <code>Treaty</code>, ±5–8 <code>War</code>/<code>Battle</code></li>
+        <li><strong>Nusantara (inti wajib):</strong> Mataram → Surakarta + Yogyakarta + Mangkunegaran, VOC, 8–10 orang, 2 traktat (Giyanti &amp; Salatiga), 1 perang (Perang Suksesi Jawa III). Tambahan opsional bila waktu ada: Pontianak + Palembang</li>
+        <li>±600–900 edge: CHILD_OF, MARRIED, RULED, HEIR_TO (kurasi), SIGNED, ALLIED_WITH, FOUGHT_IN, MEMBER_OF</li>
+        <li>Loader Python: Wikidata → JSON/CSV beku → Relate via <code>relate-db</code></li>
+        <li>UI satu halaman: slider tanggal + graf + timeline</li>
+      </ul>
+    </div>
+  </div>
+  <div class="warn">
+    <strong>⚠ Tiga koreksi penting terhadap dokumen ide asli — jangan sampai masuk README apa adanya:</strong>
+    <ol style="margin:.5rem 0 .2rem;padding-left:1.2rem">
+      <li>Store Relate adalah file <strong><code>.rl</code></strong>, bukan <code>.cl</code> seperti tertulis di dokumen ide (dokumentasi Relate saat ini: <a href="https://github.com/relatedb/relate">github.com/relatedb/relate</a>).</li>
+      <li><strong>Tidak ada fitur time-travel via replay WAL.</strong> Di dokumentasi Relate, WAL adalah mekanisme durability/recovery — replay hanya sampai state terakhir, dan checkpoint justru <em>menghapus</em> segmen WAL lama. Time-travel harus dibuat di level aplikasi: predikat tanggal pada edge (<code>valid_from</code>/<code>valid_to</code>). Sumber: <a href="https://relatedb.ai/docs/concepts/storage-and-durability/">relatedb.ai/docs/concepts/storage-and-durability</a>.</li>
+      <li>Nicholas II <strong>bukan cucu kandung</strong> Queen Victoria — ia cucu Victoria <em>“by marriage”</em> karena menikahi Alix dari Hesse. Jangan klaim ketiganya “cucu Victoria”. Sumber: <a href="https://www.history.co.uk/articles/the-kaiser-the-tsar-and-king-george-v-cousins-at-war-in-ww1">history.co.uk — Cousins at War</a>.</li>
+    </ol>
+  </div>
+</header>
+
+<!-- DEMO GRAF -->
+<section id="graf">
+  <div class="sec-head">
+    <h2>“Cousins’ war” sebagai graf</h2>
+    <p>Tiga penguasa yang berperang pada 1914 ternyata kerabat dekat. Klik node untuk melihat fakta terverifikasinya. Jalur George V–Wilhelm II melewati Victoria; jalur George V–Nicholas II melewati Christian IX dari Denmark dan pernikahan Alix — bukan melewati Victoria.</p>
+  </div>
+  <div class="demo">
+    <div class="demo-top"><h3>Silsilah inti — Eropa, Juni 1914</h3><span class="note">Garis penuh = CHILD_OF · garis putus-putus emas = MARRIED</span></div>
+    <div class="graph-wrap">
+    <svg class="graph" viewBox="0 0 900 430" role="img" aria-label="Graf silsilah George V, Wilhelm II, dan Nicholas II">
+      <!-- edges -->
+      <line class="edge" x1="300" y1="70" x2="190" y2="165"/><line class="edge" x1="300" y1="70" x2="330" y2="165"/><line class="edge" x1="300" y1="70" x2="470" y2="165"/>
+      <line class="edge" x1="620" y1="70" x2="560" y2="165"/><line class="edge" x1="620" y1="70" x2="700" y2="165"/>
+      <line class="edge" x1="190" y1="195" x2="150" y2="300"/><line class="edge" x1="330" y1="195" x2="330" y2="300"/><line class="edge" x1="470" y1="195" x2="520" y2="300"/>
+      <line class="edge married" x1="545" y1="315" x2="660" y2="315"/>
+      <text class="edge-label" x="600" y="305">MARRIED</text>
+      <!-- nodes -->
+      <g class="node" data-id="victoria" transform="translate(300,55)"><circle r="30"/><text y="-2">Victoria</text><text class="sub" y="12">Q9439</text></g>
+      <g class="node" data-id="christian" transform="translate(620,55)"><circle r="30"/><text y="-2">Christian IX</text><text class="sub" y="12">Denmark</text></g>
+      <g class="node" data-id="edward" transform="translate(190,180)"><circle r="27"/><text y="-2">Edward VII</text><text class="sub" y="12">Inggris</text></g>
+      <g class="node" data-id="vicky" transform="translate(330,180)"><circle r="27"/><text y="-2">Victoria</text><text class="sub" y="12">Princess Royal</text></g>
+      <g class="node" data-id="alice" transform="translate(470,180)"><circle r="27"/><text y="-2">Alice</text><text class="sub" y="12">Hesse</text></g>
+      <g class="node" data-id="alexandra" transform="translate(560,180)"><circle r="27"/><text y="-2">Alexandra</text><text class="sub" y="12">Denmark</text></g>
+      <g class="node" data-id="dagmar" transform="translate(700,180)"><circle r="27"/><text y="-2">Dagmar</text><text class="sub" y="12">Denmark</text></g>
+      <g class="node ruler" data-id="george" transform="translate(150,315)"><circle r="30"/><text y="-2">George V</text><text class="sub" y="12">Inggris · Q269412</text></g>
+      <g class="node ruler" data-id="wilhelm" transform="translate(330,315)"><circle r="30"/><text y="-2">Wilhelm II</text><text class="sub" y="12">Jerman · Q2677</text></g>
+      <g class="node" data-id="alix" transform="translate(520,315)"><circle r="27"/><text y="-2">Alix</text><text class="sub" y="12">dari Hesse</text></g>
+      <g class="node ruler" data-id="nicholas" transform="translate(700,315)"><circle r="30"/><text y="-2">Nicholas II</text><text class="sub" y="12">Rusia · Q40787</text></g>
+    </svg>
+    </div>
+    <div class="detail" id="nodeDetail" aria-live="polite"></div>
+    <div class="legend"><span><i></i>CHILD_OF (P40 / P22 / P25)</span><span><i class="m"></i>MARRIED (P26)</span><span>Lingkaran merah = penguasa yang memerintah pada 1914</span></div>
+  </div>
+  <div class="grid3" style="margin-top:14px">
+    <div class="card"><h3>George V ↔ Wilhelm II</h3><p>Sepupu pertama, sama-sama cucu kandung Queen Victoria. Di graf: <code>(George)-[:CHILD_OF*2]-&gt;(Victoria)&lt;-[:CHILD_OF*2]-(Wilhelm)</code>.</p></div>
+    <div class="card"><h3>George V ↔ Nicholas II</h3><p>Sepupu pertama lewat Denmark: ibu mereka — Alexandra dan Dagmar — bersaudari, putri Christian IX. Jalur ini <em>tidak</em> melewati Victoria.</p></div>
+    <div class="card"><h3>Wilhelm II ↔ Nicholas II</h3><p>Hanya sepupu jauh lewat rumah kerajaan Rusia &amp; Prusia. Mereka saling menyapa “Willy” dan “Nicky” lewat telegram sebelum perang. Victoria punya 9 anak dan 42 cucu; 7 cucunya duduk di takhta Eropa saat WWI.</p><p class="note">Sumber: <a href="https://familytreemagazine.com/entertainment/victorian-family-tree/">familytreemagazine.com</a> · <a href="https://history.com/articles/queen-victoria-grandchildren-matchmaking-wwi">history.com</a></p></div>
+  </div>
+</section>
+
+<!-- DUNIA PADA TANGGAL X -->
+<section id="tanggal">
+  <div class="sec-head">
+    <h2>Dunia pada tanggal X — penjelajah perjanjian</h2>
+    <p>Inilah demo “time-travel” yang benar: bukan replay WAL, melainkan predikat tanggal pada edge — <code>date($d) &gt;= r.from AND (r.to IS NULL OR date($d) &lt;= r.to)</code>. Geser tahunnya dan lihat aliansi mana yang sudah terbentuk. Status di bawah disusun dari tabel perjanjian terverifikasi di laporan riset.</p>
+  </div>
+  <div class="card">
+    <label for="yearRange" style="font-weight:700">Tahun: <span id="yearLabel">1914 — 28 Juni 1914</span></label>
+    <input type="range" id="yearRange" min="1839" max="1914" value="1914" step="1" aria-label="Pilih tahun"/>
+    <div class="presets" role="group" aria-label="Tanggal penting">
+      <button class="preset" data-y="1873">1873</button>
+      <button class="preset" data-y="1882">1882</button>
+      <button class="preset" data-y="1894">1894</button>
+      <button class="preset" data-y="1904">1904</button>
+      <button class="preset" data-y="1907">1907</button>
+      <button class="preset" data-y="1914" aria-pressed="true">28 Jun 1914</button>
+    </div>
+    <p class="note" id="yearNote"></p>
+    <div class="treaty-list" id="treatyList"></div>
+    <div class="warn" style="margin-bottom:0"><strong>Catatan pemodelan penting:</strong> Triple Entente <em>bukan</em> satu perjanjian tunggal — ia gabungan tiga kesepakatan terpisah (Franco-Russian Alliance 1894, Entente Cordiale 1904, Anglo-Russian Entente 1907). Modelkan sebagai 3 edge <code>ALLIED_WITH</code> bertanggal, jangan sebagai satu node Treaty bertanggal tunggal. Untuk Treaty of London 1839, Wikidata tidak mencatat tanggal berakhir — di Relate beri <code>valid_to: null</code> + catatan <code>“no end date in Wikidata”</code>.</div>
+  </div>
+
+  <h3 style="margin:22px 0 8px">Penguasa &amp; pewaris pada 28 Juni 1914</h3>
+  <p class="note">Daftar cek silang dari sumber sekunder <a href="https://royaltymonarchy.com/sovereigns/1914P.html">royaltymonarchy.com/sovereigns/1914P</a> — <strong>perlu verifikasi P39 per orang sebelum masuk loader</strong>. Pewaris tidak punya properti eksplisit di Wikidata, jadi edge <code>HEIR_TO</code> harus dikurasi manual dengan kolom <code>source</code> + <code>confidence</code>.</p>
+  <table class="tbl"><thead><tr><th>Negara</th><th>Penguasa</th><th>Pewaris</th><th>Catatan</th></tr></thead><tbody>
+    <tr><td data-l="Negara">Austria-Hungaria</td><td data-l="Penguasa">Franz Joseph I (naik 2 Des 1848)</td><td data-l="Pewaris"><strong>Franz Ferdinand</strong></td><td data-l="Catatan">Pewaris inilah yang dibunuh pada 28 Jun 1914 — pemicu pecahnya WWI</td></tr>
+    <tr><td data-l="Negara">Jerman</td><td data-l="Penguasa">Wilhelm II <span class="qid">Q2677</span></td><td data-l="Pewaris">Crown Prince Wilhelm (l. 1882)</td><td data-l="Catatan">Wilhelm II: German Emperor 15 Jun 1888–28 Nov 1918 (terverifikasi live)</td></tr>
+    <tr><td data-l="Negara">Rusia</td><td data-l="Penguasa">Nicholas II <span class="qid">Q40787</span></td><td data-l="Pewaris">Tsarevich Alexei (l. 1904)</td><td data-l="Catatan">Nicholas II: Kaisar Rusia 1894–1917</td></tr>
+    <tr><td data-l="Negara">Inggris</td><td data-l="Penguasa">George V <span class="qid">Q269412</span></td><td data-l="Pewaris">Edward, Prince of Wales (l. 1894)</td><td data-l="Catatan">George V: Raja Inggris 1910–1936</td></tr>
+    <tr><td data-l="Negara">Italia</td><td data-l="Penguasa">Victor Emanuel III</td><td data-l="Pewaris">Umberto (l. 1904)</td><td data-l="Catatan">Italia menyatakan netral 2 Agu 1914, keluar dari Triple Alliance pada 1915</td></tr>
+    <tr><td data-l="Negara">Spanyol</td><td data-l="Penguasa">Alfonso XIII</td><td data-l="Pewaris">Alfonso, Prince of Asturias (l. 1907)</td><td data-l="Catatan">—</td></tr>
+    <tr><td data-l="Negara">Swedia</td><td data-l="Penguasa">Gustaf V</td><td data-l="Pewaris">Gustaf Adolf (l. 1882)</td><td data-l="Catatan">—</td></tr>
+    <tr><td data-l="Negara">Belanda</td><td data-l="Penguasa">Wilhelmina</td><td data-l="Pewaris">Juliana (l. 1909)</td><td data-l="Catatan">—</td></tr>
+  </tbody></table>
+  <p class="note" style="margin-top:10px">Rantai jabatan German Emperor (<span class="qid">Q501503</span>) terverifikasi penuh: Wilhelm I <span class="qid">Q150652</span> 18 Jan 1871–9 Mar 1888 → Frederick III <span class="qid">Q58600</span> 9 Mar–15 Jun 1888 → Wilhelm II <span class="qid">Q2677</span> 15 Jun 1888–28 Nov 1918. Sumber: <a href="https://www.wikidata.org/wiki/Q501503">wikidata.org/wiki/Q501503</a>.</p>
+</section>
+
+<!-- NUSANTARA -->
+<section id="nusantara">
+  <div class="sec-head">
+    <h2>Nusantara 1740–1800 — perpecahan Mataram sebagai graf</h2>
+    <p>Riset setara untuk era kedua, dibaca 11 Desember 2026 (JSON Wikidata dibaca 06.23–06.25 UTC = 13.23–13.25 WIB). Fokus: Perjanjian Giyanti 1755 dan Perjanjian Salatiga 1757. Status: <span class="status s-live">verified live</span> = dibaca langsung; <span class="status s-index">index</span> = lewat hasil pencarian / fetch JSON Wikidata pada 11 Des 2026; <em>belum terverifikasi</em> = tidak ditemukan bukti cukup.</p>
+  </div>
+
+  <div class="warn">
+    <strong>⚠ Tiga lubang data terbesar — jangan ditutupi:</strong>
+    <ol style="margin:.5rem 0 .2rem;padding-left:1.2rem">
+      <li><strong>Giyanti tanpa penandatangan di Wikidata.</strong> <span class="qid">Q2978493</span> punya P31 treaty, P585 <strong>13 Feb 1755</strong>, dan lokasi, tetapi <strong>tidak ada properti penandatangan/peserta</strong> — relasi <code>SIGNED</code> tidak bisa diimpor, harus diisi manual dari Wikipedia/teks traktat. Sumber: Wikidata JSON <a href="https://www.wikidata.org/wiki/Q2978493">wikidata.org/wiki/Q2978493</a>.</li>
+      <li><strong>Perjanjian Salatiga tidak ditemukan di Wikidata</strong> dalam pencarian yang dilakukan — tidak ada QID, tanggal, atau penandatangan. Artikel EN Wikipedia pun tidak ada (hanya disebut di artikel Mangkunegaran, Pakubuwono III, Surakarta Sunanate). Status: <em>belum terverifikasi penuh</em> — perlu cek <code>wbsearchentities</code>/SPARQL sebelum dinyatakan definitif tidak ada. Node Treaty Salatiga harus dibuat manual; tanggal 17 Mar 1757 dari sumber Indonesia (konflik 16 vs 17 Mar — lihat kronologi).</li>
+      <li><strong>Van Imhoff wafat 1750 — jangan hubungkan ke Giyanti 1755.</strong> Gubernur Jenderal saat Giyanti adalah <strong>Jacob Mossel</strong> (<span class="qid">Q2292120</span>). Peran Van Imhoff ada di 1740-an. Untuk VOC, edge <code>SIGNED</code> Giyanti = Hartingh, bukan Imhoff.</li>
+    </ol>
+  </div>
+
+  <div class="demo">
+    <div class="demo-top"><h3>Silsilah inti Mataram — klik node untuk fakta terverifikasinya</h3><span class="note">Garis penuh = CHILD_OF lewat ayah (P22/P40) · Sumber: Wikidata JSON &amp; EN Wikipedia</span></div>
+    <div class="graph-wrap">
+    <svg class="graph" viewBox="0 0 900 440" role="img" aria-label="Graf silsilah Mataram: Pakubuwono I, Amangkurat IV, Pakubuwono II, Hamengkubuwono I, dan Mangkunegara I">
+      <line class="edge" x1="450" y1="70" x2="450" y2="150"/>
+      <line class="edge" x1="450" y1="180" x2="190" y2="265"/><line class="edge" x1="450" y1="180" x2="450" y2="265"/><line class="edge" x1="450" y1="180" x2="700" y2="265"/>
+      <line class="edge" x1="190" y1="295" x2="190" y2="375"/><line class="edge" x1="450" y1="295" x2="450" y2="375"/><line class="edge" x1="700" y1="295" x2="700" y2="375"/>
+      <g class="node nnode" data-nid="pb1" transform="translate(450,55)"><circle r="30"/><text y="-2">Pakubuwono I</text><text class="sub" y="12">Q2439218</text></g>
+      <g class="node nnode" data-nid="amangkurat4" transform="translate(450,180)"><circle r="30"/><text y="-2">Amangkurat IV</text><text class="sub" y="12">Q748484 · r. 1719–1726</text></g>
+      <g class="node nnode ruler" data-nid="pb2" transform="translate(190,280)"><circle r="30"/><text y="-2">Pakubuwono II</text><text class="sub" y="12">Q1903767 · 1726–1749</text></g>
+      <g class="node nnode ruler" data-nid="hb1" transform="translate(450,280)"><circle r="30"/><text y="-2">Hamengkubuwono I</text><text class="sub" y="12">Mangkubumi · Q1135417</text></g>
+      <g class="node nnode" data-nid="arya" transform="translate(700,280)"><circle r="30"/><text y="-4">Pangeran Arya</text><text y="10">Mangkunegara</text><text class="sub" y="22">Q108104533</text></g>
+      <g class="node nnode ruler" data-nid="pb3" transform="translate(190,390)"><circle r="30"/><text y="-2">Pakubuwono III</text><text class="sub" y="12">Q2099707 · 1749–1788</text></g>
+      <g class="node nnode" data-nid="hb2" transform="translate(450,390)"><circle r="30"/><text y="-2">Hamengkubuwono II</text><text class="sub" y="12">Q2509252 · naik 1792</text></g>
+      <g class="node nnode ruler" data-nid="mn1" transform="translate(700,390)"><circle r="30"/><text y="-2">Mangkunegara I</text><text class="sub" y="12">R. M. Said · Q669258</text></g>
+    </svg>
+    </div>
+    <div class="detail" id="nusantaraDetail" aria-live="polite"></div>
+    <div class="legend"><span><i></i>CHILD_OF (P40 / P22)</span><span>Lingkaran merah = penguasa pada masa perpecahan</span><span>Mangkubumi adalah adik Pakubuwono II dan paman Pakubuwono III; Raden Mas Said adalah keponakan keduanya sekaligus menantu Mangkubumi</span></div>
+  </div>
+
+  <div class="grid3" style="margin-top:14px">
+    <div class="card"><h3>Mangkubumi — adik &amp; paman</h3><p>Mangkubumi adalah <strong>adik Pakubuwono II</strong> (keduanya putra Amangkurat IV; Mangkubumi dari selir Mas Ayu Tejawati — nama ibu ini disebut di Wikipedia/RoyalArk, <em>belum diverifikasi silang</em> dengan sumber primer) — dan <strong>paman Pakubuwono III</strong>. Sumber: EN Wikipedia &amp; Wikidata, konsisten.</p></div>
+    <div class="card"><h3>Raden Mas Said — keponakan + menantu</h3><p>Said adalah keponakan Pakubuwono II dan Mangkubumi (cucu Amangkurat IV lewat putra sulung yang disingkirkan), <strong>sekaligus menantu Mangkubumi</strong> — menikahi putrinya, Gusti Kanjeng Ratu Bendara, pada 1747 (bercerai 1763 menurut EN Wikipedia). <strong>Perkawinan ini tidak ada di Wikidata.</strong></p></div>
+    <div class="card"><h3>Pewaris eksplisit dari teks traktat</h3><p>Pasal 1 Giyanti menyebut pewaris Adipati Anom Bendoro Raden Mas Sundoro (calon Hamengkubuwono II) — satu-satunya <code>HEIR_TO</code> yang bersumber dari teks traktat. Pakubuwono III sendiri adalah putra kelima Pakubuwono II dari permaisuri GKR Hemas — tetapi Wikidata hanya mencatat ayahnya, bukan urutan kelahiran.</p></div>
+  </div>
+
+  <h3 style="margin:26px 0 8px">Tokoh inti — apa yang benar-benar ada di Wikidata</h3>
+  <p class="note">Dibaca via JSON <code>Special:EntityData</code>, 11 Des 2026 (<span class="status s-index">index</span>). Legenda: P22 ayah · P25 ibu · P26 pasangan · P39 jabatan · P40 anak · P97 gelar bangsawan · P569 lahir · P570 wafat · P580 mulai · P582 selesai. ⚠️ = konflik antar sumber, dicatat — bukan dipilih diam-diam.</p>
+  <table class="tbl"><thead><tr><th>Tokoh</th><th>Lahir — wafat (P569/P570)</th><th>Ayah / Ibu / Pasangan / Anak</th><th>Jabatan + masa</th></tr></thead><tbody>
+    <tr><td data-l="Tokoh"><strong>Hamengkubuwono I / Pangeran Mangkubumi</strong> (Raden Mas Sujana) <span class="qid">Q1135417</span></td><td data-l="Lahir—wafat"><strong>1717-08-06</strong> ⚠️ — 1792-03-24, di Yogyakarta (Q7568)</td><td data-l="Keluarga">Ayah Q748484 Amangkurat IV · Ibu <strong>TIDAK ADA</strong> · Pasangan <strong>TIDAK ADA</strong> · Anak Q2509252 (HB II), Q108731733 (belum diidentifikasi), Q2342097 (Paku Alam I)</td><td data-l="Jabatan">P39 Q4437068 Sultan Yogyakarta, P580 <strong>1755-02-03</strong> ⚠️, P582 1792-03-24, digantikan Q2509252</td></tr>
+    <tr><td data-l="Tokoh"><strong>Mangkunegara I / Raden Mas Said</strong> (Pangeran Sambernyawa) <span class="qid">Q669258</span></td><td data-l="Lahir—wafat"><strong>1725-04-07</strong> (preferred) + statement “1725” — 1795-12-28</td><td data-l="Keluarga">Ayah Q108104533 (Mangkunegara of Kartasura) · Ibu Q108104535 (item tanpa artikel) · Pasangan <strong>TIDAK ADA</strong> · Anak Q108104025 (belum diidentifikasi)</td><td data-l="Jabatan"><strong>P97 gelar Q12496694</strong> (bukan P39), P580 <strong>1757</strong> (tahun saja), P582 <strong>1795</strong> (tahun saja); digantikan Q2093810 (MN II)</td></tr>
+    <tr><td data-l="Tokoh"><strong>Pakubuwono II</strong> <span class="qid">Q1903767</span></td><td data-l="Lahir—wafat"><strong>1710</strong> (tahun saja) ⚠️ — 1749 (tahun) + preferred 1749-12-20</td><td data-l="Keluarga">Ayah Q748484 · Ibu <strong>TIDAK ADA</strong> · Pasangan <strong>TIDAK ADA</strong> · Anak hanya Q2099707 (PB III)</td><td data-l="Jabatan"><strong>P39 TIDAK ADA</strong>; P97 gelar Q2356640; deskripsi EN: “Founder of the Sunanate of Surakarta; Susuhunan of Surakarta, 1726–1742”</td></tr>
+    <tr><td data-l="Tokoh"><strong>Pakubuwono III</strong> <span class="qid">Q2099707</span></td><td data-l="Lahir—wafat">1732-02-24 — 1788 (tahun) + preferred 1788-09-26</td><td data-l="Keluarga">Ayah Q1903767 (PB II) · Ibu Q108104425 (item tanpa artikel, diduga GKR Hemas) · Pasangan <strong>TIDAK ADA</strong> · Anak Q108104034 (belum diidentifikasi) + Q2149375 (PB IV)</td><td data-l="Jabatan"><strong>P39 TIDAK ADA</strong></td></tr>
+    <tr><td data-l="Tokoh"><strong>Amangkurat IV</strong> <span class="qid">Q748484</span> (redirect dari Q27958354)</td><td data-l="Lahir—wafat"><strong>somevalue — tidak diketahui</strong> — 1726-04-20, di Kartasura (Q3183029)</td><td data-l="Keluarga">Ayah Q2439218 (Pakubuwono I) · Ibu <strong>TIDAK ADA</strong> · Pasangan <strong>TIDAK ADA</strong> · Anak Q1903767, Q1135417, Q108104533, Q126926740 (belum diidentifikasi)</td><td data-l="Jabatan"><strong>P39 TIDAK ADA</strong></td></tr>
+    <tr><td data-l="Tokoh"><strong>Gustaaf Willem van Imhoff</strong> (GubJen VOC) <span class="qid">Q76744</span></td><td data-l="Lahir—wafat">1705-08-08 — 1750-11-01</td><td data-l="Keluarga">—</td><td data-l="Jabatan">P39 Gubernur Ceylon 1736-07-23 s.d. 1740-03-12; <strong>Gubernur Jenderal 1743-05-28 s.d. 1750-11-01</strong>; pendahulu Q2011665 (Thedens), pengganti Q2292120 (Mossel)</td></tr>
+    <tr><td data-l="Tokoh"><strong>Nicolaas Hartingh</strong> (gubernur Pantai Timur Laut Jawa) <span class="qid">Q126894661</span></td><td data-l="Lahir—wafat">1718 (tahun); baptis 1718-08-09 — 1766-12-25, di Batavia (Q1199713)</td><td data-l="Keluarga">—</td><td data-l="Jabatan"><strong>P39 TIDAK ADA</strong>; P108 pemberi kerja Q159766 (VOC); P793 peristiwa penting Q2978493 (Giyanti)</td></tr>
+    <tr><td data-l="Tokoh"><strong>Jacob Mossel</strong> (GubJen VOC, pengganti Imhoff) <span class="qid">Q2292120</span></td><td data-l="Lahir—wafat">1704-11-28 — 1761-05-15 <em>(dari sumber indeks; belum diverifikasi via JSON sendiri)</em></td><td data-l="Keluarga">—</td><td data-l="Jabatan">GubJen <strong>1750-11-01 s.d. 1761-05-15</strong> <em>(dari sumber indeks)</em></td></tr>
+  </tbody></table>
+  <p class="note" style="margin-top:8px">Tokoh pendukung yang QID-nya muncul di relasi: Hamengkubuwono II <span class="qid">Q2509252</span> · Pakubuwono IV <span class="qid">Q2149375</span> · Mangkunegara II <span class="qid">Q2093810</span> · Paku Alam I <span class="qid">Q2342097</span> (lahir 21 Mar 1764, wafat 1829, memerintah Pakualaman 1813–1829 — di luar periode inti; konfirmasi QID dari The Epoch Institute, <span class="status s-index">index</span>) · Mangkunegara of Kartasura <span class="qid">Q108104533</span> (putra sulung Amangkurat IV, 1703–1738) · Pakubuwono I <span class="qid">Q2439218</span>.</p>
+
+  <h3 style="margin:22px 0 8px">Entitas non-person — polity, traktat, perang, perusahaan</h3>
+  <table class="tbl"><thead><tr><th>Entitas</th><th>QID</th><th>Fakta terverifikasi</th></tr></thead><tbody>
+    <tr><td data-l="Entitas"><strong>Perjanjian Giyanti</strong></td><td data-l="QID"><span class="qid">Q2978493</span></td><td data-l="Fakta">P31 Q131569 (treaty); P585 <strong>1755-02-13</strong>; P276 lokasi Q4269340; label id “Perjanjian Giyanti”, alias Palihan Nagari, Jantiharjo; 8 sitelink Wikipedia (id, en, nl, fr, ru, ar, jv, pt). <strong>Tidak ada properti penandatangan/peserta.</strong> Sumber: Wikidata (<span class="status s-index">index</span>)</td></tr>
+    <tr><td data-l="Entitas"><strong>Perjanjian Salatiga</strong></td><td data-l="QID"><strong>TIDAK DITEMUKAN</strong></td><td data-l="Fakta">Pencarian wikidata.org tidak menghasilkan item; artikel EN Wikipedia pun tidak ada. Status: <em>belum terverifikasi penuh</em> — perlu cek <code>wbsearchentities</code>/SPARQL sebelum dinyatakan definitif tidak ada.</td></tr>
+    <tr><td data-l="Entitas"><strong>Kesultanan Yogyakarta</strong></td><td data-l="QID"><span class="qid">Q2114397</span></td><td data-l="Fakta">P571 inception <strong>1755</strong> (tahun); P36 ibu kota Q7568 Yogyakarta; P17 Q252 Indonesia (qualifier 1945–1950)</td></tr>
+    <tr><td data-l="Entitas"><strong>Kasunanan Surakarta</strong></td><td data-l="QID"><span class="qid">Q65286028</span></td><td data-l="Fakta">Dari hasil pencarian (<span class="status s-index">index</span>): inception <strong>17 Feb 1745</strong> Gregorian; ibu kota Surakarta; replaces Mataram Sultanate; dissolved 16 Jun 1946; 13 sitelink. ⚠️ <strong>Konflik atribusi:</strong> Pastlas menyebut Surakarta Sunanate berasal dari Wikidata <span class="qid">Q2122499</span> — kedua QID belum direkonsiliasi; cek via SPARQL sebelum impor.</td></tr>
+    <tr><td data-l="Entitas"><strong>Praja Mangkunegaran</strong></td><td data-l="QID"><span class="qid">Q1853386</span></td><td data-l="Fakta">Label id “Praja Mangkunegaran”; P571 inception <strong>1757</strong> (tahun); P131 Q4803 Surakarta; P576 dissolved <strong>1945</strong> (tahun); situs resmi <a href="https://mangkunegaran.id">mangkunegaran.id</a></td></tr>
+    <tr><td data-l="Entitas"><strong>VOC</strong></td><td data-l="QID"><span class="qid">Q159766</span></td><td data-l="Fakta">Perusahaan Hindia Timur Belanda; muncul sebagai P108 (pemberi kerja) Hartingh</td></tr>
+    <tr><td data-l="Entitas"><strong>Kesultanan Mataram</strong></td><td data-l="QID"><span class="qid">Q402145</span></td><td data-l="Fakta">QID dari hasil pencarian; <em>belum diverifikasi via JSON sendiri</em></td></tr>
+    <tr><td data-l="Entitas"><strong>Kesultanan Pontianak</strong></td><td data-l="QID"><span class="qid">Q3048747</span></td><td data-l="Fakta">QID dikutip WhenAtlas dari Wikidata; <em>belum diverifikasi via JSON sendiri</em></td></tr>
+    <tr><td data-l="Entitas"><strong>Perang Suksesi Jawa III</strong></td><td data-l="QID"><strong>QID belum ditemukan</strong></td><td data-l="Fakta">Artikel EN Wikipedia ada (“Third Javanese War of Succession”); QID-nya <em>belum terverifikasi</em></td></tr>
+  </tbody></table>
+
+  <div class="warn"><strong>Kejujuran data — lubang yang berdampak langsung ke graf:</strong>
+    <ul class="tight">
+      <li><strong>Ibu hampir selalu hilang:</strong> HB I (tidak ada), PB II (tidak ada), Amangkurat IV (tidak ada) — <code>CHILD_OF</code> ke ibu putus. Ibu PB III ada sebagai item tanpa artikel (<span class="qid">Q108104425</span>, diduga GKR Hemas).</li>
+      <li><strong>Pasangan hilang:</strong> MN I tidak ada di Wikidata padahal Wikipedia menyebut dua istri — GKR Bendara (m. 1747–cerai 1763) dan Raden Ayu Matahati; PB II, PB III, Amangkurat IV juga kosong. Edge <code>MARRIED</code> harus diisi manual dari Wikipedia/RoyalArk.</li>
+      <li><strong>Jabatan tidak konsisten:</strong> HB I memakai P39 dengan qualifier tanggal; MN I memakai P97 dengan qualifier tahun saja; PB II dan PB III <strong>tidak punya P39 sama sekali</strong> — edge <code>RULED</code> untuk 3 raja Mataram/Surakarta harus manual dari infobox Wikipedia / daftar penguasa.</li>
+      <li><strong>Pewaris tidak eksplisit:</strong> tidak ada properti “heir” yang konsisten — <code>HEIR_TO</code> harus dari teks (Pasal 1 Giyanti).</li>
+      <li><strong>Item tanpa artikel / belum diidentifikasi:</strong> Q108731733, Q126926740, Q108104034, Q108104025, Q108104535, Q108104425 — jangan impor sebelum diidentifikasi via JSON/SPARQL.</li>
+      <li><strong>Tiga tanggal “mulai memerintah” HB I yang berbeda:</strong> P39 di Wikidata 1755-02-03 ≠ traktat 1755-02-13 ≠ penobatan 1755-03-13. Modelkan tiga event terpisah, jangan samakan.</li>
+    </ul>
+  </div>
+
+  <h3 style="margin:22px 0 8px">Konflik tanggal lahir — dicatat, bukan dipilih diam-diam</h3>
+  <table class="tbl"><thead><tr><th>Tokoh</th><th>Versi yang bertentangan</th></tr></thead><tbody>
+    <tr><td data-l="Tokoh">Hamengkubuwono I</td><td data-l="Versi">Wikidata <strong>6 Agu 1717</strong>; lead EN Wikipedia <strong>16 Agu</strong>; infobox EN Wikipedia <strong>5 Agu</strong> — tiga versi</td></tr>
+    <tr><td data-l="Tokoh">Pakubuwono II</td><td data-l="Versi"><strong>1710</strong> (Wikidata, tahun saja) vs <strong>8 Des 1711</strong> (EN Wikipedia)</td></tr>
+    <tr><td data-l="Tokoh">Mangkunegara I</td><td data-l="Versi"><strong>7 Apr 1725</strong> (Wikidata preferred; teks EN Wikipedia) vs <strong>7 Apr 1726</strong> (infobox EN Wikipedia)</td></tr>
+    <tr><td data-l="Tokoh">Paku Alam I</td><td data-l="Versi"><strong>21 Mar 1764</strong> (Wikipedia) vs <strong>1760</strong> (Rodovid)</td></tr>
+  </tbody></table>
+  <p class="note">Solusi pemodelan: simpan tanggal + <code>source</code> + <code>confidence</code>; tampilkan konfliknya di demo — ini justru nilai jual proyek.</p>
+
+  <h3 style="margin:22px 0 8px">Kronologi 1740–1800</h3>
+  <p class="note">Sumber: EN Wikipedia, Ricklefs via jurnal UGM, RoyalArk (<span class="status s-index">index</span>, 11 Des 2026).</p>
+  <table class="tbl"><thead><tr><th>Tanggal</th><th>Peristiwa</th></tr></thead><tbody>
+    <tr><td data-l="Tanggal"><strong>9–11 Okt 1740</strong></td><td data-l="Peristiwa">Pembantaian Tionghoa di Batavia (Geger Pacinan, ~10.000 korban) — pemicu perang di Jawa</td></tr>
+    <tr><td data-l="Tanggal"><strong>1742 (30 Jun 1742)</strong></td><td data-l="Peristiwa">Kartasura jatuh/dijarah koalisi Raden Mas Garendi (Sunan Kuning / Amangkurat V, cucu Amangkurat III) + Tionghoa; Pakubuwono II melarikan diri ke Ponorogo; Kartasura direbut kembali Des 1742 (Cakraningrat IV dari Madura)</td></tr>
+    <tr><td data-l="Tanggal"><strong>1745</strong></td><td data-l="Peristiwa">Ibu kota pindah ke Surakarta; kraton didirikan 1745 ⚠️ tanggal pasti konflik: 17 Feb 1745 (Wikidata Q65286028) vs 20 Feb 1745 (EN Wikipedia, “Hadeging Nagari Surakarta”) vs pindah 9 Feb 1746 (RoyalArk)</td></tr>
+    <tr><td data-l="Tanggal"><strong>1746</strong></td><td data-l="Peristiwa">Mangkubumi memberontak setelah Van Imhoff membatalkan pemberian Sukawati/Sragen dan menuntut sewa pantai utara 20.000 real; bergabung dengan keponakannya Raden Mas Said</td></tr>
+    <tr><td data-l="Tanggal"><strong>11 Des 1749</strong></td><td data-l="Peristiwa">Pakubuwono II menandatangani <strong>penyerahan kedaulatan Mataram kepada VOC</strong> (di hadapan Baron Johan/Joan Andries van Hohendorff, gubernur Pantai Timur Laut 1748–1754)</td></tr>
+    <tr><td data-l="Tanggal"><strong>12 Des 1749</strong></td><td data-l="Peristiwa">Mangkubumi memproklamasikan diri sebagai raja tandingan (menurut satu sumber; memakai gelar Pakubuwana III juga menurut WikiTree)</td></tr>
+    <tr><td data-l="Tanggal"><strong>15 Des 1749</strong></td><td data-l="Peristiwa"><strong>Pakubuwono III dilantik</strong> (oleh VOC)</td></tr>
+    <tr><td data-l="Tanggal"><strong>20 Des 1749</strong></td><td data-l="Peristiwa"><strong>Pakubuwono II wafat</strong> (Wikidata preferred 1749-12-20)</td></tr>
+    <tr><td data-l="Tanggal"><strong>1749–1757</strong></td><td data-l="Peristiwa"><strong>Perang Suksesi Jawa III</strong> — rentang tidak seragam: EN Wikipedia 15 Des 1749–Feb 1757; sumber lain 1746–1755 / 1746–1757 / 1749–1757</td></tr>
+    <tr><td data-l="Tanggal"><strong>22–23 Sep 1754</strong></td><td data-l="Peristiwa">Negosiasi Giyanti; <strong>23 Sep 1754</strong> nota kesepahaman; <strong>4 Nov 1754</strong> surat persetujuan Pakubuwana III kepada GubJen Jacob Mossel</td></tr>
+    <tr><td data-l="Tanggal"><strong>13 Feb 1755</strong></td><td data-l="Peristiwa"><strong>Perjanjian Giyanti</strong> ditandatangani di dusun Giyanti (Dusun Kerten, Jantiharjo, Karanganyar). Mataram Timur → Pakubuwono III (Surakarta); Mataram Barat → Mangkubumi sebagai Sultan Hamengkubuwono I (Yogyakarta)</td></tr>
+    <tr><td data-l="Tanggal"><strong>15 Feb 1755</strong></td><td data-l="Peristiwa">Pertemuan Jatisari: paman–keponakan bertemu; PB III menyerahkan keris Kyai Kopek (Ricklefs via jurnal UGM)</td></tr>
+    <tr><td data-l="Tanggal"><strong>13 Mar 1755</strong></td><td data-l="Peristiwa">Penobatan Hamengkubuwono I (EN Wikipedia)</td></tr>
+    <tr><td data-l="Tanggal"><strong>17 Mar 1757</strong></td><td data-l="Peristiwa"><strong>Perjanjian Salatiga</strong> ⚠️ sumber lain menyebut 16 Mar 1757. Raden Mas Said menjadi Mangkunegara I, gelar Pangeran Miji, tanah 4.000 karya, berkedudukan di Surakarta, wajib hadir Senin/Kamis menghadap Sunan</td></tr>
+    <tr><td data-l="Tanggal"><strong>1788</strong></td><td data-l="Peristiwa">Pakubuwono IV naik takhta (lahir 2 Sep 1768, wafat 2 Okt 1820 — dari sumber indeks)</td></tr>
+    <tr><td data-l="Tanggal"><strong>1792</strong></td><td data-l="Peristiwa">Hamengkubuwono II naik takhta (Q2509252)</td></tr>
+    <tr><td data-l="Tanggal"><strong>1795</strong></td><td data-l="Peristiwa">Mangkunegara II naik takhta (Q2093810); Mangkunegara I wafat 28 Des 1795</td></tr>
+    <tr><td data-l="Tanggal"><strong>31 Des 1799 / 1 Jan 1800</strong></td><td data-l="Peristiwa">VOC bubar</td></tr>
+  </tbody></table>
+  <p class="note" style="margin-top:8px"><strong>Penandatangan Giyanti (dari EN Wikipedia, bukan Wikidata):</strong> Pangeran Mangkubumi; VOC; Sunan Pakubuwono III beserta sekutu. Untuk VOC: <strong>N. Hartingh, W. van Ossenberch, J.J. Steenmulder, C. Donkel, W. Fockens</strong>. <strong>Penandatangan Salatiga:</strong> Raden Mas Said, VOC, Pakubuwono III, Hamengkubuwono I (diwakili Patih Danurejo menurut Edgepedia — <span class="status s-index">index</span>, perlu verifikasi).</p>
+
+  <h3 style="margin:22px 0 8px">Siapa memerintah kapan dan di mana</h3>
+  <table class="tbl"><thead><tr><th>Penguasa</th><th>Wilayah</th><th>Masa</th><th>Status</th></tr></thead><tbody>
+    <tr><td data-l="Penguasa">Amangkurat IV</td><td data-l="Wilayah">Mataram (Kartasura)</td><td data-l="Masa"><strong>1719–1726</strong> (penobatan 5 Mei 1719)</td><td data-l="Status">Raja Mataram</td></tr>
+    <tr><td data-l="Penguasa">Pakubuwono II</td><td data-l="Wilayah">Mataram → Surakarta</td><td data-l="Masa"><strong>1726–1749</strong></td><td data-l="Status">Susuhunan; pendiri Kasunanan Surakarta (1745)</td></tr>
+    <tr><td data-l="Penguasa">Pakubuwono III</td><td data-l="Wilayah">Mataram 1749–1755 → <strong>Surakarta 1755–1788</strong></td><td data-l="Masa">1749–1788</td><td data-l="Status">Satu orang, dua edge RULED (nama polity berubah)</td></tr>
+    <tr><td data-l="Penguasa">Hamengkubuwono I (Mangkubumi)</td><td data-l="Wilayah"><strong>Yogyakarta</strong></td><td data-l="Masa"><strong>1755–1792</strong></td><td data-l="Status">Sultan; sebelumnya pemberontak 1746–1755</td></tr>
+    <tr><td data-l="Penguasa">Mangkunegara I (Raden Mas Said)</td><td data-l="Wilayah"><strong>Mangkunegaran</strong> (di Surakarta)</td><td data-l="Masa"><strong>1757–1795</strong></td><td data-l="Status">Pangeran Miji; vassal Surakarta + VOC</td></tr>
+    <tr><td data-l="Penguasa">Pakubuwono IV</td><td data-l="Wilayah">Surakarta</td><td data-l="Masa">1788–1820</td><td data-l="Status">Putra PB III</td></tr>
+    <tr><td data-l="Penguasa">Hamengkubuwono II</td><td data-l="Wilayah">Yogyakarta</td><td data-l="Masa">1792–1810, 1811–1812, 1826–1828 (tiga masa, menurut Pastlas)</td><td data-l="Status">Putra HB I</td></tr>
+    <tr><td data-l="Penguasa">Mangkunegara II</td><td data-l="Wilayah">Mangkunegaran</td><td data-l="Masa">1795–1835 (dari sumber indeks)</td><td data-l="Status">Pengganti MN I</td></tr>
+  </tbody></table>
+  <p class="note"><strong>Status hukum:</strong> Surakarta/Yogyakarta/Mangkunegaran adalah <strong>Vorstenlanden</strong> — negara swapraja, vassal VOC secara de facto (Surakarta: protektorat de jure VOC 1749–1799 menurut EN Wikipedia), bukan negara berdaulat penuh. Modelkan dengan edge <code>ALLIED_WITH</code>/<code>VASSAL_OF</code> ke VOC bila skema mengizinkan, atau properti <code>sovereignty: 'VOC protectorate'</code> pada node Country.</p>
+
+  <div class="grid2">
+    <div class="card"><h3>Peran VOC — bukan sekadar penandatangan</h3>
+      <ol style="margin:.4rem 0;padding-left:1.2rem">
+        <li>Menentukan suksesi — melantik PB III (15 Des 1749)</li>
+        <li>Menerima <strong>penyerahan kedaulatan Mataram</strong> (11 Des 1749)</li>
+        <li>Mediator/penjamin Giyanti (Hartingh) dan Salatiga</li>
+        <li>Menguasai pantai utara + Madura (diserahkan 1746/1749)</li>
+        <li>Mengikat penguasa baru lewat sumpah patih/bupati, persetujuan pemberhentian pejabat, harga panen tetap, dan bantuan militer timbal balik</li>
+      </ol>
+      <p class="note">Gubernur Jenderal yang relevan: <strong>Van Imhoff (1743–1750)</strong> — penghinaan terhadap Mangkubumi, sewa pantai utara 20.000 real, pembatalan Sukawati — dan <strong>Jacob Mossel (1750–1761)</strong> — GubJen saat Giyanti dan Salatiga.</p>
+    </div>
+    <div class="card"><h3>Klaim yang dipersengketakan</h3>
+      <ul class="tight">
+        <li><strong>(a)</strong> Raden Mas Garendi / Sunan Kuning / Amangkurat V (cucu Amangkurat III, lahir 1726) merebut Kartasura 1742</li>
+        <li><strong>(b)</strong> Mangkubumi mengklaim takhta Mataram 1749 sebagai raja tandingan (memakai gelar Pakubuwana)</li>
+        <li><strong>(c)</strong> Raden Mas Said mengklaim takhta sebagai keturunan putra sulung Amangkurat IV yang disingkirkan</li>
+        <li><strong>(d)</strong> VOC “menyelesaikan” sengketa dengan melantik PB III (1749) lalu membagi kerajaan (1755, 1757)</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 style="margin:24px 0 8px">Sumber lain di luar Wikidata — untuk menambal lubangnya</h3>
+  <p class="note"><strong>Rekomendasi impor untuk hackathon:</strong> Wikidata (SPARQL/JSON, CC0) sebagai tulang punggung → tambal lubang dari Wikipedia EN/ID (CC BY-SA) → daftar penguasa dari “Rulers in Asia” (PDF) untuk polity tambahan → RoyalArk hanya untuk cross-check tanggal. Arsip primer (ANRI/Leiden/Delpher) terlalu berat untuk tenggat — cukup dikutip sebagai provenance.</p>
+  <table class="tbl"><thead><tr><th>Sumber</th><th>Akses</th><th>Lisensi / catatan</th></tr></thead><tbody>
+    <tr><td data-l="Sumber"><strong>Wikipedia EN — artikel kunci</strong><br><a href="https://en.wikipedia.org/wiki/Treaty_of_Giyanti">Treaty_of_Giyanti</a> · <a href="https://en.wikipedia.org/wiki/Third_Javanese_War_of_Succession">Third_Javanese_War_of_Succession</a> · <a href="https://en.wikipedia.org/wiki/Hamengkubuwono_I">Hamengkubuwono_I</a> · <a href="https://en.wikipedia.org/wiki/Mangkunegara_I">Mangkunegara_I</a> · <a href="https://en.wikipedia.org/wiki/Pakubuwono_III">Pakubuwono_III</a> · <a href="https://en.wikipedia.org/wiki/Sunanate_of_Surakarta">Sunanate_of_Surakarta</a> · <a href="https://en.wikipedia.org/wiki/Mangkunegaran">Mangkunegaran</a> · <a href="https://en.wikipedia.org/wiki/Nicolaas_Hartingh">Nicolaas_Hartingh</a> · <a href="https://en.wikipedia.org/wiki/Jacob_Mossel">Jacob_Mossel</a> · <a href="https://en.wikipedia.org/wiki/Vorstenlanden">Vorstenlanden</a> · <a href="https://en.wikipedia.org/wiki/Javanese_calendar">Javanese_calendar</a> · <a href="https://en.wikipedia.org/wiki/Sultanate_of_Pontianak">Sultanate_of_Pontianak</a></td><td data-l="Akses">Web terbuka; API MediaWiki tanpa kunci</td><td data-l="Lisensi">CC BY-SA 4.0</td></tr>
+    <tr><td data-l="Sumber"><strong>Rulers in Asia (1683–1811)</strong> — Maarten Manse &amp; Simon Kemper, Leiden, 2015 (lampiran Database of Diplomatic Letters)<br><a href="https://sejarah-nusantara.anri.go.id/media/userdefined/pdf/maartenmanse_rulersinasia.pdf">sejarah-nusantara.anri.go.id — rulersinasia.pdf</a></td><td data-l="Akses">PDF publik, tanpa kunci; <strong>paling machine-readable</strong> dari semua sumber non-Wikidata (teks PDF terstruktur per lokasi)</td><td data-l="Lisensi">PDF publik ANRI/Leiden; <strong>tanpa pernyataan lisensi eksplisit yang dikutip</strong> — boleh dibaca/dikutip, hati-hati untuk impor ulang massal. Mencakup Palembang, Banjar, Banten, Pontianak, dll.</td></tr>
+    <tr><td data-l="Sumber"><strong>Sejarah Nusantara / ANRI — “Harta Karun”</strong><br><a href="https://sejarah-nusantara.anri.go.id/">sejarah-nusantara.anri.go.id</a></td><td data-l="Akses">PDF dapat diunduh gratis, tanpa kunci</td><td data-l="Lisensi">Dokumen arsip VOC Jakarta: transkripsi Belanda + terjemahan Indonesia (mis. Doc 4: surat Pangeran Puger, 5 Mei 1704, ANRI HR 2525; Doc 13: surat kepada Amangkurat II, 20 Apr 1697)</td></tr>
+    <tr><td data-l="Sumber"><strong>Leiden University Libraries Digital Collections (KITLV)</strong><br><a href="https://digitalcollections.universiteitleiden.nl/">digitalcollections.universiteitleiden.nl</a></td><td data-l="Akses">Web terbuka sebagian; tanpa kunci API</td><td data-l="Lisensi">Koleksi arsip kolonial, &gt;1.200 manuskrip barat, Aceh Books, foto, peta. KITLV bergabung ke Leiden 2012/2014. Babad Giyanti / Babad Mangkubumi: manuskrip Leiden LOr 8556 (Babad Giyanti / Palihan Nagari, bertarikh 1822)</td></tr>
+    <tr><td data-l="Sumber"><strong>Delpher (KB, Perpustakaan Nasional Belanda)</strong><br><a href="https://www.delpher.nl/nl/kranten/">delpher.nl/nl/kranten</a></td><td data-l="Akses">Web terbuka; API SRU KB tanpa kunci</td><td data-l="Lisensi">Koran/majalah/buku/radio Belanda 1618–1995. Kurang relevan langsung untuk 1740–1755, berguna untuk literatur Belanda abad ke-19 tentang Jawa</td></tr>
+    <tr><td data-l="Sumber"><strong>Nationaal Archief Belanda — arsip VOC 1.04.02</strong></td><td data-l="Akses">Inventaris via nationaalarchief.nl; skan daring gratis</td><td data-l="Lisensi">Dataset HTR Transkribus VOC di Zenodo (CC BY, inv. 7527–9540): <a href="https://explore.openaire.eu/search/dataset?pid=10.5281/zenodo.4383698">explore.openaire.eu — Zenodo 4383698</a></td></tr>
+    <tr><td data-l="Sumber"><strong>Babad Tanah Jawi</strong> (edisi Remmelink, Leiden UP, 2022)<br><a href="https://doi.org/10.1515/9789400604230">doi.org/10.1515/9789400604230</a></td><td data-l="Akses">Open access</td><td data-l="Lisensi">Versi prosa revisi C.F. Winter Sr. (KITLV Or 8), teks Jawa + terjemahan Inggris. Naskah Major Babad (versi 1788, revisi 1836) hanya satu salinan lengkap di Leiden (LOr 1786, 18 jilid, 9.094 halaman), peristiwa s.d. ca. 1770</td></tr>
+    <tr><td data-l="Sumber"><strong>Ricklefs (akademik kunci)</strong></td><td data-l="Akses"><strong>Bukan open access penuh</strong> — perlu akses perpustakaan</td><td data-l="Lisensi">M.C. Ricklefs, <em>Jogjakarta under Sultan Mangkubumi, 1749–1792</em> (Oxford UP, 1974); <em>A History of Modern Indonesia since c. 1300</em>. Dikutip berulang di jurnal UGM dan Wikipedia; rujukan otoritatif untuk kronologi 1749–1792</td></tr>
+    <tr><td data-l="Sumber"><strong>RoyalArk (Christopher Buyers)</strong><br><a href="https://www.royalark.net/Indonesia/solo.htm">royalark.net/Indonesia/solo.htm</a></td><td data-l="Akses">Web gratis dibaca, tanpa kunci</td><td data-l="Lisensi"><strong>© Christopher Buyers, bukan lisensi terbuka</strong> — cross-check tanggal lahir/perkawinan/anak saja, bukan sumber impor massal</td></tr>
+    <tr><td data-l="Sumber"><strong>Pastlas (atlas berbasis Wikidata)</strong><br><a href="https://app.pastlas.com/state/yogyakarta-sultanate/">app.pastlas.com/state/yogyakarta-sultanate</a> · <a href="https://app.pastlas.com/state/surakarta-sunanate/">/surakarta-sunanate</a></td><td data-l="Akses">Web terbuka</td><td data-l="Lisensi">Data Wikidata CC0 + Cliopatria CC BY 4.0; atlas untuk non-komersial. Berguna untuk cross-check rentang kekuasaan</td></tr>
+    <tr><td data-l="Sumber"><strong>DBpedia</strong><br><a href="http://dbpedia.org/page/Mangkunegara_I">dbpedia.org/page/Mangkunegara_I</a></td><td data-l="Akses">SPARQL/HTTP terbuka, tanpa kunci</td><td data-l="Lisensi">Turunan Wikipedia (CC BY-SA); kualitas buruk — mis. spouse Mangkunegara I = “Yogyakarta”. Jangan dipakai tanpa validasi</td></tr>
+  </tbody></table>
+  <p class="note">Akses Wikidata untuk era ini sama seperti Eropa: SPARQL <code>https://query.wikidata.org/sparql</code>, JSON per item <code>https://www.wikidata.org/wiki/Special:EntityData/{QID}.json</code>, dump di <code>dumps.wikimedia.org</code> — semua tanpa kunci, CC0. Perlu User-Agent yang baik; pada 11 Des 2026 pukul 06.23 UTC halaman HTML Wikidata di browser riset sempat mengembalikan <strong>HTTP 429 “Too many requests”</strong> — JSON <code>Special:EntityData</code> tetap bisa dibaca lewat indeks. Untuk impor massal, gunakan dump atau SPARQL, bukan scraping halaman.</p>
+
+  <h3 style="margin:24px 0 8px">Polity lain 1740–1800 — hanya yang datanya benar-benar tersedia</h3>
+  <table class="tbl"><thead><tr><th>Polity / tokoh</th><th>Periode &amp; penguasa (terverifikasi)</th><th>Sumber</th><th>Status</th></tr></thead><tbody>
+    <tr><td data-l="Polity"><strong>Kesultanan Pontianak</strong> — Syarif Abdurrahman Alkadrie</td><td data-l="Periode">Didirikan <strong>23 Okt 1771</strong> (14 Rajab 1185 H); dikukuhkan sultan 1778; memerintah <strong>1771–1808</strong>; pengganti Syarif Kasim 28 Feb 1808–25 Feb 1819</td><td data-l="Sumber">Wikipedia EN; Rulers in Asia; Q3048747</td><td data-l="Status">✅ Layak masuk — QID + tanggal ada</td></tr>
+    <tr><td data-l="Polity"><strong>Kesultanan Palembang</strong></td><td data-l="Periode">Mahmud Badaruddin I <strong>1724–16 Sep 1757</strong>; Ahmad Najamuddin I <strong>1757–16 Des 1776</strong>; Muhammad Bahauddin <strong>1776–2 Apr 1804</strong></td><td data-l="Sumber">Rulers in Asia (PDF)</td><td data-l="Status">✅ Layak masuk — daftar penguasa lengkap; QID per sultan belum diverifikasi</td></tr>
+    <tr><td data-l="Polity"><strong>Kesultanan Banten</strong></td><td data-l="Periode">Syifa Zainularifin 1733–1750; Wasi Zainulalimin 1752–1753; VOC mengasingkan sultan 1748, Ratu Sarifa menjadi wali</td><td data-l="Sumber">YearMaps; Rulers in Asia</td><td data-l="Status">⚠️ Layak dengan catatan — daftar ada, QID/tanggal per tokoh perlu verifikasi</td></tr>
+    <tr><td data-l="Polity"><strong>Kesultanan Banjar</strong></td><td data-l="Periode">Tamjidillah I disebut menjadi sultan 1746</td><td data-l="Sumber">Scribd “History of Indonesia 1670–1800”; Rulers in Asia</td><td data-l="Status">⚠️ Daftar lengkap per individu <em>belum diverifikasi</em></td></tr>
+    <tr><td data-l="Polity"><strong>Aceh</strong></td><td data-l="Periode">Alauddin Johan Syah 1735–1760 (nama muncul dalam kueri, <em>belum ada kutipan terverifikasi</em>)</td><td data-l="Sumber">—</td><td data-l="Status">❌ Belum layak — perlu verifikasi</td></tr>
+    <tr><td data-l="Polity"><strong>Siak, Cirebon, Bone/Gowa, Madura</strong></td><td data-l="Periode">Cirebon: tiga kraton (Kasepuhan, Kanoman, Kacirebonan); Madura: Cakraningrat IV, sekutu kunci VOC 1742. Disebut dalam literatur; tanggal kekuasaan/wafat per tokoh belum diverifikasi</td><td data-l="Sumber">—</td><td data-l="Status">❌ Belum layak — perlu verifikasi</td></tr>
+  </tbody></table>
+  <p class="note"><strong>Batas scope:</strong> inti wajib di atas; tambahan opsional Pontianak + Palembang (+ Banten bila QID terverifikasi) sebagai node Country + penguasanya, dihubungkan ke VOC via <code>ALLIED_WITH</code>/perdagangan — tanpa klaim relasi keluarga yang tidak terverifikasi. Di luar scope: Aceh, Siak, Banjar, Cirebon, Bone/Gowa, Madura — kecuali satu tokoh terverifikasi sebelum demo.</p>
+
+  <h3 style="margin:24px 0 8px">Pemodelan Nusantara — yang sama, yang berbeda</h3>
+  <p>Node <code>Person, Country, Dynasty, Treaty, War</code> dan relasi <code>MARRIED, CHILD_OF, RULED, HEIR_TO, SIGNED, ALLIED_WITH, FOUGHT_IN</code> semuanya terpakai. <code>Dynasty</code> = Mataram (Q402145) sebagai dinasti induk bagi ketiga polity; <code>Treaty</code> = Giyanti, Salatiga; <code>War</code> = Perang Suksesi Jawa III (1749–1757) dan Geger Pacinan (1740–1743) sebagai node War terpisah bila diinginkan. VOC paling jujur dimodelkan sebagai <code>Country</code> dengan properti <code>type: 'company-state'</code> atau node terpisah bila skema mengizinkan. <strong>Keputusan terpenting: satu <code>Person</code> per orang dengan banyak alias/gelar bertanggal (bukan node per gelar).</strong></p>
+  <table class="tbl"><thead><tr><th>Perbedaan / risiko</th><th>Dampak</th><th>Solusi pemodelan</th></tr></thead><tbody>
+    <tr><td data-l="Perbedaan"><strong>Gelar berubah saat naik takhta</strong> (Raden Mas Sujana → Pangeran Mangkubumi → Sultan Hamengkubuwono I; Raden Mas Said → Pangeran Sambernyawa → Mangkunegara I; Raden Mas Suryadi → Pakubuwono III)</td><td data-l="Dampak">Satu orang bisa terpecah jadi 3 node bila impor dari daftar berbeda</td><td data-l="Solusi"><strong>Satu <code>Person</code> per orang</strong>; simpan <code>aliases: [...]</code> + <code>titles: [{title, from, to}]</code> bertanggal; kunci pencocokan = QID Wikidata</td></tr>
+    <tr><td data-l="Perbedaan"><strong>Ejaan nama bervariasi</strong> (Pakubuwono/Pakubuwana/Paku Buwana; Hamengkubuwono/Hamengkubuwana; Mangkunegara/Mangkunagara; Gianti/Giyanti)</td><td data-l="Dampak">Duplikasi node saat pencocokan string</td><td data-l="Solusi">Normalisasi ejaan + simpan semua varian di <code>aliases</code>; jangan cocokkan hanya dari nama</td></tr>
+    <tr><td data-l="Perbedaan"><strong>Poligami + selir + anak dari ibu berbeda</strong> (ibu sering tidak tercatat)</td><td data-l="Dampak"><code>CHILD_OF</code> ke ibu putus; urutan kelahiran penting untuk klaim takhta</td><td data-l="Solusi"><code>CHILD_OF</code> hanya bila sumber menyebut ibu; bedakan lewat properti edge <code>relationship: 'spouse'/'concubine'</code>; tambah <code>birth_order</code> bila diketahui</td></tr>
+    <tr><td data-l="Perbedaan"><strong>Tanggal presisi tahun saja</strong> (banyak P569/P570/P580/P582 precision 9)</td><td data-l="Dampak">Edge <code>RULED</code> hanya seakurat tahun</td><td data-l="Solusi">Simpan <code>date_precision: 'year'/'day'</code>; query “pada 1757” memakai interval tahun, bukan tanggal pasti</td></tr>
+    <tr><td data-l="Perbedaan"><strong>Kalender Jawa (AJ) vs Gregorian vs Hijriah</strong></td><td data-l="Dampak">Tanggal sumber Jawa tidak sama dengan Gregorian</td><td data-l="Solusi">Simpan <code>date_gregorian</code> + <code>date_javanese</code> (mis. Salatiga: Sabtu Legi, 5 Jumadil Awal AJ 1684) + <code>date_precision</code>. Kalender Jawa: Anno Javanico diresmikan Sultan Agung 1633 (1 Sura AJ 1555 = 1 Muharram 1043 H = 8 Jul 1633 Gregorian); tahun lunar 354–355 hari</td></tr>
+    <tr><td data-l="Perbedaan"><strong>Negara “protektorat de facto”</strong> (Vorstenlanden, vassal VOC)</td><td data-l="Dampak"><code>Country</code> Eropa = berdaulat; di sini tidak</td><td data-l="Solusi">Properti <code>sovereignty: 'VOC protectorate (de facto)'</code>; edge <code>ALLIED_WITH</code> ke VOC dengan <code>from: 1749</code></td></tr>
+    <tr><td data-l="Perbedaan"><strong>Satu orang memerintah dua entitas berganti nama</strong> (PB III: Mataram 1749–1755 → Surakarta 1755–1788)</td><td data-l="Dampak">Dua node Country, satu orang</td><td data-l="Solusi">Dua edge <code>RULED</code> dari satu <code>Person</code>, bukan dua Person</td></tr>
+  </tbody></table>
+  <p class="note">Query demo Nusantara — “Siapa paman/adik siapa di Giyanti 1755?” dan “Siapa memerintah di mana pada 1757?” — ada di galeri query di bawah (tab Cypher N1–N3), lengkap dengan seed minimal bertanggal Gregorian + presisi + tanggal Jawa.</p>
+  <p class="note"><strong>Tanggal penting untuk edge bertanggal (ringkas):</strong> 1740-10-09 (Geger Pacinan) · 1742-06-30 (Kartasura jatuh) · 1745-02-17/20 (Surakarta berdiri — konflik) · 1749-12-11 (penyerahan kedaulatan) · 1749-12-15 (pelantikan PB III) · 1749-12-20 (wafat PB II) · 1754-09-23 (nota kesepahaman Giyanti) · 1754-11-04 (persetujuan PB III) · <strong>1755-02-13 (Giyanti)</strong> · 1755-02-15 (Jatisari) · 1755-03-13 (penobatan HB I) · <strong>1757-03-17 (Salatiga — vs 16 Mar)</strong> · 1788-09-26 (wafat PB III) · 1792-03-24 (wafat HB I) · 1795-12-28 (wafat MN I) · 1799-12-31 (VOC bubar).</p>
+
+  <div class="card">
+    <h3>Yang belum bisa diverifikasi — Nusantara (dibuka terang-terangan)</h3>
+    <ul class="tight">
+      <li>Item Wikidata <strong>Perjanjian Salatiga</strong> — tidak ditemukan; perlu cek <code>wbsearchentities</code>/SPARQL.</li>
+      <li>QID <strong>Perang Suksesi Jawa III</strong>; QID <strong>Jacob Mossel</strong> terindikasi Q2292120 (dari rantai pengganti Imhoff) tetapi belum diverifikasi via JSON sendiri; QID <strong>Johan Andries van Hohendorff</strong> belum ditemukan.</li>
+      <li>Identitas item tanpa artikel: Q108731733, Q126926740, Q108104034, Q108104025, Q108104535, Q108104425 (diduga GKR Hemas — belum dikonfirmasi).</li>
+      <li><strong>Konflik QID Surakarta:</strong> Q65286028 (hasil pencarian Wikidata) vs Q2122499 (atribusi Pastlas) — belum direkonsiliasi.</li>
+      <li>Tanggal lahir pasti: HB I (5 vs 6 vs 16 Agu 1717); PB II (1710 vs 8 Des 1711); MN I (7 Apr 1725 vs 1726); Paku Alam I (21 Mar 1764 vs 1760).</li>
+      <li>Tanggal mulai jabatan HB I di Wikidata (3 Feb 1755) vs traktat (13 Feb 1755) vs penobatan (13 Mar 1755).</li>
+      <li>Tanggal berdirinya Surakarta (17 vs 20 Feb 1745 vs 9 Feb 1746); rentang Perang Suksesi Jawa III (1746–1755 vs 1749–1757); tanggal Salatiga (16 vs 17 Mar 1757).</li>
+      <li>Daftar penguasa lengkap + QID per tokoh untuk Banjar, Aceh, Siak, Cirebon, Bone/Gowa, Madura.</li>
+      <li>Lisensi pasti “Rulers in Asia” untuk impor ulang (PDF publik tanpa pernyataan lisensi eksplisit); RoyalArk © (bukan lisensi terbuka); Ricklefs berbayar.</li>
+      <li>Peran Patih Danurejo sebagai wakil HB I di Salatiga (sumber Edgepedia, <span class="status s-index">index</span>, belum dikonfirmasi sumber primer/sekunder kuat).</li>
+      <li>Nama ibu Hamengkubuwono I (Mas Ayu Tejawati) dan ibu Pakubuwono III (GKR Hemas) — disebut di Wikipedia/RoyalArk, belum diverifikasi silang dengan sumber primer.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- SUMBER DATA -->
+<section id="sumber">
+  <div class="sec-head">
+    <h2>Data apa saja yang bisa diambil — gratis, tanpa kunci API</h2>
+    <p>Wikidata adalah satu-satunya sumber utama yang direkomendasikan. Sisanya pelengkap, fallback, atau lapisan peta opsional.</p>
+  </div>
+  <div class="grid2">
+    <div class="src-card"><span class="badge b-main">Sumber utama</span><h3>Wikidata — SPARQL &amp; REST entitas</h3>
+      <p>UI: <a href="https://query.wikidata.org/">query.wikidata.org</a> · Endpoint: <code>https://query.wikidata.org/sparql</code> · Graf utama: <code>https://query-main.wikidata.org/sparql</code> · Graf scholarly: <code>https://query-scholarly.wikidata.org/sparql</code> · Per entitas: <code>https://www.wikidata.org/wiki/Special:EntityData/Q2677.json</code></p>
+      <ul class="tight"><li><strong>Lisensi CC0</strong> (public domain) untuk data terstruktur; atribusi tidak wajib secara hukum.</li>
+      <li><strong>Wajib</strong> header <code>User-Agent</code> deskriptif (nama aplikasi + kontak) — UA generik seperti <code>python-requests</code>/<code>curl</code> diblokir.</li>
+      <li>Batas: timeout 60 detik, ±5 query konkuren per IP, HTTP 429 + <code>Retry-After</code>; mengabaikan 429 berulang bisa naik menjadi 403.</li>
+      <li>Sejak 9 Mei 2025 graf terpisah: <code>query.wikidata.org</code> hanya melayani graf utama. Untuk proyek ini tidak berdampak — orang, perjanjian, dan perang semuanya di graf utama.</li></ul>
+    </div>
+    <div class="src-card"><span class="badge b-fallback">Fallback</span><h3>QLever — mirror Wikidata</h3>
+      <p>UI: <a href="https://qlever.cs.uni-freiburg.de/wikidata">qlever.cs.uni-freiburg.de/wikidata</a> · Endpoint: <code>https://qlever.cs.uni-freiburg.de/api/wikidata</code></p>
+      <ul class="tight"><li>Layanan gratis Universitas Freiburg, berbasis <strong>dump mingguan</strong> — bisa tertinggal beberapa hari dari Wikidata live.</li>
+      <li>Dilaporkan jauh lebih cepat dari WDQS; sintaks SPARQL umumnya sama untuk query dasar.</li>
+      <li>Pakai ini bila WDQS tidak bisa diakses (lihat peringatan di bawah).</li></ul>
+    </div>
+    <div class="src-card"><span class="badge b-alt">Pelengkap</span><h3>DBpedia</h3>
+      <p>Endpoint: <a href="https://dbpedia.org/sparql">dbpedia.org/sparql</a> · Bulk: <a href="https://databus.dbpedia.org/">databus.dbpedia.org</a></p>
+      <ul class="tight"><li>Lisensi <strong>CC BY-SA 3.0 + GFDL</strong> — atribusi wajib, bukan CC0.</li>
+      <li>Properti: <code>dbo:spouse</code>, <code>dbo:child</code>, <code>dbo:parent</code>, <code>dbo:predecessor</code>, <code>dbo:successor</code>.</li>
+      <li><strong>Kelemahan fatal untuk proyek ini:</strong> field infobox mentah (<code>dbp:spouse</code>) sering mencampur tanggal dan nama; tidak ada sistem qualifier tanggal setara Wikidata; data tertinggal dari Wikipedia live. Gunakan hanya untuk cross-check dan mengisi label/deskripsi.</li></ul>
+    </div>
+    <div class="src-card"><span class="badge b-alt">Narasi &amp; gambar</span><h3>Wikipedia API / REST</h3>
+      <p>Ringkasan: <code>https://en.wikipedia.org/api/rest_v1/page/summary/{title}</code> · Action API: <code>https://en.wikipedia.org/w/api.php</code></p>
+      <ul class="tight"><li>Teks <strong>CC BY-SA 4.0</strong> (atribusi wajib bila ditampilkan). Field <code>wikibase_item</code> adalah jembatan nama → QID.</li>
+      <li>Untuk deskripsi singkat node dan pencarian judul — <strong>jangan</strong> jadikan sumber relasi, karena teks tidak terstruktur.</li>
+      <li>Angka rate limit global sejak Maret 2026 (200 req/menit dengan UA patuh, 10 tanpa identifikasi) berasal dari panduan sekunder dan <strong>belum dikonfirmasi</strong> ke halaman resmi Wikimedia — cek ulang di api.wikimedia.org.</li></ul>
+    </div>
+    <div class="src-card"><span class="badge b-alt">Offline</span><h3>Wikimedia Dumps</h3>
+      <p><a href="https://dumps.wikimedia.org/wikidatawiki/entities/">dumps.wikimedia.org/wikidatawiki/entities</a> — dump JSON mingguan, lisensi CC0.</p>
+      <ul class="tight"><li>Dump lengkap sangat besar (contoh <code>wikidata-20240101-all.json.gz</code> = 130,53 GiB) — <strong>tidak realistis</strong> diunduh penuh dalam sisa waktu hackathon.</li>
+      <li>Yang realistis: hasil SPARQL disimpan sebagai file beku di repo; atau subset via WDSub/WDumper bila ada waktu.</li></ul>
+    </div>
+    <div class="src-card"><span class="badge b-alt">Peta saja · opsional</span><h3>OpenHistoricalMap &amp; Historical Basemaps</h3>
+      <p><a href="https://www.openhistoricalmap.org/">openhistoricalmap.org</a> (CC0, Overpass API) · <a href="https://github.com/aourednik/historical-basemaps">github.com/aourednik/historical-basemaps</a> (GeoJSON batas historis, ±12.750 region, 53 peta menurut Timelory).</p>
+      <ul class="tight"><li>Hanya untuk lapisan peta — bukan silsilah atau perjanjian. Di luar MVP.</li>
+      <li>Dataset lain yang dinilai tidak relevan untuk MVP: FactGrid (cakupan 1815–1918 tidak selengkap Wikidata, tidak diverifikasi mendalam), Europeana, dan Maddison Project (PDB historis).</li></ul>
+    </div>
+  </div>
+  <div class="warn"><strong>⚠ Temuan verifikasi live, 11 Des 2026 ±02.37 GMT:</strong> endpoint SPARQL Wikidata <strong>gagal dibuka</strong> dari IP riset — <code>query.wikidata.org</code> mengembalikan <strong>Error 429 “Too many requests”</strong> dan <code>query-main.wikidata.org</code> mengembalikan <strong>Error 403 “Automated SPARQL traffic through rotating proxies is not permitted”</strong>. Halaman entitas biasa (mis. Q2677) tetap terbuka normal. <strong>Strategi aman: bekukan data sekarang sebagai file JSON/CSV di repo dan kirim store <code>.rl</code> yang sudah jadi — demo tidak boleh bergantung pada query live ke WDQS.</strong></div>
+</section>
+
+<!-- PROPERTI -->
+<section id="properti">
+  <div class="sec-head">
+    <h2>Properti Wikidata yang dipakai</h2>
+    <p>Semua properti di tabel ini terverifikasi dalam riset. Pelajaran terpenting: tanggal pemerintahan dan pernikahan <em>bukan</em> properti langsung — melainkan <strong>qualifier</strong> <code>pq:P580</code>/<code>pq:P582</code> pada statement-nya.</p>
+  </div>
+  <input class="search" id="propSearch" type="search" placeholder="Cari properti… mis. spouse, P39, pewaris" aria-label="Cari properti Wikidata"/>
+  <table class="tbl" id="propTable"><thead><tr><th>Kode</th><th>Label</th><th>Menjadi relasi</th><th>Catatan</th></tr></thead><tbody>
+    <tr><td data-l="Kode"><span class="qid">P31</span></td><td data-l="Label">instance of</td><td data-l="Relasi">filter jenis node</td><td data-l="Catatan">Human Q5, treaty, war, country</td></tr>
+    <tr><td data-l="Kode"><span class="qid">P22 / P25</span></td><td data-l="Label">father / mother</td><td data-l="Relasi">CHILD_OF (arah dibalik)</td><td data-l="Catatan">—</td></tr>
+    <tr><td data-l="Kode"><span class="qid">P26</span></td><td data-l="Label">spouse</td><td data-l="Relasi">MARRIED</td><td data-l="Catatan">Tanggal nikah/akhir ada sebagai qualifier pq:P580/pq:P582 — terverifikasi live di Q2677 (nikah 27 Feb 1881, berakhir 1921)</td></tr>
+    <tr><td data-l="Kode"><span class="qid">P40</span></td><td data-l="Label">child</td><td data-l="Relasi">CHILD_OF (arah dibalik)</td><td data-l="Catatan">Path <code>wdt:P40/wdt:P40*</code> untuk keturunan; satu link hilang memutus seluruh path</td></tr>
+    <tr><td data-l="Kode"><span class="qid">P3373</span></td><td data-l="Label">sibling</td><td data-l="Relasi">SIBLING_OF</td><td data-l="Catatan">Sering tidak lengkap — lebih aman diturunkan dari ayah/ibu yang sama</td></tr>
+    <tr><td data-l="Kode"><span class="qid">P53</span></td><td data-l="Label">family</td><td data-l="Relasi">MEMBER_OF → Dynasty</td><td data-l="Catatan">Contoh terverifikasi: Wilhelm II → House of Hohenzollern (Q83969)</td></tr>
+    <tr><td data-l="Kode"><span class="qid">P39</span></td><td data-l="Label">position held</td><td data-l="Relasi">RULED</td><td data-l="Catatan">Tanggal sebagai qualifier pq:P580/pq:P582, bukan properti langsung. Inversnya: P1308 (position holder)</td></tr>
+    <tr><td data-l="Kode"><span class="qid">P1365 / P1366</span></td><td data-l="Label">replaces / replaced by</td><td data-l="Relasi">rantai suksesi</td><td data-l="Catatan">Sering hilang/tidak konsisten — laporan konsistensi Wikidata menunjukkan banyak “Missing fields” dan “Inconsistent predecessor/successor”</td></tr>
+    <tr><td data-l="Kode"><span class="qid">P569 / P570</span></td><td data-l="Label">date of birth / death</td><td data-l="Relasi">properti born/died</td><td data-l="Catatan">Presisi bisa tahun saja — simpan juga presisinya (11=hari, 10=bulan, 9=tahun)</td></tr>
+    <tr><td data-l="Kode"><span class="qid">P580 / P582</span></td><td data-l="Label">start time / end time</td><td data-l="Relasi">from/to pada edge</td><td data-l="Catatan">Sebagai qualifier (pq:) pada P39/P26; sebagai properti langsung (wdt:) pada event</td></tr>
+    <tr><td data-l="Kode"><span class="qid">P585</span></td><td data-l="Label">point in time</td><td data-l="Relasi">tanggal kejadian</td><td data-l="Catatan">Perjanjian, pertempuran, perang</td></tr>
+    <tr><td data-l="Kode"><span class="qid">P1891</span></td><td data-l="Label">signatory</td><td data-l="Relasi">SIGNED</td><td data-l="Catatan">Nilainya bisa negara <em>atau</em> orang — bedakan tipenya. P6193 (ratified by) untuk era ini jarang terisi</td></tr>
+    <tr><td data-l="Kode"><span class="qid">P710</span></td><td data-l="Label">participant</td><td data-l="Relasi">FOUGHT_IN / PARTICIPATED_IN</td><td data-l="Catatan">Kadang dipakai juga untuk pihak perjanjian lama</td></tr>
+    <tr><td data-l="Kode"><span class="qid">P607</span></td><td data-l="Label">participated in conflict</td><td data-l="Relasi">FOUGHT_IN</td><td data-l="Catatan">Terverifikasi live di Q2677: World War I (Q361)</td></tr>
+    <tr><td data-l="Kode"><span class="qid">P571 / P576</span></td><td data-l="Label">inception / dissolved</td><td data-l="Relasi">start/end node</td><td data-l="Catatan">Berdiri/bubarnya negara, perjanjian, dinasti</td></tr>
+    <tr><td data-l="Kode"><span class="qid">P463 / P530</span></td><td data-l="Label">member of / diplomatic relation</td><td data-l="Relasi">kandidat ALLIED_WITH</td><td data-l="Catatan">Ada propertinya, tetapi cakupannya untuk 1815–1918 <strong>belum diverifikasi</strong></td></tr>
+    <tr><td data-l="Kode"><span class="qid">P27</span></td><td data-l="Label">country of citizenship</td><td data-l="Relasi">—</td><td data-l="Catatan"><strong>Bukan</strong> “negara yang diperintah” — jangan disamakan dengan RULED. Lainnya: P18 image, P97 noble title, P793 significant event</td></tr>
+  </tbody></table>
+  <p class="note" id="propEmpty" hidden>Tidak ada properti yang cocok dengan pencarian itu.</p>
+  <div class="warn"><strong>Kualitas data — risiko nyata, jangan ditutupi di UI:</strong>
+    <ul class="tight">
+      <li><strong>Pewaris tidak eksplisit:</strong> tidak ada properti “heir apparent”. Harus diturunkan atau dikurasi manual (solusi MVP: edge <code>HEIR_TO</code> hasil kurasi dengan <code>source</code> + <code>confidence</code>).</li>
+      <li><strong>Aliansi bukan node:</strong> <code>ALLIED_WITH</code> tidak ada sebagai properti langsung yang konsisten; bangun dari node Treaty + P1891/P710/P463 plus kurasi manual.</li>
+      <li><strong>Kalender ganda:</strong> Nicholas II lahir 6 Mei 1868 (Julian) = 18 Mei 1868 (Gregorian); Wikidata menyimpan keduanya. Loader memilih Gregorian.</li>
+      <li><strong>Banyak statement tanpa referensi:</strong> banyak statement di Q2677 bertanda “0 references”. Tampilkan QID + URL Wikidata per fakta di UI agar juri bisa memeriksa.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- PRIOR ART -->
+<section id="prior">
+  <div class="sec-head"><h2>Prior art — dan celah yang diisi proyek ini</h2>
+  <p>Tidak satu pun proyek sejenis menjawab pertanyaan multi-hop bertanggal. Padahal bobot penjurian terbesar — <strong>30 poin untuk “Relate and connected context”</strong> — menilai traversal, bukan timeline yang cantik. Kriteria lengkap: Relate &amp; connected context 30, Functionality 25, Usefulness 20, Documentation 15, Creativity 10.</p></div>
+  <table class="tbl"><thead><tr><th>Proyek</th><th>Yang dilakukan</th><th>Kekurangan</th><th>Celah</th></tr></thead><tbody>
+    <tr><td data-l="Proyek"><strong>EverythingGraph</strong><br><a href="https://everythinggraph.com/">everythinggraph.com</a></td><td data-l="Dilakukan">Timeline dinasti Tiongkok &amp; era Eropa + relationship graph</td><td data-l="Kekurangan">Browse-and-filter saja; tanpa bahasa query; tanpa ekspor data (klaim dokumen ide; tidak ditemukan API/ekspor di homepage). <em>Catatan verifikasi 11 Des 2026:</em> homepage kini berbahasa Mandarin dan didominasi knowledge graph video/podcast — situs tampaknya bergeser fokus</td><td data-l="Celah">Query multi-hop + data yang bisa di-query ulang; fokus sempit 1815–1918 yang dalam</td></tr>
+    <tr><td data-l="Proyek"><strong>Timelory</strong><br><a href="https://timelory.com/">timelory.com</a></td><td data-l="Dilakukan">Timeline interaktif, dynasty family trees di sumbu waktu, atlas kekaisaran 3000 BCE–hari ini (17.000+ bentuk batas), AI timeline builder</td><td data-l="Kekurangan">Tidak ada query graf; konten manual/AI (situsnya sendiri memperingatkan AI bisa salah tanggal); ekspor hanya PNG/PDF &amp; embed, tanpa data mentah</td><td data-l="Celah">Jawaban “siapa berhubungan dengan siapa <em>pada tanggal X</em>” yang tidak bisa dijawab timeline statis; data ber-QID yang bisa diverifikasi per fakta</td></tr>
+    <tr><td data-l="Proyek"><strong>Histropedia</strong><br><a href="https://histropedia.com/">histropedia.com</a></td><td data-l="Dilakukan">Mengubah query SPARQL Wikidata menjadi timeline interaktif; library HistropediaJS v1.8.0</td><td data-l="Kekurangan">Hanya satu dimensi (sumbu waktu); tidak ada traversal graf, tidak ada filter “valid at date X” lintas edge; hasil query live, bukan snapshot</td><td data-l="Celah">Gabungkan timeline (HistropediaJS bisa jadi komponen UI) dengan graf Relate di bawahnya: scrub tanggal → graf ikut berubah</td></tr>
+    <tr><td data-l="Proyek"><strong>The Codex</strong> (Neo4j)<br><a href="https://neo4j.com/blog/graph-data-science/building-graph-history-codex/">neo4j.com/blog — Building Graph History</a></td><td data-l="Dilakukan">Text-as-a-Graph untuk humaniora: teks → standoff properties → node; statements sebagai event bertime</td><td data-l="Kekurangan">Riset skala dokumen/teks, bukan dataset diplomatik kurasi; bukan produk massal; tidak ada demo “dunia pada tanggal X” untuk diplomasi</td><td data-l="Celah">Potong sisi diplomasinya: edge bertanggal + query as-of dalam paket kecil yang bisa didemokan 2 menit</td></tr>
+  </tbody></table>
+</section>
+
+<!-- SKEMA & QUERY -->
+<section id="query">
+  <div class="sec-head"><h2>Pemodelan di Relate &amp; galeri query</h2>
+    <p>Relate adalah embedded in-memory property-graph engine (Rust), dialek <strong>Cypher 25</strong>, store berupa file <code>.rl</code>, direktori, folder markdown, atau in-memory — tanpa server/signup. Tipe temporal asli tersedia sebagai properti: <code>DATE</code>, <code>LOCAL DATETIME</code>, <code>ZONED DATETIME</code>, <code>DURATION</code>. Batasnya: seluruh graf harus muat di RAM; traversal depth eksplisit default maks 500 hop. Instalasi: <code>curl -sSfL https://relatedb.ai/install.sh | bash</code>, Python: <code>pip install relate-db</code>. MCP read-only: <code>relate serve --mcp stdio --database history.rl --read-only</code>.</p>
+  </div>
+  <div class="grid2">
+    <div class="card"><h3>Node — selalu simpan provenance</h3>
+      <pre class="mono" style="white-space:pre-wrap;font-size:.82rem">(:Person  {qid, name, born: DATE, died: DATE,
+            born_precision, sex, wikidata_url, image})
+(:Country {qid, name, start: DATE, end: DATE})
+(:Dynasty {qid, name})   // Hohenzollern Q83969
+(:Treaty  {qid, name, signed: DATE,
+            valid_from: DATE, valid_to: DATE, kind})
+(:War     {qid, name, start: DATE, end: DATE})
+(:Battle  {qid, name, date: DATE, place})</pre>
+      <p class="note">Setiap node menyimpan <code>qid</code>, <code>source_url</code>, dan <code>confidence</code> agar tiap fakta bisa ditelusur balik ke Wikidata.</p>
+    </div>
+    <div class="card"><h3>Relasi — tanggal selalu di edge</h3>
+      <pre class="mono" style="white-space:pre-wrap;font-size:.82rem">(:Person)-[:CHILD_OF]-&gt;(:Person)
+(:Person)-[:MARRIED {from, to, end_cause}]-&gt;(:Person)
+(:Person)-[:MEMBER_OF {from, to}]-&gt;(:Dynasty)
+(:Person)-[:RULED {from, to, replaces_qid}]-&gt;(:Country)
+(:Person)-[:HEIR_TO {from, to, basis, confidence}]-&gt;(:Country)
+(:Country)-[:SIGNED {date}]-&gt;(:Treaty)
+(:Country)-[:ALLIED_WITH {from, to, treaty_qid, kind}]-&gt;(:Country)
+(:Person)-[:FOUGHT_IN {from, to}]-&gt;(:War)</pre>
+      <p class="note">Tanggal tahun-saja (presisi 9) disimpan sebagai 1 Januari + <code>from_precision: 9</code> dan ditampilkan “c. 1882” di UI. Dukungan LOAD CSV di Relate <strong>tidak terverifikasi</strong> — loader yang direkomendasikan adalah Python + <code>relate-db</code>, dengan <code>MERGE</code> per <code>qid</code> agar bisa dijalankan ulang, lalu verifikasi dengan <code>relate info --database history.rl</code>.</p>
+    </div>
+  </div>
+
+  <h3 style="margin:24px 0 10px">Galeri query — klik tab, salin, uji</h3>
+  <p class="note">Status jujur: contoh SPARQL dirancang dari properti terverifikasi dan pola dokumentasi resmi, tetapi <strong>belum dieksekusi live</strong> (WDQS diblokir dari IP riset). Contoh Cypher dirancang dari skema di atas dan <strong>belum dieksekusi di instance Relate</strong>. Uji semuanya sebelum merekam video demo.</p>
+  <div class="tabs" role="tablist" id="queryTabs"></div>
+  <div class="codebox"><button class="copybtn" id="copyBtn">Salin query</button><pre id="queryCode"></pre></div>
+  <p class="note" id="queryDesc" style="margin-top:10px"></p>
+</section>
+
+<!-- RENCANA -->
+<section id="rencana">
+  <div class="sec-head"><h2>Rencana pembangunan ±24 jam</h2>
+    <p>Periode kontes resmi: 11 Nov 2026 18.00 PST s.d. 11 Des 2026 18.00 PST; penjurian 12–16 Des; pemenang diumumkan 17 Des 2026. Dari pagi 11 Des WIB tersisa ±24 jam termasuk tidur — segala yang bergantung pada pihak luar harus dibekukan dalam 2–3 jam pertama. Hadiahnya non-tunai: juara 1 Mac Studio M5 Max ($3.799), juara 2 Mac mini M6 32GB ($1.499), juara 3 Mac mini M6 16GB ($899), plus Community Choice berupa paket swag untuk 5 pemenang.</p></div>
+  <div class="timeline">
+    <div class="step"><h4>Jam 0–2 · Bekukan data</h4><p>Jalankan query SPARQL via QLever/WDQS dari IP normal, simpan <code>data/*.json</code>. Kriteria selesai: file mentah berisi QID George V, Wilhelm II, Nicholas II, Victoria, dan Treaty of London.</p></div>
+    <div class="step"><h4>Jam 2–4 · Loader + skema</h4><p><code>loader.py</code> membaca file beku → <code>MERGE</code> ke <code>history.rl</code>. Kriteria selesai: store terbuka dan 5 query demo mengembalikan jawaban yang diharapkan; <code>relate info</code> menunjukkan jumlah node/relasi yang masuk akal.</p></div>
+    <div class="step"><h4>Jam 4–6 · Kurasi manual</h4><p>Isi <code>HEIR_TO</code> 1914, 3 edge <code>ALLIED_WITH</code> Triple Entente, dan <code>valid_to</code> perjanjian. Kriteria selesai: query perjanjian pada 1914 tidak lagi menampilkan Three Emperors’ League; query pewaris menampilkan Franz Ferdinand.</p></div>
+    <div class="step"><h4>Jam 6–10 · UI satu halaman</h4><p>Slider tanggal → query as-of → graf + timeline; panel detail node dengan tautan Wikidata. Kriteria selesai: menggeser 1913 → 1914 mengubah graf yang tampil.</p></div>
+    <div class="step"><h4>Jam 10–12 · Submission</h4><p>README + video demo 1–2 menit (jalankan query demo berurutan) + submit Devpost, dengan buffer ±2 jam untuk error. Checklist wajib: repo publik dengan topic GitHub <code>relate</code>, README berisi cara setup dan alasan pemakaian Relate, file data Relate yang bisa diperiksa juri, proyek baru dan orisinal yang memakai Relate secara bermakna.</p></div>
+  </div>
+  <h3 style="margin:20px 0 8px">Risiko utama &amp; mitigasinya</h3>
+  <table class="tbl"><thead><tr><th>Risiko</th><th>Dampak</th><th>Mitigasi</th></tr></thead><tbody>
+    <tr><td data-l="Risiko">WDQS diblokir / 429 (terbukti live: 403 rotating proxy, 429 too many requests)</td><td data-l="Dampak">Loader dan demo live gagal</td><td data-l="Mitigasi">Bekukan data sekarang; fallback QLever; demo 100% dari file <code>.rl</code> lokal</td></tr>
+    <tr><td data-l="Risiko">Relasi Wikidata tidak lengkap (path keturunan putus, pewaris tidak eksplisit, aliansi bukan node)</td><td data-l="Dampak">Jawaban demo salah/tidak lengkap</td><td data-l="Mitigasi"><code>curated_overrides.csv</code> + flag <code>confidence</code>; tampilkan ketidaklengkapan secara jujur di UI</td></tr>
+    <tr><td data-l="Risiko">Klaim WAL time-travel tidak terbukti</td><td data-l="Dampak">Juri teknis menilai klaim palsu; poin dokumentasi turun</td><td data-l="Mitigasi">Time-travel = predikat tanggal; hapus klaim replay WAL dari README; tulis <code>.rl</code>, bukan <code>.cl</code></td></tr>
+    <tr><td data-l="Risiko">Tanggal tidak presisi / kalender ganda</td><td data-l="Dampak">Query as-of salah di sekitar batas tanggal</td><td data-l="Mitigasi">Simpan presisi; tahun-saja → 1 Jan + label “c.”; pilih Gregorian dan catat di README</td></tr>
+    <tr><td data-l="Risiko">Scope membengkak (era lain, peta, MCP, WASM)</td><td data-l="Dampak">Tidak selesai sebelum tenggat</td><td data-l="Mitigasi">Bekukan scope MVP; tambahan dicatat sebagai roadmap, bukan dikerjakan</td></tr>
+    <tr><td data-l="Risiko">Performa (graf in-memory, traversal <code>*</code> tanpa batas)</td><td data-l="Dampak">Query lambat / error kedalaman traversal</td><td data-l="Mitigasi">Batasi hop (<code>*1..4</code>), batasi ±250 node, hindari shortestPath tanpa batas</td></tr>
+  </tbody></table>
+</section>
+
+<!-- BELUM TERVERIFIKASI -->
+<section id="terbuka">
+  <div class="sec-head"><h2>Yang belum bisa diverifikasi — pertanyaan terbuka</h2><p>Bagian ini sengaja dibiarkan terbuka. Jangan hardcode apa pun dari daftar ini sebelum dicek.</p></div>
+  <div class="card">
+    <ul class="tight">
+      <li><strong>Eksekusi live semua query contoh</strong> (SPARQL &amp; Cypher) — belum dijalankan; WDQS diblokir dari IP riset dan tidak ada instance Relate yang dijalankan dalam riset ini.</li>
+      <li><strong>QID perjanjian selain Treaty of London</strong> (Triple Alliance, Triple Entente, Entente Cordiale, Franco-Russian Alliance, Dual Alliance) — belum di-lookup; wajib cek via <code>wbsearchentities</code> sebelum loader berjalan.</li>
+      <li><strong>QID “treaty” (Q131569)</strong> yang dipakai di contoh SPARQL perjanjian — umum dipakai, tetapi belum dikonfirmasi dari halaman Wikidata dalam riset ini.</li>
+      <li><strong>Angka rate limit Wikipedia 2026</strong> — hanya dari panduan sekunder, belum dikonfirmasi ke halaman resmi Wikimedia.</li>
+      <li><strong>Klaim dokumen ide tentang EverythingGraph</strong> (87 karakter/155 relasi <em>Dream of the Red Chamber</em>, daftar era Eropa) — tidak ditemukan di homepage saat ini.</li>
+      <li><strong>Dukungan LOAD CSV &amp; <code>db.schema.visualization</code> di Relate</strong> — tidak ditemukan di dokumentasi resmi yang dibaca (<code>db.schema.visualization</code> adalah prosedur Neo4j, bukan Relate).</li>
+      <li><strong>Cakupan P530 &amp; P463 untuk aliansi 1815–1918</strong> — propertinya ada, kelengkapan datanya belum diuji.</li>
+      <li><strong>File “The Codex, Reborn”</strong> di repo relate-ideas — hanya dirujuk dari dokumen ide, tidak dibuka terpisah.</li>
+      <li><strong><code>relate serve --mcp</code> &amp; <code>relate skill install</code> pada versi terbaru</strong> — hanya dari dokumentasi/blog Neo4j, belum diuji instalasi.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <h3 style="font-family:'IBM Plex Sans',sans-serif;margin-bottom:6px">Sumber terverifikasi (dibuka / dikembalikan pencarian pada 11 Des 2026)</h3>
+  <p><span class="status s-live">live</span> dibuka &amp; dibaca langsung &nbsp; <span class="status s-index">index</span> dari hasil pencarian &nbsp; <span class="status s-fail">gagal-live</span> dicoba dibuka dan gagal dengan error yang dicatat</p>
+  <ol class="src-list">
+    <li><span class="status s-index">index</span> <a href="https://relate.devpost.com/">relate.devpost.com</a> — tantangan, checklist submission, hadiah, kriteria 30/25/20/15/10 · <a href="https://relate.devpost.com/rules">/rules</a> — periode &amp; penjurian</li>
+    <li><span class="status s-live">live</span> <a href="https://github.com/jexp/relate-ideas/blob/main/Project/history-as-graph.md">github.com/jexp/relate-ideas — history-as-graph.md</a> — dokumen ide asli</li>
+    <li><span class="status s-index">index</span> <a href="https://github.com/relatedb/relate">github.com/relatedb/relate</a> · <a href="https://neo4j.com/labs/genai-ecosystem/relate/">neo4j.com/labs — Relate</a> · <a href="https://graphacademy.neo4j.com/blog/three-ways-to-run-relate">graphacademy.neo4j.com — Three Ways to Run Relate</a></li>
+    <li><span class="status s-index">index</span> Dokumentasi Relate: <a href="https://relatedb.ai/docs/reference/cypher/types-and-values/">tipe &amp; nilai Cypher</a> · <a href="https://relatedb.ai/docs/concepts/storage-and-durability/">storage &amp; durability (WAL)</a> · <a href="https://relatedb.ai/docs/reference/storage/wal-and-checkpoints/">WAL &amp; checkpoints</a> · <a href="https://relatedb.ai/docs/reference/storage/limits-and-sizing/">limits &amp; sizing</a> · <a href="https://relatedb.ai/docs/reference/cli/info/">CLI info</a></li>
+    <li><span class="status s-fail">gagal-live</span> <a href="https://query.wikidata.org/">query.wikidata.org</a> — Error 429 · <span class="status s-index">index</span> <a href="https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/WDQS_graph_split/Internal_Federation_Guide">pemisahan graf WDQS (Mei 2025)</a> · <a href="https://www.wikidata.org/wiki/Special:MyLanguage/Wikidata:Database_download">database download &amp; lisensi CC0</a></li>
+    <li><span class="status s-live">live</span> <a href="https://www.wikidata.org/wiki/Q2677">wikidata.org/wiki/Q2677 — Wilhelm II</a> · <span class="status s-index">index</span> <a href="https://www.wikidata.org/wiki/Q269412">Q269412 George V</a> · <a href="https://www.wikidata.org/wiki/Q40787">Q40787 Nicholas II</a> · <a href="https://www.wikidata.org/wiki/Q501503">Q501503 German Emperor</a> · <a href="https://m.wikidata.org/wiki/Q1160895">Q1160895 Treaty of London 1839</a> · <a href="https://www.wikidata.org/wiki/Help:Qualifiers/nb">Help: Qualifiers</a></li>
+    <li><span class="status s-index">index</span> <a href="https://qlever.cs.uni-freiburg.de/wikidata">qlever.cs.uni-freiburg.de/wikidata</a> (fallback) · <a href="https://www.dbpedia.org/resources/sparql/">dbpedia.org/resources/sparql</a> · <a href="https://wiki.openstreetmap.org/wiki/OpenHistoricalMap/License">OpenHistoricalMap — License (CC0)</a> · <a href="https://github.com/aourednik/historical-basemaps">github.com/aourednik/historical-basemaps</a></li>
+    <li><span class="status s-live">live</span> <a href="https://everythinggraph.com/">everythinggraph.com</a> · <span class="status s-index">index</span> <a href="https://timelory.com/">timelory.com</a> · <span class="status s-live">live</span> <a href="https://histropedia.com/">histropedia.com</a> &amp; <a href="https://blog.histropedia.com/how-to-make-a-descendants-of-timeline/">blog Histropedia — keturunan Victoria (SPARQL)</a> · <span class="status s-live">live</span> <a href="https://neo4j.com/blog/graph-data-science/building-graph-history-codex/">neo4j.com — The Codex</a></li>
+    <li><span class="status s-index">index</span> Fakta 1914: <a href="https://www.history.co.uk/articles/the-kaiser-the-tsar-and-king-george-v-cousins-at-war-in-ww1">history.co.uk — Cousins at War</a> · <a href="https://familytreemagazine.com/entertainment/victorian-family-tree/">familytreemagazine.com — Victorian Family Tree</a> · <a href="https://history.com/articles/queen-victoria-grandchildren-matchmaking-wwi">history.com — Victoria’s Grandchildren</a> · <a href="https://pressbooks.ccconline.org/the-world-1500-present/chapter/events-of-world-war-i/">pressbooks.ccconline.org — Events of WWI</a> · <a href="https://alphahistory.com/worldwar1/alliances/">alphahistory.com — Alliances</a> · <a href="https://en.wikipedia.org/wiki/Treaty_of_London_(1839)">en.wikipedia.org — Treaty of London (1839)</a> · <a href="https://royaltymonarchy.com/sovereigns/1914P.html">royaltymonarchy.com — Sovereigns 1914 (sumber sekunder)</a></li>
+    <li><span class="status s-index">index</span> <strong>Nusantara — Wikidata (JSON dibaca 11 Des 2026):</strong> <a href="https://www.wikidata.org/wiki/Q1135417">Q1135417 Hamengkubuwono I</a> · <a href="https://www.wikidata.org/wiki/Q669258">Q669258 Mangkunegara I</a> · <a href="https://www.wikidata.org/wiki/Q1903767">Q1903767 Pakubuwono II</a> · <a href="https://www.wikidata.org/wiki/Q2099707">Q2099707 Pakubuwono III</a> · <a href="https://www.wikidata.org/wiki/Q748484">Q748484 Amangkurat IV</a> · <a href="https://www.wikidata.org/wiki/Q76744">Q76744 Van Imhoff</a> · <a href="https://www.wikidata.org/wiki/Q126894661">Q126894661 Hartingh</a> · <a href="https://www.wikidata.org/wiki/Q2978493">Q2978493 Giyanti</a> · <a href="https://www.wikidata.org/wiki/Q2114397">Q2114397 Yogyakarta</a> · <a href="https://www.wikidata.org/wiki/Q1853386">Q1853386 Mangkunegaran</a> · <a href="https://www.wikidata.org/wiki/Q65286028">Q65286028 Surakarta</a> · <a href="https://www.wikidata.org/wiki/Q159766">Q159766 VOC</a></li>
+    <li><span class="status s-index">index</span> <strong>Nusantara — Wikipedia &amp; atlas:</strong> <a href="https://en.wikipedia.org/wiki/Treaty_of_Giyanti">en.wikipedia.org — Treaty of Giyanti</a> · <a href="https://en.wikipedia.org/wiki/Third_Javanese_War_of_Succession">Third Javanese War of Succession</a> · <a href="https://en.wikipedia.org/wiki/Hamengkubuwono_I">Hamengkubuwono I</a> · <a href="https://en.wikipedia.org/wiki/Mangkunegara_I">Mangkunegara I</a> · <a href="https://en.wikipedia.org/wiki/Pakubuwono_III">Pakubuwono III</a> · <a href="https://en.wikipedia.org/wiki/Sunanate_of_Surakarta">Sunanate of Surakarta</a> · <a href="https://en.wikipedia.org/wiki/Mangkunegaran">Mangkunegaran</a> · <a href="https://en.wikipedia.org/wiki/Jacob_Mossel">Jacob Mossel</a> · <a href="https://en.wikipedia.org/wiki/Vorstenlanden">Vorstenlanden</a> · <a href="https://en.wikipedia.org/wiki/Javanese_calendar">Javanese calendar</a> · <a href="https://en.wikipedia.org/wiki/Sultanate_of_Pontianak">Sultanate of Pontianak</a> · <a href="https://app.pastlas.com/state/yogyakarta-sultanate/">app.pastlas.com — Yogyakarta</a> · <a href="https://app.pastlas.com/state/surakarta-sunanate/">Pastlas — Surakarta</a></li>
+    <li><span class="status s-index">index</span> <strong>Nusantara — arsip &amp; dataset:</strong> <a href="https://digitalcollections.universiteitleiden.nl/">digitalcollections.universiteitleiden.nl (Leiden/KITLV)</a> · <a href="https://www.delpher.nl/nl/kranten/">delpher.nl (KB Belanda)</a> · <a href="https://sejarah-nusantara.anri.go.id/">sejarah-nusantara.anri.go.id (ANRI)</a> · <a href="https://sejarah-nusantara.anri.go.id/media/userdefined/pdf/maartenmanse_rulersinasia.pdf">Rulers in Asia 1683–1811 (PDF)</a> · <a href="https://explore.openaire.eu/search/dataset?pid=10.5281/zenodo.4383698">dataset HTR Transkribus VOC (CC BY)</a> · <a href="https://doi.org/10.1515/9789400604230">Babad Tanah Jawi, Remmelink 2022 (open access)</a> · <a href="https://www.royalark.net/Indonesia/solo.htm">royalark.net — genealogi (© Buyers)</a> · <a href="https://countrystudies.us/indonesia/8.htm">countrystudies.us — Library of Congress</a> · <a href="https://mangkunegaran.id">mangkunegaran.id</a></li>
+  </ol>
+  <p>Riset Nusantara dibaca Jumat, 11 Desember 2026 (JSON Wikidata 06.23–06.25 UTC). Halaman HTML Wikidata sempat mengembalikan HTTP 429 pada 06.23 UTC; JSON <code>Special:EntityData</code> tetap terbaca lewat indeks.</p>
+  <p>Riset dilakukan Jumat, 11 Desember 2026 (WIB). Nilai yang ditandai terverifikasi live hanya Wilhelm II (Q2677); sebagian besar nilai lain diverifikasi lewat indeks + pembukaan halaman. Query contoh belum dieksekusi live — lihat bagian pertanyaan terbuka.</p>
+</footer>
+</div>
+
+<script>
+var NODES = {
+  victoria:{title:"Queen Victoria — Q9439", rows:[["Peran","Akar query keturunan (dipakai Histropedia)"],["Keturunan","9 anak, 42 cucu; 7 cucu di takhta Eropa saat WWI"],["Sumber","blog.histropedia.com — query keturunan Victoria"]], text:"Semua jalur “cucu Victoria” mulai dari sini — kecuali Nicholas II, yang terhubung lewat pernikahan."},
+  christian:{title:"Christian IX — Denmark", rows:[["Peran","Ayah Alexandra & Dagmar"],["Jalur","George V ↔ Nicholas II melewati node ini"],["Sumber","history.co.uk — Cousins at War"]], text:"Kunci yang sering terlewat: sepupu George–Nicholas adalah sepupu Denmark, bukan sepupu Victoria."},
+  edward:{title:"Edward VII", rows:[["Relasi","Anak Victoria"],["Anak","George V"],["Sumber","familytreemagazine.com"]], text:"Garis Inggris: Victoria → Edward VII → George V."},
+  vicky:{title:"Victoria, Princess Royal (“Vicky”)", rows:[["QID","Q116728 (ibu Wilhelm II)"],["Relasi","Anak Victoria; istri Frederick III"],["Sumber","wikidata.org/wiki/Q2677 — terverifikasi live"]], text:"Garis Jerman: Victoria → Vicky → Frederick III → Wilhelm II."},
+  alice:{title:"Alice dari Hesse", rows:[["Relasi","Anak Victoria"],["Anak","Alix dari Hesse"],["Sumber","familytreemagazine.com"]], text:"Lewat Alice-lah Alix — istri Nicholas II — menjadi cucu Victoria."},
+  alexandra:{title:"Alexandra dari Denmark", rows:[["Relasi","Putri Christian IX"],["Anak","George V"],["Sumber","history.co.uk — Cousins at War"]], text:"Ibu George V. Ia dan Dagmar bersaudari."},
+  dagmar:{title:"Dagmar dari Denmark", rows:[["Relasi","Putri Christian IX"],["Anak","Nicholas II"],["Sumber","history.co.uk — Cousins at War"]], text:"Ibu Nicholas II. Karena ibu mereka bersaudari, George V dan Nicholas II adalah sepupu pertama."},
+  george:{title:"George V — Q269412", rows:[["Jabatan","King of the United Kingdom, 1910–1936"],["Pewaris (1914)","Edward, Prince of Wales (l. 1894)"],["Sumber","wikidata.org/wiki/Q269412"]], text:"Sepupu pertama Wilhelm II (sesama cucu Victoria) dan sepupu pertama Nicholas II (lewat Denmark)."},
+  wilhelm:{title:"Wilhelm II — Q2677 ✓ terverifikasi live", rows:[["Lahir / wafat","27 Jan 1859 / 4 Jun 1941 (P569/P570)"],["Ayah / Ibu","Frederick III Q58600 / Victoria, Princess Royal Q116728"],["Istri","Augusta Victoria Q161247 (27 Feb 1881–1921); Hermine Q61448 (1922–1941)"],["Anak","7 anak (P40)"],["Dinasti","House of Hohenzollern Q83969 (P53)"],["Jabatan","German Emperor 15 Jun 1888–28 Nov 1918 (P39 + pq:P580/P582)"],["Konflik","World War I Q361 (P607)"]], text:"Entitas paling lengkap dalam riset ini — seluruh datanya dibaca langsung dari halaman Wikidata pada 11 Des 2026."},
+  alix:{title:"Alix dari Hesse", rows:[["Relasi","Cucu kesayangan Victoria (via Alice)"],["Pernikahan","Menikahi Nicholas II"],["Sumber","history.co.uk — Cousins at War"]], text:"Karena pernikahan inilah Nicholas II disebut cucu Victoria “by marriage” (istilah buku King, Kaiser, Tsar karya Catrine Clay)."},
+  nicholas:{title:"Nicholas II — Q40787", rows:[["Jabatan","Kaisar Rusia terakhir, 1894–1917"],["Lahir / wafat","18 Mei 1868 (Gregorian) / 17 Jul 1918"],["Pewaris (1914)","Tsarevich Alexei (l. 1904)"],["Sumber","wikidata.org/wiki/Q40787"]], text:"Bukan cucu kandung Victoria. Lahirnya tercatat ganda di Wikidata: 6 Mei 1868 Julian = 18 Mei 1868 Gregorian."}
+};
+function showNode(id){
+  document.querySelectorAll('.node:not(.nnode)').forEach(function(n){n.classList.toggle('selected', n.getAttribute('data-id')===id);});
+  var d=NODES[id]; if(!d) return;
+  var html='<div><h3 style="font-family:\'IBM Plex Sans\',sans-serif">'+d.title+'</h3><p style="margin-top:6px">'+d.text+'</p></div><dl>';
+  d.rows.forEach(function(r){html+='<dt>'+r[0]+'</dt><dd>'+r[1]+'</dd>';});
+  html+='</dl>';
+  document.getElementById('nodeDetail').innerHTML=html;
+}
+document.querySelectorAll('.node:not(.nnode)').forEach(function(n){n.addEventListener('click',function(){showNode(n.getAttribute('data-id'));});});
+showNode('wilhelm');
+
+/* Nusantara graph */
+var NODES_N={
+  pb1:{title:"Pakubuwono I — Q2439218", rows:[["Relasi","Ayah Amangkurat IV (P22 di Q748484)"],["Sumber","Wikidata JSON Q748484 (index, 11 Des 2026)"]], text:"Akar silsilah inti: Pakubuwono I → Amangkurat IV → tiga garis yang berpecah di Giyanti dan Salatiga."},
+  amangkurat4:{title:"Amangkurat IV — Q748484", rows:[["Lahir / wafat","Tidak diketahui (somevalue) / 20 Apr 1726, di Kartasura Q3183029"],["Ayah","Pakubuwono I Q2439218"],["Anak","PB II Q1903767, HB I Q1135417, Q108104533, Q126926740 (belum diidentifikasi)"],["Ibu / Pasangan / P39","TIDAK ADA / TIDAK ADA / TIDAK ADA"],["Sumber","Wikidata JSON Q748484 (index)"]], text:"Memerintah Mataram (Kartasura) 1719–1726 (penobatan 5 Mei 1719). Tiga putranya yang tercatat menjadi kunci perpecahan."},
+  pb2:{title:"Pakubuwono II — Q1903767", rows:[["Lahir / wafat","1710 (tahun saja) ⚠️ vs 8 Des 1711 di EN Wikipedia / 20 Des 1749 (preferred)"],["Ayah","Amangkurat IV Q748484"],["Anak","Hanya PB III Q2099707 tercatat"],["P39","TIDAK ADA; P97 gelar Q2356640"],["Sumber","Wikidata JSON Q1903767 (index)"]], text:"Susuhunan 1726–1749; pendiri Kasunanan Surakarta (1745). Menandatangani penyerahan kedaulatan Mataram kepada VOC pada 11 Des 1749."},
+  hb1:{title:"Hamengkubuwono I / Mangkubumi — Q1135417", rows:[["Nama lahir","Raden Mas Sujana; alias Pangeran Mangkubumi"],["Lahir / wafat","6 Agu 1717 ⚠️ konflik 5 vs 6 vs 16 Agu / 24 Mar 1792, Yogyakarta"],["Ayah / Ibu","Amangkurat IV / TIDAK ADA di Wikidata"],["Anak","HB II Q2509252, Q108731733 (belum diidentifikasi), Paku Alam I Q2342097"],["Jabatan","P39 Sultan Yogyakarta 3 Feb 1755 ⚠️ – 24 Mar 1792"],["Sumber","Wikidata JSON Q1135417 (index)"]], text:"Adik Pakubuwono II, paman Pakubuwono III. Sultan Yogyakarta 1755–1792; sebelumnya pemberontak 1746–1755."},
+  arya:{title:"Pangeran Arya Mangkunegara — Q108104533", rows:[["Peran","Putra sulung Amangkurat IV (1703–1738), disingkirkan"],["Anak","Raden Mas Said / Mangkunegara I Q669258"],["Sumber","Wikidata relasi Q669258 & EN Wikipedia (index)"]], text:"Garis yang disingkirkan: lewat putra sulung inilah Raden Mas Said mengklaim takhta sebagai cucu Amangkurat IV."},
+  pb3:{title:"Pakubuwono III — Q2099707", rows:[["Lahir / wafat","24 Feb 1732 / 26 Sep 1788 (preferred)"],["Ayah / Ibu","PB II Q1903767 / Q108104425 (tanpa artikel, diduga GKR Hemas)"],["Anak","Q108104034 (belum diidentifikasi) + PB IV Q2149375"],["P39 / Pasangan","TIDAK ADA / TIDAK ADA"],["Sumber","Wikidata JSON Q2099707 (index)"]], text:"Dilantik oleh VOC 15 Des 1749. Satu orang, dua edge RULED: Mataram 1749–1755 → Surakarta 1755–1788. Putra kelima PB II menurut Wikipedia — Wikidata tidak mencatat urutan kelahiran."},
+  hb2:{title:"Hamengkubuwono II — Q2509252", rows:[["Relasi","Putra HB I; digantikan/disebut sebagai pengganti di P39 HB I"],["Pewaris di traktat","Pasal 1 Giyanti menyebut Raden Mas Sundoro (calon HB II) sebagai pewaris HB I"],["Naik takhta","1792"],["Sumber","Wikidata Q1135417 & teks Pasal 1 Giyanti"]], text:"Satu-satunya HEIR_TO yang bersumber dari teks traktat itu sendiri."},
+  mn1:{title:"Mangkunegara I / Raden Mas Said — Q669258", rows:[["Lahir / wafat","7 Apr 1725 (preferred) ⚠️ vs 1726 di infobox EN Wikipedia / 28 Des 1795"],["Ayah / Ibu","Q108104533 / Q108104535 (tanpa artikel)"],["Pasangan","TIDAK ADA di Wikidata — Wikipedia menyebut GKR Bendara (m. 1747–cerai 1763) & Raden Ayu Matahati"],["Jabatan","P97 gelar Q12496694 (bukan P39), 1757–1795 (tahun saja)"],["Sumber","Wikidata JSON Q669258 (index)"]], text:"Keponakan PB II dan Mangkubumi, sekaligus menantu Mangkubumi. Menjadi Mangkunegara I lewat Salatiga 17 Mar 1757: gelar Pangeran Miji, tanah 4.000 karya."}
+};
+function showNodeN(id){
+  document.querySelectorAll('.nnode').forEach(function(n){n.classList.toggle('selected', n.getAttribute('data-nid')===id);});
+  var d=NODES_N[id]; if(!d) return;
+  var html='<div><h3 style="font-family:\'IBM Plex Sans\',sans-serif">'+d.title+'</h3><p style="margin-top:6px">'+d.text+'</p></div><dl>';
+  d.rows.forEach(function(r){html+='<dt>'+r[0]+'</dt><dd>'+r[1]+'</dd>';});
+  html+='</dl>';
+  document.getElementById('nusantaraDetail').innerHTML=html;
+}
+document.querySelectorAll('.nnode').forEach(function(n){n.addEventListener('click',function(){showNodeN(n.getAttribute('data-nid'));});});
+showNodeN('hb1');
+
+/* Treaty explorer */
+var TREATIES=[
+ {name:"Treaty of London",year:1839,parties:"Belgia, Prancis, Belanda, Rusia, Inggris, Konfederasi Jerman, Kekaisaran Austria",note:"Menjamin netralitas Belgia. Q1160895 terverifikasi: P585 19 Apr 1839, P1891 7 penandatangan, tanpa tanggal berakhir di Wikidata.",qid:"Q1160895"},
+ {name:"Three Emperors' League",year:1873,end:1914,parties:"Jerman, Austria-Hungaria, Rusia",note:"Contoh negatif yang bagus: pada 1914 ia sudah berakhir, jadi query “masih berlaku pada tanggal X” harus menyaringnya keluar.",qid:""},
+ {name:"Dual Alliance",year:1879,parties:"Jerman, Austria-Hungaria",note:"QID belum terverifikasi — lookup sebelum loader.",qid:""},
+ {name:"Triple Alliance",year:1882,parties:"Jerman, Austria-Hungaria, Italia",note:"20 Mei 1882, diperbarui 1887, 1891, 1902, 1912. Formal & defensif — Italia menyatakan netral 2 Agu 1914. Modelkan valid_to per pihak, bukan per perjanjian. QID belum terverifikasi.",qid:""},
+ {name:"Franco-Russian Alliance",year:1894,parties:"Prancis, Rusia",note:"Aliansi militer. Salah satu dari tiga fondasi Triple Entente. QID belum terverifikasi.",qid:""},
+ {name:"Entente Cordiale",year:1904,parties:"Inggris, Prancis",note:"Kesepakatan kolonial, bukan aliansi militer formal. QID belum terverifikasi.",qid:""},
+ {name:"Anglo-Russian Entente",year:1907,parties:"Inggris, Rusia (+Prancis)",note:"31 Agu 1907. Melengkapi Triple Entente sebagai gabungan 1894 + 1904 + 1907 — bukan satu perjanjian tunggal. QID belum terverifikasi.",qid:""}
+];
+var NOTES={1873:"Liga Tiga Kaisar baru terbentuk; belum ada Dual Alliance maupun Triple Alliance.",1882:"Triple Alliance ditandatangani 20 Mei 1882 — blok Jerman–Austria-Hungaria–Italia resmi berdiri.",1894:"Prancis dan Rusia bersekutu; fondasi pertama Triple Entente terbentuk.",1904:"Entente Cordiale menyusul — Inggris dan Prancis berdamai soal koloni.",1907:"Anglo-Russian Entente melengkapi Triple Entente (1894 + 1904 + 1907).",1914:"28 Juni 1914: Franz Ferdinand — pewaris Austria-Hungaria — dibunuh di Sarajevo. Treaty of London 1839 masih berlaku; pelanggarannya oleh Jerman pada Agustus 1914 memicu Inggris masuk perang 4 Agu 1914."};
+function renderYear(y){
+  document.getElementById('yearLabel').textContent = (y===1914) ? "1914 — 28 Juni 1914" : String(y);
+  document.querySelectorAll('.preset').forEach(function(b){b.setAttribute('aria-pressed', String(parseInt(b.getAttribute('data-y'),10)===y));});
+  var note = NOTES[y] || (y<1873 ? "Treaty of London 1839 sudah berlaku — menjamin netralitas Belgia. Blok aliansi besar belum terbentuk." : (y<1914 ? "Blok-blok aliansi yang terbentuk sejauh ini masih berlaku pada tahun ini, menurut tabel riset." : ""));
+  document.getElementById('yearNote').textContent = note;
+  var html="";
+  TREATIES.forEach(function(t){
+    var active = y>=t.year && !(t.end && y>=t.end);
+    html+='<div class="treaty'+(active?' active':'')+'"><div class="st">'+(active?'● Berlaku pada '+y:'○ Belum terbentuk / sudah berakhir')+'</div><h4>'+t.name+' ('+t.year+')'+(t.qid?' <span class="qid">'+t.qid+'</span>':'')+'</h4><p><strong>Pihak:</strong> '+t.parties+'</p><p>'+t.note+'</p></div>';
+  });
+  document.getElementById('treatyList').innerHTML=html;
+}
+document.getElementById('yearRange').addEventListener('input',function(e){renderYear(parseInt(e.target.value,10));});
+document.querySelectorAll('.preset').forEach(function(b){b.addEventListener('click',function(){var y=parseInt(b.getAttribute('data-y'),10);document.getElementById('yearRange').value=y;renderYear(y);});});
+renderYear(1914);
+
+/* Property search */
+document.getElementById('propSearch').addEventListener('input',function(e){
+  var q=e.target.value.toLowerCase(), any=false;
+  document.querySelectorAll('#propTable tbody tr').forEach(function(tr){
+    var hit=tr.textContent.toLowerCase().indexOf(q)>-1; tr.style.display=hit?'':'none'; if(hit)any=true;
+  });
+  document.getElementById('propEmpty').hidden=any;
+});
+
+/* Query gallery */
+var QUERIES=[
+ {label:"SPARQL 1 · Pemegang jabatan", desc:"Pola qualifier yang benar: tanggal pemerintahan adalah qualifier pq:P580/pq:P582 pada statement p:P39 — bukan properti langsung. Hasil yang diharapkan terverifikasi dari halaman Q501503: Wilhelm I 1871–1888, Frederick III Mar–Jun 1888, Wilhelm II 1888–1918.", code:"# Pemegang jabatan German Emperor (Q501503) beserta masa jabatan\nSELECT ?person ?personLabel ?start ?end WHERE {\n  ?person p:P39 ?stmt .\n  ?stmt ps:P39 wd:Q501503 ;\n        pq:P580 ?start .\n  OPTIONAL { ?stmt pq:P582 ?end . }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". }\n}\nORDER BY ?start"},
+ {label:"SPARQL 2 · Keturunan Victoria", desc:"Dipublikasikan & dijelaskan Histropedia. Catatan mereka: relasi yang hilang memutus path, dan contoh ini mencapai cap 500 baris sehingga sengaja tidak lengkap. Pelajaran: batasi kedalaman 2–3 generasi dan ambil data per orang secara eksplisit.", code:"# Recorded descendants of Queen Victoria; not a complete genealogy.\nSELECT DISTINCT ?item ?itemLabel ?start ?startPrecision ?end ?endPrecision WHERE {\n  wd:Q9439 wdt:P40/wdt:P40* ?item .\n  ?item p:P569 ?birthStatement .\n  ?birthStatement a wikibase:BestRank ; psv:P569 ?birthValue .\n  ?birthValue wikibase:timeValue ?start ;\n              wikibase:timePrecision ?startPrecision .\n  OPTIONAL {\n    ?item p:P570 ?deathStatement .\n    ?deathStatement a wikibase:BestRank ; psv:P570 ?deathValue .\n    ?deathValue wikibase:timeValue ?end ;\n                wikibase:timePrecision ?endPrecision .\n  }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\" . }\n}\nORDER BY ?start ?item\nLIMIT 500"},
+ {label:"SPARQL 3 · Perjanjian", desc:"Dirancang dari properti terverifikasi (P31, P585, P1891), BELUM dieksekusi live. Q131569 (treaty) wajib dicek ulang sebelum loader dijalankan; banyak perjanjian lama tidak punya P585/P1891 lengkap — loader harus mentolerir field kosong.", code:"# Perjanjian (instance of treaty Q131569) dengan penandatangan dan tanggal\nSELECT ?treaty ?treatyLabel ?date ?signatory ?signatoryLabel WHERE {\n  ?treaty wdt:P31 wd:Q131569 ;\n          wdt:P585 ?date ;\n          wdt:P1891 ?signatory .\n  FILTER(?date >= \"1815-01-01T00:00:00Z\"^^xsd:dateTime &&\n         ?date < \"1919-01-01T00:00:00Z\"^^xsd:dateTime)\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". }\n}\nORDER BY ?date\nLIMIT 200"},
+ {label:"Cypher Q1 · Jalur sepupu", desc:"Pertanyaan demo utama. Ingat: jalur ke Nicholas II memerlukan relasi MARRIED/CHILD_OF campuran dan leluhur Denmark — query CHILD_OF saja tidak akan menemukannya.", code:"// Jalur keluarga terpendek antara dua penguasa\nMATCH path = shortestPath(\n  (a:Person {name: 'George V'})-[:CHILD_OF|SIBLING_OF|MARRIED*]-(b:Person {name: 'Wilhelm II'})\n)\nRETURN path;\n\n// Semua penguasa 1914 yang terhubung ke Victoria dalam \u22642 generasi\nMATCH (v:Person {qid: 'Q9439'})<-[:CHILD_OF*1..2]-(p:Person)-[:RULED]->(c:Country)\nWHERE date('1914-06-28') >= p.born AND (p.died IS NULL OR date('1914-06-28') <= p.died)\nRETURN p.name, c.name;"},
+ {label:"Cypher Q2 · Perjanjian berlaku", desc:"Jawaban yang diharapkan: Treaty of London 1839, Triple Alliance 1882, Franco-Russian Alliance 1894, Entente Cordiale 1904, Anglo-Russian Entente 1907. Three Emperors' League 1873 TIDAK muncul — jadikan itu bukti query bekerja.", code:"MATCH (t:Treaty)\nWHERE date('1914-06-28') >= t.valid_from\n  AND (t.valid_to IS NULL OR date('1914-06-28') <= t.valid_to)\nRETURN t.name, t.signed\nORDER BY t.signed;\n\n// + siapa penandatangannya\nMATCH (c:Country)-[s:SIGNED]->(t:Treaty)\nWHERE date('1914-06-28') >= t.valid_from\n  AND (t.valid_to IS NULL OR date('1914-06-28') <= t.valid_to)\nRETURN t.name, collect(c.name) AS signatories;"},
+ {label:"Cypher Q3 · Pewaris takhta", desc:"Edge HEIR_TO adalah kurasi manual (Wikidata tidak punya properti pewaris). Jawaban demo terkuat: Austria-Hungaria — Franz Joseph I → Franz Ferdinand, pewaris yang dibunuh tepat pada 28 Jun 1914.", code:"MATCH (heir:Person)-[h:HEIR_TO]->(c:Country)\nWHERE date('1914-06-28') >= h.from AND (h.to IS NULL OR date('1914-06-28') <= h.to)\nMATCH (ruler:Person)-[r:RULED]->(c)\nWHERE date('1914-06-28') >= r.from AND (r.to IS NULL OR date('1914-06-28') <= r.to)\nRETURN c.name, ruler.name AS ruler, heir.name AS heir, h.basis AS basis, h.confidence AS confidence;"},
+ {label:"Cypher Q4 · Dunia pada tanggal X", desc:"Satu query, parameter $d. UI slider memanggil query ini ulang; node/edge yang tidak berlaku disembunyikan, bukan dihapus. Bandingkan $d = 1913-06-28 vs 1914-06-28 vs 1914-08-04.", code:"// Semua penguasa + aliansi yang berlaku pada $d\nMATCH (p:Person)-[r:RULED]->(c:Country)\nWHERE date($d) >= r.from AND (r.to IS NULL OR date($d) <= r.to)\nWITH p, c\nOPTIONAL MATCH (c)-[a:ALLIED_WITH]-(other:Country)\nWHERE date($d) >= a.from AND (a.to IS NULL OR date($d) <= a.to)\nRETURN c.name AS country, p.name AS ruler, collect(DISTINCT other.name) AS allies_at_date\nORDER BY country;"},
+ {label:"Cypher Q5 · Bonus untuk juri", desc:"Menunjukkan keunggulan graf: negara yang pernah bersekutu lalu berperang melawan negara yang sama.", code:"// \"Musuh terbaru negara Z\": pernah bersekutu, lalu berperang melawannya\nMATCH (z:Country {name: 'Italy'})-[:ALLIED_WITH]-(c:Country),\n      (z)-[:PARTICIPANT_IN]->(w:War)<-[:PARTICIPANT_IN]-(c)\nRETURN DISTINCT c.name, w.name;"},
+ {label:"Cypher N1 · Giyanti — saudara penandatangan", desc:"Nusantara Demo 1a: penandatangan Giyanti dan saudara kandung mereka (anak-anak Amangkurat IV). Edge SIGNED untuk Giyanti diisi manual — Wikidata Q2978493 tidak punya penandatangan.", code:"// Penandatangan Giyanti dan saudara kandung mereka (anak-anak Amangkurat IV)\nMATCH (t:Treaty {name: 'Perjanjian Giyanti'})<-[:SIGNED]-(p:Person)\nMATCH (p)-[:CHILD_OF]->(parent:Person)<-[:CHILD_OF]-(sibling:Person)\nWHERE sibling <> p\nRETURN p.name AS penandatangan, sibling.name AS saudara_kandung,\n       parent.name AS ayah_bersama, t.date AS tanggal_traktat;"},
+ {label:"Cypher N2 · Paman PB III & Said–Mangkubumi", desc:"Nusantara Demo 1b–c: paman Pakubuwono III (hasil yang diharapkan: Hamengkubuwono I / Mangkubumi, adik Pakubuwono II) dan relasi ganda Raden Mas Said — keponakan sekaligus menantu Mangkubumi. Edge MARRIED Said–GKR Bendara tidak ada di Wikidata, diisi manual.", code:"// Paman Pakubuwono III: adik-adik ayahnya (Pakubuwono II)\nMATCH (pb3:Person {name: 'Pakubuwono III'})-[:CHILD_OF]->(pb2:Person)\nMATCH (pb2)<-[:CHILD_OF]-(uncle:Person)\nWHERE uncle <> pb2\nRETURN uncle.name AS paman_PB_III, uncle.aliases AS gelar_lain;\n-- Hasil yang diharapkan: Hamengkubuwono I (Mangkubumi), adik Pakubuwono II\n\n// Keponakan + menantu: Raden Mas Said terhadap Mangkubumi\nMATCH (said:Person {name: 'Mangkunegara I'})-[:CHILD_OF]->(f:Person)\n      -[:CHILD_OF]->(amangkurat:Person {name: 'Amangkurat IV'})\nMATCH (amangkurat)<-[:CHILD_OF]-(mangkubumi:Person {name: 'Hamengkubuwono I'})\nOPTIONAL MATCH (said)-[m:MARRIED]->(istri:Person)-[:CHILD_OF]->(mangkubumi)\nRETURN said.name, mangkubumi.name AS paman, istri.name AS istri_putri_mangkubumi;"},
+ {label:"Cypher N3 · Memerintah di mana pada 1757? + seed", desc:"Nusantara Demo 2: RULED dengan interval tahun. Hasil yang diharapkan: PB III–Surakarta (1749–1788), Hamengkubuwono I–Yogyakarta (1755–1792), Mangkunegara I–Mangkunegaran (1757–1795). Di bawahnya seed minimal dari laporan riset: tanggal Gregorian + presisi + tanggal Jawa; Salatiga date_confidence: 'disputed' (16 vs 17 Mar 1757).", code:"MATCH (p:Person)-[r:RULED]->(c:Country)\nWHERE r.start <= date('1757-12-31')\n  AND (r.end IS NULL OR r.end >= date('1757-01-01'))\nRETURN p.name AS penguasa, c.name AS wilayah,\n       r.start AS mulai, r.end AS selesai, r.date_precision AS presisi\nORDER BY c.name;\n-- Hasil yang diharapkan: PB III–Surakarta (1749–1788),\n--   Hamengkubuwono I–Yogyakarta (1755–1792),\n--   Mangkunegara I–Mangkunegaran (1757–1795)\n\n// Seed minimal (contoh, tanggal Gregorian + presisi):\nCREATE (pb3:Person {qid: 'Q2099707', name: 'Pakubuwono III',\n  aliases: ['Raden Mas Suryadi', 'Pakubuwana III'], born: date('1732-02-24'),\n  died: date('1788-09-26'), born_precision: 'day'});\nCREATE (hb1:Person {qid: 'Q1135417', name: 'Hamengkubuwono I',\n  aliases: ['Raden Mas Sujana', 'Pangeran Mangkubumi'],\n  born: date('1717-08-06'), born_precision: 'day', born_confidence: 'disputed',\n  died: date('1792-03-24')});\nCREATE (giyanti:Treaty {qid: 'Q2978493', name: 'Perjanjian Giyanti',\n  date: date('1755-02-13'), date_javanese: 'AJ 1680'});\nCREATE (salatiga:Treaty {name: 'Perjanjian Salatiga',\n  date: date('1757-03-17'), date_precision: 'day',\n  date_confidence: 'disputed', date_javanese: 'Sabtu Legi, 5 Jumadil Awal AJ 1684'});"}
+];
+var tabsEl=document.getElementById('queryTabs'), cur=0;
+QUERIES.forEach(function(q,i){
+  var b=document.createElement('button'); b.className='tab'; b.textContent=q.label; b.setAttribute('role','tab');
+  b.addEventListener('click',function(){selectQuery(i);}); tabsEl.appendChild(b);
+});
+function selectQuery(i){
+  cur=i;
+  tabsEl.querySelectorAll('.tab').forEach(function(t,j){t.setAttribute('aria-selected', String(j===i));});
+  document.getElementById('queryCode').textContent=QUERIES[i].code;
+  document.getElementById('queryDesc').textContent=QUERIES[i].desc;
+  document.getElementById('copyBtn').textContent='Salin query';
+}
+document.getElementById('copyBtn').addEventListener('click',function(){
+  var btn=this;
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(QUERIES[cur].code).then(function(){btn.textContent='Tersalin ✓';});}
+});
+selectQuery(0);
+</script>
+</body>
+</html>

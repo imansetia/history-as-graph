@@ -4,13 +4,13 @@
 - **R-01** Store tunggal `data/history.rl`, di-commit ke repo, bisa dibuka ulang tanpa jaringan.
 - **R-02** Setiap relasi bertanggal punya `from` (Cypher `date`) dan `to` (`date` atau null = masih berlaku/tidak diketahui berakhir). Interval `[from, to)`.
 - **R-03** Setiap node dan relasi punya `source` (teks/URL) dan `certainty` ∈ {`high`,`medium`,`low`,`disputed`}.
-- **R-04** Era Eropa 1815–1918 berasal dari JSON beku `data/frozen/*.json`, yang dibuat oleh skrip pengambil Wikidata (SPARQL) yang dicatat query-nya. Build `.rl` deterministik dari JSON beku.
-- **R-05** Era Nusantara ±20 node, perpecahan Mataram (Giyanti 1755), dari `data/curated/nusantara.json` yang ditulis tangan, dengan sumber per fakta.
+- **R-04** Era Eropa 1815–1918 berasal dari JSON beku `data/frozen/*.json`, yang dibuat oleh skrip pengambil Wikidata (SPARQL) yang dicatat query-nya, ditambah `data/curated/europe_curated.json` untuk fakta yang tidak ada di Wikidata (D-05). Build `.rl` deterministik dari kedua JSON itu.
+- **R-05** Era Nusantara 1740–1800, perpecahan Mataram (Giyanti 13 Feb 1755, Salatiga 17 Mar 1757), dari `data/curated/nusantara.json` yang ditulis tangan, dengan sumber per fakta.
 - **R-06** Presisi tanggal disimpan (`from_precision`/`to_precision` ∈ {`day`,`month`,`year`}) karena Wikidata & sumber Nusantara sering hanya tahun.
 - **R-07** Rebuild = satu perintah: `python -m hag.build` → menghapus & membuat ulang `data/history.rl` dari JSON. Idempoten.
 
 ## Query
-- **R-10** 7 query galeri (lihat `docs/research/` — BELUM ADA; daftar DRAFT di `02-design.md`), masing-masing file `.cypher` di `queries/`, dengan judul, pertanyaan sejarahnya, parameter, dan hasil yang diharapkan.
+- **R-10** 7 query galeri G1–G7 (daftar di `02-design.md`), masing-masing file `.cypher` di `queries/`, dengan judul, pertanyaan sejarahnya, parameter, dan hasil yang diharapkan.
 - **R-11** Query "dunia pada tanggal X" memakai predikat tanggal pada edge (R-02), bukan replay.
 - **R-12** Setiap query galeri punya tes pytest yang memeriksa minimal satu fakta hasil terhadap data beku.
 
