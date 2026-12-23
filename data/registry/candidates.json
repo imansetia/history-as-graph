@@ -1,3 +1,10130 @@
 {
- "candidates": []
+ "candidates": [
+  {
+   "id": "seed:banda",
+   "names": [
+    {
+     "text": "Banda",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:banda"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:kampar",
+   "names": [
+    {
+     "text": "Kampar",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:kampar"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:kei",
+   "names": [
+    {
+     "text": "Kei",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:kei"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:kutai-kertanegara",
+   "names": [
+    {
+     "text": "Kutai Kertanegara",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:kutai-kertanegara"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:medang",
+   "names": [
+    {
+     "text": "Medang",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:medang"
+   ],
+   "region_guess": "jawa",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:misool",
+   "names": [
+    {
+     "text": "Misool",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:misool"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:onin-fakfak",
+   "names": [
+    {
+     "text": "Onin",
+     "lang": "id"
+    },
+    {
+     "text": "Fakfak",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:onin-fakfak"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:pane",
+   "names": [
+    {
+     "text": "Pane",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:pane"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:raja-ampat",
+   "names": [
+    {
+     "text": "Raja Ampat",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:raja-ampat"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:sangir",
+   "names": [
+    {
+     "text": "Sangir",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:sangir"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:seram",
+   "names": [
+    {
+     "text": "Seram",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:seram"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:talaud",
+   "names": [
+    {
+     "text": "Talaud",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:talaud"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:waigeo",
+   "names": [
+    {
+     "text": "Waigeo",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:waigeo"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:warmadewa",
+   "names": [
+    {
+     "text": "Warmadewa",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:warmadewa"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q55",
+   "names": [
+    {
+     "text": "(Netherlands)",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q55",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1811,
+    "latest": 1811,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 2024,
+    "latest": 2024,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q252",
+   "names": [
+    {
+     "text": "Republic of Indonesia",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q252",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1946,
+    "latest": 1946,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 2024,
+    "latest": 2024,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q334",
+   "names": [
+    {
+     "text": "Republic of Singapore",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q334",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1967,
+    "latest": 1967,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 2024,
+    "latest": 2024,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q574",
+   "names": [
+    {
+     "text": "East Timor",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q574",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 2006,
+    "latest": 2006,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 2024,
+    "latest": 2024,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q695",
+   "names": [
+    {
+     "text": "Palau",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q695",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1996,
+    "latest": 1996,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 2024,
+    "latest": 2024,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q833",
+   "names": [
+    {
+     "text": "Malaysia",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q833",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1963,
+    "latest": 1963,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 2024,
+    "latest": 2024,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q921",
+   "names": [
+    {
+     "text": "Sultanate of Brunei",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q921",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1987,
+    "latest": 1987,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 2024,
+    "latest": 2024,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q7590",
+   "names": [
+    {
+     "text": "transport",
+     "lang": "en"
+    },
+    {
+     "text": "transportasi",
+     "lang": "id"
+    },
+    {
+     "text": "transportation",
+     "lang": "en"
+    },
+    {
+     "text": "delivery",
+     "lang": "en"
+    },
+    {
+     "text": "transit",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q7590",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q21203",
+   "names": [
+    {
+     "text": "Aruba",
+     "lang": "en"
+    },
+    {
+     "text": "Island of Aruba",
+     "lang": "en"
+    },
+    {
+     "text": "Country of Aruba",
+     "lang": "en"
+    },
+    {
+     "text": "aw",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q21203",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1986,
+    "latest": 1986,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 2024,
+    "latest": 2024,
+    "via": "cliopatria"
+   },
+   "coord": [
+    -69.975,
+    12.515
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q27842",
+   "names": [
+    {
+     "text": "Kingdom of Singapura",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q27842",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1305,
+    "latest": 1305,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 1401,
+    "latest": 1401,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q33788",
+   "names": [
+    {
+     "text": "New Caledonia",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q33788",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1856,
+    "latest": 1856,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 1859,
+    "latest": 1859,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q46652",
+   "names": [
+    {
+     "text": "Malacca sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Malaka",
+     "lang": "id"
+    },
+    {
+     "text": "Sultanate of Malacca",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q46652",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:malaka"
+   ],
+   "region_guess": "perbatasan",
+   "start_raw": {
+    "earliest": 1400,
+    "latest": 1400,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1511,
+    "latest": 1511,
+    "via": "wikidata"
+   },
+   "coord": [
+    102.38444444,
+    2.18888889
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q49322",
+   "names": [
+    {
+     "text": "Sultanate of Demak",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Demak",
+     "lang": "id"
+    },
+    {
+     "text": "Demak Sultanate",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q49322",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:demak"
+   ],
+   "region_guess": "jawa",
+   "start_raw": {
+    "earliest": 1475,
+    "latest": 1475,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1548,
+    "latest": 1548,
+    "via": "wikidata"
+   },
+   "coord": [
+    110.634,
+    -6.88361
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q49326",
+   "names": [
+    {
+     "text": "Majapahit",
+     "lang": "en"
+    },
+    {
+     "text": "Majapahit Empire",
+     "lang": "en"
+    },
+    {
+     "text": "Majapahit empire",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Majapahit",
+     "lang": "id"
+    },
+    {
+     "text": "Kekaisaran Majapahit",
+     "lang": "id"
+    },
+    {
+     "text": "Imperium Majapahit",
+     "lang": "id"
+    },
+    {
+     "text": "Karaton Majapahit",
+     "lang": "id"
+    },
+    {
+     "text": "Kemaharajaan Majapahit",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q49326",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:majapahit"
+   ],
+   "region_guess": "jawa",
+   "start_raw": {
+    "earliest": 1293,
+    "latest": 1293,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1527,
+    "latest": 1527,
+    "via": "wikidata"
+   },
+   "coord": [
+    112.5,
+    -7.7
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q80702",
+   "names": [
+    {
+     "text": "Spanish Empire",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q80702",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1516,
+    "latest": 1516,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 1879,
+    "latest": 1879,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q159766",
+   "names": [
+    {
+     "text": "Dutch East India Company",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q159766",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1600,
+    "latest": 1600,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 1799,
+    "latest": 1799,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q185682",
+   "names": [
+    {
+     "text": "French Indochina",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q185682",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1860,
+    "latest": 1860,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 1955,
+    "latest": 1955,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q185944",
+   "names": [
+    {
+     "text": "Kelantan",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q185944",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1762,
+    "latest": 1762,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 1904,
+    "latest": 1904,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q188161",
+   "names": [
+    {
+     "text": "Dutch East Indies",
+     "lang": "en"
+    },
+    {
+     "text": "Hindia Belanda",
+     "lang": "id"
+    },
+    {
+     "text": "Netherlands East Indies",
+     "lang": "en"
+    },
+    {
+     "text": "Dutch Indies",
+     "lang": "en"
+    },
+    {
+     "text": "Nederlands-Indië",
+     "lang": "en"
+    },
+    {
+     "text": "Netherlands Indies",
+     "lang": "en"
+    },
+    {
+     "text": "Insulinde",
+     "lang": "en"
+    },
+    {
+     "text": "Hindia Timur",
+     "lang": "id"
+    },
+    {
+     "text": "Hindia Timur Belanda",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q188161",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1800,
+    "latest": 1800,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1949,
+    "latest": 1949,
+    "via": "wikidata"
+   },
+   "coord": [
+    120,
+    -5
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q200464",
+   "names": [
+    {
+     "text": "Portuguese Colonies",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q200464",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1564,
+    "latest": 1564,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 1910,
+    "latest": 1910,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q208485",
+   "names": [
+    {
+     "text": "scorched earth",
+     "lang": "en"
+    },
+    {
+     "text": "Bumi hangus",
+     "lang": "id"
+    },
+    {
+     "text": "scorched-earth policy",
+     "lang": "en"
+    },
+    {
+     "text": "scorched-earth strategy",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q208485",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q213467",
+   "names": [
+    {
+     "text": "Kedah-Perlis District",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q213467",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1842,
+    "latest": 1842,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 1910,
+    "latest": 1910,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q213893",
+   "names": [
+    {
+     "text": "Negeri Sembilan",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q213893",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1775,
+    "latest": 1775,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 1894,
+    "latest": 1894,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q234197",
+   "names": [
+    {
+     "text": "Srivijaya",
+     "lang": "en"
+    },
+    {
+     "text": "Sriwijaya",
+     "lang": "id"
+    },
+    {
+     "text": "Siwichai",
+     "lang": "en"
+    },
+    {
+     "text": "Srey Vichey",
+     "lang": "en"
+    },
+    {
+     "text": "Shih-li-fo-shih",
+     "lang": "en"
+    },
+    {
+     "text": "San-fo-ch'i",
+     "lang": "en"
+    },
+    {
+     "text": "Sri Wijaya",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Srivijaya",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Sriwijaya",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q234197",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:sriwijaya"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": {
+    "earliest": 650,
+    "latest": 650,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1377,
+    "latest": 1377,
+    "via": "wikidata"
+   },
+   "coord": [
+    102,
+    0
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q248572",
+   "names": [
+    {
+     "text": "Sultanate of Maguindanao",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q248572",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1521,
+    "latest": 1521,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 1852,
+    "latest": 1852,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q287996",
+   "names": [
+    {
+     "text": "Kingdom of Blambangan",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Blambangan",
+     "lang": "id"
+    },
+    {
+     "text": "Blambangan Kingdom",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q287996",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1519,
+    "latest": 1519,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 1743,
+    "latest": 1743,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q402145",
+   "names": [
+    {
+     "text": "Mataram Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kasunanan Mataram",
+     "lang": "id"
+    },
+    {
+     "text": "Mataram",
+     "lang": "en"
+    },
+    {
+     "text": "Islamic Mataram Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Sultanate of Mataram",
+     "lang": "en"
+    },
+    {
+     "text": "Mataram Islam",
+     "lang": "id"
+    },
+    {
+     "text": "Negara Mataram",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q402145",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:mataram-islam"
+   ],
+   "region_guess": "jawa",
+   "start_raw": {
+    "earliest": 1586,
+    "latest": 1586,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1755,
+    "latest": 1755,
+    "via": "wikidata"
+   },
+   "coord": [
+    110.36444444444444,
+    -7.801388888888889
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q402580",
+   "names": [
+    {
+     "text": "Mataram kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Mataram",
+     "lang": "id"
+    },
+    {
+     "text": "Mataram",
+     "lang": "en"
+    },
+    {
+     "text": "ancient Mataram",
+     "lang": "en"
+    },
+    {
+     "text": "kingdom of Mataram",
+     "lang": "en"
+    },
+    {
+     "text": "Mataram Kuno",
+     "lang": "id"
+    },
+    {
+     "text": "Mataram Kingdom",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q402580",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:mataram-kuno"
+   ],
+   "region_guess": "jawa",
+   "start_raw": {
+    "earliest": 716,
+    "latest": 716,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1016,
+    "latest": 1016,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q422065",
+   "names": [
+    {
+     "text": "Sultanate of Sulu",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q422065",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1459,
+    "latest": 1459,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 1879,
+    "latest": 1879,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q454941",
+   "names": [
+    {
+     "text": "Amarasi",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Amarasi",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q454941",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1601,
+    "latest": 1700,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1752,
+    "latest": 1752,
+    "via": "wikidata"
+   },
+   "coord": [
+    124.46666667,
+    -9.81666667
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q523435",
+   "names": [
+    {
+     "text": "United States of Indonesia",
+     "lang": "en"
+    },
+    {
+     "text": "Republik Indonesia Serikat",
+     "lang": "id"
+    },
+    {
+     "text": "United Republic of Indonesia",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q523435",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1949,
+    "latest": 1949,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1950,
+    "latest": 1950,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q584435",
+   "names": [
+    {
+     "text": "Patani Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Patani",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q584435",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:patani"
+   ],
+   "region_guess": "perbatasan",
+   "start_raw": {
+    "earliest": 1516,
+    "latest": 1516,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1902,
+    "latest": 1902,
+    "via": "wikidata"
+   },
+   "coord": [
+    101.03333333333333,
+    6.5
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q638626",
+   "names": [
+    {
+     "text": "banjar",
+     "lang": "en"
+    },
+    {
+     "text": "banjar (organisasi sosial)",
+     "lang": "id"
+    },
+    {
+     "text": "Banjar (Bali)",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q638626",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:banjar"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q646374",
+   "names": [
+    {
+     "text": "French India",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q646374",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1673,
+    "latest": 1673,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 1847,
+    "latest": 1847,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q734024",
+   "names": [
+    {
+     "text": "Sultanate of Langkat",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Langkat",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q734024",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:langkat"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": [
+    98.4247,
+    3.91139
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q734867",
+   "names": [
+    {
+     "text": "Banten Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Banten",
+     "lang": "id"
+    },
+    {
+     "text": "Sultanate of Banten",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q734867",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:banten"
+   ],
+   "region_guess": "jawa",
+   "start_raw": {
+    "earliest": 1527,
+    "latest": 1527,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1813,
+    "latest": 1813,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q756895",
+   "names": [
+    {
+     "text": "Kediri",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Kadiri",
+     "lang": "id"
+    },
+    {
+     "text": "Kadiri",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Panjalu Kadiri",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Kediri",
+     "lang": "id"
+    },
+    {
+     "text": "Kediri Kingdom",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q756895",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:kediri"
+   ],
+   "region_guess": "jawa",
+   "start_raw": {
+    "earliest": 1045,
+    "latest": 1045,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1221,
+    "latest": 1221,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q825501",
+   "names": [
+    {
+     "text": "obi",
+     "lang": "en"
+    },
+    {
+     "text": "Obi",
+     "lang": "id"
+    },
+    {
+     "text": "Obis",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q825501",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:obi"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q887803",
+   "names": [
+    {
+     "text": "Sultanate of Brunei",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q887803",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1363,
+    "latest": 1363,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 1889,
+    "latest": 1889,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q892292",
+   "names": [
+    {
+     "text": "Bone Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Bone",
+     "lang": "id"
+    },
+    {
+     "text": "Sultanate of Bone",
+     "lang": "en"
+    },
+    {
+     "text": "Kingdom of Boni",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Bone",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Bone",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q892292",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:bone"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": {
+    "earliest": 1330,
+    "latest": 1330,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1946,
+    "latest": 1946,
+    "via": "wikidata"
+   },
+   "coord": [
+    120.32972222,
+    -4.53861111
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q941881",
+   "names": [
+    {
+     "text": "Netherlands New Guinea",
+     "lang": "en"
+    },
+    {
+     "text": "Nugini Belanda",
+     "lang": "id"
+    },
+    {
+     "text": "Nederlands-Nieuw-Guinea",
+     "lang": "en"
+    },
+    {
+     "text": "Dutch New Guinea",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q941881",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1949,
+    "latest": 1949,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1962,
+    "latest": 1962,
+    "via": "wikidata"
+   },
+   "coord": [
+    140.71666666666667,
+    -2.533333333333333
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q1026402",
+   "names": [
+    {
+     "text": "Meulaboh",
+     "lang": "en"
+    },
+    {
+     "text": "Kota Meulaboh, Aceh Barat",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q1026402",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": [
+    96.116666666667,
+    4.1333333333333
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q1061057",
+   "names": [
+    {
+     "text": "Aceh Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Aceh",
+     "lang": "id"
+    },
+    {
+     "text": "Aceh Darussalam",
+     "lang": "en"
+    },
+    {
+     "text": "Kingdom of Aceh Darussalam",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Aceh Darussalam",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Aceh",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Aceh Darussalam",
+     "lang": "id"
+    },
+    {
+     "text": "Sultanate of Aceh",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q1061057",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:aceh"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": {
+    "earliest": 1496,
+    "latest": 1496,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1903,
+    "latest": 1903,
+    "via": "wikidata"
+   },
+   "coord": [
+    95.31667,
+    5.55
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q1150344",
+   "names": [
+    {
+     "text": "Johor Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Johor-Riau-Lingga",
+     "lang": "id"
+    },
+    {
+     "text": "Sultanate of Johor-Riau",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Johor-Riau",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan johor",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Riau-Johor",
+     "lang": "id"
+    },
+    {
+     "text": "Sultanate of Johor",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q1150344",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:johor"
+   ],
+   "region_guess": "perbatasan",
+   "start_raw": {
+    "earliest": 1528,
+    "latest": 1528,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1946,
+    "latest": 1946,
+    "via": "wikidata"
+   },
+   "coord": [
+    103.72638888888889,
+    1.4794444444444443
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q1192437",
+   "names": [
+    {
+     "text": "State of East Sumatra",
+     "lang": "en"
+    },
+    {
+     "text": "Negara Sumatera Timur",
+     "lang": "id"
+    },
+    {
+     "text": "East Sumatra",
+     "lang": "en"
+    },
+    {
+     "text": "Sumatera Timur",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q1192437",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1947,
+    "latest": 1947,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1950,
+    "latest": 1950,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q1317579",
+   "names": [
+    {
+     "text": "Kedah Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Kedah",
+     "lang": "id"
+    },
+    {
+     "text": "Sultanate of Kedah",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q1317579",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:kedah"
+   ],
+   "region_guess": "perbatasan",
+   "start_raw": {
+    "earliest": 1136,
+    "latest": 1136,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1909,
+    "latest": 1909,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q1408641",
+   "names": [
+    {
+     "text": "Sultanate of Gowa",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Gowa",
+     "lang": "id"
+    },
+    {
+     "text": "Kingdom of Gowa",
+     "lang": "en"
+    },
+    {
+     "text": "Gowa-Tallo",
+     "lang": "en"
+    },
+    {
+     "text": "Sultanate of Goa",
+     "lang": "en"
+    },
+    {
+     "text": "Kingdom of Goa",
+     "lang": "en"
+    },
+    {
+     "text": "Sultanate of Gowa-Tallo",
+     "lang": "en"
+    },
+    {
+     "text": "Makassar Kingdom",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q1408641",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:gowa"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": {
+    "earliest": 1320,
+    "latest": 1320,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1911,
+    "latest": 1911,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q1414395",
+   "names": [
+    {
+     "text": "Republic of South Maluku",
+     "lang": "en"
+    },
+    {
+     "text": "Republik Maluku Selatan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q1414395",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1950,
+    "latest": 1950,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1963,
+    "latest": 1963,
+    "via": "wikidata"
+   },
+   "coord": [
+    128.1,
+    -3.6166669444444444
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q1469742",
+   "names": [
+    {
+     "text": "Sunda Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Sunda",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q1469742",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:sunda"
+   ],
+   "region_guess": "jawa",
+   "start_raw": {
+    "earliest": 669,
+    "latest": 669,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1579,
+    "latest": 1579,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q1479726",
+   "names": [
+    {
+     "text": "Federation of Malaya",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q1479726",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1958,
+    "latest": 1958,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 1962,
+    "latest": 1962,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q1658411",
+   "names": [
+    {
+     "text": "Kingdom of Sarawak",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q1658411",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1842,
+    "latest": 1842,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 1946,
+    "latest": 1946,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q1660566",
+   "names": [
+    {
+     "text": "Sultanate of Banjar",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Banjar",
+     "lang": "id"
+    },
+    {
+     "text": "Sultanate of Banjarmasin",
+     "lang": "en"
+    },
+    {
+     "text": "Kingdom of Banjar",
+     "lang": "en"
+    },
+    {
+     "text": "Banjar Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kingdom of Kayu Tangi",
+     "lang": "en"
+    },
+    {
+     "text": "Sultanato de Banjar",
+     "lang": "en"
+    },
+    {
+     "text": "Banjar",
+     "lang": "en"
+    },
+    {
+     "text": "Kasultanan Banjar",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Banjarmasin",
+     "lang": "id"
+    },
+    {
+     "text": "Diraja Banjar",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Banjar",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Kayu Tangi",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q1660566",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:banjar"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": {
+    "earliest": 1526,
+    "latest": 1526,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1860,
+    "latest": 1860,
+    "via": "wikidata"
+   },
+   "coord": [
+    114.77378148888889,
+    -3.3220047805555555
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q1679856",
+   "names": [
+    {
+     "text": "Jambi Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Jambi",
+     "lang": "id"
+    },
+    {
+     "text": "Sultanate of Jambi",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q1679856",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:jambi"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": {
+    "earliest": 1615,
+    "latest": 1615,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1904,
+    "latest": 1904,
+    "via": "wikidata"
+   },
+   "coord": [
+    103.61,
+    -1.59
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q1794655",
+   "names": [
+    {
+     "text": "Kutai",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Kutai Tua",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Kutai Martadipura",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Kutai",
+     "lang": "id"
+    },
+    {
+     "text": "Kutai Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Sultanate of Kutai Kartanegara",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q1794655",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:kutai-martadipura"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": {
+    "earliest": 301,
+    "latest": 400,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1844,
+    "latest": 1844,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q1853386",
+   "names": [
+    {
+     "text": "Mangkunegaran",
+     "lang": "en"
+    },
+    {
+     "text": "Praja Mangkunegaran",
+     "lang": "id"
+    },
+    {
+     "text": "Mangkoenegaran",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q1853386",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:mangkunegaran"
+   ],
+   "region_guess": "jawa",
+   "start_raw": {
+    "earliest": 1757,
+    "latest": 1757,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1945,
+    "latest": 1945,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q1995514",
+   "names": [
+    {
+     "text": "Noimuti",
+     "lang": "cs"
+    }
+   ],
+   "qid": "Q1995514",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": [
+    124.465318,
+    -9.567309
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q2029522",
+   "names": [
+    {
+     "text": "Ternate Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Ternate",
+     "lang": "id"
+    },
+    {
+     "text": "Sultanate of Ternate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Muslim Ternate",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q2029522",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:ternate"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": {
+    "earliest": 1257,
+    "latest": 1257,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1946,
+    "latest": 1946,
+    "via": "wikidata"
+   },
+   "coord": [
+    127.36666666667,
+    0.78333333333333
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q2030015",
+   "names": [
+    {
+     "text": "Sultanate of Deli",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Deli",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Deli",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Melayu Deli",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q2030015",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:deli"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": {
+    "earliest": 1632,
+    "latest": 1632,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1946,
+    "latest": 1946,
+    "via": "wikidata"
+   },
+   "coord": [
+    99,
+    2
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q2040947",
+   "names": [
+    {
+     "text": "Kerajaan Inderagiri",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Indragiri",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Indragiri",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q2040947",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:indragiri"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": {
+    "earliest": 1347,
+    "latest": 1347,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1945,
+    "latest": 1945,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q2060657",
+   "names": [
+    {
+     "text": "Singhasari Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Singhasari",
+     "lang": "id"
+    },
+    {
+     "text": "Hindu-Budhist Kingdom in Java",
+     "lang": "en"
+    },
+    {
+     "text": "kerajaan Singasari",
+     "lang": "id"
+    },
+    {
+     "text": "kerajaan Tumapel",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q2060657",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:singhasari"
+   ],
+   "region_guess": "jawa",
+   "start_raw": {
+    "earliest": 1222,
+    "latest": 1222,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1292,
+    "latest": 1292,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q2077648",
+   "names": [
+    {
+     "text": "Sultanate of Cirebon",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Cirebon",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Cirebon",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q2077648",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:cirebon"
+   ],
+   "region_guess": "jawa",
+   "start_raw": {
+    "earliest": 1447,
+    "latest": 1447,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1677,
+    "latest": 1677,
+    "via": "wikidata"
+   },
+   "coord": [
+    108.5575,
+    -6.707222222222223
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q2114397",
+   "names": [
+    {
+     "text": "Yogyakarta Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Ngayogyakarta Hadiningrat",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Yogyakarta",
+     "lang": "id"
+    },
+    {
+     "text": "Sultan of Yogyakarta",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q2114397",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:yogyakarta"
+   ],
+   "region_guess": "jawa",
+   "start_raw": {
+    "earliest": 1755,
+    "latest": 1755,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1950,
+    "latest": 1950,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q2122499",
+   "names": [
+    {
+     "text": "Surakarta Sunanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesunanan Surakarta",
+     "lang": "id"
+    },
+    {
+     "text": "Sunanate of Surakarta",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q2122499",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class"
+   ],
+   "seed_refs": [
+    "seed:surakarta"
+   ],
+   "region_guess": "jawa",
+   "start_raw": {
+    "earliest": 1745,
+    "latest": 1745,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1946,
+    "latest": 1946,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q2247225",
+   "names": [
+    {
+     "text": "Tarumanagara",
+     "lang": "en"
+    },
+    {
+     "text": "Taruma Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Taruma",
+     "lang": "en"
+    },
+    {
+     "text": "Tarumanegara",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Tarumanegara",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Taruma",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Tarumanagara",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Taruma Negara",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q2247225",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:tarumanagara"
+   ],
+   "region_guess": "jawa",
+   "start_raw": {
+    "earliest": 450,
+    "latest": 459,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 669,
+    "latest": 669,
+    "via": "wikidata"
+   },
+   "coord": [
+    106.9,
+    -6.333333333333333
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q2300884",
+   "names": [
+    {
+     "text": "Sonbai",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q2300884",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q2320075",
+   "names": [
+    {
+     "text": "Malaya",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q2320075",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1294,
+    "latest": 1294,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 1351,
+    "latest": 1351,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q2382674",
+   "names": [
+    {
+     "text": "State of the Republic of Indonesia",
+     "lang": "en"
+    },
+    {
+     "text": "Negara Bagian Republik Indonesia",
+     "lang": "id"
+    },
+    {
+     "text": "Republic of Indonesia (1949–50)",
+     "lang": "en"
+    },
+    {
+     "text": "Negara Republik Indonesia",
+     "lang": "id"
+    },
+    {
+     "text": "Negara Repoeblik Indonesia",
+     "lang": "id"
+    },
+    {
+     "text": "NBRI",
+     "lang": "id"
+    },
+    {
+     "text": "NB RI",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q2382674",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1949,
+    "latest": 1949,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1950,
+    "latest": 1950,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q2390716",
+   "names": [
+    {
+     "text": "Kingdom of Pajang",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Pajang",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Pajang",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q2390716",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:pajang"
+   ],
+   "region_guess": "jawa",
+   "start_raw": {
+    "earliest": 1568,
+    "latest": 1568,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1586,
+    "latest": 1586,
+    "via": "wikidata"
+   },
+   "coord": [
+    110.78555556,
+    -7.57416667
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q2625496",
+   "names": [
+    {
+     "text": "State of East Indonesia",
+     "lang": "en"
+    },
+    {
+     "text": "Negara Indonesia Timur",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q2625496",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1946,
+    "latest": 1946,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1950,
+    "latest": 1950,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q2634240",
+   "names": [
+    {
+     "text": "Asahan Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Asahan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q2634240",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:asahan"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": {
+    "earliest": 1630,
+    "latest": 1630,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1946,
+    "latest": 1946,
+    "via": "wikidata"
+   },
+   "coord": [
+    99.1667,
+    3
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q2649311",
+   "names": [
+    {
+     "text": "Sultanate of Perak",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q2649311",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1529,
+    "latest": 1529,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 1876,
+    "latest": 1876,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q2673941",
+   "names": [
+    {
+     "text": "Salakanagara",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q2673941",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q2817348",
+   "names": [
+    {
+     "text": "Bima Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Bima",
+     "lang": "id"
+    },
+    {
+     "text": "Sultanate of Bima",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q2817348",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:bima"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": {
+    "earliest": 1621,
+    "latest": 1621,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1958,
+    "latest": 1958,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q2988765",
+   "names": [
+    {
+     "text": "Sultanate of Siak Sri Indrapura",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Siak Sri Inderapura",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Siak",
+     "lang": "id"
+    },
+    {
+     "text": "Siak Sri Inderapura",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Siak",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Siak Sri Indrapura",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Siak Sri Inderapura",
+     "lang": "id"
+    },
+    {
+     "text": "Siak Sri Indrapura",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q2988765",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:siak"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": {
+    "earliest": 1723,
+    "latest": 1723,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1946,
+    "latest": 1946,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q3048747",
+   "names": [
+    {
+     "text": "Pontianak Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Pontianak",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Kadriah",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Pontianak",
+     "lang": "id"
+    },
+    {
+     "text": "Pontianak Kadriyah Sultanate",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q3048747",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:pontianak"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": {
+    "earliest": 1771,
+    "latest": 1771,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1950,
+    "latest": 1950,
+    "via": "wikidata"
+   },
+   "coord": [
+    109.341389,
+    -0.020556
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q3106846",
+   "names": [
+    {
+     "text": "Wajo Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Wajo",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Wajo",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q3106846",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:wajo"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": {
+    "earliest": 1401,
+    "latest": 1500,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1906,
+    "latest": 1906,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q3109927",
+   "names": [
+    {
+     "text": "Sultanate of Sambas",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Sambas",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q3109927",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:sambas"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": {
+    "earliest": 1609,
+    "latest": 1609,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1956,
+    "latest": 1956,
+    "via": "wikidata"
+   },
+   "coord": [
+    109.3,
+    1.35
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q3112053",
+   "names": [
+    {
+     "text": "Melayu",
+     "lang": "en"
+    },
+    {
+     "text": "Melayu empire",
+     "lang": "en"
+    },
+    {
+     "text": "Malayu kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Malayu empire",
+     "lang": "en"
+    },
+    {
+     "text": "Malay kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Malay empire",
+     "lang": "en"
+    },
+    {
+     "text": "Kingdom of Melayu",
+     "lang": "en"
+    },
+    {
+     "text": "Melayu kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Melayu Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kemaharajaan Melayu",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Malayu",
+     "lang": "id"
+    },
+    {
+     "text": "Kemaharajaan Malayu",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Jambi",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Damasraya",
+     "lang": "id"
+    },
+    {
+     "text": "Melayupura",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q3112053",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:jambi",
+    "seed:melayu"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": {
+    "earliest": 671,
+    "latest": 671,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1347,
+    "latest": 1347,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q3177663",
+   "names": [
+    {
+     "text": "Pakualaman",
+     "lang": "en"
+    },
+    {
+     "text": "Puro Pakualaman",
+     "lang": "id"
+    },
+    {
+     "text": "Kadipaten Pakualaman",
+     "lang": "id"
+    },
+    {
+     "text": "Kadipaten Pakualamanan",
+     "lang": "id"
+    },
+    {
+     "text": "Paku Alaman",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q3177663",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:pakualaman"
+   ],
+   "region_guess": "jawa",
+   "start_raw": null,
+   "end_raw": {
+    "earliest": 1950,
+    "latest": 1950,
+    "via": "wikidata"
+   },
+   "coord": [
+    110.37680272686126,
+    -7.8008076625068385
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q3177676",
+   "names": [
+    {
+     "text": "Pakuan Pajajaran",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q3177676",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q3177715",
+   "names": [
+    {
+     "text": "Pagaruyung Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Pagaruyung",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Pagaruyung",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Minangkabau",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Malayapura",
+     "lang": "id"
+    },
+    {
+     "text": "Pagaruyung",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Pagarruyung",
+     "lang": "id"
+    },
+    {
+     "text": "Pagaruyung Darul Qarar",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q3177715",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:pagaruyung-minangkabau"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": {
+    "earliest": 1347,
+    "latest": 1347,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1833,
+    "latest": 1833,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q3233989",
+   "names": [
+    {
+     "text": "Lanfang Republic",
+     "lang": "en"
+    },
+    {
+     "text": "Republik Lanfang",
+     "lang": "id"
+    },
+    {
+     "text": "Lanfang",
+     "lang": "en"
+    },
+    {
+     "text": "Lanfong Republic",
+     "lang": "en"
+    },
+    {
+     "text": "Lanfong",
+     "lang": "en"
+    },
+    {
+     "text": "Kongsi Lanfong",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q3233989",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1777,
+    "latest": 1777,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1884,
+    "latest": 1884,
+    "via": "wikidata"
+   },
+   "coord": [
+    109.339994,
+    0.348043
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q3284315",
+   "names": [
+    {
+     "text": "Samudra Pasai",
+     "lang": "en"
+    },
+    {
+     "text": "Sultanate of Samudra Pasai",
+     "lang": "en"
+    },
+    {
+     "text": "Samudra Pasai Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Sumadera Pasai",
+     "lang": "en"
+    },
+    {
+     "text": "Samudera Pasai",
+     "lang": "id"
+    },
+    {
+     "text": "Samudera-Pasai",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Pasai",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan samudra pasai",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Pasai",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Samudera Pasai",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Samudera Pasai",
+     "lang": "id"
+    },
+    {
+     "text": "Samudera Pasai Sultanate",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q3284315",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:samudra-pasai"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": {
+    "earliest": 1267,
+    "latest": 1267,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1521,
+    "latest": 1521,
+    "via": "wikidata"
+   },
+   "coord": [
+    97.2005618,
+    5.1340555
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q3403538",
+   "names": [
+    {
+     "text": "Kwaluh",
+     "lang": "ca"
+    },
+    {
+     "text": "Principauté de Kualuh",
+     "lang": "fr"
+    }
+   ],
+   "qid": "Q3403538",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1868,
+    "latest": 1868,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1945,
+    "latest": 1945,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q3446211",
+   "names": [
+    {
+     "text": "Paser Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Paser",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Pasir",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q3446211",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:paser"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": {
+    "earliest": 1516,
+    "latest": 1516,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1908,
+    "latest": 1908,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q3446232",
+   "names": [
+    {
+     "text": "Tanjungpura Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Tanjungpura",
+     "lang": "id"
+    },
+    {
+     "text": "Bakulapura",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Sukadana",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Bakulapura",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Matan",
+     "lang": "id"
+    },
+    {
+     "text": "Sultanate of Sukadana",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q3446232",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1619,
+    "latest": 1619,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 1833,
+    "latest": 1833,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q3503548",
+   "names": [
+    {
+     "text": "Sultanate of Bulungan",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Bulungan",
+     "lang": "id"
+    },
+    {
+     "text": "Berau Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Bulongan",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Bulungan",
+     "lang": "id"
+    },
+    {
+     "text": "Sultan Bulungan",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan bulungan",
+     "lang": "id"
+    },
+    {
+     "text": "Kingdom of Bulungan",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q3503548",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:berau",
+    "seed:bulungan"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": {
+    "earliest": 1731,
+    "latest": 1731,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1964,
+    "latest": 1964,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q3503553",
+   "names": [
+    {
+     "text": "Riau-Lingga Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Lingga",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Lingga-Riau",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Riau Lingga",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan riau-lingga",
+     "lang": "id"
+    },
+    {
+     "text": "KERAJAAN RIAU-LINGGA",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Riau-Lingga",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q3503553",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:riau-lingga"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": {
+    "earliest": 1819,
+    "latest": 1819,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1911,
+    "latest": 1911,
+    "via": "wikidata"
+   },
+   "coord": [
+    104.553183,
+    0.981666
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q3503555",
+   "names": [
+    {
+     "text": "Palembang Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Palembang",
+     "lang": "id"
+    },
+    {
+     "text": "Palembang Darussalam",
+     "lang": "id"
+    },
+    {
+     "text": "Sultanate of Palembang",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q3503555",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:palembang"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": {
+    "earliest": 1459,
+    "latest": 1459,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 1821,
+    "latest": 1821,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q3503559",
+   "names": [
+    {
+     "text": "Sultanate of Serdang",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Serdang",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan serdang",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q3503559",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:serdang"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": {
+    "earliest": 1723,
+    "latest": 1723,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1946,
+    "latest": 1946,
+    "via": "wikidata"
+   },
+   "coord": [
+    98.956266,
+    3.5674287
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q4118614",
+   "names": [
+    {
+     "text": "Sultanate of Tidore",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Tidore",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Tidore",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q4118614",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:tidore"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": {
+    "earliest": 1450,
+    "latest": 1450,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1904,
+    "latest": 1904,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q4348096",
+   "names": [
+    {
+     "text": "Pekat",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q4348096",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q5269336",
+   "names": [
+    {
+     "text": "Dharmasraya",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q5269336",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:dharmasraya"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": {
+    "earliest": 1183,
+    "latest": 1183,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1347,
+    "latest": 1347,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q5326812",
+   "names": [
+    {
+     "text": "Early history of Kedah",
+     "lang": "en"
+    },
+    {
+     "text": "Kingdom of Kedah Darul Aman",
+     "lang": "en"
+    },
+    {
+     "text": "Malaya",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q5326812",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 101,
+    "latest": 200,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1136,
+    "latest": 1136,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q5519387",
+   "names": [
+    {
+     "text": "Galuh Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Galuh",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q5519387",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:galuh"
+   ],
+   "region_guess": "jawa",
+   "start_raw": {
+    "earliest": 669,
+    "latest": 669,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1482,
+    "latest": 1482,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q5769444",
+   "names": [
+    {
+     "text": "Sultanate of Terengganu",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q5769444",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1727,
+    "latest": 1727,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 1904,
+    "latest": 1904,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q6382548",
+   "names": [
+    {
+     "text": "Kedatuan",
+     "lang": "en"
+    },
+    {
+     "text": "Kadatuan",
+     "lang": "en"
+    },
+    {
+     "text": "Kedaton",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q6382548",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q6412603",
+   "names": [
+    {
+     "text": "Kingdom of Iha",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Iha",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q6412603",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q6637073",
+   "names": [
+    {
+     "text": "Sultanate of Sintang",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Sintang",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q6637073",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:sintang"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": {
+    "earliest": 1365,
+    "latest": 1365,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1950,
+    "latest": 1950,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q6805133",
+   "names": [
+    {
+     "text": "Medang Kamulan",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Medang Kamulan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q6805133",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q6849895",
+   "names": [
+    {
+     "text": "Lamuri Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Lamuri",
+     "lang": "id"
+    },
+    {
+     "text": "Lambri",
+     "lang": "en"
+    },
+    {
+     "text": "Lamuri",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q6849895",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q6863163",
+   "names": [
+    {
+     "text": "Minangkabau",
+     "lang": "en"
+    },
+    {
+     "text": "Legenda Minangkabau",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q6863163",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:pagaruyung-minangkabau"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q7097882",
+   "names": [
+    {
+     "text": "Ophanim",
+     "lang": "en"
+    },
+    {
+     "text": "Ofanim",
+     "lang": "id"
+    },
+    {
+     "text": "’Ōphannīm",
+     "lang": "en"
+    },
+    {
+     "text": "’Ōphān",
+     "lang": "en"
+    },
+    {
+     "text": "Ophan",
+     "lang": "en"
+    },
+    {
+     "text": "Ofan",
+     "lang": "en"
+    },
+    {
+     "text": "Galgalim",
+     "lang": "en"
+    },
+    {
+     "text": "Galgal",
+     "lang": "en"
+    },
+    {
+     "text": "auphanim",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q7097882",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q7636765",
+   "names": [
+    {
+     "text": "Sultanate of Selangor",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q7636765",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1744,
+    "latest": 1744,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 1876,
+    "latest": 1876,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q8063424",
+   "names": [
+    {
+     "text": "Zabag kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Sabak",
+     "lang": "id"
+    },
+    {
+     "text": "Sriwijaya",
+     "lang": "en"
+    },
+    {
+     "text": "Zabag",
+     "lang": "id"
+    },
+    {
+     "text": "Muara Sabak",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q8063424",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:sriwijaya"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q10997467",
+   "names": [
+    {
+     "text": "Kotawaringin",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Kotawaringin",
+     "lang": "id"
+    },
+    {
+     "text": "Kotawaringin Sultanate",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q10997467",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:kotawaringin"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q11179744",
+   "names": [
+    {
+     "text": "Black tooth country",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q11179744",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q11237141",
+   "names": [
+    {
+     "text": "Heling",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Kalingga",
+     "lang": "id"
+    },
+    {
+     "text": "Kalingga",
+     "lang": "en"
+    },
+    {
+     "text": "Kaling",
+     "lang": "en"
+    },
+    {
+     "text": "Ho-ling",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q11237141",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 501,
+    "latest": 600,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 601,
+    "latest": 700,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q11240305",
+   "names": [
+    {
+     "text": "Kartosuro",
+     "lang": "en"
+    },
+    {
+     "text": "Keraton Kartasura",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q11240305",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1680,
+    "latest": 1680,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1742,
+    "latest": 1742,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q11299497",
+   "names": [
+    {
+     "text": "Kingdom of Klungkung",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Klungkung",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Klungkung Bali",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q11299497",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:klungkung"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q11931938",
+   "names": [
+    {
+     "text": "Lima Puloh",
+     "lang": "ca"
+    }
+   ],
+   "qid": "Q11931938",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": [
+    99.41622,
+    3.167327
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q11939974",
+   "names": [
+    {
+     "text": "Pannai",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Pannai",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Panai",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q11939974",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q11940659",
+   "names": [
+    {
+     "text": "Pedir",
+     "lang": "ca"
+    }
+   ],
+   "qid": "Q11940659",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q11950939",
+   "names": [
+    {
+     "text": "Tasik",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Kota Pinang",
+     "lang": "id"
+    },
+    {
+     "text": "Kota Pinang",
+     "lang": "en"
+    },
+    {
+     "text": "Pinangawan",
+     "lang": "en"
+    },
+    {
+     "text": "Pinang Awan",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q11950939",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1630,
+    "latest": 1630,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1946,
+    "latest": 1946,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12488402",
+   "names": [
+    {
+     "text": "Kadipaten Pesantenan",
+     "lang": "id"
+    },
+    {
+     "text": "Kadipaten pesantenan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12488402",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12490901",
+   "names": [
+    {
+     "text": "Kepaksian Sekala Brak",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Sekala Brak",
+     "lang": "id"
+    },
+    {
+     "text": "SEKALA BRAK",
+     "lang": "id"
+    },
+    {
+     "text": "Sejarah Bangsa Lampung",
+     "lang": "id"
+    },
+    {
+     "text": "Sekala Brak",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Sekala Beghak",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12490901",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491026",
+   "names": [
+    {
+     "text": "Haru",
+     "lang": "en"
+    },
+    {
+     "text": "Aru",
+     "lang": "en"
+    },
+    {
+     "text": "Haru Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Aru Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Haru",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Aru",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491026",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:aru",
+    "seed:aru-haru"
+   ],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1201,
+    "latest": 1300,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1501,
+    "latest": 1600,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491027",
+   "names": [
+    {
+     "text": "Bali Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Bali",
+     "lang": "id"
+    },
+    {
+     "text": "Balinese Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Early Balinese Kingdoms",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q12491027",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 914,
+    "latest": 914,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1908,
+    "latest": 1908,
+    "via": "wikidata"
+   },
+   "coord": [
+    115.079,
+    -8.4262
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491028",
+   "names": [
+    {
+     "text": "Kingdom of Bangkalaan",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Bangkalaan",
+     "lang": "id"
+    },
+    {
+     "text": "Bangkalaan",
+     "lang": "id"
+    },
+    {
+     "text": "Raja Bangkalaan",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Tanah Bumbu",
+     "lang": "id"
+    },
+    {
+     "text": "Raja Tanah Bumbu",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan bangkalaan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491028",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491030",
+   "names": [
+    {
+     "text": "Kingdom of Bedahulu",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Bedahulu",
+     "lang": "id"
+    },
+    {
+     "text": "Kingdom of Pejeng",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Bedulu",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491030",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:bedahulu"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491031",
+   "names": [
+    {
+     "text": "Kerajaan Bungo Satangkai",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Bungo Setangkai",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491031",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491034",
+   "names": [
+    {
+     "text": "Kahuripan",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Kahuripan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491034",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:kahuripan"
+   ],
+   "region_guess": "jawa",
+   "start_raw": {
+    "earliest": 1019,
+    "latest": 1019,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1045,
+    "latest": 1045,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491035",
+   "names": [
+    {
+     "text": "Kalinyamat Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Kalinyamat",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491035",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491037",
+   "names": [
+    {
+     "text": "Kerajaan Kanjuruhan",
+     "lang": "id"
+    },
+    {
+     "text": "Kanjuruhan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491037",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491039",
+   "names": [
+    {
+     "text": "Kingdom of Kubu",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Kubu",
+     "lang": "id"
+    },
+    {
+     "text": "Sultanate of Kubu",
+     "lang": "en"
+    },
+    {
+     "text": "Sultanate of Greater Kubu",
+     "lang": "en"
+    },
+    {
+     "text": "Kingdom of Greater Kubu",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Kubu",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Kubu Raya",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491039",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:kubu"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": [
+    109.3841628,
+    0.4845255
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491043",
+   "names": [
+    {
+     "text": "Kingdom of Mori",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Mori",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491043",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491044",
+   "names": [
+    {
+     "text": "Negara Dipa",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Negara Dipa",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491044",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1387,
+    "latest": 1387,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1495,
+    "latest": 1495,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491045",
+   "names": [
+    {
+     "text": "Kerajaan Pagatan",
+     "lang": "id"
+    },
+    {
+     "text": "Pegatan",
+     "lang": "id"
+    },
+    {
+     "text": "Raja Pagatan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491045",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491047",
+   "names": [
+    {
+     "text": "Kerajaan Panjalu Ciamis",
+     "lang": "id"
+    },
+    {
+     "text": "Sejarah Panjalu Ciamis",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491047",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491052",
+   "names": [
+    {
+     "text": "Kerajaan Sambas",
+     "lang": "id"
+    },
+    {
+     "text": "Raja Sambas",
+     "lang": "id"
+    },
+    {
+     "text": "Dipati Sambas",
+     "lang": "id"
+    },
+    {
+     "text": "Panembahan Sambas",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan sambas",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Sambas kuno",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Panembahan Sambas",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491052",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:sambas"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491053",
+   "names": [
+    {
+     "text": "Kerajaan Selaparang",
+     "lang": "id"
+    },
+    {
+     "text": "Selaparang",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491053",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491059",
+   "names": [
+    {
+     "text": "Kingdom of Sumedang Larang",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Sumedang Larang",
+     "lang": "id"
+    },
+    {
+     "text": "Sumedang Larang",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Sumedanglarang",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491059",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491060",
+   "names": [
+    {
+     "text": "Kingdom of Pasundan",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Pasundan",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Pasundan dan Kerajaan Galuh",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Pasundan - Galuh",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491060",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491061",
+   "names": [
+    {
+     "text": "Kerajaan Tayan",
+     "lang": "id"
+    },
+    {
+     "text": "Gusti Lekar",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491061",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491062",
+   "names": [
+    {
+     "text": "Kerajaan Tidung kuno",
+     "lang": "id"
+    },
+    {
+     "text": "Karasikan",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Tidung Kuno",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491062",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491395",
+   "names": [
+    {
+     "text": "Kesultanan Berau",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Berau",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan berau",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491395",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:berau"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491396",
+   "names": [
+    {
+     "text": "Sultanate of Buton",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Buton",
+     "lang": "id"
+    },
+    {
+     "text": "Afdeling Boeton",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491396",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:buton"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": {
+    "earliest": 1332,
+    "latest": 1332,
+    "via": "wikidata"
+   },
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491397",
+   "names": [
+    {
+     "text": "Kesultanan Gunung Tabur",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Gunungtabur",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan gunung tabur",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491397",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491399",
+   "names": [
+    {
+     "text": "Kutai Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Kutai Kartanegara ing Martadipura",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Kutai",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Kutai Kartanegara",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Kutai Kartanegara",
+     "lang": "id"
+    },
+    {
+     "text": "Tanjung Kute",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Kutai Kartanegara Ing Martadipura",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan kutai kartanegara ing martadipura",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491399",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491400",
+   "names": [
+    {
+     "text": "Pelalawan Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Pelalawan",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan pelalawan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491400",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1725,
+    "latest": 1725,
+    "via": "wikidata"
+   },
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12502383",
+   "names": [
+    {
+     "text": "Pamukan",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Pamukan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12502383",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12504651",
+   "names": [
+    {
+     "text": "Pengging",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Pengging",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12504651",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12507186",
+   "names": [
+    {
+     "text": "Pakualaman Palace",
+     "lang": "en"
+    },
+    {
+     "text": "Pura Pakualaman",
+     "lang": "id"
+    },
+    {
+     "text": "Puro Paku Alaman",
+     "lang": "id"
+    },
+    {
+     "text": "Pura paku alaman",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12507186",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": [
+    110.37619444,
+    -7.80102778
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12512880",
+   "names": [
+    {
+     "text": "Sejarah Buton (Wolio)",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Buton",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Buton (Wolio)",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12512880",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:buton"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12520053",
+   "names": [
+    {
+     "text": "Tasifeto",
+     "lang": "en"
+    },
+    {
+     "text": "Fialaran",
+     "lang": "id"
+    },
+    {
+     "text": "Fehalaran",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Fialaran",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12520053",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q13093931",
+   "names": [
+    {
+     "text": "Janggala",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Janggala",
+     "lang": "id"
+    },
+    {
+     "text": "Kingdom of Janggala",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q13093931",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:janggala"
+   ],
+   "region_guess": "jawa",
+   "start_raw": {
+    "earliest": 1001,
+    "latest": 1100,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1101,
+    "latest": 1200,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q15243157",
+   "names": [
+    {
+     "text": "Luwu",
+     "lang": "en"
+    },
+    {
+     "text": "Luwuq",
+     "lang": "en"
+    },
+    {
+     "text": "Wareq",
+     "lang": "en"
+    },
+    {
+     "text": "Kedatuan Luwu",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Luwu",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Luwu",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q15243157",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:luwu"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": [
+    120.2,
+    -3
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q15788609",
+   "names": [
+    {
+     "text": "sultanat de Bila",
+     "lang": "ca"
+    },
+    {
+     "text": "Bila",
+     "lang": "de"
+    },
+    {
+     "text": "sultanà de Bila",
+     "lang": "vec"
+    }
+   ],
+   "qid": "Q15788609",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1630,
+    "latest": 1630,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1946,
+    "latest": 1946,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q15824305",
+   "names": [
+    {
+     "text": "Kota Pinang",
+     "lang": "de"
+    },
+    {
+     "text": "sultanat de Kota Pinang",
+     "lang": "fr"
+    },
+    {
+     "text": "sultanà de Kota Pinang",
+     "lang": "vec"
+    }
+   ],
+   "qid": "Q15824305",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1630,
+    "latest": 1630,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1864,
+    "latest": 1864,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q16171688",
+   "names": [
+    {
+     "text": "Kerajaan Buleleng",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q16171688",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:buleleng"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q16178404",
+   "names": [
+    {
+     "text": "Giri Sunanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesunanan Giri",
+     "lang": "id"
+    },
+    {
+     "text": "Giri Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kasunanan Giri",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q16178404",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": [
+    112.63293,
+    -7.16988
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q16187700",
+   "names": [
+    {
+     "text": "Kingdom of Muna",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Muna",
+     "lang": "id"
+    },
+    {
+     "text": "Afdeling Muna",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q16187700",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:muna"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q16188096",
+   "names": [
+    {
+     "text": "Kingdom of Larantuka",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Larantuka",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q16188096",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1515,
+    "latest": 1515,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1904,
+    "latest": 1904,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q16770423",
+   "names": [
+    {
+     "text": "Kesultanan Makasar",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Makassar",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q16770423",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q18524206",
+   "names": [
+    {
+     "text": "Kingdom of Tallo",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Tallo",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q18524206",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:tallo"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": {
+    "earliest": 1401,
+    "latest": 1500,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1856,
+    "latest": 1856,
+    "via": "wikidata"
+   },
+   "coord": [
+    119.4372,
+    -5.1214
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q19727606",
+   "names": [
+    {
+     "text": "Kerajaan Dompu",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q19727606",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:dompu"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q19727607",
+   "names": [
+    {
+     "text": "Jambu Lipo Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Jambu Lipo",
+     "lang": "id"
+    },
+    {
+     "text": "Kingdom of Jambu Lipo",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q19727607",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q19727609",
+   "names": [
+    {
+     "text": "Landak Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Landak",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q19727609",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:landak"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": {
+    "earliest": 1292,
+    "latest": 1292,
+    "via": "wikidata"
+   },
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q19727688",
+   "names": [
+    {
+     "text": "Kesultanan Sambaliung",
+     "lang": "id"
+    },
+    {
+     "text": "Sultanate of Sambaliung",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q19727688",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1830,
+    "latest": 1830,
+    "via": "cliopatria"
+   },
+   "end_raw": {
+    "earliest": 1848,
+    "latest": 1848,
+    "via": "cliopatria"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q19745978",
+   "names": [
+    {
+     "text": "Kingdom of Karangasem",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Karangasem",
+     "lang": "id"
+    },
+    {
+     "text": "Karangasem Kingdom",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q19745978",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:karangasem"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q19745982",
+   "names": [
+    {
+     "text": "Barus",
+     "lang": "en"
+    },
+    {
+     "text": "Karokaro Barus",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q19745982",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:barus"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q19746028",
+   "names": [
+    {
+     "text": "Mempawah Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Mempawah",
+     "lang": "id"
+    },
+    {
+     "text": "Sultanate of Mempawah",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q19746028",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:mempawah"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": {
+    "earliest": 1740,
+    "latest": 1740,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1945,
+    "latest": 1945,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q19746030",
+   "names": [
+    {
+     "text": "Kerajaan Sekadau",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q19746030",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:sekadau"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": {
+    "earliest": 1550,
+    "latest": 1550,
+    "via": "wikidata"
+   },
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q19746032",
+   "names": [
+    {
+     "text": "Kerajaan Talaga Manggung",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q19746032",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q19746546",
+   "names": [
+    {
+     "text": "Nan Sarunai",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q19746546",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q19748973",
+   "names": [
+    {
+     "text": "Kerajaan Tidung",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q19748973",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:tidung"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q19752216",
+   "names": [
+    {
+     "text": "Kerajaan Sanggau",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q19752216",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:sanggau"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": {
+    "earliest": 1310,
+    "latest": 1310,
+    "via": "wikidata"
+   },
+   "end_raw": null,
+   "coord": [
+    109.3227271,
+    0.3537054
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q19807593",
+   "names": [
+    {
+     "text": "sizzling",
+     "lang": "en"
+    },
+    {
+     "text": "gelgel",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q19807593",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:gelgel"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q20426557",
+   "names": [
+    {
+     "text": "Kacirebonan Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Kacirebonan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q20426557",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q20427315",
+   "names": [
+    {
+     "text": "Kesultanan Barus",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q20427315",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:barus"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": [
+    100.36666666666666,
+    -0.95
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q20427320",
+   "names": [
+    {
+     "text": "Soppeng Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Soppeng",
+     "lang": "id"
+    },
+    {
+     "text": "kerajaan Soppeng",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q20427320",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:soppeng"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": {
+    "earliest": 1201,
+    "latest": 1300,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1940,
+    "latest": 1940,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q20465038",
+   "names": [
+    {
+     "text": "Royaume de Keritang",
+     "lang": "fr"
+    },
+    {
+     "text": "Kerajaan Keritang",
+     "lang": "ms"
+    },
+    {
+     "text": "Reame de Keritang",
+     "lang": "vec"
+    }
+   ],
+   "qid": "Q20465038",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 501,
+    "latest": 600,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1437,
+    "latest": 1437,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q20581158",
+   "names": [
+    {
+     "text": "kerajaan demak",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q20581158",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:demak"
+   ],
+   "region_guess": "jawa",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q20581170",
+   "names": [
+    {
+     "text": "Kingdom of Gowa",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Gowa",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q20581170",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:gowa"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q25459956",
+   "names": [
+    {
+     "text": "Kingdom of Bungku",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Bungku",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q25459956",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q25459957",
+   "names": [
+    {
+     "text": "Kingdom of Banggai",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Banggai",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q25459957",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1401,
+    "latest": 1500,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1907,
+    "latest": 1907,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q25459967",
+   "names": [
+    {
+     "text": "Kerajaan Palu",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q25459967",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1796,
+    "latest": 1796,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1960,
+    "latest": 1960,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q25459978",
+   "names": [
+    {
+     "text": "Kingdom of Bolaang Mongondow",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Bolaang Mongondow",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q25459978",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:bolaang-mongondow"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": {
+    "earliest": 1670,
+    "latest": 1670,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1901,
+    "latest": 1901,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q25460197",
+   "names": [
+    {
+     "text": "Kasepuhan Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Kasepuhan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q25460197",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1679,
+    "latest": 1679,
+    "via": "wikidata"
+   },
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q25463226",
+   "names": [
+    {
+     "text": "Kerajaan Galunggung",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q25463226",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q25463267",
+   "names": [
+    {
+     "text": "Kerajaan Tembong Agung",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q25463267",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q26726727",
+   "names": [
+    {
+     "text": "Insana",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Insana",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q26726727",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": [
+    124.605,
+    -9.507
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q28163856",
+   "names": [
+    {
+     "text": "Duchy of Surabaya",
+     "lang": "en"
+    },
+    {
+     "text": "Kadipaten Surabaya",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q28163856",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": {
+    "earliest": 1625,
+    "latest": 1625,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q28455836",
+   "names": [
+    {
+     "text": "old Pahang kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Pahang Tua",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q28455836",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 401,
+    "latest": 500,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1454,
+    "latest": 1454,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q30592233",
+   "names": [
+    {
+     "text": "Pahang Sultanate",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q30592233",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:pahang"
+   ],
+   "region_guess": "perbatasan",
+   "start_raw": {
+    "earliest": 1470,
+    "latest": 1470,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1623,
+    "latest": 1623,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q31173391",
+   "names": [
+    {
+     "text": "Kingdom of Suppa",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Suppa",
+     "lang": "id"
+    },
+    {
+     "text": "Suppa",
+     "lang": "id"
+    },
+    {
+     "text": "kerajaan Suppa",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q31173391",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q32164489",
+   "names": [
+    {
+     "text": "Kerajaan Galuh Purba",
+     "lang": "map-bms"
+    }
+   ],
+   "qid": "Q32164489",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q48724193",
+   "names": [
+    {
+     "text": "Pahang Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Pahang",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q48724193",
+   "qid_aliases": [],
+   "discovered_via": [
+    "cliopatria",
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:pahang"
+   ],
+   "region_guess": "perbatasan",
+   "start_raw": {
+    "earliest": 1770,
+    "latest": 1770,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1881,
+    "latest": 1881,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228967",
+   "names": [
+    {
+     "text": "Kadipaten Bagelen",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228967",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228968",
+   "names": [
+    {
+     "text": "Kadipaten Carangsoka",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228968",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228969",
+   "names": [
+    {
+     "text": "Kadipaten Pati",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228969",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228970",
+   "names": [
+    {
+     "text": "Kadipaten Ponorogo",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228970",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228971",
+   "names": [
+    {
+     "text": "Kadipaten Tegal",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228971",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228972",
+   "names": [
+    {
+     "text": "Kepaksian Bejalan Diway",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228972",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228973",
+   "names": [
+    {
+     "text": "Kepaksian Belunguh",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228973",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228974",
+   "names": [
+    {
+     "text": "Kepaksian Nyekhupa",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228974",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228975",
+   "names": [
+    {
+     "text": "Kerajaan Banten Girang",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228975",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228976",
+   "names": [
+    {
+     "text": "Kerajaan Banten Pasisir",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228976",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228977",
+   "names": [
+    {
+     "text": "Kerajaan Baringin",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228977",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228979",
+   "names": [
+    {
+     "text": "Kerajaan Benayuk",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228979",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228980",
+   "names": [
+    {
+     "text": "Kerajaan Bojong Galuh",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228980",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228981",
+   "names": [
+    {
+     "text": "Kerajaan Bugis",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228981",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228982",
+   "names": [
+    {
+     "text": "Kerajaan Endekan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228982",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228983",
+   "names": [
+    {
+     "text": "kerajaan Galuh Pagauban",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228983",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228984",
+   "names": [
+    {
+     "text": "Kerajaan Galuh Rahyang",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228984",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228985",
+   "names": [
+    {
+     "text": "Kerajaan Galuh Sindula",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228985",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228986",
+   "names": [
+    {
+     "text": "Kerajaan Gelgel",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228986",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:gelgel"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228987",
+   "names": [
+    {
+     "text": "Jembrana Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Jembrana",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228987",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228988",
+   "names": [
+    {
+     "text": "Kerajaan Kassa",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228988",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228989",
+   "names": [
+    {
+     "text": "Kerajaan Laiwui",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228989",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228990",
+   "names": [
+    {
+     "text": "Kerajaan Maiwa",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228990",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228991",
+   "names": [
+    {
+     "text": "Kerajaan Manggarai",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228991",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228993",
+   "names": [
+    {
+     "text": "Kerajaan Pagesangan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228993",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228994",
+   "names": [
+    {
+     "text": "kerajaan Pananjung",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228994",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228997",
+   "names": [
+    {
+     "text": "Kerajaan Payangan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228997",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56228999",
+   "names": [
+    {
+     "text": "Kerajaan Plakaran",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56228999",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56229000",
+   "names": [
+    {
+     "text": "Kerajaan Rajagaluh",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56229000",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56229001",
+   "names": [
+    {
+     "text": "Kerajaan Rappang",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56229001",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56229002",
+   "names": [
+    {
+     "text": "Kerajaan Sebayak Barusjahe",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Sibayak Barusjahe",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56229002",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56229003",
+   "names": [
+    {
+     "text": "Kerajaan Sebayak Kutabuluh",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Sibayak Kutabuluh",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56229003",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56229004",
+   "names": [
+    {
+     "text": "Kerajaan Sebayak Lingga",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Sibayak Lingga",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56229004",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56229005",
+   "names": [
+    {
+     "text": "Kerajaan Sebayak Sarinembah",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Sibayak Sarinembah",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56229005",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56229006",
+   "names": [
+    {
+     "text": "Kerajaan Sebayak Suka",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Sibayak Suka",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56229006",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56229007",
+   "names": [
+    {
+     "text": "Kerajaan Selebar",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56229007",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56229008",
+   "names": [
+    {
+     "text": "kerajaan Sidenreng",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56229008",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56229009",
+   "names": [
+    {
+     "text": "Kerajaan Simpang",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56229009",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56229010",
+   "names": [
+    {
+     "text": "Kerajaan Sukapiring Seberaja",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56229010",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56229011",
+   "names": [
+    {
+     "text": "Kerajaan Swarnabhumi",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56229011",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56229012",
+   "names": [
+    {
+     "text": "Kerajaan Tallu Batu Papan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56229012",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56229013",
+   "names": [
+    {
+     "text": "Kesultanan Jailolo",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56229013",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:jailolo"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56229014",
+   "names": [
+    {
+     "text": "Ngalaroh",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56229014",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56389709",
+   "names": [
+    {
+     "text": "Poso",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Poso",
+     "lang": "en"
+    },
+    {
+     "text": "Poso Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kingdom of Poso",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q56389709",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56393926",
+   "names": [
+    {
+     "text": "Kerajaan Cirebon Larang",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56393926",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q57981049",
+   "names": [
+    {
+     "text": "Batulappa",
+     "lang": "id"
+    },
+    {
+     "text": "kerajaan Batulappa",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q57981049",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q57981050",
+   "names": [
+    {
+     "text": "Kassa",
+     "lang": "id"
+    },
+    {
+     "text": "kerajaan Kassa",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q57981050",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q57981051",
+   "names": [
+    {
+     "text": "Lakekun",
+     "lang": "id"
+    },
+    {
+     "text": "kerajaan Lakekun",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q57981051",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q57981052",
+   "names": [
+    {
+     "text": "Naitimu",
+     "lang": "id"
+    },
+    {
+     "text": "kerajaan Naitimu",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q57981052",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q65209219",
+   "names": [
+    {
+     "text": "Pakualamanaat Grond",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q65209219",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q65343031",
+   "names": [
+    {
+     "text": "Kerajaan Sunda",
+     "lang": "su"
+    }
+   ],
+   "qid": "Q65343031",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:sunda"
+   ],
+   "region_guess": "jawa",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q85992093",
+   "names": [
+    {
+     "text": "Manado Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Manado",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q85992093",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1399,
+    "latest": 1399,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1670,
+    "latest": 1670,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q85992100",
+   "names": [
+    {
+     "text": "Kingdom of Siau",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Siau",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q85992100",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:siau"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q85992114",
+   "names": [
+    {
+     "text": "Gorontalo Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Gorontalo",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q85992114",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:gorontalo"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q96386468",
+   "names": [
+    {
+     "text": "Kesultanan Sanggau",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q96386468",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:sanggau"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q97211641",
+   "names": [
+    {
+     "text": "Kotawaringin Malay",
+     "lang": "en"
+    },
+    {
+     "text": "Melayu Kotawaringin",
+     "lang": "id"
+    },
+    {
+     "text": "Kutaringin",
+     "lang": "id"
+    },
+    {
+     "text": "Kotawaringin",
+     "lang": "id"
+    },
+    {
+     "text": "Teringin",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q97211641",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:kotawaringin"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q97228254",
+   "names": [
+    {
+     "text": "Urung Senembah",
+     "lang": "en"
+    },
+    {
+     "text": "Urung Sinembah",
+     "lang": "en"
+    },
+    {
+     "text": "Kingdom of Urung Senembah",
+     "lang": "en"
+    },
+    {
+     "text": "Kingdom of Urung Sinembah",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Urung Senembah",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Urung Sinembah",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q97228254",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q97263896",
+   "names": [
+    {
+     "text": "Kerajaan Sriwijaya",
+     "lang": "map-bms"
+    }
+   ],
+   "qid": "Q97263896",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:sriwijaya"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q98115359",
+   "names": [
+    {
+     "text": "Sultanate of Jailolo",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Jailolo",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q98115359",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:jailolo"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": {
+    "earliest": 1201,
+    "latest": 1300,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1832,
+    "latest": 1832,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q104476046",
+   "names": [
+    {
+     "text": "Sultanate of Bacan",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Bacan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q104476046",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:bacan"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q104720744",
+   "names": [
+    {
+     "text": "Kingdom of Kaimana",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Kaimana",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Komisi",
+     "lang": "id"
+    },
+    {
+     "text": "Petuanan Kaimana",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q104720744",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:kaimana"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q107743968",
+   "names": [
+    {
+     "text": "Kerajaan Tagulandang",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q107743968",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1570,
+    "latest": 1570,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1942,
+    "latest": 1942,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q109434019",
+   "names": [
+    {
+     "text": "Kerajaan Konawe",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q109434019",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:konawe"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q109435757",
+   "names": [
+    {
+     "text": "Kingdom of Mengwi",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Mengwi",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q109435757",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:mengwi"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q109436300",
+   "names": [
+    {
+     "text": "Kerajaan Kampar Kiri",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q109436300",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q109440233",
+   "names": [
+    {
+     "text": "Raja Ampat dari Telur Naga",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q109440233",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q112963228",
+   "names": [
+    {
+     "text": "Kingdom of Palembang",
+     "lang": "en"
+    },
+    {
+     "text": "Palembang",
+     "lang": "id"
+    },
+    {
+     "text": "Palembang Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Palembang",
+     "lang": "id"
+    },
+    {
+     "text": "Keraton Palembang",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q112963228",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:palembang"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": {
+    "earliest": 1445,
+    "latest": 1445,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1659,
+    "latest": 1659,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q115515660",
+   "names": [
+    {
+     "text": "Salawati Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Salawati",
+     "lang": "id"
+    },
+    {
+     "text": "Salawati",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q115515660",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:salawati"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q116266136",
+   "names": [
+    {
+     "text": "Buleleng Festival",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q116266136",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q118713901",
+   "names": [
+    {
+     "text": "Malaka Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Malaka",
+     "lang": "id"
+    },
+    {
+     "text": "Wewiku-Wehali",
+     "lang": "id"
+    },
+    {
+     "text": "Malaka",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Wewiku-Wehali",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q118713901",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:malaka"
+   ],
+   "region_guess": "perbatasan",
+   "start_raw": {
+    "earliest": 1916,
+    "latest": 1916,
+    "via": "wikidata"
+   },
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q120088504",
+   "names": [
+    {
+     "text": "Meliau Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Meliau",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q120088504",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q120239797",
+   "names": [
+    {
+     "text": "Kasunanan Kartasura",
+     "lang": "jv"
+    }
+   ],
+   "qid": "Q120239797",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q122118517",
+   "names": [
+    {
+     "text": "Kingdom of Gelgel",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q122118517",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:class"
+   ],
+   "seed_refs": [
+    "seed:gelgel"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": {
+    "earliest": 1265,
+    "latest": 1265,
+    "via": "wikidata"
+   },
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q122233934",
+   "names": [
+    {
+     "text": "Kingdom of Mengwi",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q122233934",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:mengwi"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q124618640",
+   "names": [
+    {
+     "text": "Keratuan Darah Putih",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q124618640",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1401,
+    "latest": 1401,
+    "via": "wikidata"
+   },
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q125659289",
+   "names": [
+    {
+     "text": "Bolango Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Bolango",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Bulango",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q125659289",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q125668212",
+   "names": [
+    {
+     "text": "Kingdom of Sekar",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Sekar",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q125668212",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q126362486",
+   "names": [
+    {
+     "text": "Kerajaan Patipi",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q126362486",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q127237209",
+   "names": [
+    {
+     "text": "Kesultanan Limboto",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Limboto",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q127237209",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q132127774",
+   "names": [
+    {
+     "text": "Suwawa Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Suwawa",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Suwawa",
+     "lang": "id"
+    },
+    {
+     "text": "Pogana'a Tuwawa",
+     "lang": "id"
+    },
+    {
+     "text": "Pohala'a Tuwawa",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q132127774",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q134268374",
+   "names": [
+    {
+     "text": "Ambawang Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Ambawang",
+     "lang": "id"
+    },
+    {
+     "text": "Kingdom of Ambawang",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q134268374",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q134600581",
+   "names": [
+    {
+     "text": "Hē Luó Dàn Kingdom",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q134600581",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q135184658",
+   "names": [
+    {
+     "text": "Bentan",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Bentan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q135184658",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q135273967",
+   "names": [
+    {
+     "text": "Kingdom of Moutong",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Moutong",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q135273967",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q135298076",
+   "names": [
+    {
+     "text": "Kingdom of Sahulau",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Sahulau",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q135298076",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q136525733",
+   "names": [
+    {
+     "text": "Tolinggula Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Tolinggula",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q136525733",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q137163847",
+   "names": [
+    {
+     "text": "Kingdom of Sikka",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Sikka",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q137163847",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": {
+    "earliest": 1952,
+    "latest": 1952,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q138454591",
+   "names": [
+    {
+     "text": "Tambusai",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Tambusai",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q138454591",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q139542837",
+   "names": [
+    {
+     "text": "Kerajaan Arguni",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q139542837",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q141804637",
+   "names": [
+    {
+     "text": "Kingdom of Manggarai",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Manggarai",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q141804637",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:class"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 1924,
+    "latest": 1924,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1960,
+    "latest": 1960,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  }
+ ]
 }
