@@ -109,7 +109,8 @@ Kolom yang tidak diketahui diisi `null` dan disebut di `gaps`. Kolom yang terisi
   | `unreviewed` | bawaan hasil impor |
   | `promoted` | `status_ref` = `pol:…` yang ada di `polities.json` |
   | `duplicate` | `status_ref` = id kandidat lain yang statusnya bukan `duplicate` (jadi rantai dan lingkaran otomatis ditolak); `status_reason` wajib |
-  | `rejected` | `status_reason` wajib, mis. "negara federal bentukan 1949, bukan polity Nusantara" |
+  | `rejected` | `status_reason` wajib; bukan entri inti (pihak luar, pemerintahan kolonial, bukan polity). Pihak luar tetap dapat menjadi aktor terkait di Tingkat 2 (D-13) |
+  | `reference` | `status_reason` wajib; negara modern penerus, hanya rujukan dan tidak dihitung di matriks (D-13) |
 - Status selain `unreviewed` wajib punya `reviewed` (tanggal ISO). `unreviewed` boleh punya `reviewed` + `status_reason`
   (sudah dilihat, belum bisa diputuskan), tetapi tidak boleh punya `status_ref`.
 - `names` memuat label dan alias Wikidata, nama Cliopatria, dan nama benih; teks yang sama ditulis sekali. Alias di bawah tiga huruf
@@ -182,7 +183,8 @@ Wikidata ber-QID sama; benih cocok dengan kandidat lama; dua polity bernama sama
   Polity baru hanya bila sumber memperlakukannya sebagai entitas terpisah, mis. pecahan Mataram.
   `type` = bentuk yang paling lama berlaku; bentuk lain dijelaskan di `type_notes`. Riwayat bentuk dan status yang bertanggal
   dikerjakan di Tingkat 2.
-- Aturan perbatasan: region `perbatasan` ⇔ `scope: border`. Pihak luar (VOC, Belanda, dst.) bukan entri registri.
+- Aturan perbatasan: region `perbatasan` ⇔ `scope: border`. Pihak luar (VOC, Belanda, dst.) dan pemerintahan
+  kolonial bukan entri registri, tetapi dapat menjadi aktor terkait. Polity historis abad ke-20 dan negara bentukan 1945–1950 tetap masuk (D-13).
 - `type`: `kingdom`, `sultanate`, `kedatuan`, `principality`, `port-polity`, `federation`, `customary`, `other`
   (`other` wajib menjelaskan di `notes`).
 - `evidence_status`: `confirmed`, `limited`, `tradition`, `conjecture`.
@@ -277,7 +279,7 @@ Kerajaan Gowa dan Kesultanan Gowa bisa jadi satu polity yang berganti agama nega
 - Isi sel: `terverifikasi / kandidat`. Entri masuk ke setiap abad yang mungkin dilewatinya
   (`start.earliest` s.d. `end.latest`). Kandidat memakai `start_raw`/`end_raw` dengan cara sama.
   Bila salah satu ujung tidak diketahui, entri hanya masuk "tanpa tanggal".
-- Kandidat `duplicate`, `rejected`, dan `promoted` tidak dihitung sebagai kandidat.
+- Kandidat `duplicate`, `rejected`, `reference`, dan `promoted` tidak dihitung sebagai kandidat.
 - Sel kosong ditulis `·` dengan keterangan: "belum ditemukan atau belum diaudit, bukan bukti tidak ada".
 - Di atas matriks, tulis: **"Sel menghitung kemungkinan keberadaan. Satu polity bisa muncul di banyak abad, jadi sel tidak boleh
   dijumlahkan."** Tepat di bawahnya, jumlah unik entri terverifikasi dan kandidat, termasuk berapa yang tanpa tanggal.

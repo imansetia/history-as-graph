@@ -106,6 +106,9 @@ CASES = [
     (("candidates", "candidates", 1), {"status": "rejected", "status_reason": None}, "needs status_reason"),
     (("candidates", "candidates", 2), {"status_ref": "wd:Q1"}, "cannot have a status_ref"),
     (("candidates", "candidates", 2), {"region_guess": "sumatra"}, "region_guess must be"),
+    (("candidates", "candidates", 1), {"status": "reference", "status_ref": None, "status_reason": None}, "needs status_reason"),
+    (("candidates", "candidates", 1), {"status": "reference"}, "'reference' cannot have a status_ref"),
+    (("candidates", "candidates", 1), {"status": "rejected"}, "'rejected' cannot have a status_ref"),
     (("candidates", "candidates", 2), {"status": "selesai"}, "invalid 'status'"),
     (("candidates", "candidates", 2), {"status": "duplicate", "status_ref": "clio:contoh", "status_reason": "x",
                                        "reviewed": "2026-12-23"}, "itself a duplicate"),
@@ -176,6 +179,12 @@ def test_raw_items_must_be_sorted() -> None:
 def test_undecided_candidate_may_carry_a_note() -> None:
     docs = _docs()
     docs["candidates"]["candidates"][2].update(reviewed="2026-12-23", status_reason="menunggu sumber")
+    assert validate(**docs) == []
+
+
+def test_reference_status_is_valid() -> None:
+    docs = _docs()
+    docs["candidates"]["candidates"][2].update(status="reference", reviewed="2026-12-24", status_reason="negara modern")
     assert validate(**docs) == []
 
 

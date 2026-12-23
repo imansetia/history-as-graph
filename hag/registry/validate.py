@@ -24,7 +24,7 @@ TYPES = frozenset(
 EVIDENCE = frozenset({"confirmed", "limited", "tradition", "conjecture"})
 SOURCE_KINDS = frozenset({"primary", "academic", "reference", "wiki", "dataset", "other"})
 STRONG_KINDS = frozenset({"primary", "academic", "reference"})
-STATUSES = frozenset({"unreviewed", "promoted", "duplicate", "rejected"})
+STATUSES = frozenset({"unreviewed", "promoted", "duplicate", "rejected", "reference"})
 MATCHES = frozenset({"centroid", "qid", "name", "overlap"})
 CLAIMS = ("region", "type", "start", "end")
 
@@ -255,7 +255,9 @@ def _check_candidate(
         return
     if not c["reviewed"]:
         errors.append(f"{ctx}: '{status}' needs a 'reviewed' date")
-    if status in ("duplicate", "rejected") and not c["status_reason"]:
+    if status in ("rejected", "reference") and ref:
+        errors.append(f"{ctx}: '{status}' cannot have a status_ref")
+    if status in ("duplicate", "rejected", "reference") and not c["status_reason"]:
         errors.append(f"{ctx}: '{status}' needs status_reason")
     if status == "promoted" and ref not in polity_ids:
         errors.append(f"{ctx}: promoted to unknown polity {ref}")

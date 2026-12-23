@@ -142,7 +142,7 @@ def duplicate_proposals(candidates: list[Item]) -> list[tuple[str, list[str]]]:
     """(shared key, ids) for undecided candidates that share a normalized name or a QID. Never applied automatically."""
     groups: dict[str, list[str]] = defaultdict(list)
     for c in candidates:
-        if c["status"] in ("duplicate", "rejected"):
+        if c["status"] in ("duplicate", "rejected", "reference"):
             continue
         for key in _keys(n["text"] for n in c["names"]) | ({c["qid"]} if c["qid"] else set()):
             groups[key].append(c["id"])

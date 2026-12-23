@@ -403,10 +403,10 @@
     5.55,
     52.316666666667
    ],
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "pihak luar, bukan polity Nusantara (D-13); dapat menjadi aktor terkait",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q252",
@@ -449,10 +449,10 @@
     118,
     -2
    ],
-   "status": "unreviewed",
+   "status": "reference",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "negara modern penerus, bukan polity historis (D-13)",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q334",
@@ -507,10 +507,10 @@
     103.8,
     1.3
    ],
-   "status": "unreviewed",
+   "status": "reference",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "negara modern penerus, bukan polity historis (D-13)",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q574",
@@ -561,10 +561,10 @@
     125.75,
     -8.966667
    ],
-   "status": "unreviewed",
+   "status": "reference",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "negara modern penerus, bukan polity historis (D-13)",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q695",
@@ -627,10 +627,10 @@
     134.55,
     7.466667
    ],
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "negara modern di luar Nusantara, bukan penerus polity Nusantara (D-13)",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q833",
@@ -673,10 +673,10 @@
     102.31436166666667,
     3.7805111
    ],
-   "status": "unreviewed",
+   "status": "reference",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "negara modern penerus, bukan polity historis (D-13)",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q921",
@@ -719,10 +719,10 @@
     114.566667,
     4.4
    ],
-   "status": "unreviewed",
+   "status": "reference",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "negara modern penerus (D-13); kesultanan historisnya adalah wd:Q887803",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q7590",
@@ -842,10 +842,10 @@
     165.3,
     -21.25
    ],
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "pemerintahan kolonial Prancis di luar Nusantara (D-13); dapat menjadi aktor terkait",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q46652",
@@ -1060,10 +1060,10 @@
     -3.68333333,
     40.41666667
    ],
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "pihak luar, bukan polity Nusantara (D-13); dapat menjadi aktor terkait",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q159766",
@@ -1119,10 +1119,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "pihak luar: perusahaan dagang Belanda (D-13); dapat menjadi aktor terkait",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q185682",
@@ -1165,10 +1165,10 @@
     105.85,
     21.033333333333
    ],
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "pemerintahan kolonial Prancis di luar Nusantara (D-13); dapat menjadi aktor terkait",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q185944",
@@ -1274,10 +1274,10 @@
     120,
     -5
    ],
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "pemerintahan kolonial Belanda (D-13); dapat menjadi aktor terkait",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q200464",
@@ -1348,10 +1348,10 @@
     -9.13333333,
     38.71666667
    ],
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "pihak luar, bukan polity Nusantara (D-13); dapat menjadi aktor terkait",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q208485",
@@ -1989,10 +1989,10 @@
     79.8061,
     11.9359
    ],
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "pemerintahan kolonial Prancis di luar Nusantara (D-13); dapat menjadi aktor terkait",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q734024",
@@ -2313,10 +2313,10 @@
     140.71666666666667,
     -2.533333333333333
    ],
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "pemerintahan kolonial Belanda (D-13); dapat menjadi aktor terkait",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q1026402",
@@ -2753,8 +2753,8 @@
    ],
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bentukan 1948, tetap masuk registri; scope border saat naik ke Tingkat 1 (D-13)",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q1658411",

@@ -28,7 +28,5 @@
 - ~~Q-10 Konfirmasi D-09 (benang bercabang + arsip klaim) dan rentang Mataram 1740–1830 di D-10.~~ **Terjawab (pemilik, 23 Des 2026): keduanya disetujui.**
 - ~~Q-11 Sumbawa hanya ada sebagai benih `group`, sehingga `Q20427322` "Kesultanan Sumbawa" tidak terjaring.~~ **Terjawab (pemilik,
   23 Des 2026):** benih polity `seed:sumbawa` ditambahkan; `group:sumbawa` tetap ada untuk polity lain di pulau itu.
-- Q-12 (audit S-12) Negara modern dan kekuasaan luar yang masuk antrean lewat Cliopatria: Belanda, Indonesia, Singapura, Timor-Leste, Palau,
-  Malaysia, Kaledonia Baru, Imperium Spanyol, VOC, Indochina Prancis, Imperium Portugal, India Prancis, Federasi Malaya. Usul eksekutor:
-  tandai `rejected` dengan alasan "negara modern/kekuasaan luar, bukan polity Nusantara" sebelum R1-06, supaya matriks tidak menghitungnya.
-  Kesultanan di Semenanjung Melayu, Sarawak, Sulu, dan Maguindanao tidak termasuk; itu bagian Q-09.
+- ~~Q-12 (audit S-12) Negara modern dan kekuasaan luar di antrean kandidat.~~ **Terjawab (pemilik, 24 Des 2026): D-13.** Diterapkan pada
+  16 kandidat: 10 `rejected`, 5 `reference`, Federasi Malaya tetap `unreviewed` dengan catatan.
