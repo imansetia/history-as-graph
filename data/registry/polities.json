@@ -1,3 +1,530 @@
 {
- "polities": []
+ "polities": [
+  {
+   "id": "pol:majapahit",
+   "level": 1,
+   "name": "Majapahit",
+   "names": [
+    {
+     "text": "Majapahit empire",
+     "lang": "en",
+     "source": "src:britannica"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1292,
+    "latest": 1300,
+    "precision": "range",
+    "source": "src:britannica",
+    "note": "Britannica: berdiri pada abad ke-13 oleh Vijaya setelah pasukan Mongol yang datang ke Jawa pada 1292 diusir. Tahun pasti tidak disebut."
+   },
+   "end": {
+    "earliest": 1451,
+    "latest": 1550,
+    "precision": "range",
+    "source": "src:britannica",
+    "note": "Britannica: berakhir pada akhir abad ke-15 atau awal abad ke-16. Dibaca sebagai paruh kedua abad ke-15 sampai paruh pertama abad ke-16."
+   },
+   "external_ids": {
+    "wikidata": "Q49326"
+   },
+   "sources": [
+    {
+     "id": "src:britannica",
+     "citation": "Encyclopaedia Britannica, \"Majapahit empire\".",
+     "url": "https://www.britannica.com/place/Majapahit-empire",
+     "locator": "Paragraf 1 dan 3",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:sriwijaya",
+   "level": 1,
+   "name": "Sriwijaya",
+   "names": [
+    {
+     "text": "Srivijaya empire",
+     "lang": "en",
+     "source": "src:britannica"
+    },
+    {
+     "text": "Shrivijaya",
+     "lang": "en",
+     "source": "src:britannica"
+    },
+    {
+     "text": "Sriwijaya",
+     "lang": "id",
+     "source": "src:manguin"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 601,
+    "latest": 700,
+    "precision": "century",
+    "source": "src:britannica",
+    "note": "Britannica: berjaya sejak abad ke-7, bermula di Palembang. Prasasti Kedukan Bukit bertanggal 16 Juni 682, tetapi menurut Manguin belum jelas apakah peristiwa itu pendirian polity, ibu kota, atau hal lain."
+   },
+   "end": {
+    "earliest": 1201,
+    "latest": 1300,
+    "precision": "century",
+    "source": "src:manguin",
+    "note": "Manguin: pusatnya pindah ke Jambi menjelang akhir abad ke-11 dan bertahan sampai abad ke-13. Britannica juga menyebut abad ke-13."
+   },
+   "external_ids": {
+    "wikidata": "Q234197"
+   },
+   "sources": [
+    {
+     "id": "src:britannica",
+     "citation": "Encyclopaedia Britannica, \"Srivijaya empire\".",
+     "url": "https://www.britannica.com/place/Srivijaya-empire",
+     "locator": "Paragraf 1 dan 3",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:manguin",
+     "citation": "Pierre-Yves Manguin, 'Welcome to Bumi Sriwijaya' or the Building of a Provincial Identity in Contemporary Indonesia, ARI Working Paper 102, Asia Research Institute, National University of Singapore, Februari 2008.",
+     "url": "https://ari.nus.edu.sg/wp-content/uploads/2018/10/wps08_102.pdf",
+     "locator": "Bagian tentang prasasti Kedukan Bukit dan pemindahan pusat ke Jambi",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:deli",
+   "level": 1,
+   "name": "Kesultanan Deli",
+   "names": [
+    {
+     "text": "Deli Sultanate",
+     "lang": "en",
+     "source": "src:tarmizi"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": {
+    "earliest": 1630,
+    "latest": 1632,
+    "precision": "range",
+    "source": "src:tarmizi",
+    "note": "Tarmizi: 1630. Gultom: 1632. Keduanya menyebut Gocah Pahlawan sebagai pendiri di bawah Aceh."
+   },
+   "end": {
+    "earliest": 1945,
+    "latest": 1945,
+    "precision": "year",
+    "source": "src:gultom",
+    "note": "Gultom: kehilangan kekuasaan politik setelah Perang Dunia II dan proklamasi; sejak 1945 hanya seremonial. Wikidata mencatat 1946; belum ada sumber terbaca yang menopang tahun itu."
+   },
+   "external_ids": {
+    "wikidata": "Q2030015"
+   },
+   "sources": [
+    {
+     "id": "src:tarmizi",
+     "citation": "Tarmizi, \"A Historical and Juridical Review of Status and Rights of Indigenous Peoples to Land in Deli Sultanate, North Sumatra\", International Journal of Civil Engineering and Technology 8(9), 2017, hlm. 420-428.",
+     "url": "https://www.academia.edu/35064757/A_HISTORICAL_AND_JURIDICAL_REVIEW_OF_STATUS_AND_RIGHTS_OF_INDIGENOUS_PEOPLES_TO_LAND_IN_DELI_SULTANATE_NORTH_SUMATRA",
+     "locator": "Bagian \"The Position of Deli Sultan Represents the Deli Peoples\"",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:gultom",
+     "citation": "Jimly Qardhawi Gultom, \"North Sumatra Tourism Anthropology, The Sultancy of Deli: A Historiographic Review\", Digital Repository Universitas Negeri Medan.",
+     "url": "https://digilib.unimed.ac.id/id/eprint/46187/2/Article.pdf",
+     "locator": "Bagian \"Kingdom Profile\"",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Tarmizi: lepas dari Aceh pada 1669 dan diakui lepas dari Aceh dan Siak pada 1861. Kedua sumber bukan karya sejarawan arsip; perlu sumber yang lebih kuat.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:klungkung",
+   "level": 1,
+   "name": "Klungkung",
+   "names": [
+    {
+     "text": "Klungkung",
+     "lang": "en",
+     "source": "src:australian-museum"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1683,
+    "latest": 1686,
+    "precision": "range",
+    "source": "src:hagerdal",
+    "note": "Kronik yang dibahas Hägerdal mencatat naiknya Dewa Agung Jambe di Klungkung pada 1683 dan kekalahan Agung di Gelgel pada 1686."
+   },
+   "end": {
+    "earliest": 1908,
+    "latest": 1908,
+    "precision": "year",
+    "source": "src:australian-museum",
+    "note": "Puputan Klungkung 28 April 1908, akhir kemerdekaan kerajaan."
+   },
+   "external_ids": {
+    "wikidata": "Q11299497"
+   },
+   "sources": [
+    {
+     "id": "src:hagerdal",
+     "citation": "Hans Hägerdal, \"Bali in the Sixteenth and Seventeenth Centuries: Suggestions for a Chronology of the Gelgel Period\", Bijdragen tot de Taal-, Land- en Volkenkunde, 1995.",
+     "url": "https://www.jstor.org/stable/pdf/27864631.pdf",
+     "locator": "Pembahasan catatan kronik tahun 1683 dan 1686",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "start"
+     ]
+    },
+    {
+     "id": "src:australian-museum",
+     "citation": "Australian Museum, \"Balinese Expressions: Depicting the Invasion of Klungkung\", 10 Januari 2014.",
+     "url": "https://australian.museum/blog-archive/science/balinese-expressions-depicting-the-invasion-of-klungkung/",
+     "locator": "Paragraf 1",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Penerus istana Gelgel; hubungan kedua polity dikerjakan di Tingkat 2.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:kutai-kertanegara",
+   "level": 1,
+   "name": "Kutai Kertanegara",
+   "names": [
+    {
+     "text": "Kutai Kartanegara",
+     "lang": "id",
+     "source": "src:masykhur"
+    },
+    {
+     "text": "Kutai Kartanegara Ing Martadipura",
+     "lang": "id",
+     "source": "src:masykhur"
+    },
+    {
+     "text": "Kesultanan Kutai Karta Negara Ing Martadipura",
+     "lang": "id",
+     "source": "src:murjani"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": "Murjani: gelar sultan dipakai sejak raja ke-14, Aji Muhammad Idris (1732-1739); sebelumnya kerajaan.",
+   "evidence_status": "limited",
+   "start": {
+    "earliest": 1201,
+    "latest": 1400,
+    "precision": "range",
+    "source": "src:masykhur",
+    "note": "Masykhur: berdiri pada abad ke-13, tetapi raja pertama Aji Batara Agung Dewa Sakti ditulis memerintah 1300-1325. Murjani: dibangun sejak abad ke-14."
+   },
+   "end": {
+    "earliest": 1960,
+    "latest": 1960,
+    "precision": "year",
+    "source": "src:murjani",
+    "note": "Murjani: 21 Januari 1960, sidang DPRD menghapus Daerah Istimewa Kutai berdasarkan UU No. 27 Tahun 1959."
+   },
+   "external_ids": {
+    "wikidata": "Q12491399"
+   },
+   "sources": [
+    {
+     "id": "src:masykhur",
+     "citation": "Anis Masykhur, Studi tentang Naskah Klasik Nusantara: Silsilah Kerajaan Kutai Kartanegara ing Martadipura, STAIN Samarinda, 2006.",
+     "url": "https://www.academia.edu/43905893/STUDI_TENTANG_NASKAH_KLASIK_NUSANTARA_SILSILAH_KERAJAAN_KUTAI_KARTANEGARA_ING_MARTADIPURA",
+     "locator": "Uraian asal-usul kerajaan dan penaklukan Kutai Martadipura",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "start"
+     ]
+    },
+    {
+     "id": "src:murjani",
+     "citation": "Murjani, \"Interaksi Agama dan Politik Hukum Kesultanan Kutai Kartanegara: Studi Keagamaan Etnis Dayak-Kutai\", Mazahib, STAIN Samarinda.",
+     "url": "https://journal.uinsi.ac.id/index.php/mazahib/article/view/106/83",
+     "locator": "Bagian B, \"Sekilas tentang Kerajaan Kutai\"",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Berbeda dari Kutai Martadipura (kerajaan Mulawarman, sejak abad ke-4, pusat di Muara Kaman), yang ditaklukkan Kutai Kertanegara pada abad ke-17.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:gowa",
+   "level": 1,
+   "name": "Gowa",
+   "names": [
+    {
+     "text": "Gowa",
+     "lang": "en",
+     "source": "src:bulbeck"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": "Britannica: penguasanya memeluk Islam pada 1605. Kerajaan dan Kesultanan Gowa dicatat sebagai satu polity.",
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1201,
+    "latest": 1400,
+    "precision": "range",
+    "source": "src:bulbeck",
+    "note": "Bulbeck: tampak bermula sebagai kerajaan agraris dekat pesisir pada abad ke-13 sampai ke-14."
+   },
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q1408641"
+   },
+   "sources": [
+    {
+     "id": "src:bulbeck",
+     "citation": "Francis David Bulbeck, A Tale of Two Kingdoms: The Historical Archaeology of Gowa and Tallok, South Sulawesi, Indonesia, disertasi PhD, Australian National University, 1992.",
+     "url": "https://www.researchgate.net/publication/316985981_A_Tale_of_Two_Kingdoms_The_historical_archaeology_of_Gowa_and_Tallok_South_Sulawesi_Indonesia",
+     "locator": "Abstrak (hanya abstrak yang dibaca)",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:britannica",
+     "citation": "Encyclopaedia Britannica, \"Gowa\".",
+     "url": "https://www.britannica.com/place/Gowa",
+     "locator": "Ringkasan entri",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "end"
+   ],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:ternate",
+   "level": 1,
+   "name": "Kesultanan Ternate",
+   "names": [
+    {
+     "text": "Ternate",
+     "lang": "en",
+     "source": "src:de-clercq"
+    }
+   ],
+   "region": "maluku-papua",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": "Dipimpin kolano sebelum menjadi kesultanan; satu polity yang berubah bentuk.",
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1257,
+    "latest": 1486,
+    "precision": "range",
+    "source": "src:de-clercq",
+    "note": "De Clercq: catatan para sultan menempatkan penguasa pertama, Kaicil Mashur Malamo, pada 1257; sultan pertama, Jainalabidin, pada 1486. Tahun awal adalah tradisi istana."
+   },
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q2029522"
+   },
+   "sources": [
+    {
+     "id": "src:de-clercq",
+     "citation": "F.S.A. de Clercq, Ternate: The Residency and Its Sultanate (Bijdragen tot de kennis der Residentie Ternate, 1890), terj. Paul Michael Taylor dan Marie N. Richards, Smithsonian Institution Libraries.",
+     "url": "https://www.sil.si.edu/DigitalCollections/anthropology/ternate/ternate.pdf",
+     "locator": "Daftar penguasa Ternate no. 1; kronologi tahun 1486 [hlm. 150 edisi asli]",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:britannica",
+     "citation": "Encyclopaedia Britannica, \"Ternate Island\".",
+     "url": "https://www.britannica.com/place/Ternate-Island",
+     "locator": "Paragraf 3",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "end"
+   ],
+   "notes": "Britannica: sultan menjadi vasal VOC, dan Belanda memegang kekuasaan eksekutif sampai Republik Indonesia berdiri. Tahun berakhirnya kesultanan belum bersumber.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:kaimana",
+   "level": 1,
+   "name": "Kaimana",
+   "names": [
+    {
+     "text": "Kerajaan Kaimana",
+     "lang": "id",
+     "source": "src:usmany"
+    },
+    {
+     "text": "Kerajaan Sran",
+     "lang": "id",
+     "source": "src:usmany"
+    }
+   ],
+   "region": "maluku-papua",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": {
+    "earliest": 1309,
+    "latest": 1309,
+    "precision": "year",
+    "source": "src:usmany",
+    "note": "Usmany: Kerajaan Sran berdiri pada 1309 dengan raja pertama Imaga. Dasar tahun ini belum diperiksa karena hanya abstrak yang terbaca."
+   },
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q104720744"
+   },
+   "sources": [
+    {
+     "id": "src:usmany",
+     "citation": "Desy Polla Usmany, \"Sejarah Rat Sran Raja Komisi Kaimana\", Jurnal Penelitian Arkeologi Papua dan Papua Barat 6(1), 2017, hlm. 85-92, doi:10.24832/papua.v6i1.45.",
+     "url": "https://www.researchgate.net/publication/352790408_SEJARAH_RAT_SRAN_RAJA_KOMISI_KAIMANA_History_of_Rat_Sran_King_of_Kaimana",
+     "locator": "Abstrak (hanya abstrak yang dibaca)",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    }
+   ],
+   "gaps": [
+    "end"
+   ],
+   "notes": "Usmany: pusatnya berpindah dari Patimunin ke Pulau Adi, lalu ke kota Kaimana.",
+   "audited": "2026-12-24"
+  }
+ ]
 }

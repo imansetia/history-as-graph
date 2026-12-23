@@ -95,10 +95,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q12491399",
+   "status_reason": "Label Indonesia Q12491399 adalah \"Kesultanan Kutai Kartanegara ing Martadipura\"; polity yang sama dengan ejaan berbeda",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "seed:medang",
@@ -1002,10 +1002,10 @@
     112.5,
     -7.7
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:majapahit",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q80702",
@@ -1546,10 +1546,10 @@
     102,
     0
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sriwijaya",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q248572",
@@ -2623,10 +2623,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:gowa",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q1414395",
@@ -3106,10 +3106,10 @@
     127.36666666667,
     0.78333333333333
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:ternate",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q2030015",
@@ -3156,10 +3156,10 @@
     99,
     2
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:deli",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q2040947",
@@ -5441,10 +5441,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:klungkung",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q11931938",
@@ -6486,10 +6486,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:kutai-kertanegara",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q12491400",
@@ -9698,10 +9698,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:kaimana",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q107743968",
