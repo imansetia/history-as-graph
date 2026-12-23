@@ -4,12 +4,14 @@ Kamu mengeksekusi proyek ini. Auditor (Claude) memeriksa hasilmu terhadap `docs/
 dengan cepat, jadi: **baca `docs/` dulu, kerjakan `docs/03-tasks.md` berurutan, jangan melebar.**
 
 ## Wajib dibaca berurutan
-1. `docs/00-context.md` — apa, kenapa, tenggat
+0. **Tahap aktif: R1, registri Nusantara.** Hackathon sudah selesai (11 Des 2026); tenggat dan target submit di dokumen lama tidak berlaku.
+1. `docs/00-context.md` — apa dan kenapa (konteks hackathon)
 2. `docs/01-requirements.md` — apa yang harus benar (ada ID R-xx)
 3. `docs/02-design.md` — keputusan arsitektur, skema final, 7 query galeri
 4. `docs/03-tasks.md` — urutan kerja + definition of done
 5. `docs/relate-facts.md` — fakta Relate yang sudah DIVERIFIKASI (jangan menebak API)
 6. `docs/04-audit-checklist.md` — apa yang akan diperiksa auditor
+7. `docs/05-registry.md` — spesifikasi registri polity Nusantara (wajib untuk tugas R1-xx)
 
 ## Aturan keras
 - **Jangan mengarang data sejarah.** Setiap node/edge Nusantara wajib punya `source` dan `certainty`. Jika tidak
@@ -20,10 +22,12 @@ dengan cepat, jadi: **baca `docs/` dulu, kerjakan `docs/03-tasks.md` berurutan, 
 - Satu-satunya store: `data/history.rl` (file tunggal). Jangan ganti ke direktori/in-memory tanpa catatan di `docs/decisions.md`.
 - Relate: satu penulis; koneksi terikat ke thread pembukanya; `.rl` hanya bisa dibuka satu proses sekaligus (lihat `docs/relate-facts.md`).
 - Semua versi dipin (`requirements.txt`). Jangan tambah dependensi tanpa alasan tertulis di `docs/decisions.md`.
-- Scope fence: JANGAN kerjakan share link, ekspor PNG, dark mode, mode presentasi, tombol Laporkan salah.
+- Scope fence: kerjakan hanya tugas di tahap aktif. Selama R1, `data/history.rl`, `hag/build.py`, API, dan UI tidak berubah.
+  Share link, ekspor PNG, dark mode, mode presentasi, dan tombol Laporkan salah boleh dikerjakan kelak, tetapi hanya setelah
+  punya spesifikasi dan ID tugas sendiri.
 - Sebelum setiap commit: `python -m pytest -q` harus hijau. Commit kecil, pesan jelas.
 - Jika spec ambigu atau bertabrakan dengan file riset: berhenti di task itu, tulis pertanyaan di `docs/open-questions.md`,
   lanjut ke task lain yang tidak bergantung. Jangan memutuskan diam-diam.
 
 ## Format laporan tiap task selesai (tempel di `docs/progress.md`)
-`T-xx | status | commit | bukti (perintah + output singkat) | penyimpangan dari spec (jika ada)`
+`ID tugas | status | commit | bukti (perintah + output singkat) | penyimpangan dari spec (jika ada)`

@@ -1,5 +1,7 @@
 # Konteks
 
+> Arsip hackathon (selesai 11 Des 2026). Tahap aktif ada di `docs/03-tasks.md`; tenggat di bawah tidak berlaku lagi.
+
 **Proyek:** History as Graph — hackathon *Relate by Neo4j* (relate.devpost.com).
 **Tenggat:** 12 Des 2026 09.00 WIB (= 11 Des 6PM Pasifik). **Target submit: 08.30 WIB.** Jangan melewati target itu.
 

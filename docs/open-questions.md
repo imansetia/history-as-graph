@@ -1,8 +1,8 @@
 # Pertanyaan terbuka (eksekutor menulis, pemilik/auditor menjawab)
 
 - ~~Q-01 Skema final & 7 query galeri~~ — terjawab pada T-01: lihat `02-design.md` dan `docs/research/T-01-laporan.md`.
-- Q-02 Tanggal akhir Three Emperors' League: riset menulis 1914 tanpa sumber; dugaan umum tidak diperpanjang setelah 1887.
-  Butuh sumber sebelum masuk `europe_curated.json`. Sampai ada, G2 mengharapkan liga ini **tidak** berlaku pada 1914-06-28.
+- ~~Q-02 Tanggal akhir Three Emperors' League.~~ **Terjawab pada T-05:** berakhir 1887 (EN Wikipedia), disimpan sebagai
+  `to = 1888-01-01` presisi `year` di `europe_curated.json`; tidak berlaku pada 1914-06-28.
 - ~~Q-03 QID Kasunanan Surakarta bentrok: Q65286028 vs Q2122499.~~ **Terjawab (EntityData, 11 Des 2026):** `Q65286028`
   me-redirect ke `Q2122499` (`en="Surakarta Sunanate"`, `id="Kesunanan Surakarta"`, `enwiki="Surakarta Sunanate"`,
   `P31=['Q12759805','Q3024240','Q164950']`, `P571=1745-02-17`, `P576=1946-06-16`). Dipakai QID kanonik `Q2122499`.
@@ -23,3 +23,6 @@
   tanggal abdikasi P39 & tes Wilhelm II 1918-11-28). Konfirmasi pemilik/auditor bila `to` negara terakhir juga perlu dipotong.
   **Jawaban (pemilik, 11 Des 2026): tidak dipotong.** `to` penguasa terakhir tetap mengikuti P39 (tanggal abdikasi bersumber);
   overlap dengan `to` negara itu nyata dan tidak dibersihkan (02-design, Semantik tanggal).
+- Q-09 Definisi akhir batas Nusantara (Semenanjung Melayu, Timor bagian timur, jaringan Papua–Pasifik). Belum menghambat:
+  sementara ditandai `scope: border` (D-08). Pemilik memutuskan setelah audit wilayah pertama.
+- Q-10 Konfirmasi pemilik untuk D-09 (benang bercabang + arsip klaim) dan rentang Mataram 1740–1830 di D-10. Tidak menghambat R1.

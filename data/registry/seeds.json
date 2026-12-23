@@ -1,0 +1,847 @@
+{
+ "meta": {
+  "origin": "Dokumen pemilik: Registri Lengkap Kerajaan dan Polity Nusantara, bagian 5 (22 Des 2026)",
+  "note": "Benih audit, bukan daftar final dan bukan klaim terverifikasi"
+ },
+ "seeds": [
+  {
+   "id": "seed:sriwijaya",
+   "kind": "polity",
+   "name": "Sriwijaya",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:melayu",
+   "kind": "polity",
+   "name": "Melayu",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:dharmasraya",
+   "kind": "polity",
+   "name": "Dharmasraya",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:samudra-pasai",
+   "kind": "polity",
+   "name": "Samudra Pasai",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:aceh",
+   "kind": "polity",
+   "name": "Aceh",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:aru-haru",
+   "kind": "polity",
+   "name": "Aru",
+   "variants": [
+    "Haru"
+   ],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:deli",
+   "kind": "polity",
+   "name": "Deli",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:langkat",
+   "kind": "polity",
+   "name": "Langkat",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:serdang",
+   "kind": "polity",
+   "name": "Serdang",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:asahan",
+   "kind": "polity",
+   "name": "Asahan",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:siak",
+   "kind": "polity",
+   "name": "Siak",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:riau-lingga",
+   "kind": "polity",
+   "name": "Riau-Lingga",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:indragiri",
+   "kind": "polity",
+   "name": "Indragiri",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:kampar",
+   "kind": "polity",
+   "name": "Kampar",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:jambi",
+   "kind": "polity",
+   "name": "Jambi",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:palembang",
+   "kind": "polity",
+   "name": "Palembang",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:pagaruyung-minangkabau",
+   "kind": "polity",
+   "name": "Pagaruyung",
+   "variants": [
+    "Minangkabau"
+   ],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:barus",
+   "kind": "polity",
+   "name": "Barus",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:pane",
+   "kind": "polity",
+   "name": "Pane",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "group:batak",
+   "kind": "group",
+   "name": "Batak",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "group:nias",
+   "kind": "group",
+   "name": "Nias",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "group:mentawai",
+   "kind": "group",
+   "name": "Mentawai",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "group:bangka",
+   "kind": "group",
+   "name": "Bangka",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "group:belitung",
+   "kind": "group",
+   "name": "Belitung",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "group:kepulauan-riau",
+   "kind": "group",
+   "name": "Kepulauan Riau",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:tarumanagara",
+   "kind": "polity",
+   "name": "Tarumanagara",
+   "variants": [],
+   "region": "jawa"
+  },
+  {
+   "id": "seed:sunda",
+   "kind": "polity",
+   "name": "Sunda",
+   "variants": [],
+   "region": "jawa"
+  },
+  {
+   "id": "seed:galuh",
+   "kind": "polity",
+   "name": "Galuh",
+   "variants": [],
+   "region": "jawa"
+  },
+  {
+   "id": "seed:medang",
+   "kind": "polity",
+   "name": "Medang",
+   "variants": [],
+   "region": "jawa"
+  },
+  {
+   "id": "seed:mataram-kuno",
+   "kind": "polity",
+   "name": "Mataram Kuno",
+   "variants": [],
+   "region": "jawa"
+  },
+  {
+   "id": "seed:kahuripan",
+   "kind": "polity",
+   "name": "Kahuripan",
+   "variants": [],
+   "region": "jawa"
+  },
+  {
+   "id": "seed:janggala",
+   "kind": "polity",
+   "name": "Janggala",
+   "variants": [],
+   "region": "jawa"
+  },
+  {
+   "id": "seed:kediri",
+   "kind": "polity",
+   "name": "Kediri",
+   "variants": [],
+   "region": "jawa"
+  },
+  {
+   "id": "seed:singhasari",
+   "kind": "polity",
+   "name": "Singhasari",
+   "variants": [],
+   "region": "jawa"
+  },
+  {
+   "id": "seed:majapahit",
+   "kind": "polity",
+   "name": "Majapahit",
+   "variants": [],
+   "region": "jawa"
+  },
+  {
+   "id": "seed:demak",
+   "kind": "polity",
+   "name": "Demak",
+   "variants": [],
+   "region": "jawa"
+  },
+  {
+   "id": "seed:pajang",
+   "kind": "polity",
+   "name": "Pajang",
+   "variants": [],
+   "region": "jawa"
+  },
+  {
+   "id": "seed:mataram-islam",
+   "kind": "polity",
+   "name": "Mataram Islam",
+   "variants": [],
+   "region": "jawa"
+  },
+  {
+   "id": "seed:banten",
+   "kind": "polity",
+   "name": "Banten",
+   "variants": [],
+   "region": "jawa"
+  },
+  {
+   "id": "seed:cirebon",
+   "kind": "polity",
+   "name": "Cirebon",
+   "variants": [],
+   "region": "jawa"
+  },
+  {
+   "id": "seed:surakarta",
+   "kind": "polity",
+   "name": "Surakarta",
+   "variants": [],
+   "region": "jawa"
+  },
+  {
+   "id": "seed:yogyakarta",
+   "kind": "polity",
+   "name": "Yogyakarta",
+   "variants": [],
+   "region": "jawa"
+  },
+  {
+   "id": "seed:mangkunegaran",
+   "kind": "polity",
+   "name": "Mangkunegaran",
+   "variants": [],
+   "region": "jawa"
+  },
+  {
+   "id": "seed:pakualaman",
+   "kind": "polity",
+   "name": "Pakualaman",
+   "variants": [],
+   "region": "jawa"
+  },
+  {
+   "id": "group:jawa-lokal-lain",
+   "kind": "group",
+   "name": "Jawa lokal lain",
+   "variants": [],
+   "region": "jawa"
+  },
+  {
+   "id": "seed:warmadewa",
+   "kind": "polity",
+   "name": "Warmadewa",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:bedahulu",
+   "kind": "polity",
+   "name": "Bedahulu",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:gelgel",
+   "kind": "polity",
+   "name": "Gelgel",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:klungkung",
+   "kind": "polity",
+   "name": "Klungkung",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:karangasem",
+   "kind": "polity",
+   "name": "Karangasem",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:buleleng",
+   "kind": "polity",
+   "name": "Buleleng",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:mengwi",
+   "kind": "polity",
+   "name": "Mengwi",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:bima",
+   "kind": "polity",
+   "name": "Bima",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:dompu",
+   "kind": "polity",
+   "name": "Dompu",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "group:bali-kuno",
+   "kind": "group",
+   "name": "Bali kuno",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "group:lombok",
+   "kind": "group",
+   "name": "Lombok",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "group:sumbawa",
+   "kind": "group",
+   "name": "Sumbawa",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "group:flores",
+   "kind": "group",
+   "name": "Flores",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "group:sumba",
+   "kind": "group",
+   "name": "Sumba",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "group:timor",
+   "kind": "group",
+   "name": "Timor",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "group:kepulauan-sekitar-nusa-tenggara",
+   "kind": "group",
+   "name": "Kepulauan sekitar Nusa Tenggara",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:kutai-martadipura",
+   "kind": "polity",
+   "name": "Kutai Martadipura",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:kutai-kertanegara",
+   "kind": "polity",
+   "name": "Kutai Kertanegara",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:banjar",
+   "kind": "polity",
+   "name": "Banjar",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:pontianak",
+   "kind": "polity",
+   "name": "Pontianak",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:sambas",
+   "kind": "polity",
+   "name": "Sambas",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:landak",
+   "kind": "polity",
+   "name": "Landak",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:mempawah",
+   "kind": "polity",
+   "name": "Mempawah",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:sintang",
+   "kind": "polity",
+   "name": "Sintang",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:sanggau",
+   "kind": "polity",
+   "name": "Sanggau",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:sekadau",
+   "kind": "polity",
+   "name": "Sekadau",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:kubu",
+   "kind": "polity",
+   "name": "Kubu",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:paser",
+   "kind": "polity",
+   "name": "Paser",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:berau",
+   "kind": "polity",
+   "name": "Berau",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:bulungan",
+   "kind": "polity",
+   "name": "Bulungan",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:tidung",
+   "kind": "polity",
+   "name": "Tidung",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:kotawaringin",
+   "kind": "polity",
+   "name": "Kotawaringin",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "group:kalimantan-sungai-pedalaman-lain",
+   "kind": "group",
+   "name": "Kalimantan sungai/pedalaman lain",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:gowa",
+   "kind": "polity",
+   "name": "Gowa",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:tallo",
+   "kind": "polity",
+   "name": "Tallo",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:bone",
+   "kind": "polity",
+   "name": "Bone",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:wajo",
+   "kind": "polity",
+   "name": "Wajo",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:soppeng",
+   "kind": "polity",
+   "name": "Soppeng",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:luwu",
+   "kind": "polity",
+   "name": "Luwu",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:buton",
+   "kind": "polity",
+   "name": "Buton",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:muna",
+   "kind": "polity",
+   "name": "Muna",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:konawe",
+   "kind": "polity",
+   "name": "Konawe",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:gorontalo",
+   "kind": "polity",
+   "name": "Gorontalo",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:bolaang-mongondow",
+   "kind": "polity",
+   "name": "Bolaang Mongondow",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:sangir",
+   "kind": "polity",
+   "name": "Sangir",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:siau",
+   "kind": "polity",
+   "name": "Siau",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:talaud",
+   "kind": "polity",
+   "name": "Talaud",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "group:toraja",
+   "kind": "group",
+   "name": "Toraja",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "group:sulawesi-tengah-tenggara",
+   "kind": "group",
+   "name": "Sulawesi tengah/tenggara",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:ternate",
+   "kind": "polity",
+   "name": "Ternate",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:tidore",
+   "kind": "polity",
+   "name": "Tidore",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:bacan",
+   "kind": "polity",
+   "name": "Bacan",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:jailolo",
+   "kind": "polity",
+   "name": "Jailolo",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:obi",
+   "kind": "polity",
+   "name": "Obi",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:banda",
+   "kind": "polity",
+   "name": "Banda",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:seram",
+   "kind": "polity",
+   "name": "Seram",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:kei",
+   "kind": "polity",
+   "name": "Kei",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:aru",
+   "kind": "polity",
+   "name": "Aru",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:raja-ampat",
+   "kind": "polity",
+   "name": "Raja Ampat",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:salawati",
+   "kind": "polity",
+   "name": "Salawati",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:waigeo",
+   "kind": "polity",
+   "name": "Waigeo",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:misool",
+   "kind": "polity",
+   "name": "Misool",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:onin-fakfak",
+   "kind": "polity",
+   "name": "Onin",
+   "variants": [
+    "Fakfak"
+   ],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:kaimana",
+   "kind": "polity",
+   "name": "Kaimana",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "group:papua-pesisir-lain",
+   "kind": "group",
+   "name": "Papua pesisir lain",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:malaka",
+   "kind": "polity",
+   "name": "Malaka",
+   "variants": [],
+   "region": "perbatasan"
+  },
+  {
+   "id": "seed:johor",
+   "kind": "polity",
+   "name": "Johor",
+   "variants": [],
+   "region": "perbatasan"
+  },
+  {
+   "id": "seed:pahang",
+   "kind": "polity",
+   "name": "Pahang",
+   "variants": [],
+   "region": "perbatasan"
+  },
+  {
+   "id": "seed:kedah",
+   "kind": "polity",
+   "name": "Kedah",
+   "variants": [],
+   "region": "perbatasan"
+  },
+  {
+   "id": "seed:patani",
+   "kind": "polity",
+   "name": "Patani",
+   "variants": [],
+   "region": "perbatasan"
+  },
+  {
+   "id": "group:semenanjung-melayu-lain",
+   "kind": "group",
+   "name": "Semenanjung Melayu lain",
+   "variants": [],
+   "region": "perbatasan"
+  },
+  {
+   "id": "group:timor-bagian-timur",
+   "kind": "group",
+   "name": "Timor bagian timur",
+   "variants": [],
+   "region": "perbatasan"
+  },
+  {
+   "id": "group:utara-kalimantan",
+   "kind": "group",
+   "name": "Utara Kalimantan",
+   "variants": [],
+   "region": "perbatasan"
+  },
+  {
+   "id": "group:pasifik-terkait",
+   "kind": "group",
+   "name": "Pasifik terkait",
+   "variants": [],
+   "region": "perbatasan"
+  }
+ ]
+}
