@@ -25,4 +25,4 @@
   overlap dengan `to` negara itu nyata dan tidak dibersihkan (02-design, Semantik tanggal).
 - Q-09 Definisi akhir batas Nusantara (Semenanjung Melayu, Timor bagian timur, jaringan Papua–Pasifik). Belum menghambat:
   sementara ditandai `scope: border` (D-08). Pemilik memutuskan setelah audit wilayah pertama.
-- Q-10 Konfirmasi pemilik untuk D-09 (benang bercabang + arsip klaim) dan rentang Mataram 1740–1830 di D-10. Tidak menghambat R1.
+- ~~Q-10 Konfirmasi D-09 (benang bercabang + arsip klaim) dan rentang Mataram 1740–1830 di D-10.~~ **Terjawab (pemilik, 23 Des 2026): keduanya disetujui.**
