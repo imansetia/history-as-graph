@@ -12,6 +12,8 @@ dengan cepat, jadi: **baca `docs/` dulu, kerjakan `docs/03-tasks.md` berurutan, 
 5. `docs/relate-facts.md` — fakta Relate yang sudah DIVERIFIKASI (jangan menebak API)
 6. `docs/04-audit-checklist.md` — apa yang akan diperiksa auditor
 7. `docs/05-registry.md` — spesifikasi registri polity Nusantara (wajib untuk tugas R1-xx)
+8. `docs/audit/` — hasil audit. Auditor hanya menulis di sana; temuan `wajib` diselesaikan sebelum tugas berikutnya, dan
+   eksekutor hanya mengisi bagian "Tanggapan eksekutor"
 
 ## Aturan keras
 - **Jangan mengarang data sejarah.** Setiap node/edge Nusantara wajib punya `source` dan `certainty`. Jika tidak

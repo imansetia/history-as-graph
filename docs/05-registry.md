@@ -19,7 +19,9 @@ data/registry/raw/cliopatria.json hasil ekstraksi beku + meta (tanpa geometri)
 data/registry/candidates.json     Tingkat 0: antrean + keputusan triase
 data/registry/polities.json       Tingkat ≥ 1: entri terverifikasi
 docs/registry-coverage.md         matriks wilayah × abad (dihasilkan, jangan diedit tangan)
-hag/registry/                     validate.py, fetch_wikidata.py, extract_cliopatria.py, merge.py, coverage.py
+hag/registry/                     common.py, validate.py, fetch_wikidata.py, extract_cliopatria.py, merge.py, coverage.py
+tests/test_registry_*.py          tes tiap modul, tanpa jaringan
+docs/audit/                       hasil audit
 ```
 
 Perintah (semua dari root repo; exit 0 = berhasil, 1 = gagal; `--dir` bawaan `data/registry`, dipakai tes):
@@ -30,6 +32,9 @@ python -m hag.registry.extract_cliopatria ZIP [--dir D]   ZIP yang sudah diunduh
 python -m hag.registry.merge               [--dir D]   raw + seeds → candidates.json
 python -m hag.registry.coverage            [--dir D] [--out F]   → docs/registry-coverage.md
 ```
+**Urutan impor: `fetch_wikidata` → `extract_cliopatria` → `merge`, lalu ulangi `fetch_wikidata` → `merge` bila `merge` mencetak
+`INCOMPLETE`.** Cliopatria dapat menambah QID yang belum pernah diambil; tanpa ulangan, tanggalnya tetap tahun peta.
+
 Hanya `fetch_wikidata` yang memakai jaringan. Berkas raw ditulis utuh atau tidak sama sekali: bila fetch gagal di tengah,
 berkas lama tetap ada.
 
@@ -43,7 +48,8 @@ Sumber penemuan semua benih adalah dokumen di `meta.origin`.
 
 ## Format berkas mentah
 ```json
-{"meta": {"fetched_at": "2026-12-23", "endpoint": "https://…", "query_version": 1, "query": "SELECT …",
+{"meta": {"fetched_at": "2026-12-23", "endpoints": ["https://…"], "query_version": 2,
+          "queries": {"class": "SELECT …", "subclass": "SELECT …", "name": "…", "excluded_p31": "Q5 Q4167410"},
           "license": "CC0", "counts": {"class": 0, "name": 0, "excluded": 0}},
  "items": [{"qid": "Q3284315", "redirected_from": [], "labels": {"id": "Samudra Pasai", "en": "Samudra Pasai"},
             "aliases": {"id": [], "en": []}, "p31": ["Q3024240"], "is_polity_class": true,
@@ -56,7 +62,12 @@ Sumber penemuan semua benih adalah dokumen di `meta.origin`.
  "items": [{"name": "…", "qid": null, "wikipedia": null, "match": ["centroid"],
             "phases": [{"from": 1300, "to": 1350, "bbox": [95.0, 1.0, 104.0, 6.0]}]}]}
 ```
-Nilai di atas contoh bentuk, bukan data. Item diurutkan (`qid`; `name`) supaya diff terbaca. Bila Wikidata punya beberapa
+Nilai di atas contoh bentuk, bukan data. Item unik dan diurutkan (`qid`; `name` lalu `qid`) supaya diff terbaca.
+- `found_by`: `class`, `name:<id benih>`, atau `candidate` (QID kandidat yang sudah ada, ditanya ulang supaya pengalihan QID dan
+  item yang hanya ditemukan Cliopatria ikut terisi). Jadi raw bergantung pada `seeds.json` dan `candidates.json`.
+- `labels`: `id` dan `en`. Bila keduanya tidak ada, simpan semua label bahasa lain (kode bahasa Wikidata, termasuk `mul`).
+
+ Bila Wikidata punya beberapa
 nilai tanggal, ambil peringkat `preferred`, lalu yang paling awal untuk `start` / paling akhir untuk `end`.
 
 ## Tingkat kedalaman
@@ -99,10 +110,14 @@ Kolom yang tidak diketahui diisi `null` dan disebut di `gaps`. Kolom yang terisi
   | `promoted` | `status_ref` = `pol:…` yang ada di `polities.json` |
   | `duplicate` | `status_ref` = id kandidat lain yang statusnya bukan `duplicate` (jadi rantai dan lingkaran otomatis ditolak); `status_reason` wajib |
   | `rejected` | `status_reason` wajib, mis. "negara federal bentukan 1949, bukan polity Nusantara" |
-- Status selain `unreviewed` wajib punya `reviewed` (tanggal ISO).
+- Status selain `unreviewed` wajib punya `reviewed` (tanggal ISO). `unreviewed` boleh punya `reviewed` + `status_reason`
+  (sudah dilihat, belum bisa diputuskan), tetapi tidak boleh punya `status_ref`.
+- `names` memuat label dan alias Wikidata, nama Cliopatria, dan nama benih; teks yang sama ditulis sekali. Alias di bawah tiga huruf
+  dibuang karena biasanya kode negara.
 - **Kandidat tidak pernah dihapus.** Impor ulang hanya menambah kandidat dan melengkapi data mentah. `status`,
   `status_ref`, `status_reason`, `reviewed`, dan nama yang ditambahkan manusia tidak boleh tertimpa.
 - `region_guess` hanya dari kecocokan benih; selain itu `null`. Jangan menebak wilayah dari koordinat.
+  Validator menolak nilai yang tidak sama dengan wilayah tunggal dari `seed_refs`.
 
 ## Identitas kandidat (aturan `merge.py`)
 Diproses berurutan: Wikidata, Cliopatria, lalu benih.
@@ -111,9 +126,9 @@ Diproses berurutan: Wikidata, Cliopatria, lalu benih.
 |---|---|---|
 | Item Wikidata | kandidat dengan `qid` atau `qid_aliases` sama | lengkapi kandidat itu |
 | Item Wikidata | tidak ada, dan `is_polity_class` benar atau `p31` kosong | kandidat baru `wd:<QID>` |
-| Item Wikidata | tidak ada, dan `p31` terisi tetapi bukan kelas polity | tetap di raw; hanya dihitung di laporan |
+| Item Wikidata | tidak ada, `p31` terisi tetapi bukan kelas polity, dan QID-nya tidak ada di Cliopatria | tetap di raw; hanya dihitung di laporan |
 | Cliopatria dengan QID | kandidat dengan `qid`/`qid_aliases` sama | lengkapi kandidat itu |
-| Cliopatria dengan QID | tidak ada | kandidat baru `wd:<QID>` |
+| Cliopatria dengan QID | tidak ada | kandidat baru `wd:<QID>`, juga bila `p31`-nya di raw bukan kelas polity (D-12) |
 | Cliopatria tanpa QID | `id` `clio:<slug>` yang sama | lengkapi; jika belum ada, buat baru |
 | Benih polity | nama ternormalisasi sama dengan kandidat selain `seed:` | tambah `seed_refs` + `region_guess` ke **semua** yang cocok; lebih dari satu = ambigu, cetak di laporan |
 | Benih polity | tidak ada | kandidat baru `seed:<slug>` |
@@ -184,6 +199,7 @@ Wikidata ber-QID sama; benih cocok dengan kandidat lama; dua polity bernama sama
 - **Aturan penopang.** `supports` hanya berisi `name`, `region`, `type`, `start`, `end`, dan hanya bila sumber itu menyatakannya.
   - Untuk Tingkat 1, sumber selain `dataset` dan `other` harus menopang `name` **dan** minimal satu dari `region`, `type`, `start`, `end`.
   - Setiap kolom dari `region`, `type`, `start`, `end` yang tidak ditopang satu pun sumber selain `dataset` wajib ada di `gaps`.
+  - Kolom yang terisi dan sudah ditopang tidak boleh ada di `gaps`. Sumber yang dikutip `names[]` wajib menopang `name`.
   - `start`/`end` yang terisi wajib menunjuk `source` yang `supports`-nya memuat kolom itu.
   - Wikidata dan Cliopatria (`dataset`) adalah sumber **penemuan**; keduanya saja tidak cukup untuk Tingkat 1.
   - `confirmed` wajib ditopang `primary`, `academic`, atau `reference` untuk `name` dan minimal satu kolom lain. Jika
@@ -224,8 +240,7 @@ Soppeng, Bacan, Karangasem, dan item untuk kedelapan stub percontohan termasuk k
 jadi tetap lolos. Untuk Kutai hanya ditemukan satu item, Q12491399 "Kutai Sultanate"; namanya tidak akan cocok otomatis dengan
 benih Kutai mana pun, jadi hubungannya diputuskan manusia di R1-05.
 
-WDQS sempat membalas HTTP 500 saat uji; pakai pola fallback QLever, `Retry-After`, dan User-Agent dari
-`hag/fetch_wikidata.py`. Lisensi CC0.
+QLever dipakai lebih dulu dan WDQS menjadi cadangan (D-12). `Retry-After` dan User-Agent mengikuti `hag/fetch_wikidata.py`. Lisensi CC0.
 
 **Cliopatria** (Seshat, CC BY 4.0), rilis dipin **v0.2.2**, berkas `cliopatria.geojson.zip` (±47 MB saat diperiksa 22 Des 2026).
 Catat versi, nama, ukuran, dan lisensi yang **benar-benar** ditemui saat mengunduh; bila lisensinya berbeda, berhenti dan laporkan.
@@ -235,10 +250,11 @@ Catat versi, nama, ukuran, dan lisensi yang **benar-benar** ditemui saat mengund
   | Nilai | Arti | Masuk `candidates.json`? |
   |---|---|---|
   | `centroid` | titik tengah kotak-batas fitur ada di kotak Nusantara | ya |
-  | `qid` | QID-nya ada di `raw/wikidata.json` | ya |
-  | `name` | nama ternormalisasi sama dengan benih polity | ya |
+  | `qid` | wilayahnya menyentuh kotak **dan** QID-nya ada di `raw/wikidata.json` | ya |
+  | `name` | wilayahnya menyentuh kotak **dan** nama ternormalisasi sama dengan benih polity | ya |
   | `overlap` | hanya ada titik sudut poligon di dalam kotak | tidak; daftarnya dicetak di laporan untuk diputuskan manusia |
 
+  Syarat menyentuh kotak mencegah nama mirip dari tempat lain: benih "Aru" menemukan Aruba di Wikidata (audit A-02).
   `overlap` menangkap polity yang pusatnya di luar, tetapi juga kekuasaan kolonial; karena itu tidak otomatis menjadi kandidat.
 - Satu `Name` = satu item. Simpan **setiap fitur** sebagai `phases` (`from`, `to`, `bbox`), jangan dilebur menjadi satu rentang;
   **buang geometri**. Nama sama dengan QID berbeda = item terpisah.

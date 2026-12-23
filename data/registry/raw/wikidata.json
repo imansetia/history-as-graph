@@ -1,18 +1,59 @@
 {
  "meta": {
   "fetched_at": "2026-12-23",
-  "endpoint": "https://qlever.cs.uni-freiburg.de/api/wikidata https://query.wikidata.org/sparql https://www.wikidata.org/w/api.php",
-  "query_version": 1,
-  "query": "PREFIX wd: <http://www.wikidata.org/entity/>\nPREFIX wdt: <http://www.wikidata.org/prop/direct/>\nSELECT DISTINCT ?item WHERE {\n  VALUES ?root { wd:Q3024240 wd:Q417175 wd:Q12759805 wd:Q7269 wd:Q1250464 }\n  ?item wdt:P31/wdt:P279* ?root .\n  { ?item wdt:P17 wd:Q252 } UNION { ?item wdt:P276 wd:Q252 }\n  UNION { ?item wdt:P1366 wd:Q252 } UNION { ?item wdt:P36/wdt:P17 wd:Q252 }\n}",
+  "endpoints": [
+   "https://qlever.cs.uni-freiburg.de/api/wikidata",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/w/api.php"
+  ],
+  "query_version": 2,
+  "queries": {
+   "class": "PREFIX wd: <http://www.wikidata.org/entity/>\nPREFIX wdt: <http://www.wikidata.org/prop/direct/>\nSELECT DISTINCT ?item WHERE {\n  VALUES ?root { wd:Q3024240 wd:Q417175 wd:Q12759805 wd:Q7269 wd:Q1250464 }\n  ?item wdt:P31/wdt:P279* ?root .\n  { ?item wdt:P17 wd:Q252 } UNION { ?item wdt:P276 wd:Q252 }\n  UNION { ?item wdt:P1366 wd:Q252 } UNION { ?item wdt:P36/wdt:P17 wd:Q252 }\n}",
+   "subclass": "PREFIX wd: <http://www.wikidata.org/entity/>\nPREFIX wdt: <http://www.wikidata.org/prop/direct/>\nSELECT DISTINCT ?item WHERE {\n  VALUES ?item { __CLASSES__ }\n  VALUES ?root { wd:Q3024240 wd:Q417175 wd:Q12759805 wd:Q7269 wd:Q1250464 }\n  ?item wdt:P279* ?root .\n}",
+   "name": "wbsearchentities id+en, limit 5: polity seeds, bare and with Kerajaan/Kesultanan",
+   "excluded_p31": "Q4167410 Q5"
+  },
   "license": "CC0",
   "counts": {
    "class": 207,
-   "name": 648,
+   "name": 655,
    "excluded": 32,
-   "items": 779
+   "items": 812
   }
  },
  "items": [
+  {
+   "qid": "Q55",
+   "redirected_from": [],
+   "labels": {
+    "en": "Netherlands",
+    "id": "Belanda"
+   },
+   "aliases": {
+    "en": [
+     "the Netherlands",
+     "Nederlanden",
+     "de Nederlanden"
+    ]
+   },
+   "p31": [
+    "Q15304003",
+    "Q6256"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+1795-01-19T00:00:00Z",
+    "precision": 11
+   },
+   "end": null,
+   "coord": [
+    5.55,
+    52.316666666667
+   ],
+   "found_by": [
+    "candidate"
+   ]
+  },
   {
    "qid": "Q132",
    "redirected_from": [],
@@ -48,6 +89,168 @@
    ]
   },
   {
+   "qid": "Q252",
+   "redirected_from": [],
+   "labels": {
+    "en": "Indonesia",
+    "id": "Indonesia"
+   },
+   "aliases": {
+    "en": [
+     "Republic of Indonesia",
+     "id"
+    ],
+    "id": [
+     "🇮🇩",
+     "Negara Kesatuan Republik Indonesia",
+     "NKRI",
+     "RI"
+    ]
+   },
+   "p31": [
+    "Q112099",
+    "Q11815167",
+    "Q1520223",
+    "Q179164",
+    "Q3624078",
+    "Q6256",
+    "Q99541706"
+   ],
+   "is_polity_class": true,
+   "start": {
+    "time": "+1945-08-17T00:00:00Z",
+    "precision": 11
+   },
+   "end": null,
+   "coord": [
+    118,
+    -2
+   ],
+   "found_by": [
+    "candidate"
+   ]
+  },
+  {
+   "qid": "Q334",
+   "redirected_from": [],
+   "labels": {
+    "en": "Singapore",
+    "id": "Singapura"
+   },
+   "aliases": {
+    "en": [
+     "Republic of Singapore",
+     "sg",
+     "Singapore City",
+     "Lion City",
+     "Garden City",
+     "S'pore"
+    ]
+   },
+   "p31": [
+    "Q108178728",
+    "Q112099",
+    "Q133442",
+    "Q1549591",
+    "Q208511",
+    "Q2264924",
+    "Q3624078",
+    "Q6256",
+    "Q902814"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+1965-08-09T00:00:00Z",
+    "precision": 11
+   },
+   "end": null,
+   "coord": [
+    103.8,
+    1.3
+   ],
+   "found_by": [
+    "candidate"
+   ]
+  },
+  {
+   "qid": "Q574",
+   "redirected_from": [],
+   "labels": {
+    "en": "Timor-Leste",
+    "id": "Timor Leste"
+   },
+   "aliases": {
+    "en": [
+     "Democratic Republic of Timor-Leste",
+     "East Timor"
+    ],
+    "id": [
+     "Republik Demokratik Timor-Leste",
+     "Republik Demokratik Timor Leste"
+    ]
+   },
+   "p31": [
+    "Q112099",
+    "Q3624078",
+    "Q6256"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+1975-11-28T00:00:00Z",
+    "precision": 11
+   },
+   "end": null,
+   "coord": [
+    125.75,
+    -8.966667
+   ],
+   "found_by": [
+    "candidate"
+   ]
+  },
+  {
+   "qid": "Q695",
+   "redirected_from": [],
+   "labels": {
+    "en": "Palau",
+    "id": "Palau"
+   },
+   "aliases": {
+    "en": [
+     "Republic of Palau",
+     "Belau",
+     "Pelew",
+     "pw",
+     "Republic of Belau",
+     "Pelew islands",
+     "Peeloo",
+     "Pellew"
+    ],
+    "id": [
+     "Republik Palau"
+    ]
+   },
+   "p31": [
+    "Q112099",
+    "Q3624078",
+    "Q6256",
+    "Q7270"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+1994-10-01T00:00:00Z",
+    "precision": 11
+   },
+   "end": null,
+   "coord": [
+    134.55,
+    7.466667
+   ],
+   "found_by": [
+    "candidate"
+   ]
+  },
+  {
    "qid": "Q782",
    "redirected_from": [],
    "labels": {
@@ -80,6 +283,75 @@
    ],
    "found_by": [
     "name:seed:kaimana"
+   ]
+  },
+  {
+   "qid": "Q833",
+   "redirected_from": [],
+   "labels": {
+    "en": "Malaysia",
+    "id": "Malaysia"
+   },
+   "aliases": {
+    "en": [
+     "Federation of Malaysia",
+     "Malaysia Federation"
+    ],
+    "id": [
+     "Federasi Malaysia"
+    ]
+   },
+   "p31": [
+    "Q140892892",
+    "Q3624078",
+    "Q6256"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+1963-09-16T00:00:00Z",
+    "precision": 11
+   },
+   "end": null,
+   "coord": [
+    102.31436166666667,
+    3.7805111
+   ],
+   "found_by": [
+    "candidate"
+   ]
+  },
+  {
+   "qid": "Q921",
+   "redirected_from": [],
+   "labels": {
+    "en": "Brunei",
+    "id": "Brunei"
+   },
+   "aliases": {
+    "en": [
+     "bn",
+     "Nation of Brunei, the Abode of Peace",
+     "Negara Brunei Darussalam"
+    ]
+   },
+   "p31": [
+    "Q12759805",
+    "Q140892892",
+    "Q3624078",
+    "Q6256"
+   ],
+   "is_polity_class": true,
+   "start": {
+    "time": "+1368-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "end": null,
+   "coord": [
+    114.566667,
+    4.4
+   ],
+   "found_by": [
+    "candidate"
    ]
   },
   {
@@ -611,6 +883,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:deli"
    ]
   },
@@ -1204,6 +1477,37 @@
    ],
    "found_by": [
     "name:seed:dompu"
+   ]
+  },
+  {
+   "qid": "Q14122",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sumbawa",
+    "id": "Sumbawa"
+   },
+   "aliases": {
+    "en": [
+     "Sumbawa Regency"
+    ],
+    "id": [
+     "Kab. Sumbawa",
+     "Kabupaten Sumbawa",
+     "Daerah Tingkat II Sumbawa"
+    ]
+   },
+   "p31": [
+    "Q3191695"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    117.67152777778,
+    -8.7448055555556
+   ],
+   "found_by": [
+    "name:seed:sumbawa"
    ]
   },
   {
@@ -2390,6 +2694,7 @@
     12.515
    ],
    "found_by": [
+    "candidate",
     "name:seed:aru",
     "name:seed:aru-haru"
    ]
@@ -2523,6 +2828,35 @@
    ]
   },
   {
+   "qid": "Q27842",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kingdom of Singapura",
+    "id": "Kerajaan Singapura"
+   },
+   "aliases": {},
+   "p31": [
+    "Q1250464",
+    "Q3024240"
+   ],
+   "is_polity_class": true,
+   "start": {
+    "time": "+1299-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "end": {
+    "time": "+1398-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "coord": [
+    103.8,
+    1.3
+   ],
+   "found_by": [
+    "candidate"
+   ]
+  },
+  {
    "qid": "Q33151",
    "redirected_from": [],
    "labels": {
@@ -2554,6 +2888,37 @@
    ],
    "found_by": [
     "name:seed:banjar"
+   ]
+  },
+  {
+   "qid": "Q33788",
+   "redirected_from": [],
+   "labels": {
+    "en": "New Caledonia",
+    "id": "Kaledonia Baru"
+   },
+   "aliases": {
+    "en": [
+     "Territory of New Caledonia and Dependencies",
+     "New Cal"
+    ]
+   },
+   "p31": [
+    "Q161243",
+    "Q719487"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+1853-01-01T00:00:00Z",
+    "precision": 9
+   },
+   "end": null,
+   "coord": [
+    165.3,
+    -21.25
+   ],
+   "found_by": [
+    "candidate"
    ]
   },
   {
@@ -2700,6 +3065,7 @@
     2.18888889
    ],
    "found_by": [
+    "candidate",
     "name:seed:malaka",
     "name:seed:melayu"
    ]
@@ -2734,6 +3100,7 @@
     -6.88361
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:demak"
    ]
@@ -2776,6 +3143,7 @@
     -7.7
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:majapahit"
    ]
@@ -2872,6 +3240,47 @@
    "coord": null,
    "found_by": [
     "name:seed:johor"
+   ]
+  },
+  {
+   "qid": "Q80702",
+   "redirected_from": [],
+   "labels": {
+    "en": "Spanish Empire",
+    "id": "Imperium Spanyol"
+   },
+   "aliases": {
+    "en": [
+     "Imperio español",
+     "Monarquía universal Española",
+     "Monarquía Hispánica"
+    ],
+    "id": [
+     "Kekaisaran Spanyol"
+    ]
+   },
+   "p31": [
+    "Q1211369",
+    "Q1790360",
+    "Q3024240",
+    "Q48349",
+    "Q5473816"
+   ],
+   "is_polity_class": true,
+   "start": {
+    "time": "+1402-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "end": {
+    "time": "+1976-02-26T00:00:00Z",
+    "precision": 11
+   },
+   "coord": [
+    -3.68333333,
+    40.41666667
+   ],
+   "found_by": [
+    "candidate"
    ]
   },
   {
@@ -3004,6 +3413,47 @@
    ]
   },
   {
+   "qid": "Q159766",
+   "redirected_from": [],
+   "labels": {
+    "en": "Dutch East India Company",
+    "id": "Perusahaan Hindia Timur Belanda"
+   },
+   "aliases": {
+    "en": [
+     "United East India Company",
+     "VOC",
+     "Oost-Indische Compagnie",
+     "Oost-Indië Compagnie",
+     "East India Company",
+     "Verenigte Ostindische Compagnie"
+    ],
+    "id": [
+     "VOC"
+    ]
+   },
+   "p31": [
+    "Q162157",
+    "Q26236686",
+    "Q4830453",
+    "Q6881511",
+    "Q891723"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+1602-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "end": {
+    "time": "+1799-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "coord": null,
+   "found_by": [
+    "candidate"
+   ]
+  },
+  {
    "qid": "Q160796",
    "redirected_from": [],
    "labels": {
@@ -3130,6 +3580,96 @@
    ]
   },
   {
+   "qid": "Q185682",
+   "redirected_from": [],
+   "labels": {
+    "en": "French Indochina",
+    "id": "Indochina Prancis"
+   },
+   "aliases": {
+    "en": [
+     "Indochinese Union",
+     "Indochinese Federation"
+    ]
+   },
+   "p31": [
+    "Q43702"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+1887-01-01T00:00:00Z",
+    "precision": 9
+   },
+   "end": {
+    "time": "+1954-01-01T00:00:00Z",
+    "precision": 9
+   },
+   "coord": [
+    105.85,
+    21.033333333333
+   ],
+   "found_by": [
+    "candidate"
+   ]
+  },
+  {
+   "qid": "Q185944",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kelantan",
+    "id": "Kelantan"
+   },
+   "aliases": {
+    "en": [
+     "Klate",
+     "Kelantan Darul Naim"
+    ]
+   },
+   "p31": [
+    "Q15063586"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    102,
+    5.25
+   ],
+   "found_by": [
+    "candidate"
+   ]
+  },
+  {
+   "qid": "Q186367",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sumbawa Island",
+    "id": "Pulau Sumbawa"
+   },
+   "aliases": {
+    "en": [
+     "Soembawa",
+     "Sumbava"
+    ],
+    "id": [
+     "Sumbawa"
+    ]
+   },
+   "p31": [
+    "Q23442"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    117.95138888888889,
+    -8.816944444444445
+   ],
+   "found_by": [
+    "name:seed:sumbawa"
+   ]
+  },
+  {
    "qid": "Q188161",
    "redirected_from": [],
    "labels": {
@@ -3167,6 +3707,7 @@
     -5
    ],
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -3230,6 +3771,49 @@
    ]
   },
   {
+   "qid": "Q200464",
+   "redirected_from": [],
+   "labels": {
+    "en": "Portuguese Empire",
+    "id": "Imperium Portugal"
+   },
+   "aliases": {
+    "en": [
+     "Portuguese Overseas",
+     "Portuguese Colonial Empire",
+     "colonial history of Portugal",
+     "Portuguese colonies",
+     "Portuguese colonial empire",
+     "Portuguese colony"
+    ],
+    "id": [
+     "Imperium Kolonial Portugal"
+    ]
+   },
+   "p31": [
+    "Q1211369",
+    "Q1790360",
+    "Q3024240",
+    "Q5473816"
+   ],
+   "is_polity_class": true,
+   "start": {
+    "time": "+1415-08-21T00:00:00Z",
+    "precision": 11
+   },
+   "end": {
+    "time": "+1999-12-20T00:00:00Z",
+    "precision": 11
+   },
+   "coord": [
+    -9.13333333,
+    38.71666667
+   ],
+   "found_by": [
+    "candidate"
+   ]
+  },
+  {
    "qid": "Q201398",
    "redirected_from": [],
    "labels": {
@@ -3284,6 +3868,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:gelgel"
    ]
   },
@@ -3312,6 +3897,62 @@
    ],
    "found_by": [
     "name:seed:seram"
+   ]
+  },
+  {
+   "qid": "Q213467",
+   "redirected_from": [],
+   "labels": {
+    "en": "Perlis",
+    "id": "Perlis"
+   },
+   "aliases": {
+    "en": [
+     "Perlis Indera Kayangan",
+     "Peghelih"
+    ]
+   },
+   "p31": [
+    "Q15063586"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    100.25,
+    6.5
+   ],
+   "found_by": [
+    "candidate"
+   ]
+  },
+  {
+   "qid": "Q213893",
+   "redirected_from": [],
+   "labels": {
+    "en": "Negeri Sembilan",
+    "id": "Negeri Sembilan"
+   },
+   "aliases": {
+    "en": [
+     "Nogori Sombilan",
+     "Negeri Sembilan Darul Khusus",
+     "Negri Sembilan"
+    ]
+   },
+   "p31": [
+    "Q15063586",
+    "Q43702"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    102.15666666666667,
+    2.6980555555555554
+   ],
+   "found_by": [
+    "candidate"
    ]
   },
   {
@@ -3361,8 +4002,7 @@
      "Johor Baharu",
      "Johor Baru",
      "Johore Bahru",
-     "Tanjung Puteri",
-     "Iskandar Puteri"
+     "Tanjung Puteri"
     ],
     "id": [
      "Johor Baru",
@@ -3428,6 +4068,7 @@
     0
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:sriwijaya"
    ]
@@ -3458,6 +4099,37 @@
    ],
    "found_by": [
     "name:seed:patani"
+   ]
+  },
+  {
+   "qid": "Q248572",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sultanate of Maguindanao",
+    "id": "Kesultanan Magindanau"
+   },
+   "aliases": {
+    "en": [
+     "Maguindanao Sultanate",
+     "Maguindanao"
+    ]
+   },
+   "p31": [
+    "Q12759805",
+    "Q3024240"
+   ],
+   "is_polity_class": true,
+   "start": {
+    "time": "+1515-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "end": {
+    "time": "+1889-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "coord": null,
+   "found_by": [
+    "candidate"
    ]
   },
   {
@@ -3506,6 +4178,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -3647,6 +4320,7 @@
     -7.801388888888889
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:mataram-islam"
    ]
@@ -3684,8 +4358,47 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:mataram-kuno"
+   ]
+  },
+  {
+   "qid": "Q422065",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sultanate of Sulu",
+    "id": "Kesultanan Sulu"
+   },
+   "aliases": {
+    "en": [
+     "Kesultanan Sulu",
+     "Kasultanan ng Sulu",
+     "Kesultanan Suluk"
+    ],
+    "id": [
+     "Kesultanan Suluk"
+    ]
+   },
+   "p31": [
+    "Q12759805",
+    "Q3024240"
+   ],
+   "is_polity_class": true,
+   "start": {
+    "time": "+1405-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "end": {
+    "time": "+1915-01-01T00:00:00Z",
+    "precision": 9
+   },
+   "coord": [
+    121.00194444444,
+    6.0519444444444
+   ],
+   "found_by": [
+    "candidate"
    ]
   },
   {
@@ -3750,6 +4463,7 @@
     -9.81666667
    ],
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -3836,6 +4550,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -3924,6 +4639,7 @@
     6.5
    ],
    "found_by": [
+    "candidate",
     "name:seed:patani"
    ]
   },
@@ -3992,6 +4708,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:banjar"
    ]
   },
@@ -4027,6 +4744,35 @@
    ],
    "found_by": [
     "name:seed:pagaruyung-minangkabau"
+   ]
+  },
+  {
+   "qid": "Q646374",
+   "redirected_from": [],
+   "labels": {
+    "en": "French India",
+    "id": "India Perancis"
+   },
+   "aliases": {},
+   "p31": [
+    "Q133156",
+    "Q3024240"
+   ],
+   "is_polity_class": true,
+   "start": {
+    "time": "+1668-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "end": {
+    "time": "+1954-11-01T00:00:00Z",
+    "precision": 11
+   },
+   "coord": [
+    79.8061,
+    11.9359
+   ],
+   "found_by": [
+    "candidate"
    ]
   },
   {
@@ -4084,6 +4830,7 @@
     3.91139
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:langkat"
    ]
@@ -4115,6 +4862,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:banten"
    ]
@@ -4230,6 +4978,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:kediri"
    ]
@@ -4507,6 +5256,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:obi"
    ]
   },
@@ -4533,6 +5283,39 @@
    ],
    "found_by": [
     "name:seed:berau"
+   ]
+  },
+  {
+   "qid": "Q887803",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bruneian Sultanate",
+    "id": "Kerajaan Brunei"
+   },
+   "aliases": {
+    "en": [
+     "Empire of Brunei",
+     "Sultanate of Brunei",
+     "Negara Brunei",
+     "Bruneian Empire"
+    ]
+   },
+   "p31": [
+    "Q12759805",
+    "Q3024240"
+   ],
+   "is_polity_class": true,
+   "start": {
+    "time": "+1368-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "end": {
+    "time": "+1888-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "coord": null,
+   "found_by": [
+    "candidate"
    ]
   },
   {
@@ -4571,6 +5354,7 @@
     -4.53861111
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:bone"
    ]
@@ -4606,6 +5390,7 @@
     -2.533333333333333
    ],
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -4759,6 +5544,7 @@
     4.1333333333333
    ],
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -4846,6 +5632,7 @@
     5.55
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:aceh"
    ]
@@ -4968,6 +5755,7 @@
     1.4794444444444443
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:johor"
    ]
@@ -5042,6 +5830,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -5120,6 +5909,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:kedah"
    ]
   },
@@ -5309,6 +6099,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:gowa"
    ]
@@ -5338,6 +6129,7 @@
     -3.6166669444444444
    ],
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -5363,8 +6155,79 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:sunda"
+   ]
+  },
+  {
+   "qid": "Q1479726",
+   "redirected_from": [],
+   "labels": {
+    "en": "Federation of Malaya",
+    "id": "Federasi Malaya"
+   },
+   "aliases": {
+    "en": [
+     "Malaya"
+    ],
+    "id": [
+     "Malaya",
+     "Federasi malaya",
+     "Persekutuan Tanah Melayu"
+    ]
+   },
+   "p31": [
+    "Q3024240"
+   ],
+   "is_polity_class": true,
+   "start": {
+    "time": "+1948-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "end": {
+    "time": "+1963-01-01T00:00:00Z",
+    "precision": 9
+   },
+   "coord": [
+    101.67916666666666,
+    3.15
+   ],
+   "found_by": [
+    "candidate"
+   ]
+  },
+  {
+   "qid": "Q1658411",
+   "redirected_from": [],
+   "labels": {
+    "en": "Raj of Sarawak",
+    "id": "Kerajaan Sarawak"
+   },
+   "aliases": {
+    "en": [
+     "Sarawak"
+    ]
+   },
+   "p31": [
+    "Q3024240",
+    "Q417175"
+   ],
+   "is_polity_class": true,
+   "start": {
+    "time": "+1841-09-24T00:00:00Z",
+    "precision": 11
+   },
+   "end": {
+    "time": "+1946-07-01T00:00:00Z",
+    "precision": 11
+   },
+   "coord": [
+    113.539314,
+    2.631003
+   ],
+   "found_by": [
+    "candidate"
    ]
   },
   {
@@ -5409,6 +6272,7 @@
     -3.3220047805555555
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:banjar"
    ]
@@ -5472,6 +6336,7 @@
     -1.59
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:jambi"
    ]
@@ -5561,6 +6426,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:kutai-martadipura"
    ]
@@ -5591,6 +6457,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:mangkunegaran"
    ]
@@ -5645,6 +6512,7 @@
     -9.567309
    ],
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -5682,6 +6550,7 @@
     0.78333333333333
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:ternate"
    ]
@@ -5718,6 +6587,7 @@
     2
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:deli",
     "name:seed:melayu"
@@ -5750,6 +6620,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:indragiri"
    ]
@@ -5816,6 +6687,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:singhasari"
    ]
@@ -5850,6 +6722,7 @@
     -6.707222222222223
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:cirebon"
    ]
@@ -5915,6 +6788,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:yogyakarta"
    ]
@@ -5950,6 +6824,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -6090,6 +6965,7 @@
     -6.333333333333333
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:tarumanagara"
    ]
@@ -6145,7 +7021,33 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
+   ]
+  },
+  {
+   "qid": "Q2320075",
+   "redirected_from": [],
+   "labels": {
+    "en": "Langkasuka",
+    "id": "Langkasuka"
+   },
+   "aliases": {},
+   "p31": [
+    "Q3024240"
+   ],
+   "is_polity_class": true,
+   "start": {
+    "time": "+0100-00-00T00:00:00Z",
+    "precision": 7
+   },
+   "end": {
+    "time": "+1500-00-00T00:00:00Z",
+    "precision": 7
+   },
+   "coord": null,
+   "found_by": [
+    "candidate"
    ]
   },
   {
@@ -6217,6 +7119,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -6249,6 +7152,7 @@
     -7.57416667
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:pajang"
    ]
@@ -6483,6 +7387,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -6543,7 +7448,27 @@
     3
    ],
    "found_by": [
+    "candidate",
     "name:seed:asahan"
+   ]
+  },
+  {
+   "qid": "Q2649311",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sultan of Perak",
+    "id": "Sultan Perak"
+   },
+   "aliases": {},
+   "p31": [
+    "Q4164871"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "candidate"
    ]
   },
   {
@@ -6566,6 +7491,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -6733,6 +7659,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:bima"
    ]
@@ -6860,6 +7787,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:siak"
    ]
@@ -6949,6 +7877,7 @@
     -0.020556
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:pontianak"
    ]
@@ -7046,6 +7975,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:wajo"
    ]
@@ -7075,6 +8005,7 @@
     1.35
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:sambas"
    ]
@@ -7123,6 +8054,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:jambi",
     "name:seed:melayu"
@@ -7158,6 +8090,7 @@
     -7.8008076625068385
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:pakualaman"
    ]
@@ -7179,6 +8112,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -7213,8 +8147,39 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:pagaruyung-minangkabau"
+   ]
+  },
+  {
+   "qid": "Q3182585",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sumbawa",
+    "id": "Sumbawa"
+   },
+   "aliases": {
+    "en": [
+     "Samawa",
+     "Sumbawa language"
+    ],
+    "id": [
+     "bahasa Sumbawa"
+    ]
+   },
+   "p31": [
+    "Q1288568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    117.46666666666667,
+    -8.716666666666667
+   ],
+   "found_by": [
+    "name:seed:sumbawa"
    ]
   },
   {
@@ -7304,6 +8269,7 @@
     0.348043
    ],
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -7380,6 +8346,7 @@
     5.1340555
    ],
    "found_by": [
+    "candidate",
     "name:seed:samudra-pasai"
    ]
   },
@@ -7428,6 +8395,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -7488,6 +8456,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:paser"
    ]
@@ -7515,6 +8484,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -7610,6 +8580,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:bulungan"
    ]
@@ -7648,6 +8619,7 @@
     0.981666
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:riau-lingga"
    ]
@@ -7673,6 +8645,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:palembang"
    ]
@@ -7708,6 +8681,7 @@
     3.5674287
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:serdang"
    ]
@@ -7984,6 +8958,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:tidore"
    ]
@@ -8202,6 +9177,37 @@
    ],
    "found_by": [
     "name:seed:onin-fakfak"
+   ]
+  },
+  {
+   "qid": "Q4193005",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sumbawa",
+    "id": "Sumbawa"
+   },
+   "aliases": {
+    "en": [
+     "Sumbawa District"
+    ],
+    "id": [
+     "Sumbawa, Sumbawa",
+     "Kecamatan Sumbawa"
+    ]
+   },
+   "p31": [
+    "Q3147563",
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    117.42731353291467,
+    -8.500446873717232
+   ],
+   "found_by": [
+    "name:seed:sumbawa"
    ]
   },
   {
@@ -8855,6 +9861,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -9018,6 +10025,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:dharmasraya"
    ]
@@ -9048,6 +10056,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:kedah"
    ]
   },
@@ -9091,8 +10100,31 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:galuh"
+   ]
+  },
+  {
+   "qid": "Q5769444",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sultan of Terengganu",
+    "id": "Sultan Terengganu"
+   },
+   "aliases": {},
+   "p31": [
+    "Q4164871"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+1725-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "candidate"
    ]
   },
   {
@@ -9178,6 +10210,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -9198,6 +10231,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -9283,6 +10317,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:sintang"
    ]
@@ -9340,6 +10375,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:medang"
    ]
   },
@@ -9364,6 +10400,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -9381,6 +10418,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:pagaruyung-minangkabau"
    ]
   },
@@ -9496,6 +10534,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:gelgel"
    ]
   },
@@ -9602,6 +10641,25 @@
    ],
    "found_by": [
     "name:seed:kediri"
+   ]
+  },
+  {
+   "qid": "Q7636765",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sultan of Selangor",
+    "id": "Daftar Sultan Selangor"
+   },
+   "aliases": {},
+   "p31": [
+    "Q4164871"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "candidate"
    ]
   },
   {
@@ -9773,6 +10831,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:sriwijaya"
    ]
   },
@@ -10012,6 +11071,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:kotawaringin"
    ]
@@ -10142,6 +11202,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -10201,6 +11262,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -10227,6 +11289,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -10283,6 +11346,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:klungkung"
    ]
@@ -10305,6 +11369,7 @@
     3.167327
    ],
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -10329,6 +11394,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:pane"
    ]
@@ -10350,6 +11416,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -10386,6 +11453,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -11030,6 +12098,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -11124,6 +12193,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -11160,6 +12230,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:aru",
     "name:seed:aru-haru"
@@ -11195,6 +12266,7 @@
     -8.4262
    ],
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -11222,6 +12294,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -11248,6 +12321,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:bedahulu"
    ]
@@ -11271,6 +12345,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -11300,6 +12375,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:kahuripan"
    ]
@@ -11320,6 +12396,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -11342,6 +12419,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -11375,6 +12453,7 @@
     0.4845255
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:kubu"
    ]
@@ -11395,6 +12474,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -11425,6 +12505,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -11448,6 +12529,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -11470,6 +12552,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -11495,6 +12578,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:pane",
     "name:seed:sambas"
    ]
@@ -11518,6 +12602,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -11545,6 +12630,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -11569,6 +12655,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -11591,6 +12678,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -11614,6 +12702,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:tidung"
    ]
@@ -11662,6 +12751,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:berau"
    ]
@@ -11689,6 +12779,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:buton"
    ]
@@ -11713,6 +12804,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -11741,6 +12833,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:kutai-kertanegara"
    ]
@@ -11770,6 +12863,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -12425,6 +13519,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -12502,6 +13597,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -12562,6 +13658,7 @@
     -7.80102778
    ],
    "found_by": [
+    "candidate",
     "name:seed:pakualaman"
    ]
   },
@@ -12671,6 +13768,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:buton"
    ]
   },
@@ -12971,6 +14069,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -13404,6 +14503,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:janggala"
    ]
@@ -14403,6 +15503,7 @@
     -3
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:luwu"
    ]
@@ -14455,6 +15556,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -14482,6 +15584,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -14526,6 +15629,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:buleleng"
    ]
@@ -14557,6 +15661,7 @@
     -7.16988
    ],
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -14580,6 +15685,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:muna"
    ]
@@ -14607,6 +15713,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -14743,6 +15850,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -14827,6 +15935,31 @@
    ]
   },
   {
+   "qid": "Q18211076",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sumbawa people",
+    "id": "orang Sumbawa"
+   },
+   "aliases": {
+    "id": [
+     "Semawa"
+    ]
+   },
+   "p31": [
+    "Q1945590",
+    "Q41710",
+    "Q83828"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sumbawa"
+   ]
+  },
+  {
    "qid": "Q18429384",
    "redirected_from": [],
    "labels": {
@@ -14895,6 +16028,7 @@
     -5.1214
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:tallo"
    ]
@@ -14971,6 +16105,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:dompu"
    ]
   },
@@ -14995,6 +16130,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -15018,6 +16154,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:landak"
    ]
@@ -15037,6 +16174,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -15200,6 +16338,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:karangasem"
    ]
   },
@@ -15224,6 +16363,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:barus"
    ]
   },
@@ -15250,6 +16390,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:mempawah"
    ]
@@ -15270,6 +16411,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:sekadau"
    ]
   },
@@ -15288,6 +16430,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -15307,6 +16450,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -15383,6 +16527,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:tidung"
    ]
@@ -15408,6 +16553,7 @@
     0.3537054
    ],
    "found_by": [
+    "candidate",
     "class",
     "name:seed:sanggau"
    ]
@@ -15429,6 +16575,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:gelgel"
    ]
   },
@@ -15502,6 +16649,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -15524,6 +16672,7 @@
     -0.95
    ],
    "found_by": [
+    "candidate",
     "name:seed:barus"
    ]
   },
@@ -15554,7 +16703,24 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:soppeng"
+   ]
+  },
+  {
+   "qid": "Q20427322",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kesultanan Sumbawa"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sumbawa"
    ]
   },
   {
@@ -15581,6 +16747,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -15599,6 +16766,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:demak"
    ]
@@ -15619,6 +16787,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:gowa"
    ]
@@ -15937,6 +17106,34 @@
    "coord": null,
    "found_by": [
     "name:seed:seram"
+   ]
+  },
+  {
+   "qid": "Q24283423",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sumbawa",
+    "id": "Sumbawa"
+   },
+   "aliases": {
+    "id": [
+     "Sumbawa, Kilmury, Seram Bagian Timur",
+     "Desa Sumbawa"
+    ]
+   },
+   "p31": [
+    "Q26211545",
+    "Q97307182"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    130.70309004254597,
+    -3.782877481675476
+   ],
+   "found_by": [
+    "name:seed:sumbawa"
    ]
   },
   {
@@ -16679,6 +17876,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -16705,6 +17903,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -16729,6 +17928,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -16755,6 +17955,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:bolaang-mongondow"
    ]
   },
@@ -16777,6 +17978,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -16795,6 +17997,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -16813,6 +18016,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -17601,6 +18805,7 @@
     -9.507
    ],
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -17702,6 +18907,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -17727,6 +18933,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:pahang"
    ]
   },
@@ -17806,6 +19013,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:pahang"
    ]
   },
@@ -17830,6 +19038,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -17867,6 +19076,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:galuh"
    ]
   },
@@ -18067,6 +19277,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:pahang"
    ]
   },
@@ -18186,6 +19397,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18204,6 +19416,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18222,6 +19435,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18240,6 +19454,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18258,6 +19473,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18276,6 +19492,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18294,6 +19511,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18312,6 +19530,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18330,6 +19549,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:banten"
    ]
@@ -18349,6 +19569,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:banten"
    ]
@@ -18368,6 +19589,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18386,6 +19608,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18404,6 +19627,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18422,6 +19646,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18440,6 +19665,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18458,6 +19684,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:galuh"
    ]
@@ -18477,6 +19704,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:galuh"
    ]
@@ -18496,6 +19724,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:galuh"
    ]
@@ -18515,6 +19744,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:gelgel"
    ]
@@ -18535,6 +19765,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18553,6 +19784,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18571,6 +19803,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18589,6 +19822,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18607,6 +19841,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18625,6 +19860,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18643,6 +19879,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18661,6 +19898,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18679,6 +19917,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18697,6 +19936,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18715,6 +19955,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18737,6 +19978,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18759,6 +20001,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18781,6 +20024,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18803,6 +20047,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18825,6 +20070,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18843,6 +20089,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18861,6 +20108,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18879,6 +20127,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18897,6 +20146,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18915,6 +20165,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18933,6 +20184,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -18951,6 +20203,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:jailolo"
    ]
@@ -18970,6 +20223,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -19022,6 +20276,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -19038,6 +20293,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:cirebon"
    ]
   },
@@ -19060,6 +20316,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -19082,6 +20339,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -19104,6 +20362,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -19126,6 +20385,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -19218,6 +20478,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:pakualaman"
    ]
   },
@@ -19287,6 +20548,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:sunda"
    ]
   },
@@ -19332,6 +20594,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -19351,6 +20614,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:siau"
    ]
@@ -19369,6 +20633,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:gorontalo"
    ]
   },
@@ -19438,6 +20703,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:sanggau"
    ]
   },
@@ -19639,6 +20905,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:kotawaringin"
    ]
   },
@@ -19669,6 +20936,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -19716,6 +20984,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:sriwijaya"
    ]
   },
@@ -19873,6 +21142,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:jailolo"
    ]
   },
@@ -19915,6 +21185,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:bacan"
    ]
   },
@@ -19939,6 +21210,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:kaimana"
    ]
@@ -20081,6 +21353,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -20146,6 +21419,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:konawe"
    ]
   },
@@ -20165,6 +21439,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:mengwi"
    ]
@@ -20182,6 +21457,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:kampar"
    ]
   },
@@ -20198,6 +21474,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:raja-ampat"
    ]
   },
@@ -20367,6 +21644,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:palembang"
    ]
@@ -20429,7 +21707,7 @@
    ]
   },
   {
-   "qid": "Q115372964",
+   "qid": "Q115404454",
    "redirected_from": [],
    "labels": {
     "en": "Pontianak Island",
@@ -20447,8 +21725,8 @@
    "start": null,
    "end": null,
    "coord": [
-    104.0915417,
-    0.963425
+    121.9236111,
+    -0.4905556
    ],
    "found_by": [
     "name:seed:pontianak"
@@ -20474,6 +21752,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class",
     "name:seed:salawati"
    ]
@@ -20523,6 +21802,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:buleleng"
    ]
   },
@@ -20571,6 +21851,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:malaka"
    ]
   },
@@ -20591,6 +21872,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -20609,6 +21891,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -20630,6 +21913,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -20648,6 +21932,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:mengwi"
    ]
   },
@@ -20739,6 +22024,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -20762,6 +22048,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -20781,6 +22068,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -20800,6 +22088,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -20822,6 +22111,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -21004,6 +22294,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -21109,6 +22400,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -21149,6 +22441,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -21186,6 +22479,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -21205,6 +22499,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -21224,6 +22519,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -21266,6 +22562,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -21288,6 +22585,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -21325,6 +22623,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -21381,6 +22680,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   },
@@ -21461,6 +22761,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "class"
    ]
   }

@@ -6,7 +6,9 @@ import shutil
 
 import pytest
 
-from hag.registry.common import DEFAULT_DIR
+from hag.registry.common import DEFAULT_DIR, load
+from hag.registry.extract_cliopatria import SHA256
+from hag.registry.merge import not_in_raw
 from hag.registry.validate import main, validate
 
 
@@ -30,7 +32,7 @@ def _docs() -> dict:
         },
         "candidates": {
             "candidates": [
-                _candidate("wd:Q1", qid="Q1", seed_refs=["seed:contoh"], status="promoted", status_ref="pol:contoh",
+                _candidate("wd:Q1", qid="Q1", seed_refs=["seed:contoh"], region_guess="jawa", status="promoted", status_ref="pol:contoh",
                            reviewed="2026-12-23", start_raw={"earliest": 1201, "latest": 1300, "via": "wikidata"}),
                 _candidate("clio:contoh", status="duplicate", status_ref="wd:Q1", status_reason="sama",
                            reviewed="2026-12-23"),
@@ -55,15 +57,15 @@ def _docs() -> dict:
             }]
         },
         "wikidata": {
-            "meta": {"fetched_at": "2026-12-23", "endpoint": "https://example.org", "query_version": 1,
-                     "query": "SELECT", "license": "CC0", "counts": {"class": 1}},
+            "meta": {"fetched_at": "2026-12-23", "endpoints": ["https://example.org"], "query_version": 1,
+                     "queries": {"class": "SELECT"}, "license": "CC0", "counts": {"class": 1}},
             "items": [{"qid": "Q1", "redirected_from": [], "labels": {"id": "Contoh"}, "aliases": {"id": ["C"]},
                        "p31": [], "is_polity_class": False,
                        "start": {"time": "+1300-00-00T00:00:00Z", "precision": 7}, "end": None,
                        "coord": [97.2, 5.1], "found_by": ["class"]}],
         },
         "cliopatria": {
-            "meta": {"fetched_at": "2026-12-23", "tag": "v0.2.2", "file": "x.zip", "bytes": 1, "sha256": "a" * 64,
+            "meta": {"fetched_at": "2026-12-23", "tag": "v0.2.2", "file": "x.zip", "bytes": 1, "sha256": SHA256,
                      "license": "CC BY 4.0", "attribution": "x"},
             "items": [{"name": "Contoh", "qid": None, "wikipedia": None, "match": ["centroid"],
                        "phases": [{"from": 1300, "to": 1350, "bbox": [95.0, 1.0, 104.0, 6.0]}]}],
@@ -90,6 +92,9 @@ CASES = [
     (("seeds", "seeds", 0), {"kind": "group"}, "prefix does not match"),
     (("seeds", "seeds", 0), {"id": "group:lain", "kind": "group"}, "duplicate id"),
     (("seeds", "seeds", 0), {"extra": 1}, "unknown field"),
+    (("seeds",), {"meta": {"origin": "tes"}}, "'meta' needs origin and note"),
+    (("seeds", "seeds"), [1], "must be an object"),
+    (("seeds", "seeds"), [{}], "missing 'id'"),
     # candidates
     (("candidates", "candidates", 0), {"status_ref": "pol:tidak-ada"}, "unknown polity"),
     (("candidates", "candidates", 0), {"reviewed": None}, "needs a 'reviewed' date"),
@@ -99,7 +104,8 @@ CASES = [
     (("candidates", "candidates", 1), {"status_ref": "wd:Q9"}, "must point to another candidate"),
     (("candidates", "candidates", 1), {"status_reason": None}, "needs status_reason"),
     (("candidates", "candidates", 1), {"status": "rejected", "status_reason": None}, "needs status_reason"),
-    (("candidates", "candidates", 2), {"reviewed": "2026-12-23"}, "cannot carry a triage decision"),
+    (("candidates", "candidates", 2), {"status_ref": "wd:Q1"}, "cannot have a status_ref"),
+    (("candidates", "candidates", 2), {"region_guess": "sumatra"}, "region_guess must be"),
     (("candidates", "candidates", 2), {"status": "selesai"}, "invalid 'status'"),
     (("candidates", "candidates", 2), {"status": "duplicate", "status_ref": "clio:contoh", "status_reason": "x",
                                        "reviewed": "2026-12-23"}, "itself a duplicate"),
@@ -126,7 +132,17 @@ CASES = [
     (("polities", "polities", 0, "sources", 0), {"supports": ["start"]}, "level 1 needs a read source"),
     (("polities", "polities", 0, "sources", 0), {"kind": "wiki"}, "'confirmed' needs"),
     (("polities", "polities", 0, "sources", 1), {"id": "src:buku"}, "duplicate source id"),
+    (("polities", "polities", 0), {"start": {**YEARS, "earliest": 1300, "latest": 1201}}, "earliest > latest"),
+    (("polities", "polities", 0), {"start": {**YEARS, "earliest": -5, "latest": 0, "precision": "decade"}}, "full decade"),
+    (("polities", "polities", 0), {"gaps": ["region", "type", "start", "end"]}, "is not a gap"),
+    (("polities", "polities", 0), {"names": [{"text": "X", "lang": "id", "source": "src:data"}]}, "does not support 'name'"),
+    (("polities", "polities"), "repeat", "duplicate id"),
     # raw
+    (("wikidata", "items"), "repeat", "duplicate id"),
+    (("cliopatria", "items"), "repeat", "sorted and unique"),
+    (("cliopatria", "items", 0), {"phases": [{"from": 1, "to": 2, "bbox": [10, 10, 0, 0]}]}, "invalid 'phases'"),
+    (("cliopatria", "meta"), {"tag": "v9.9.9"}, "invalid 'tag'"),
+    (("cliopatria", "meta"), {"license": "proprietary"}, "invalid 'license'"),
     (("wikidata", "items", 0), {"coord": [1]}, "invalid 'coord'"),
     (("wikidata", "meta"), {"fetched_at": "23 Des"}, "invalid 'fetched_at'"),
     (("cliopatria", "items", 0), {"match": []}, "invalid 'match'"),
@@ -136,13 +152,43 @@ CASES = [
 
 
 @pytest.mark.parametrize("path, change, message", CASES, ids=[f"{c[0][0]}-{c[2]}" for c in CASES])
-def test_rule(path: tuple, change: dict, message: str) -> None:
+def test_rule(path: tuple, change: dict | list | str, message: str) -> None:
     docs = _docs()
     target = docs
     for key in path:
         target = target[key]
-    target.update(deepcopy(change))
+    if change == "repeat":
+        target.append(deepcopy(target[0]))
+    elif isinstance(change, list):
+        target += change
+    else:
+        target.update(deepcopy(change))
     assert any(message in e for e in validate(**docs)), validate(**docs)
+
+
+def test_raw_items_must_be_sorted() -> None:
+    docs = _docs()
+    items = docs["wikidata"]["items"]
+    items[:] = [{**items[0], "qid": q} for q in ("Q10", "Q9")]
+    assert validate(**docs) == ["wikidata: items must be sorted and unique"]
+
+
+def test_undecided_candidate_may_carry_a_note() -> None:
+    docs = _docs()
+    docs["candidates"]["candidates"][2].update(reviewed="2026-12-23", status_reason="menunggu sumber")
+    assert validate(**docs) == []
+
+
+def test_decade_next_to_year_zero_is_valid() -> None:
+    docs = _docs()
+    docs["polities"]["polities"][0]["start"].update(earliest=-8, latest=0, precision="decade")
+    assert validate(**docs) == []
+
+
+def test_committed_candidates_were_all_fetched() -> None:
+    """Otherwise their dates silently stay Cliopatria map years (audit A-01)."""
+    candidates = load(DEFAULT_DIR / "candidates.json")["candidates"]
+    assert not_in_raw(candidates, load(DEFAULT_DIR / "raw" / "wikidata.json")["items"]) == []
 
 
 def test_wiki_source_allows_limited() -> None:

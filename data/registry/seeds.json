@@ -401,6 +401,13 @@
    "region": "bali-nusa-tenggara"
   },
   {
+   "id": "seed:sumbawa",
+   "kind": "polity",
+   "name": "Sumbawa",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
    "id": "group:sumbawa",
    "kind": "group",
    "name": "Sumbawa",

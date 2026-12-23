@@ -19,15 +19,17 @@ FEATURES = [
     _feature("Dalam", JAWA, "Q2"),
     _feature("Imperium", (-60, -30, 100, 60)),  # one corner row only touches the box
     _feature("Jauh", EROPA),
-    _feature("Kesultanan Benih", EROPA),
-    _feature("Dikenal", EROPA, "Q7"),
+    _feature("Kesultanan Benih", (-60, -30, 100, 60)),
+    _feature("Dikenal", (-60, -30, 100, 60), "Q7"),
+    _feature("Aruba", (-70, 12, -69, 13), "Q21203"),  # homonym of seed "Aru", far away
     _feature("Relasi", JAWA, kind="RELATION"),
 ]
-FEATURES[3]["geometry"]["coordinates"].append([[[95, 5], [96, 5], [96, 6], [95, 5]]])
+for touching in (FEATURES[3], FEATURES[5], FEATURES[6]):
+    touching["geometry"]["coordinates"].append([[[95, 5], [96, 5], [96, 6], [95, 5]]])
 
 
 def test_extract_match_reasons_and_phases() -> None:
-    items = {(i["name"], i["qid"]): i for i in extract(FEATURES, {"Q7"}, {"benih"})}
+    items = {(i["name"], i["qid"]): i for i in extract(FEATURES, {"Q7", "Q21203"}, {"benih"})}
     assert {k: i["match"] for k, i in items.items()} == {
         ("Dalam", "Q1"): ["centroid"], ("Dalam", "Q2"): ["centroid"], ("Imperium", None): ["overlap"],
         ("Kesultanan Benih", None): ["name"], ("Dikenal", "Q7"): ["qid"],

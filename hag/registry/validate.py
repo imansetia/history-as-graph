@@ -13,6 +13,7 @@ import sys
 from typing import Any
 
 from hag.registry.common import DEFAULT_DIR, load
+from hag.registry.extract_cliopatria import LICENSE, SHA256, TAG
 
 REGIONS = frozenset(
     {"sumatra", "jawa", "bali-nusa-tenggara", "kalimantan", "sulawesi", "maluku-papua", "perbatasan"}
@@ -76,6 +77,10 @@ def _numbers(n: int) -> Check:
     return lambda v: isinstance(v, list) and len(v) == n and all(_num(x) for x in v)
 
 
+def _bbox(v: Any) -> bool:
+    return _numbers(4)(v) and v[0] <= v[2] and v[1] <= v[3]
+
+
 _QID = _re(r"Q[1-9]\d*")
 _SEED = _re(r"seed:[a-z0-9-]+")
 _SRC = _re(r"src:[a-z0-9-]+")
@@ -93,7 +98,7 @@ SEED = {
     "variants": _list(_str), "region": _in(REGIONS),
 }
 WIKIDATA_META = {
-    "fetched_at": _iso, "endpoint": _str, "query_version": _int, "query": _str, "license": _str,
+    "fetched_at": _iso, "endpoints": _list(_str, 1), "query_version": _int, "queries": _LABELS, "license": _in({"CC0"}),
     "counts": lambda v: isinstance(v, dict) and all(_int(x) for x in v.values()),
 }
 WIKIDATA = {
@@ -102,12 +107,12 @@ WIKIDATA = {
     "start": _null(_WD_TIME), "end": _null(_WD_TIME), "coord": _null(_COORD), "found_by": _list(_str, 1),
 }
 CLIOPATRIA_META = {
-    "fetched_at": _iso, "tag": _str, "file": _str, "bytes": _int, "sha256": _re(r"[0-9a-f]{64}"),
-    "license": _str, "attribution": _str,
+    "fetched_at": _iso, "tag": _in({TAG}), "file": _str, "bytes": _int, "sha256": _in({SHA256}),
+    "license": _in({LICENSE}), "attribution": _str,
 }
 CLIOPATRIA = {
     "name": _str, "qid": _null(_QID), "wikipedia": _null(_str), "match": _list(_in(MATCHES), 1),
-    "phases": _list(_obj(**{"from": _int, "to": _int, "bbox": _numbers(4)}), 1),
+    "phases": _list(_obj(**{"from": _int, "to": _int, "bbox": _bbox}), 1),
 }
 CANDIDATE = {
     "id": _re(r"wd:Q[1-9]\d*|(clio|seed):[a-z0-9-]+"),
@@ -195,6 +200,8 @@ def _check_polity(p: dict[str, Any], ctx: str, errors: list[str]) -> None:
     for name in p["names"]:
         if name["source"] not in sources:
             errors.append(f"{ctx}: name {name['text']!r} cites unknown source {name['source']}")
+        elif "name" not in sources[name["source"]]["supports"]:
+            errors.append(f"{ctx}: source {name['source']} does not support 'name'")
     for field in ("start", "end"):
         years = p[field]
         if years is None:
@@ -215,6 +222,8 @@ def _check_polity(p: dict[str, Any], ctx: str, errors: list[str]) -> None:
     for claim in CLAIMS:
         if claim not in p["gaps"] and claim not in supported(SOURCE_KINDS - {"dataset"}):
             errors.append(f"{ctx}: '{claim}' has no supporting source and is not in gaps")
+        if claim in p["gaps"] and p[claim] is not None and claim in supported(SOURCE_KINDS - {"dataset"}):
+            errors.append(f"{ctx}: '{claim}' is filled in and supported, so it is not a gap")
     read = supported(SOURCE_KINDS - {"dataset", "other"})
     if "name" not in read or len(read) < 2:
         errors.append(f"{ctx}: level 1 needs a read source for name and one more field (dataset/other do not count)")
@@ -223,19 +232,26 @@ def _check_polity(p: dict[str, Any], ctx: str, errors: list[str]) -> None:
         errors.append(f"{ctx}: 'confirmed' needs a primary, academic or reference source for name and one more field")
 
 
+def guess_region(seed_refs: list[str], regions: dict[str, str]) -> str | None:
+    found = {regions[s] for s in seed_refs if s in regions}
+    return found.pop() if len(found) == 1 else None
+
+
 def _check_candidate(
-    c: dict[str, Any], ctx: str, statuses: dict[str, str], polity_ids: set[str], seed_ids: set[str], errors: list[str]
+    c: dict[str, Any], ctx: str, statuses: dict[str, str], polity_ids: set[str], regions: dict[str, str], errors: list[str]
 ) -> None:
     status, ref = c["status"], c["status_ref"]
     for seed in c["seed_refs"]:
-        if seed not in seed_ids:
+        if seed not in regions:
             errors.append(f"{ctx}: unknown seed {seed}")
+    if c["region_guess"] != guess_region(c["seed_refs"], regions):
+        errors.append(f"{ctx}: region_guess must be the single region of its seeds, or null")
     for field in ("start_raw", "end_raw"):
         if c[field]:
             _check_years(c[field], f"{ctx} {field}", errors)
     if status == "unreviewed":
-        if ref or c["status_reason"] or c["reviewed"]:
-            errors.append(f"{ctx}: 'unreviewed' cannot carry a triage decision")
+        if ref:
+            errors.append(f"{ctx}: 'unreviewed' cannot have a status_ref")
         return
     if not c["reviewed"]:
         errors.append(f"{ctx}: '{status}' needs a 'reviewed' date")
@@ -267,7 +283,11 @@ def validate(
         if doc is None:
             continue
         _shape(doc.get("meta") if isinstance(doc, dict) else None, meta, f"{name} meta", errors)
-        for item in _items(doc, "items", spec, name, errors):
+        items = _items(doc, "items", spec, name, errors)
+        keys = [int(i["qid"][1:]) if name == "wikidata" else (i["name"], i["qid"] or "") for i in items]
+        if any(a >= b for a, b in zip(keys, keys[1:])):
+            errors.append(f"{name}: items must be sorted and unique")
+        for item in items:
             for phase in item.get("phases", []):
                 if phase["from"] > phase["to"]:
                     errors.append(f"{name} ({item['name']}): phase from > to")
@@ -279,9 +299,9 @@ def validate(
     candidate_items = _items(candidates, "candidates", CANDIDATE, "candidates", errors)
     statuses = {c["id"]: c["status"] for c in candidate_items}
     polity_ids = {p["id"] for p in polity_items}
-    seed_ids = {s["id"] for s in seed_items if s["kind"] == "polity"}
+    regions = {s["id"]: s["region"] for s in seed_items if s["kind"] == "polity"}
     for c in candidate_items:
-        _check_candidate(c, f"candidates ({c['id']})", statuses, polity_ids, seed_ids, errors)
+        _check_candidate(c, f"candidates ({c['id']})", statuses, polity_ids, regions, errors)
     return errors
 
 

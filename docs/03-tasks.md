@@ -31,7 +31,7 @@ Spesifikasi: `docs/05-registry.md`.
 
 | ID | Task | Bergantung | Definition of done |
 |---|---|---|---|
-| R1-00 | `data/registry/seeds.json` (97 polity, 22 kelompok) | – | **selesai, dibuat auditor**; diperiksa validator di R1-01 |
+| R1-00 | `data/registry/seeds.json` (98 polity, 22 kelompok) | – | **selesai, dibuat auditor**; diperiksa validator di R1-01 |
 | R1-01 | Validator `hag/registry/validate.py` untuk benih, raw, kandidat, polity + `candidates.json`/`polities.json` kosong yang valid | R1-00 | fixture kecil per format; tes tiap aturan; CLI exit 0/1 |
 | R1-02 | Impor Wikidata jalur kelas + jalur nama → `raw/wikidata.json` | R1-01 | tes konversi tanggal (termasuk SM); Samudra Pasai, Gorontalo, Soppeng, Bacan, Karangasem ada di hasil |
 | R1-03 | Ekstraksi Cliopatria v0.2.2 → `raw/cliopatria.json` | R1-02 | tanpa geometri; `match` + `phases` terisi; SHA-256 + atribusi di `meta` |

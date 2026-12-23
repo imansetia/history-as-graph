@@ -1,6 +1,7 @@
 """Tests for hag.registry.merge (R1-04): every mandatory case in "Identitas kandidat". Invented fixtures."""
 from hag.registry.common import DEFAULT_DIR, dump, load
-from hag.registry.merge import ambiguous_seeds, duplicate_proposals, main, merge
+from hag.registry.extract_cliopatria import LICENSE, SHA256, TAG
+from hag.registry.merge import ambiguous_seeds, contested_candidates, duplicate_proposals, main, merge, not_in_raw
 
 
 def _wd(qid, label, p31=("Q3024240",), polity=True, old=(), start=None, coord=None):
@@ -71,6 +72,13 @@ def test_cliopatria_joins_wikidata_by_qid_only() -> None:
     assert duplicate_proposals(list(result.values())) == [("a", ["clio:a", "wd:Q1"])]
 
 
+def test_unfetched_qids_and_short_aliases() -> None:
+    item = {**_wd("Q1", "A"), "aliases": {"en": ["aw", "Alias"]}}
+    result = merge([], [item], [_clio("B", "Q2")], [])
+    assert not_in_raw(result, [item]) == ["wd:Q2"]
+    assert [n["text"] for n in _by_id(result)["wd:Q1"]["names"]] == ["A", "Alias"]
+
+
 def test_what_becomes_a_candidate() -> None:
     wikidata = [_wd("Q1", "Kota", p31=["Q515"], polity=False), _wd("Q2", "Tanpa P31", p31=[], polity=False)]
     assert set(_by_id(merge([], wikidata, [_clio("Imperium", "Q8", match=["overlap"])], []))) == {"wd:Q2"}
@@ -95,6 +103,7 @@ def test_same_name_different_polities_stay_apart() -> None:
     assert [(c["id"], c["region_guess"], c["seed_refs"]) for c in result] == [
         ("wd:Q1", None, ["seed:aru", "seed:aru-haru"]), ("wd:Q2", None, ["seed:aru", "seed:aru-haru"])]
     assert ("seed:aru", ["wd:Q1", "wd:Q2"]) in ambiguous_seeds(result)
+    assert ("wd:Q1", ["seed:aru", "seed:aru-haru"]) in contested_candidates(result)
 
 
 def test_cli_rejects_duplicate_chain_and_writes_nothing(tmp_path) -> None:
@@ -106,11 +115,11 @@ def test_cli_rejects_duplicate_chain_and_writes_nothing(tmp_path) -> None:
     path = tmp_path / "candidates.json"
     dump(path, {"candidates": chain})
     before = path.read_bytes()
-    meta = {"fetched_at": "2026-12-23", "license": "x"}
+    meta = {"fetched_at": "2026-12-23"}
     dump(tmp_path / "raw" / "wikidata.json", {"items": [], "meta": {
-        **meta, "endpoint": "x", "query_version": 1, "query": "x", "counts": {}}})
+        **meta, "endpoints": ["x"], "query_version": 1, "queries": {}, "license": "CC0", "counts": {}}})
     dump(tmp_path / "raw" / "cliopatria.json", {"items": [], "meta": {
-        **meta, "tag": "x", "file": "x", "bytes": 1, "sha256": "a" * 64, "attribution": "x"}})
+        **meta, "tag": TAG, "file": "x", "bytes": 1, "sha256": SHA256, "license": LICENSE, "attribution": "x"}})
     assert main(["--dir", str(tmp_path)]) == 1
     assert path.read_bytes() == before
     dump(path, {"candidates": []})

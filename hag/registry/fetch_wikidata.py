@@ -21,7 +21,8 @@ from hag.fetch_wikidata import QLEVER_ENDPOINT, WDQS_ENDPOINT, SparqlClient, _ch
 from hag.registry.common import DEFAULT_DIR, dump, load
 
 API_URL = "https://www.wikidata.org/w/api.php"
-QUERY_VERSION = 1
+QUERY_VERSION = 2
+SEARCH_LIMIT = 5
 POLITY_CLASSES = ["Q3024240", "Q417175", "Q12759805", "Q7269", "Q1250464"]
 EXCLUDED_CLASSES = {"Q5", "Q4167410"}  # human, disambiguation page
 PREFIXES = "PREFIX wd: <http://www.wikidata.org/entity/>\nPREFIX wdt: <http://www.wikidata.org/prop/direct/>\n"
@@ -109,7 +110,7 @@ def collect(
             continue
         for name in search_names(seed):
             for lang in ("id", "en"):
-                hits = api({"action": "wbsearchentities", "search": name, "language": lang, "limit": "5"})["search"]
+                hits = api({"action": "wbsearchentities", "search": name, "language": lang, "limit": str(SEARCH_LIMIT)})["search"]
                 for hit in hits:
                     found[hit["id"]].add(f"name:{seed['id']}")
 
@@ -220,8 +221,14 @@ def main(argv: list[str] | None = None) -> int:
         print(f"Fetch failed, nothing written: {exc}", file=sys.stderr)
         return 1
     meta = {
-        "fetched_at": datetime.now(timezone.utc).date().isoformat(), "endpoint": " ".join([*client.used_endpoints, API_URL]),
-        "query_version": QUERY_VERSION, "query": CLASS_QUERY, "license": "CC0", "counts": counts,
+        "fetched_at": datetime.now(timezone.utc).date().isoformat(), "endpoints": [*client.used_endpoints, API_URL],
+        "query_version": QUERY_VERSION,
+        "queries": {
+            "class": CLASS_QUERY, "subclass": SUBCLASS_QUERY,
+            "name": f"wbsearchentities id+en, limit {SEARCH_LIMIT}: polity seeds, bare and with Kerajaan/Kesultanan",
+            "excluded_p31": " ".join(sorted(EXCLUDED_CLASSES)),
+        },
+        "license": "CC0", "counts": counts,
     }
     dump(folder / "raw" / "wikidata.json", {"meta": meta, "items": items})
     print(counts)

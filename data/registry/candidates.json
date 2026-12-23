@@ -358,6 +358,26 @@
    "id": "wd:Q55",
    "names": [
     {
+     "text": "Netherlands",
+     "lang": "en"
+    },
+    {
+     "text": "Belanda",
+     "lang": "id"
+    },
+    {
+     "text": "the Netherlands",
+     "lang": "en"
+    },
+    {
+     "text": "Nederlanden",
+     "lang": "en"
+    },
+    {
+     "text": "de Nederlanden",
+     "lang": "en"
+    },
+    {
      "text": "(Netherlands)",
      "lang": "en"
     }
@@ -370,16 +390,19 @@
    "seed_refs": [],
    "region_guess": null,
    "start_raw": {
-    "earliest": 1811,
-    "latest": 1811,
-    "via": "cliopatria"
+    "earliest": 1795,
+    "latest": 1795,
+    "via": "wikidata"
    },
    "end_raw": {
     "earliest": 2024,
     "latest": 2024,
     "via": "cliopatria"
    },
-   "coord": null,
+   "coord": [
+    5.55,
+    52.316666666667
+   ],
    "status": "unreviewed",
    "status_ref": null,
    "status_reason": null,
@@ -389,8 +412,20 @@
    "id": "wd:Q252",
    "names": [
     {
+     "text": "Indonesia",
+     "lang": "en"
+    },
+    {
      "text": "Republic of Indonesia",
      "lang": "en"
+    },
+    {
+     "text": "Negara Kesatuan Republik Indonesia",
+     "lang": "id"
+    },
+    {
+     "text": "NKRI",
+     "lang": "id"
     }
    ],
    "qid": "Q252",
@@ -401,16 +436,19 @@
    "seed_refs": [],
    "region_guess": null,
    "start_raw": {
-    "earliest": 1946,
-    "latest": 1946,
-    "via": "cliopatria"
+    "earliest": 1945,
+    "latest": 1945,
+    "via": "wikidata"
    },
    "end_raw": {
     "earliest": 2024,
     "latest": 2024,
     "via": "cliopatria"
    },
-   "coord": null,
+   "coord": [
+    118,
+    -2
+   ],
    "status": "unreviewed",
    "status_ref": null,
    "status_reason": null,
@@ -420,7 +458,31 @@
    "id": "wd:Q334",
    "names": [
     {
+     "text": "Singapore",
+     "lang": "en"
+    },
+    {
+     "text": "Singapura",
+     "lang": "id"
+    },
+    {
      "text": "Republic of Singapore",
+     "lang": "en"
+    },
+    {
+     "text": "Singapore City",
+     "lang": "en"
+    },
+    {
+     "text": "Lion City",
+     "lang": "en"
+    },
+    {
+     "text": "Garden City",
+     "lang": "en"
+    },
+    {
+     "text": "S'pore",
      "lang": "en"
     }
    ],
@@ -432,16 +494,19 @@
    "seed_refs": [],
    "region_guess": null,
    "start_raw": {
-    "earliest": 1967,
-    "latest": 1967,
-    "via": "cliopatria"
+    "earliest": 1965,
+    "latest": 1965,
+    "via": "wikidata"
    },
    "end_raw": {
     "earliest": 2024,
     "latest": 2024,
     "via": "cliopatria"
    },
-   "coord": null,
+   "coord": [
+    103.8,
+    1.3
+   ],
    "status": "unreviewed",
    "status_ref": null,
    "status_reason": null,
@@ -451,8 +516,28 @@
    "id": "wd:Q574",
    "names": [
     {
+     "text": "Timor-Leste",
+     "lang": "en"
+    },
+    {
+     "text": "Timor Leste",
+     "lang": "id"
+    },
+    {
+     "text": "Democratic Republic of Timor-Leste",
+     "lang": "en"
+    },
+    {
      "text": "East Timor",
      "lang": "en"
+    },
+    {
+     "text": "Republik Demokratik Timor-Leste",
+     "lang": "id"
+    },
+    {
+     "text": "Republik Demokratik Timor Leste",
+     "lang": "id"
     }
    ],
    "qid": "Q574",
@@ -463,16 +548,19 @@
    "seed_refs": [],
    "region_guess": null,
    "start_raw": {
-    "earliest": 2006,
-    "latest": 2006,
-    "via": "cliopatria"
+    "earliest": 1975,
+    "latest": 1975,
+    "via": "wikidata"
    },
    "end_raw": {
     "earliest": 2024,
     "latest": 2024,
     "via": "cliopatria"
    },
-   "coord": null,
+   "coord": [
+    125.75,
+    -8.966667
+   ],
    "status": "unreviewed",
    "status_ref": null,
    "status_reason": null,
@@ -484,6 +572,38 @@
     {
      "text": "Palau",
      "lang": "en"
+    },
+    {
+     "text": "Republic of Palau",
+     "lang": "en"
+    },
+    {
+     "text": "Belau",
+     "lang": "en"
+    },
+    {
+     "text": "Pelew",
+     "lang": "en"
+    },
+    {
+     "text": "Republic of Belau",
+     "lang": "en"
+    },
+    {
+     "text": "Pelew islands",
+     "lang": "en"
+    },
+    {
+     "text": "Peeloo",
+     "lang": "en"
+    },
+    {
+     "text": "Pellew",
+     "lang": "en"
+    },
+    {
+     "text": "Republik Palau",
+     "lang": "id"
     }
    ],
    "qid": "Q695",
@@ -494,16 +614,19 @@
    "seed_refs": [],
    "region_guess": null,
    "start_raw": {
-    "earliest": 1996,
-    "latest": 1996,
-    "via": "cliopatria"
+    "earliest": 1994,
+    "latest": 1994,
+    "via": "wikidata"
    },
    "end_raw": {
     "earliest": 2024,
     "latest": 2024,
     "via": "cliopatria"
    },
-   "coord": null,
+   "coord": [
+    134.55,
+    7.466667
+   ],
    "status": "unreviewed",
    "status_ref": null,
    "status_reason": null,
@@ -515,6 +638,18 @@
     {
      "text": "Malaysia",
      "lang": "en"
+    },
+    {
+     "text": "Federation of Malaysia",
+     "lang": "en"
+    },
+    {
+     "text": "Malaysia Federation",
+     "lang": "en"
+    },
+    {
+     "text": "Federasi Malaysia",
+     "lang": "id"
     }
    ],
    "qid": "Q833",
@@ -527,14 +662,17 @@
    "start_raw": {
     "earliest": 1963,
     "latest": 1963,
-    "via": "cliopatria"
+    "via": "wikidata"
    },
    "end_raw": {
     "earliest": 2024,
     "latest": 2024,
     "via": "cliopatria"
    },
-   "coord": null,
+   "coord": [
+    102.31436166666667,
+    3.7805111
+   ],
    "status": "unreviewed",
    "status_ref": null,
    "status_reason": null,
@@ -543,6 +681,18 @@
   {
    "id": "wd:Q921",
    "names": [
+    {
+     "text": "Brunei",
+     "lang": "en"
+    },
+    {
+     "text": "Nation of Brunei, the Abode of Peace",
+     "lang": "en"
+    },
+    {
+     "text": "Negara Brunei Darussalam",
+     "lang": "en"
+    },
     {
      "text": "Sultanate of Brunei",
      "lang": "en"
@@ -556,16 +706,19 @@
    "seed_refs": [],
    "region_guess": null,
    "start_raw": {
-    "earliest": 1987,
-    "latest": 1987,
-    "via": "cliopatria"
+    "earliest": 1368,
+    "latest": 1368,
+    "via": "wikidata"
    },
    "end_raw": {
     "earliest": 2024,
     "latest": 2024,
     "via": "cliopatria"
    },
-   "coord": null,
+   "coord": [
+    114.566667,
+    4.4
+   ],
    "status": "unreviewed",
    "status_ref": null,
    "status_reason": null,
@@ -611,58 +764,15 @@
    "reviewed": null
   },
   {
-   "id": "wd:Q21203",
-   "names": [
-    {
-     "text": "Aruba",
-     "lang": "en"
-    },
-    {
-     "text": "Island of Aruba",
-     "lang": "en"
-    },
-    {
-     "text": "Country of Aruba",
-     "lang": "en"
-    },
-    {
-     "text": "aw",
-     "lang": "en"
-    }
-   ],
-   "qid": "Q21203",
-   "qid_aliases": [],
-   "discovered_via": [
-    "cliopatria",
-    "wikidata:name"
-   ],
-   "seed_refs": [],
-   "region_guess": null,
-   "start_raw": {
-    "earliest": 1986,
-    "latest": 1986,
-    "via": "wikidata"
-   },
-   "end_raw": {
-    "earliest": 2024,
-    "latest": 2024,
-    "via": "cliopatria"
-   },
-   "coord": [
-    -69.975,
-    12.515
-   ],
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
-  },
-  {
    "id": "wd:Q27842",
    "names": [
     {
      "text": "Kingdom of Singapura",
      "lang": "en"
+    },
+    {
+     "text": "Kerajaan Singapura",
+     "lang": "id"
     }
    ],
    "qid": "Q27842",
@@ -673,16 +783,19 @@
    "seed_refs": [],
    "region_guess": null,
    "start_raw": {
-    "earliest": 1305,
-    "latest": 1305,
-    "via": "cliopatria"
+    "earliest": 1299,
+    "latest": 1299,
+    "via": "wikidata"
    },
    "end_raw": {
-    "earliest": 1401,
-    "latest": 1401,
-    "via": "cliopatria"
+    "earliest": 1398,
+    "latest": 1398,
+    "via": "wikidata"
    },
-   "coord": null,
+   "coord": [
+    103.8,
+    1.3
+   ],
    "status": "unreviewed",
    "status_ref": null,
    "status_reason": null,
@@ -694,6 +807,18 @@
     {
      "text": "New Caledonia",
      "lang": "en"
+    },
+    {
+     "text": "Kaledonia Baru",
+     "lang": "id"
+    },
+    {
+     "text": "Territory of New Caledonia and Dependencies",
+     "lang": "en"
+    },
+    {
+     "text": "New Cal",
+     "lang": "en"
     }
    ],
    "qid": "Q33788",
@@ -704,16 +829,19 @@
    "seed_refs": [],
    "region_guess": null,
    "start_raw": {
-    "earliest": 1856,
-    "latest": 1856,
-    "via": "cliopatria"
+    "earliest": 1853,
+    "latest": 1853,
+    "via": "wikidata"
    },
    "end_raw": {
     "earliest": 1859,
     "latest": 1859,
     "via": "cliopatria"
    },
-   "coord": null,
+   "coord": [
+    165.3,
+    -21.25
+   ],
    "status": "unreviewed",
    "status_ref": null,
    "status_reason": null,
@@ -885,6 +1013,30 @@
     {
      "text": "Spanish Empire",
      "lang": "en"
+    },
+    {
+     "text": "Imperium Spanyol",
+     "lang": "id"
+    },
+    {
+     "text": "Imperio español",
+     "lang": "en"
+    },
+    {
+     "text": "Monarquía universal Española",
+     "lang": "en"
+    },
+    {
+     "text": "Monarquía Hispánica",
+     "lang": "en"
+    },
+    {
+     "text": "Kekaisaran Spanyol",
+     "lang": "id"
+    },
+    {
+     "text": "(Spanish Empire)",
+     "lang": "en"
     }
    ],
    "qid": "Q80702",
@@ -895,16 +1047,19 @@
    "seed_refs": [],
    "region_guess": null,
    "start_raw": {
-    "earliest": 1516,
-    "latest": 1516,
-    "via": "cliopatria"
+    "earliest": 1402,
+    "latest": 1402,
+    "via": "wikidata"
    },
    "end_raw": {
-    "earliest": 1879,
-    "latest": 1879,
-    "via": "cliopatria"
+    "earliest": 1976,
+    "latest": 1976,
+    "via": "wikidata"
    },
-   "coord": null,
+   "coord": [
+    -3.68333333,
+    40.41666667
+   ],
    "status": "unreviewed",
    "status_ref": null,
    "status_reason": null,
@@ -916,6 +1071,34 @@
     {
      "text": "Dutch East India Company",
      "lang": "en"
+    },
+    {
+     "text": "Perusahaan Hindia Timur Belanda",
+     "lang": "id"
+    },
+    {
+     "text": "United East India Company",
+     "lang": "en"
+    },
+    {
+     "text": "VOC",
+     "lang": "en"
+    },
+    {
+     "text": "Oost-Indische Compagnie",
+     "lang": "en"
+    },
+    {
+     "text": "Oost-Indië Compagnie",
+     "lang": "en"
+    },
+    {
+     "text": "East India Company",
+     "lang": "en"
+    },
+    {
+     "text": "Verenigte Ostindische Compagnie",
+     "lang": "en"
     }
    ],
    "qid": "Q159766",
@@ -926,14 +1109,14 @@
    "seed_refs": [],
    "region_guess": null,
    "start_raw": {
-    "earliest": 1600,
-    "latest": 1600,
-    "via": "cliopatria"
+    "earliest": 1602,
+    "latest": 1602,
+    "via": "wikidata"
    },
    "end_raw": {
     "earliest": 1799,
     "latest": 1799,
-    "via": "cliopatria"
+    "via": "wikidata"
    },
    "coord": null,
    "status": "unreviewed",
@@ -947,6 +1130,18 @@
     {
      "text": "French Indochina",
      "lang": "en"
+    },
+    {
+     "text": "Indochina Prancis",
+     "lang": "id"
+    },
+    {
+     "text": "Indochinese Union",
+     "lang": "en"
+    },
+    {
+     "text": "Indochinese Federation",
+     "lang": "en"
     }
    ],
    "qid": "Q185682",
@@ -957,16 +1152,19 @@
    "seed_refs": [],
    "region_guess": null,
    "start_raw": {
-    "earliest": 1860,
-    "latest": 1860,
-    "via": "cliopatria"
+    "earliest": 1887,
+    "latest": 1887,
+    "via": "wikidata"
    },
    "end_raw": {
-    "earliest": 1955,
-    "latest": 1955,
-    "via": "cliopatria"
+    "earliest": 1954,
+    "latest": 1954,
+    "via": "wikidata"
    },
-   "coord": null,
+   "coord": [
+    105.85,
+    21.033333333333
+   ],
    "status": "unreviewed",
    "status_ref": null,
    "status_reason": null,
@@ -977,6 +1175,14 @@
    "names": [
     {
      "text": "Kelantan",
+     "lang": "en"
+    },
+    {
+     "text": "Klate",
+     "lang": "en"
+    },
+    {
+     "text": "Kelantan Darul Naim",
      "lang": "en"
     }
    ],
@@ -997,7 +1203,10 @@
     "latest": 1904,
     "via": "cliopatria"
    },
-   "coord": null,
+   "coord": [
+    102,
+    5.25
+   ],
    "status": "unreviewed",
    "status_ref": null,
    "status_reason": null,
@@ -1074,6 +1283,46 @@
    "id": "wd:Q200464",
    "names": [
     {
+     "text": "Portuguese Empire",
+     "lang": "en"
+    },
+    {
+     "text": "Imperium Portugal",
+     "lang": "id"
+    },
+    {
+     "text": "Portuguese Overseas",
+     "lang": "en"
+    },
+    {
+     "text": "Portuguese Colonial Empire",
+     "lang": "en"
+    },
+    {
+     "text": "colonial history of Portugal",
+     "lang": "en"
+    },
+    {
+     "text": "Portuguese colonies",
+     "lang": "en"
+    },
+    {
+     "text": "Portuguese colonial empire",
+     "lang": "en"
+    },
+    {
+     "text": "Portuguese colony",
+     "lang": "en"
+    },
+    {
+     "text": "Imperium Kolonial Portugal",
+     "lang": "id"
+    },
+    {
+     "text": "(Portuguese Empire)",
+     "lang": "en"
+    },
+    {
      "text": "Portuguese Colonies",
      "lang": "en"
     }
@@ -1086,16 +1335,19 @@
    "seed_refs": [],
    "region_guess": null,
    "start_raw": {
-    "earliest": 1564,
-    "latest": 1564,
-    "via": "cliopatria"
+    "earliest": 1415,
+    "latest": 1415,
+    "via": "wikidata"
    },
    "end_raw": {
-    "earliest": 1910,
-    "latest": 1910,
-    "via": "cliopatria"
+    "earliest": 1999,
+    "latest": 1999,
+    "via": "wikidata"
    },
-   "coord": null,
+   "coord": [
+    -9.13333333,
+    38.71666667
+   ],
    "status": "unreviewed",
    "status_ref": null,
    "status_reason": null,
@@ -1140,6 +1392,18 @@
    "id": "wd:Q213467",
    "names": [
     {
+     "text": "Perlis",
+     "lang": "en"
+    },
+    {
+     "text": "Perlis Indera Kayangan",
+     "lang": "en"
+    },
+    {
+     "text": "Peghelih",
+     "lang": "en"
+    },
+    {
      "text": "Kedah-Perlis District",
      "lang": "en"
     }
@@ -1161,7 +1425,10 @@
     "latest": 1910,
     "via": "cliopatria"
    },
-   "coord": null,
+   "coord": [
+    100.25,
+    6.5
+   ],
    "status": "unreviewed",
    "status_ref": null,
    "status_reason": null,
@@ -1172,6 +1439,18 @@
    "names": [
     {
      "text": "Negeri Sembilan",
+     "lang": "en"
+    },
+    {
+     "text": "Nogori Sombilan",
+     "lang": "en"
+    },
+    {
+     "text": "Negeri Sembilan Darul Khusus",
+     "lang": "en"
+    },
+    {
+     "text": "Negri Sembilan",
      "lang": "en"
     }
    ],
@@ -1192,7 +1471,10 @@
     "latest": 1894,
     "via": "cliopatria"
    },
-   "coord": null,
+   "coord": [
+    102.15666666666667,
+    2.6980555555555554
+   ],
    "status": "unreviewed",
    "status_ref": null,
    "status_reason": null,
@@ -1275,6 +1557,18 @@
     {
      "text": "Sultanate of Maguindanao",
      "lang": "en"
+    },
+    {
+     "text": "Kesultanan Magindanau",
+     "lang": "id"
+    },
+    {
+     "text": "Maguindanao Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Maguindanao",
+     "lang": "en"
     }
    ],
    "qid": "Q248572",
@@ -1285,14 +1579,14 @@
    "seed_refs": [],
    "region_guess": null,
    "start_raw": {
-    "earliest": 1521,
-    "latest": 1521,
-    "via": "cliopatria"
+    "earliest": 1515,
+    "latest": 1515,
+    "via": "wikidata"
    },
    "end_raw": {
-    "earliest": 1852,
-    "latest": 1852,
-    "via": "cliopatria"
+    "earliest": 1889,
+    "latest": 1889,
+    "via": "wikidata"
    },
    "coord": null,
    "status": "unreviewed",
@@ -1469,6 +1763,18 @@
     {
      "text": "Sultanate of Sulu",
      "lang": "en"
+    },
+    {
+     "text": "Kesultanan Sulu",
+     "lang": "id"
+    },
+    {
+     "text": "Kasultanan ng Sulu",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Suluk",
+     "lang": "en"
     }
    ],
    "qid": "Q422065",
@@ -1479,16 +1785,19 @@
    "seed_refs": [],
    "region_guess": null,
    "start_raw": {
-    "earliest": 1459,
-    "latest": 1459,
-    "via": "cliopatria"
+    "earliest": 1405,
+    "latest": 1405,
+    "via": "wikidata"
    },
    "end_raw": {
-    "earliest": 1879,
-    "latest": 1879,
-    "via": "cliopatria"
+    "earliest": 1915,
+    "latest": 1915,
+    "via": "wikidata"
    },
-   "coord": null,
+   "coord": [
+    121.00194444444,
+    6.0519444444444
+   ],
    "status": "unreviewed",
    "status_ref": null,
    "status_reason": null,
@@ -1653,6 +1962,10 @@
     {
      "text": "French India",
      "lang": "en"
+    },
+    {
+     "text": "India Perancis",
+     "lang": "id"
     }
    ],
    "qid": "Q646374",
@@ -1663,16 +1976,19 @@
    "seed_refs": [],
    "region_guess": null,
    "start_raw": {
-    "earliest": 1673,
-    "latest": 1673,
-    "via": "cliopatria"
+    "earliest": 1668,
+    "latest": 1668,
+    "via": "wikidata"
    },
    "end_raw": {
-    "earliest": 1847,
-    "latest": 1847,
-    "via": "cliopatria"
+    "earliest": 1954,
+    "latest": 1954,
+    "via": "wikidata"
    },
-   "coord": null,
+   "coord": [
+    79.8061,
+    11.9359
+   ],
    "status": "unreviewed",
    "status_ref": null,
    "status_reason": null,
@@ -1850,7 +2166,27 @@
    "id": "wd:Q887803",
    "names": [
     {
+     "text": "Bruneian Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Brunei",
+     "lang": "id"
+    },
+    {
+     "text": "Empire of Brunei",
+     "lang": "en"
+    },
+    {
      "text": "Sultanate of Brunei",
+     "lang": "en"
+    },
+    {
+     "text": "Negara Brunei",
+     "lang": "en"
+    },
+    {
+     "text": "Bruneian Empire",
      "lang": "en"
     }
    ],
@@ -1862,14 +2198,14 @@
    "seed_refs": [],
    "region_guess": null,
    "start_raw": {
-    "earliest": 1363,
-    "latest": 1363,
-    "via": "cliopatria"
+    "earliest": 1368,
+    "latest": 1368,
+    "via": "wikidata"
    },
    "end_raw": {
-    "earliest": 1889,
-    "latest": 1889,
-    "via": "cliopatria"
+    "earliest": 1888,
+    "latest": 1888,
+    "via": "wikidata"
    },
    "coord": null,
    "status": "unreviewed",
@@ -2376,6 +2712,22 @@
     {
      "text": "Federation of Malaya",
      "lang": "en"
+    },
+    {
+     "text": "Federasi Malaya",
+     "lang": "id"
+    },
+    {
+     "text": "Malaya",
+     "lang": "en"
+    },
+    {
+     "text": "Federasi malaya",
+     "lang": "id"
+    },
+    {
+     "text": "Persekutuan Tanah Melayu",
+     "lang": "id"
     }
    ],
    "qid": "Q1479726",
@@ -2386,16 +2738,19 @@
    "seed_refs": [],
    "region_guess": null,
    "start_raw": {
-    "earliest": 1958,
-    "latest": 1958,
-    "via": "cliopatria"
+    "earliest": 1948,
+    "latest": 1948,
+    "via": "wikidata"
    },
    "end_raw": {
-    "earliest": 1962,
-    "latest": 1962,
-    "via": "cliopatria"
+    "earliest": 1963,
+    "latest": 1963,
+    "via": "wikidata"
    },
-   "coord": null,
+   "coord": [
+    101.67916666666666,
+    3.15
+   ],
    "status": "unreviewed",
    "status_ref": null,
    "status_reason": null,
@@ -2404,6 +2759,18 @@
   {
    "id": "wd:Q1658411",
    "names": [
+    {
+     "text": "Raj of Sarawak",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Sarawak",
+     "lang": "id"
+    },
+    {
+     "text": "Sarawak",
+     "lang": "en"
+    },
     {
      "text": "Kingdom of Sarawak",
      "lang": "en"
@@ -2417,16 +2784,19 @@
    "seed_refs": [],
    "region_guess": null,
    "start_raw": {
-    "earliest": 1842,
-    "latest": 1842,
-    "via": "cliopatria"
+    "earliest": 1841,
+    "latest": 1841,
+    "via": "wikidata"
    },
    "end_raw": {
     "earliest": 1946,
     "latest": 1946,
-    "via": "cliopatria"
+    "via": "wikidata"
    },
-   "coord": null,
+   "coord": [
+    113.539314,
+    2.631003
+   ],
    "status": "unreviewed",
    "status_ref": null,
    "status_reason": null,
@@ -3118,6 +3488,10 @@
    "id": "wd:Q2320075",
    "names": [
     {
+     "text": "Langkasuka",
+     "lang": "en"
+    },
+    {
      "text": "Malaya",
      "lang": "en"
     }
@@ -3130,14 +3504,14 @@
    "seed_refs": [],
    "region_guess": null,
    "start_raw": {
-    "earliest": 1294,
-    "latest": 1294,
-    "via": "cliopatria"
+    "earliest": 1,
+    "latest": 100,
+    "via": "wikidata"
    },
    "end_raw": {
-    "earliest": 1351,
-    "latest": 1351,
-    "via": "cliopatria"
+    "earliest": 1401,
+    "latest": 1500,
+    "via": "wikidata"
    },
    "coord": null,
    "status": "unreviewed",
@@ -3326,6 +3700,14 @@
   {
    "id": "wd:Q2649311",
    "names": [
+    {
+     "text": "Sultan of Perak",
+     "lang": "en"
+    },
+    {
+     "text": "Sultan Perak",
+     "lang": "id"
+    },
     {
      "text": "Sultanate of Perak",
      "lang": "en"
@@ -4529,6 +4911,14 @@
    "id": "wd:Q5769444",
    "names": [
     {
+     "text": "Sultan of Terengganu",
+     "lang": "en"
+    },
+    {
+     "text": "Sultan Terengganu",
+     "lang": "id"
+    },
+    {
      "text": "Sultanate of Terengganu",
      "lang": "en"
     }
@@ -4541,9 +4931,9 @@
    "seed_refs": [],
    "region_guess": null,
    "start_raw": {
-    "earliest": 1727,
-    "latest": 1727,
-    "via": "cliopatria"
+    "earliest": 1725,
+    "latest": 1725,
+    "via": "wikidata"
    },
    "end_raw": {
     "earliest": 1904,
@@ -4803,6 +5193,14 @@
   {
    "id": "wd:Q7636765",
    "names": [
+    {
+     "text": "Sultan of Selangor",
+     "lang": "en"
+    },
+    {
+     "text": "Daftar Sultan Selangor",
+     "lang": "id"
+    },
     {
      "text": "Sultanate of Selangor",
      "lang": "en"
@@ -7160,6 +7558,32 @@
     "latest": 1940,
     "via": "wikidata"
    },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q20427322",
+   "names": [
+    {
+     "text": "Kesultanan Sumbawa",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q20427322",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:sumbawa"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,

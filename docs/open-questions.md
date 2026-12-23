@@ -26,6 +26,5 @@
 - Q-09 Definisi akhir batas Nusantara (Semenanjung Melayu, Timor bagian timur, jaringan Papua–Pasifik). Belum menghambat:
   sementara ditandai `scope: border` (D-08). Pemilik memutuskan setelah audit wilayah pertama.
 - ~~Q-10 Konfirmasi D-09 (benang bercabang + arsip klaim) dan rentang Mataram 1740–1830 di D-10.~~ **Terjawab (pemilik, 23 Des 2026): keduanya disetujui.**
-- Q-11 Sumbawa hanya ada sebagai benih `group`, padahal Wikidata punya `Q20427322` "Kesultanan Sumbawa" (tanpa `P31`/`P17`), jadi item itu
-  tidak terjaring kedua jalur. Perlu benih polity `seed:sumbawa`? Kelompok lain (Timor, Sumba, Flores, Batak) bisa punya masalah sama.
-  Benih tidak diubah eksekutor. Tidak menghambat R1.
+- ~~Q-11 Sumbawa hanya ada sebagai benih `group`, sehingga `Q20427322` "Kesultanan Sumbawa" tidak terjaring.~~ **Terjawab (pemilik,
+  23 Des 2026):** benih polity `seed:sumbawa` ditambahkan; `group:sumbawa` tetap ada untuk polity lain di pulau itu.

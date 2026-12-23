@@ -1804,7 +1804,8 @@
    "qid": "Q55",
    "wikipedia": "Netherlands",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -2254,7 +2255,7 @@
    "qid": "Q200464",
    "wikipedia": "Portuguese Empire",
    "match": [
-    "overlap"
+    "qid"
    ],
    "phases": [
     {
@@ -3074,7 +3075,7 @@
    "qid": "Q80702",
    "wikipedia": "Spanish Empire",
    "match": [
-    "overlap"
+    "qid"
    ],
    "phases": [
     {
@@ -4155,26 +4156,6 @@
       0.99,
       11.26,
       43.73
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Aruba",
-   "qid": "Q21203",
-   "wikipedia": "Aruba",
-   "match": [
-    "qid"
-   ],
-   "phases": [
-    {
-     "from": 2014,
-     "to": 2024,
-     "bbox": [
-      -70.02,
-      12.37,
-      -69.78,
-      12.56
      ]
     }
    ]
@@ -5698,7 +5679,8 @@
    "qid": "Q159766",
    "wikipedia": "Dutch East India Company",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -6470,7 +6452,8 @@
    "qid": "Q574",
    "wikipedia": "East Timor",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -6890,7 +6873,8 @@
    "qid": "Q1479726",
    "wikipedia": "Federation of Malaya",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -6930,7 +6914,8 @@
    "qid": "Q646374",
    "wikipedia": "French India",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -7160,7 +7145,8 @@
    "qid": "Q185682",
    "wikipedia": "French Indochina",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -7644,7 +7630,8 @@
    "qid": "Q213467",
    "wikipedia": "Perlis",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -7706,7 +7693,8 @@
    "qid": "Q185944",
    "wikipedia": "Kelantan",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -7802,7 +7790,8 @@
    "qid": "Q1658411",
    "wikipedia": "Raj of Sarawak",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -7872,7 +7861,8 @@
    "qid": "Q27842",
    "wikipedia": "Kingdom of Singapura",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -8235,7 +8225,8 @@
    "qid": "Q2320075",
    "wikipedia": "Langkasuka",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -8265,7 +8256,8 @@
    "qid": "Q833",
    "wikipedia": "Malaysia",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -8417,7 +8409,8 @@
    "qid": "Q213893",
    "wikipedia": "Negeri Sembilan",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -8467,7 +8460,8 @@
    "qid": "Q33788",
    "wikipedia": "New Caledonia",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -8529,7 +8523,8 @@
    "qid": "Q695",
    "wikipedia": "Palau",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -8632,7 +8627,8 @@
    "qid": "Q200464",
    "wikipedia": "Portuguese Empire",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -8902,7 +8898,7 @@
    "qid": "Q200464",
    "wikipedia": "Portuguese Empire",
    "match": [
-    "overlap"
+    "qid"
    ],
    "phases": [
     {
@@ -9932,7 +9928,8 @@
    "qid": "Q252",
    "wikipedia": "Indonesia",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -10022,7 +10019,8 @@
    "qid": "Q334",
    "wikipedia": "Singapore",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -10187,7 +10185,8 @@
    "qid": "Q80702",
    "wikipedia": "Spanish Empire",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -11499,7 +11498,8 @@
    "qid": "Q887803",
    "wikipedia": "Bruneian Sultanate (1368-1888)",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -11699,7 +11699,8 @@
    "qid": "Q921",
    "wikipedia": "Brunei",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -12150,7 +12151,8 @@
    "qid": "Q248572",
    "wikipedia": "Sultanate of Maguindanao",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -12285,7 +12287,8 @@
    "qid": "Q2649311",
    "wikipedia": "Sultan of Perak",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -12378,7 +12381,8 @@
    "qid": "Q7636765",
    "wikipedia": "Sultan of Selangor",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -12429,7 +12433,8 @@
    "qid": "Q422065",
    "wikipedia": "Sultanate of Sulu",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {
@@ -12499,7 +12504,8 @@
    "qid": "Q5769444",
    "wikipedia": "Sultan of Terengganu",
    "match": [
-    "centroid"
+    "centroid",
+    "qid"
    ],
    "phases": [
     {

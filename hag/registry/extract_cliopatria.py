@@ -83,9 +83,9 @@ def extract(features: Iterable[dict[str, Any]], qids: set[str], seed_names: set[
     kept = []
     for key in sorted(items):
         item, found = items[key], reasons[key]
-        if item["qid"] in qids:
+        if found and item["qid"] in qids:  # without touching the box a hit is a homonym: "Aru" finds Aruba
             found.add("qid")
-        if normalize(item["name"]) in seed_names:
+        if found and normalize(item["name"]) in seed_names:
             found.add("name")
         item["match"] = sorted(found - {"overlap"}) or sorted(found)  # overlap only matters when nothing else matches
         item["phases"].sort(key=lambda p: (p["from"], p["to"], p["bbox"]))

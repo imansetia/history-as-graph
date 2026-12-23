@@ -15,7 +15,7 @@ from typing import Any
 
 from hag.registry.common import DEFAULT_DIR, dump, load, normalize, slugify
 from hag.registry.fetch_wikidata import to_years
-from hag.registry.validate import validate
+from hag.registry.validate import guess_region, validate
 
 Item = dict[str, Any]
 
@@ -60,7 +60,8 @@ def _merge_wikidata(candidates: dict[str, Item], item: Item, wanted: bool) -> No
         candidate = candidates[f"wd:{qid}"] = _new(f"wd:{qid}", qid)
     _add(candidate["qid_aliases"], old)
     _add_names(candidate, ((text, lang) for lang, text in item["labels"].items()))
-    _add_names(candidate, ((text, lang) for lang, texts in item["aliases"].items() for text in texts))
+    _add_names(candidate, ((text, lang) for lang, texts in item["aliases"].items()
+                           for text in texts if len(text) > 2))  # shorter aliases are country codes such as "aw"
     _add(candidate["discovered_via"],
          {f"wikidata:{f.split(':')[0]}" for f in item["found_by"] if f != "candidate"})
     for field in ("start", "end"):
@@ -116,8 +117,7 @@ def _merge_seeds(candidates: dict[str, Item], seeds: list[Item]) -> None:
             _add(c["discovered_via"], ["seed"])
     regions = {s["id"]: s["region"] for s in seeds}
     for c in candidates.values():
-        guesses = {regions[s] for s in c["seed_refs"] if s in regions}
-        c["region_guess"] = guesses.pop() if len(guesses) == 1 else None
+        c["region_guess"] = guess_region(c["seed_refs"], regions)
 
 
 def merge(seeds: list[Item], wikidata: list[Item], cliopatria: list[Item], existing: list[Item]) -> list[Item]:
@@ -154,13 +154,23 @@ def duplicate_proposals(candidates: list[Item]) -> list[tuple[str, list[str]]]:
 
 
 def ambiguous_seeds(candidates: list[Item]) -> list[tuple[str, list[str]]]:
-    """Seeds attached to several candidates, and candidates claimed by several seeds."""
+    """Seeds attached to several candidates."""
     by_seed: dict[str, list[str]] = defaultdict(list)
     for c in candidates:
         for seed in c["seed_refs"]:
             by_seed[seed].append(c["id"])
-    many = [(s, ids) for s, ids in by_seed.items() if len(ids) > 1]
-    return sorted(many + [(c["id"], c["seed_refs"]) for c in candidates if len(c["seed_refs"]) > 1])
+    return sorted((s, ids) for s, ids in by_seed.items() if len(ids) > 1)
+
+
+def contested_candidates(candidates: list[Item]) -> list[tuple[str, list[str]]]:
+    """Candidates claimed by several seeds."""
+    return [(c["id"], c["seed_refs"]) for c in candidates if len(c["seed_refs"]) > 1]
+
+
+def not_in_raw(candidates: list[Item], wikidata: list[Item]) -> list[str]:
+    """Candidates whose QID was never fetched, so they still miss Wikidata dates and coordinates."""
+    fetched = {q for i in wikidata for q in (i["qid"], *i["redirected_from"])}
+    return [c["id"] for c in candidates if c["qid"] and c["qid"] not in fetched]
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -186,7 +196,14 @@ def main(argv: list[str] | None = None) -> int:
     )
     print(f"{len(merged)} candidates ({len(merged) - len(old['candidates'])} new); "
           f"{skipped} Wikidata items kept in raw only (not a polity class)")
-    for title, rows in (("Duplicate proposals", duplicate_proposals(merged)), ("Ambiguous seeds", ambiguous_seeds(merged))):
+    missing = not_in_raw(merged, wikidata["items"])
+    if missing:
+        print(f"INCOMPLETE: {len(missing)} candidates are not in raw/wikidata.json; run fetch_wikidata and merge again")
+    for title, rows in (
+        ("Duplicate proposals", duplicate_proposals(merged)),
+        ("Seeds with several candidates", ambiguous_seeds(merged)),
+        ("Candidates with several seeds", contested_candidates(merged)),
+    ):
         print(f"\n{title}: {len(rows)}")
         for key, ids in rows:
             print(f"  {key}: {', '.join(ids)}")
