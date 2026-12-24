@@ -38,3 +38,5 @@
 - Q-16 (R2-03) Tiga keputusan dari triase Sulawesi: (a) 35 usulan benih baru di `docs/triage/sulawesi.md`; (b) benih `seed:sangir` diganti
   Tabukan, Manganitu, Kendahe, dan Tahuna, karena Sangir bukan satu kerajaan; (c) `seed:talaud` dipertahankan sebagai polity atau dijadikan
   kelompok. Usul eksekutor: setuju (a) dan (b); Talaud dijadikan kelompok. Belum diterapkan; tidak menghambat audit.
+- Q-17 (audit R2-03, A-06) Header tiga audit pertama di `docs/audit/` memuat nama model dan agen auditor. Diganti "auditor independen" atau dibiarkan sebagai
+  keterangan asal audit? Perubahannya hanya di header; riwayat git tidak ditulis ulang.
