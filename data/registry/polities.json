@@ -524,6 +524,1049 @@
    ],
    "notes": "Usmany: pusatnya berpindah dari Patimunin ke Pulau Adi, lalu ke kota Kaimana.",
    "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:gelgel",
+   "level": 1,
+   "name": "Gelgel",
+   "names": [
+    {
+     "text": "Gelgel",
+     "lang": "en",
+     "source": "src:suwitha"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1353,
+    "latest": 1353,
+    "precision": "year",
+    "source": "src:suwitha",
+    "note": "Suwitha: kerajaan bertahan empat abad (1353-1686)."
+   },
+   "end": {
+    "earliest": 1651,
+    "latest": 1686,
+    "precision": "range",
+    "source": "src:suwitha",
+    "note": "Suwitha: pemberontakan I Gusti Agung Maruti pada 1651, kerajaan berakhir 1686. Hägerdal: Agung dikalahkan di Gelgel pada 1686."
+   },
+   "external_ids": {
+    "wikidata": "Q56228986"
+   },
+   "sources": [
+    {
+     "id": "src:suwitha",
+     "citation": "I Putu Gede Suwitha, \"Bali Mini Empire: Dynamics of Gelgel Kingdom as Maritime Kingdom in 16th-17th Century\", International Journal of Social Sciences and Humanities 8(1), 2024, hlm. 11-21.",
+     "url": "https://sciencescholar.us/journal/index.php/ijssh/article/download/14868/11922/13133",
+     "locator": "Abstrak dan kesimpulan",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:hagerdal-gelgel",
+     "citation": "Hans Hägerdal, \"Bali in the Sixteenth and Seventeenth Centuries: Suggestions for a Chronology of the Gelgel Period\", Bijdragen tot de Taal-, Land- en Volkenkunde 151(1), 1995, hlm. 101-124.",
+     "url": "https://pdfs.semanticscholar.org/117d/cbefd271ec8a5841bfb8da3148ea479f7f00.pdf",
+     "locator": "Pembahasan catatan kronik tahun 1686",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Diteruskan Klungkung; hubungan dikerjakan di Tingkat 2.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:buleleng",
+   "level": 1,
+   "name": "Buleleng",
+   "names": [
+    {
+     "text": "Buleleng",
+     "lang": "en",
+     "source": "src:candrasangkala"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1655,
+    "latest": 1665,
+    "precision": "range",
+    "source": "src:candrasangkala",
+    "note": "Hägerdal: bangkitnya Gusti Panji Sakti, pendiri kerajaan, dapat ditentukan sekitar 1660 dari data Belanda. Rentang lima tahun mewakili \"sekitar\"."
+   },
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q16171688"
+   },
+   "sources": [
+    {
+     "id": "src:candrasangkala",
+     "citation": "Hans Hägerdal, Candrasangkala: The Balinese Art of Dating Events, repositori DiVA (diva2:206791).",
+     "url": "https://www.diva-portal.org/smash/get/diva2:206791/FULLTEXT01.pdf",
+     "locator": "Komentar atas catatan tentang Panji Sakti",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:farram",
+     "citation": "Steven Farram, The Dutch Conquest of Bali, tesis Honours, Northern Territory University (kini Charles Darwin University), 1997.",
+     "url": "https://researchers.cdu.edu.au/files/35306545/Thesis_CDU_6198_Farram_S.pdf",
+     "locator": "Kalimat tentang sembilan kerajaan Bali (catatan kaki 229)",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "end"
+   ],
+   "notes": "Hägerdal mencatat ekspedisi Belanda ke Buleleng pada 1846, 1848, dan 1849; tahun berakhirnya kerajaan belum bersumber.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:mengwi",
+   "level": 1,
+   "name": "Mengwi",
+   "names": [
+    {
+     "text": "Mengwi",
+     "lang": "en",
+     "source": "src:schulte-nordholt"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1891,
+    "latest": 1891,
+    "precision": "year",
+    "source": "src:schulte-nordholt",
+    "note": "Schulte Nordholt: runtuhnya Mengwi pada Juni 1891."
+   },
+   "external_ids": {
+    "wikidata": "Q109435757"
+   },
+   "sources": [
+    {
+     "id": "src:schulte-nordholt",
+     "citation": "Henk Schulte Nordholt, \"Leadership and the Limits of Political Control: A Balinese 'Response' to Clifford Geertz\", Social Anthropology, 1993.",
+     "url": "https://repub.eur.nl/pub/6338/3363.pdf",
+     "locator": "Pembahasan kidung dan runtuhnya Mengwi",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "end"
+     ]
+    },
+    {
+     "id": "src:farram",
+     "citation": "Steven Farram, The Dutch Conquest of Bali, tesis Honours, Northern Territory University (kini Charles Darwin University), 1997.",
+     "url": "https://researchers.cdu.edu.au/files/35306545/Thesis_CDU_6198_Farram_S.pdf",
+     "locator": "Kalimat tentang sembilan kerajaan Bali (catatan kaki 229)",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:karangasem",
+   "level": 1,
+   "name": "Karangasem",
+   "names": [
+    {
+     "text": "Karangasem",
+     "lang": "en",
+     "source": "src:farram"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q19745978"
+   },
+   "sources": [
+    {
+     "id": "src:candrasangkala",
+     "citation": "Hans Hägerdal, Candrasangkala: The Balinese Art of Dating Events, repositori DiVA (diva2:206791).",
+     "url": "https://www.diva-portal.org/smash/get/diva2:206791/FULLTEXT01.pdf",
+     "locator": "Komentar atas catatan jatuhnya Langko (1691)",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name"
+     ]
+    },
+    {
+     "id": "src:farram",
+     "citation": "Steven Farram, The Dutch Conquest of Bali, tesis Honours, Northern Territory University (kini Charles Darwin University), 1997.",
+     "url": "https://researchers.cdu.edu.au/files/35306545/Thesis_CDU_6198_Farram_S.pdf",
+     "locator": "Kalimat tentang sembilan kerajaan Bali (catatan kaki 229)",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Hägerdal: menaklukkan Lombok sejak sekitar 1691; Selaparang direbut pada 1692.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:jembrana",
+   "level": 1,
+   "name": "Jembrana",
+   "names": [
+    {
+     "text": "Jembrana",
+     "lang": "en",
+     "source": "src:farram"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q56228987"
+   },
+   "sources": [
+    {
+     "id": "src:farram",
+     "citation": "Steven Farram, The Dutch Conquest of Bali, tesis Honours, Northern Territory University (kini Charles Darwin University), 1997.",
+     "url": "https://researchers.cdu.edu.au/files/35306545/Thesis_CDU_6198_Farram_S.pdf",
+     "locator": "Kalimat tentang sembilan kerajaan Bali (catatan kaki 229)",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:bedahulu",
+   "level": 1,
+   "name": "Bedahulu",
+   "names": [
+    {
+     "text": "Kerajaan Bedulu",
+     "lang": "id",
+     "source": "src:wiki-bedahulu"
+    },
+    {
+     "text": "Kerajaan Pejeng",
+     "lang": "id",
+     "source": "src:wiki-bedahulu"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": {
+    "earliest": 701,
+    "latest": 800,
+    "precision": "century",
+    "source": "src:wiki-bedahulu",
+    "note": "Wikipedia: ada sejak abad ke-8."
+   },
+   "end": {
+    "earliest": 1343,
+    "latest": 1347,
+    "precision": "range",
+    "source": "src:wiki-bedahulu",
+    "note": "Wikipedia: kalah dari Majapahit pada 1343; perlawanan terakhir padam pada 1347."
+   },
+   "external_ids": {
+    "wikidata": "Q12491030"
+   },
+   "sources": [
+    {
+     "id": "src:wiki-bedahulu",
+     "citation": "Wikipedia bahasa Indonesia, \"Kerajaan Bedahulu\".",
+     "url": "https://id.wikipedia.org/wiki/Kerajaan_Bedahulu",
+     "locator": "Paragraf pembuka",
+     "accessed": "2026-12-24",
+     "kind": "wiki",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Baru bersumber Wikipedia; perlu sumber arkeologi atau epigrafi.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:bima",
+   "level": 1,
+   "name": "Kesultanan Bima",
+   "names": [
+    {
+     "text": "Bima",
+     "lang": "en",
+     "source": "src:boers"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": "Noorduyn: pengislaman berlangsung 1618-1621; sebelumnya sudah ada raja Bima, jadi awal kesultanan bukan awal polity.",
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1951,
+    "latest": 1951,
+    "precision": "year",
+    "source": "src:sila",
+    "note": "Sila: kesultanan dibubarkan pada 1951. Wikipedia menyebut 1958. Isi penuh artikel Sila mungkin memerlukan akun Academia."
+   },
+   "external_ids": {
+    "wikidata": "Q2817348"
+   },
+   "sources": [
+    {
+     "id": "src:noorduyn",
+     "citation": "J. Noorduyn, \"Makasar and the Islamization of Bima\", Bijdragen tot de Taal-, Land- en Volkenkunde 143, 1987.",
+     "url": "https://www.sciencedirect.com/org/science/article/pii/S0006229487000091",
+     "locator": "Hlm. 339, berdirinya kesultanan di Pulau Sumbawa",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:boers",
+     "citation": "Bernice de Jong Boers, \"Mount Tambora in 1815: A Volcanic Eruption in Indonesia and Its Aftermath\", Indonesia 60, 1995, hlm. 37-60.",
+     "url": "https://web.english.upenn.edu/~cavitch/pdf-library/Boers_Mount_Tambora_in_1815.pdf",
+     "locator": "Hlm. 39, enam kerajaan di Sumbawa sekitar 1800",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    },
+    {
+     "id": "src:sila",
+     "citation": "Muhammad Sila, \"Historicizing Islam: On the Agency of Siti Maryam in the Construction of Bima's History of Islamization\".",
+     "url": "https://www.academia.edu/36752484/Historicizing_Islam_On_the_Agency_of_Siti_Maryam_in_the_Construction_of_Bimas_History_of_Islamization1",
+     "locator": "Bagian tentang akhir masa Sultan Muhammad Salahuddin",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:dompu",
+   "level": 1,
+   "name": "Dompu",
+   "names": [
+    {
+     "text": "Dompo",
+     "lang": "en",
+     "source": "src:boers"
+    },
+    {
+     "text": "Dompu",
+     "lang": "en",
+     "source": "src:noorduyn"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q19727606"
+   },
+   "sources": [
+    {
+     "id": "src:noorduyn",
+     "citation": "J. Noorduyn, \"Makasar and the Islamization of Bima\", Bijdragen tot de Taal-, Land- en Volkenkunde 143, 1987.",
+     "url": "https://www.sciencedirect.com/org/science/article/pii/S0006229487000091",
+     "locator": "Hlm. 339, berdirinya kesultanan di Pulau Sumbawa",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:boers",
+     "citation": "Bernice de Jong Boers, \"Mount Tambora in 1815: A Volcanic Eruption in Indonesia and Its Aftermath\", Indonesia 60, 1995, hlm. 37-60.",
+     "url": "https://web.english.upenn.edu/~cavitch/pdf-library/Boers_Mount_Tambora_in_1815.pdf",
+     "locator": "Hlm. 39, enam kerajaan di Sumbawa sekitar 1800",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:sumbawa",
+   "level": 1,
+   "name": "Kesultanan Sumbawa",
+   "names": [
+    {
+     "text": "Sumbawa",
+     "lang": "en",
+     "source": "src:boers"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": "Noorduyn: negara Islam di bagian barat pulau berdiri pada atau tak lama setelah 1626; masa sebelumnya belum bersumber.",
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q20427322"
+   },
+   "sources": [
+    {
+     "id": "src:noorduyn",
+     "citation": "J. Noorduyn, \"Makasar and the Islamization of Bima\", Bijdragen tot de Taal-, Land- en Volkenkunde 143, 1987.",
+     "url": "https://www.sciencedirect.com/org/science/article/pii/S0006229487000091",
+     "locator": "Hlm. 339, berdirinya kesultanan di Pulau Sumbawa",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:boers",
+     "citation": "Bernice de Jong Boers, \"Mount Tambora in 1815: A Volcanic Eruption in Indonesia and Its Aftermath\", Indonesia 60, 1995, hlm. 37-60.",
+     "url": "https://web.english.upenn.edu/~cavitch/pdf-library/Boers_Mount_Tambora_in_1815.pdf",
+     "locator": "Hlm. 39, enam kerajaan di Sumbawa sekitar 1800",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:pekat",
+   "level": 1,
+   "name": "Pekat",
+   "names": [
+    {
+     "text": "Pekat",
+     "lang": "en",
+     "source": "src:boers"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1815,
+    "latest": 1815,
+    "precision": "year",
+    "source": "src:boers",
+    "note": "De Jong Boers: Pekat dan Tambora musnah bersama penduduk dan rajanya akibat letusan Tambora, April 1815."
+   },
+   "external_ids": {
+    "wikidata": "Q4348096"
+   },
+   "sources": [
+    {
+     "id": "src:boers",
+     "citation": "Bernice de Jong Boers, \"Mount Tambora in 1815: A Volcanic Eruption in Indonesia and Its Aftermath\", Indonesia 60, 1995, hlm. 37-60.",
+     "url": "https://web.english.upenn.edu/~cavitch/pdf-library/Boers_Mount_Tambora_in_1815.pdf",
+     "locator": "Hlm. 39 dan bagian \"Sumbawa Shortly after the Eruption\"",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:selaparang",
+   "level": 1,
+   "name": "Selaparang",
+   "names": [
+    {
+     "text": "Selaparang",
+     "lang": "en",
+     "source": "src:candrasangkala"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1692,
+    "latest": 1692,
+    "precision": "year",
+    "source": "src:candrasangkala",
+    "note": "Hägerdal: menurut Generale Missiven, kerajaan Selaparang di timur Lombok direbut pada 1692."
+   },
+   "external_ids": {
+    "wikidata": "Q12491053"
+   },
+   "sources": [
+    {
+     "id": "src:candrasangkala",
+     "citation": "Hans Hägerdal, Candrasangkala: The Balinese Art of Dating Events, repositori DiVA (diva2:206791).",
+     "url": "https://www.diva-portal.org/smash/get/diva2:206791/FULLTEXT01.pdf",
+     "locator": "Komentar atas catatan jatuhnya Langko (1691)",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:amarasi",
+   "level": 1,
+   "name": "Amarasi",
+   "names": [
+    {
+     "text": "Amarasi",
+     "lang": "en",
+     "source": "src:hagerdal-timor"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q454941"
+   },
+   "sources": [
+    {
+     "id": "src:hagerdal-timor",
+     "citation": "Hans Hägerdal, Lords of the Land, Lords of the Sea: Conflict and Adaptation in Early Colonial Timor, 1600-1800, KITLV Press, 2012 (akses terbuka).",
+     "url": "https://archive.org/details/oapen-20.500.12657-34566",
+     "locator": "Bab tentang Timor abad ke-17 dan ke-18; indeks \"Amarasi\"",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Sudah tercatat sebagai sekutu Portugis pada abad ke-17. Tahun Wikidata (abad ke-17 s.d. 1752) belum ditopang sumber.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:sonbai",
+   "level": 1,
+   "name": "Sonbai",
+   "names": [
+    {
+     "text": "Sonbai",
+     "lang": "en",
+     "source": "src:hagerdal-timor"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q2300884"
+   },
+   "sources": [
+    {
+     "id": "src:hagerdal-timor",
+     "citation": "Hans Hägerdal, Lords of the Land, Lords of the Sea: Conflict and Adaptation in Early Colonial Timor, 1600-1800, KITLV Press, 2012 (akses terbuka).",
+     "url": "https://archive.org/details/oapen-20.500.12657-34566",
+     "locator": "Bagian \"Sonbai\" di bab 3, mulai hlm. 68",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Hägerdal: penguasa Sonbai pertama yang terdokumentasi berasal dari pertengahan abad ke-17. Pernah terbagi menjadi Sonbai Besar dan Sonbai Kecil.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:insana",
+   "level": 1,
+   "name": "Insana",
+   "names": [
+    {
+     "text": "Insana",
+     "lang": "en",
+     "source": "src:hagerdal-timor"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q26726727"
+   },
+   "sources": [
+    {
+     "id": "src:hagerdal-timor",
+     "citation": "Hans Hägerdal, Lords of the Land, Lords of the Sea: Conflict and Adaptation in Early Colonial Timor, 1600-1800, KITLV Press, 2012 (akses terbuka).",
+     "url": "https://archive.org/details/oapen-20.500.12657-34566",
+     "locator": "Hlm. 39 dan 55",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Hägerdal: pemerintahan kolonial baru diterapkan pada 1915. Menurut tradisi pernah berada di bawah Sonbai.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:lakekun",
+   "level": 1,
+   "name": "Lakekun",
+   "names": [
+    {
+     "text": "Lakekun",
+     "lang": "en",
+     "source": "src:hagerdal-timor"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q57981051"
+   },
+   "sources": [
+    {
+     "id": "src:hagerdal-timor",
+     "citation": "Hans Hägerdal, Lords of the Land, Lords of the Sea: Conflict and Adaptation in Early Colonial Timor, 1600-1800, KITLV Press, 2012 (akses terbuka).",
+     "url": "https://archive.org/details/oapen-20.500.12657-34566",
+     "locator": "Hlm. 65-66",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Penguasanya bergelar loro dan mengakui kedudukan Wehali.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:wewiku-wehali",
+   "level": 1,
+   "name": "Wewiku-Wehali",
+   "names": [
+    {
+     "text": "Wewiku-Wehali",
+     "lang": "en",
+     "source": "src:hagerdal-timor"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q118713901"
+   },
+   "sources": [
+    {
+     "id": "src:hagerdal-timor",
+     "citation": "Hans Hägerdal, Lords of the Land, Lords of the Sea: Conflict and Adaptation in Early Colonial Timor, 1600-1800, KITLV Press, 2012 (akses terbuka).",
+     "url": "https://archive.org/details/oapen-20.500.12657-34566",
+     "locator": "Bagian \"Wehali - the centre\" di bab 3, hlm. 60-66",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Tahun 1916 di Wikidata tampaknya merujuk pada swapraja Malaka bentukan Belanda, bukan awal polity. Bukan Kesultanan Malaka di Semenanjung.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:sikka",
+   "level": 1,
+   "name": "Sikka",
+   "names": [
+    {
+     "text": "Kerajaan Sikka",
+     "lang": "id",
+     "source": "src:lewis"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1607,
+    "latest": 1607,
+    "precision": "year",
+    "source": "src:wiki-sikka",
+    "note": "Tradisi setempat menurut Wikipedia: raja pertama memerintah sejak 1607, tetapi disebut ada penguasa sebelumnya."
+   },
+   "end": {
+    "earliest": 1954,
+    "latest": 1954,
+    "precision": "year",
+    "source": "src:lewis",
+    "note": "Lewis: desa Sikka menjadi pusat Kerajaan Sikka sampai 1954. Wikidata mencatat 1952."
+   },
+   "external_ids": {
+    "wikidata": "Q137163847"
+   },
+   "sources": [
+    {
+     "id": "src:lewis",
+     "citation": "E.D. Lewis, \"Origin Structures and Precedence in the Social Orders of Tana 'Ai and Sikka\", dalam Origins, Ancestry and Alliance, ANU Press.",
+     "url": "https://press-files.anu.edu.au/downloads/press/p63701/pdf/ch0828.pdf",
+     "locator": "Bagian tentang Sikka, kalimat \"until 1954, the seat of Kerajaan Sikka\"",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:wiki-sikka",
+     "citation": "Wikipedia bahasa Inggris, \"Kingdom of Sikka\".",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Sikka",
+     "locator": "Paragraf pembuka",
+     "accessed": "2026-12-24",
+     "kind": "wiki",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:larantuka",
+   "level": 1,
+   "name": "Larantuka",
+   "names": [
+    {
+     "text": "Larantuka",
+     "lang": "en",
+     "source": "src:barnes"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1962,
+    "latest": 1962,
+    "precision": "year",
+    "source": "src:barnes",
+    "note": "Barnes: jabatan raja di Flores dihapus pada 1962. Tahun 1904 di Wikidata adalah pemakzulan Raja Lorenzo II, bukan akhir polity."
+   },
+   "external_ids": {
+    "wikidata": "Q16188096"
+   },
+   "sources": [
+    {
+     "id": "src:barnes",
+     "citation": "Robert H. Barnes, \"Raja Servus of Larantuka, Flores, Eastern Indonesia\", Moussons 16, 2010, hlm. 39-56.",
+     "url": "https://journals.openedition.org/moussons/180",
+     "locator": "Abstrak dan paragraf 34",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:manggarai",
+   "level": 1,
+   "name": "Manggarai",
+   "names": [
+    {
+     "text": "Manggarai",
+     "lang": "en",
+     "source": "src:worldmark"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": {
+    "earliest": 1924,
+    "latest": 1930,
+    "precision": "range",
+    "source": "src:wiki-manggarai",
+    "note": "Wikipedia: Bagoeng menjadi raja pertama, 1924-1930. Worldmark: raja pertama diangkat pada 1930."
+   },
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q141804637"
+   },
+   "sources": [
+    {
+     "id": "src:worldmark",
+     "citation": "Worldmark Encyclopedia of Cultures and Daily Life, \"Manggarai\", Encyclopedia.com.",
+     "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/manggarai-0",
+     "locator": "Bagian sejarah",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:wiki-manggarai",
+     "citation": "Wikipedia bahasa Inggris, \"Kingdom of Manggarai\".",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Manggarai",
+     "locator": "Pembentukan kerajaan dan raja pertama",
+     "accessed": "2026-12-24",
+     "kind": "wiki",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    }
+   ],
+   "gaps": [
+    "end"
+   ],
+   "notes": "Dibentuk pemerintah kolonial. Worldmark: sejak abad ke-17 Bima sudah mengangkat raja di Manggarai; perlu diputuskan apakah itu polity yang sama.",
+   "audited": "2026-12-24"
   }
  ]
 }

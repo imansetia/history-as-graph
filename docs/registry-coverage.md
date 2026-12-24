@@ -4,23 +4,23 @@ Dihasilkan oleh `python -m hag.registry.coverage`; jangan diedit tangan. Data me
 
 **Sel menghitung kemungkinan keberadaan. Satu polity bisa muncul di banyak abad, jadi sel tidak boleh dijumlahkan.**
 
-- Entri terverifikasi: 8, termasuk 3 tanpa rentang tanggal lengkap.
-- Kandidat belum diputuskan: 252, termasuk 161 tanpa rentang tanggal lengkap.
+- Entri terverifikasi: 27, termasuk 19 tanpa rentang tanggal lengkap.
+- Kandidat belum diputuskan: 230, termasuk 143 tanpa rentang tanggal lengkap.
 
 ## Status kandidat
 | Status | Jumlah |
 | --- | --- |
-| `unreviewed` | 252 |
-| `promoted` | 8 |
-| `duplicate` | 1 |
+| `unreviewed` | 230 |
+| `promoted` | 27 |
+| `duplicate` | 4 |
 | `rejected` | 27 |
 | `reference` | 5 |
 
 ## Tingkat kedalaman
 | Tingkat | Jumlah |
 | --- | --- |
-| 0 (kandidat belum diputuskan) | 252 |
-| 1 | 8 |
+| 0 (kandidat belum diputuskan) | 230 |
+| 1 | 27 |
 
 ## Matriks wilayah × abad
 Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bukan bukti tidak ada.
@@ -29,12 +29,12 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | sumatra | · | · | · | · | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 2 | 1 / 3 | 0 / 5 | 0 / 6 | 0 / 6 | 1 / 7 | 1 / 8 | 1 / 9 | 1 / 7 | 0 / 6 |
 | jawa | · | · | 0 / 1 | 0 / 1 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 6 | 0 / 4 | 1 / 4 | 1 / 2 | 1 / 4 | 1 / 6 | 0 / 3 | 0 / 5 | 0 / 4 | 0 / 3 | 0 / 4 |
-| bali-nusa-tenggara | · | · | · | · | · | · | · | · | · | · | · | · | · | · | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 1 | 0 / 10 |
+| bali-nusa-tenggara | · | · | · | · | · | 1 / 0 | 1 / 0 | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 1 | 2 / 1 | 1 / 1 | 1 / 1 | 3 / 1 | 2 / 1 | 2 / 1 | 2 / 1 | 16 / 6 |
 | kalimantan | · | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 1 / 2 | 1 / 2 | 1 / 4 | 1 / 5 | 1 / 8 | 1 / 8 | 1 / 6 | 0 / 9 |
 | sulawesi | · | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 2 | 0 / 4 | 0 / 4 | 0 / 5 | 0 / 5 | 0 / 5 | 0 / 4 | 1 / 9 |
 | maluku-papua | · | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 1 | 2 / 11 |
-| perbatasan | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 3 | 0 / 5 | 0 / 4 | 0 / 4 | 0 / 4 | 0 / 3 | 0 / 1 |
-| belum ditentukan | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 4 | 0 / 4 | 0 / 3 | 0 / 3 | 0 / 4 | 0 / 4 | 0 / 4 | 0 / 6 | 0 / 9 | 0 / 10 | 0 / 11 | 0 / 16 | 0 / 21 | 0 / 22 | 0 / 20 | 0 / 111 |
+| perbatasan | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 3 | 0 / 5 | 0 / 4 | 0 / 4 | 0 / 4 | 0 / 3 | · |
+| belum ditentukan | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 4 | 0 / 4 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 5 | 0 / 8 | 0 / 9 | 0 / 9 | 0 / 13 | 0 / 18 | 0 / 20 | 0 / 17 | 0 / 98 |
 
 ## Benih yang belum ditemukan di Wikidata atau Cliopatria
 - Banda (`seed:banda`, maluku-papua)
@@ -79,12 +79,10 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 ## Benih dengan beberapa kandidat
 - Berau: Sultanate of Bulungan (`wd:Q3503548`), Kesultanan Berau (`wd:Q12491395`)
 - Demak: Sultanate of Demak (`wd:Q49322`), kerajaan demak (`wd:Q20581158`)
-- Gelgel: Kerajaan Gelgel (`wd:Q56228986`), Kingdom of Gelgel (`wd:Q122118517`)
 - Gowa: Sultanate of Gowa (`wd:Q1408641`), Kingdom of Gowa (`wd:Q20581170`)
 - Jailolo: Kesultanan Jailolo (`wd:Q56229013`), Sultanate of Jailolo (`wd:Q98115359`)
 - Jambi: Jambi Sultanate (`wd:Q1679856`), Melayu (`wd:Q3112053`)
 - Malaka: Malacca sultanate (`wd:Q46652`), Malaka Kingdom (`wd:Q118713901`)
-- Mengwi: Kingdom of Mengwi (`wd:Q109435757`), Kingdom of Mengwi (`wd:Q122233934`)
 - Pahang: Pahang Sultanate (`wd:Q30592233`), Pahang Kingdom (`wd:Q48724193`)
 - Palembang: Palembang Sultanate (`wd:Q3503555`), Kingdom of Palembang (`wd:Q112963228`)
 - Sambas: Sultanate of Sambas (`wd:Q3109927`), Kerajaan Sambas (`wd:Q12491052`)
@@ -102,7 +100,6 @@ Hanya usulan berdasarkan nama atau QID yang sama; penggabungan diputuskan manusi
 
 - berau: Sultanate of Bulungan (`wd:Q3503548`), Kesultanan Berau (`wd:Q12491395`)
 - demak: Sultanate of Demak (`wd:Q49322`), kerajaan demak (`wd:Q20581158`)
-- gelgel: Kerajaan Gelgel (`wd:Q56228986`), Kingdom of Gelgel (`wd:Q122118517`)
 - gowa: Sultanate of Gowa (`wd:Q1408641`), Kingdom of Gowa (`wd:Q20581170`)
 - jailolo: Kesultanan Jailolo (`wd:Q56229013`), Sultanate of Jailolo (`wd:Q98115359`)
 - jambi: Jambi Sultanate (`wd:Q1679856`), Melayu (`wd:Q3112053`)
@@ -113,9 +110,7 @@ Hanya usulan berdasarkan nama atau QID yang sama; penggabungan diputuskan manusi
 - makassar: Sultanate of Gowa (`wd:Q1408641`), Kesultanan Makasar (`wd:Q16770423`)
 - malaka: Malacca sultanate (`wd:Q46652`), Malaka Kingdom (`wd:Q118713901`)
 - malaya: Federation of Malaya (`wd:Q1479726`), Langkasuka (`wd:Q2320075`)
-- manggarai: Kerajaan Manggarai (`wd:Q56228991`), Kingdom of Manggarai (`wd:Q141804637`)
 - mataram: Mataram Sultanate (`wd:Q402145`), Mataram kingdom (`wd:Q402580`)
-- mengwi: Kingdom of Mengwi (`wd:Q109435757`), Kingdom of Mengwi (`wd:Q122233934`)
 - pahang: Pahang Sultanate (`wd:Q30592233`), Pahang Kingdom (`wd:Q48724193`)
 - palembang: Palembang Sultanate (`wd:Q3503555`), Kingdom of Palembang (`wd:Q112963228`)
 - sambas: Sultanate of Sambas (`wd:Q3109927`), Kerajaan Sambas (`wd:Q12491052`)

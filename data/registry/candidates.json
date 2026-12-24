@@ -376,8 +376,8 @@
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "Dinasti, bukan nama polity: prasasti Blanjong (abad ke-10) menyebut Raja Sri Kesari Warmadewa. Wikipedia mengaitkannya dengan Bedahulu. Pemilik perlu memutuskan apakah benih ini dihapus",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q55",
@@ -1846,7 +1846,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "bali-nusa-tenggara",
    "start_raw": {
     "earliest": 1601,
     "latest": 1700,
@@ -1861,10 +1861,10 @@
     124.46666667,
     -9.81666667
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:amarasi",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q523435",
@@ -3074,7 +3074,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "bali-nusa-tenggara",
    "start_raw": null,
    "end_raw": null,
    "coord": [
@@ -3083,8 +3083,8 @@
    ],
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "Hägerdal menyebutnya desa atau negeri di bawah Sonbai yang menjadi pusat perlawanan setelah 1749; belum jelas apakah polity tersendiri",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q2029522",
@@ -3500,14 +3500,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "bali-nusa-tenggara",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sonbai",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q2320075",
@@ -3823,10 +3823,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:bima",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q2988765",
@@ -4809,14 +4809,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "bali-nusa-tenggara",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:pekat",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q5269336",
@@ -5752,7 +5752,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "bali-nusa-tenggara",
    "start_raw": {
     "earliest": 914,
     "latest": 914,
@@ -5769,8 +5769,8 @@
    ],
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "Istilah payung untuk deretan kerajaan di Bali (Wikipedia: \"a series of Hindu-Buddhist kingdoms\"). Usul: ditolak, karena kerajaannya dicatat satu per satu",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q12491028",
@@ -5853,10 +5853,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:bedahulu",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q12491031",
@@ -6221,14 +6221,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "bali-nusa-tenggara",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:selaparang",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q12491059",
@@ -6703,14 +6703,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "bali-nusa-tenggara",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "Wikidata menyamakan Tasifeto dengan Fialaran. Hägerdal mencatat Fialaran sebagai kerajaan Tetun; Therik (ANU Press) memuat susunan swapraja Belu Tasifeto 1916. Baca Therik hlm. 25 sebelum memutuskan",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q13093931",
@@ -6906,10 +6906,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:buleleng",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q16178404",
@@ -7002,7 +7002,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "bali-nusa-tenggara",
    "start_raw": {
     "earliest": 1515,
     "latest": 1515,
@@ -7014,10 +7014,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:larantuka",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q16770423",
@@ -7109,10 +7109,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:dompu",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q19727607",
@@ -7245,10 +7245,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:karangasem",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q19745982",
@@ -7610,10 +7610,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sumbawa",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q20465038",
@@ -7938,17 +7938,17 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "bali-nusa-tenggara",
    "start_raw": null,
    "end_raw": null,
    "coord": [
     124.605,
     -9.507
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:insana",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q28163856",
@@ -8588,10 +8588,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:gelgel",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q56228987",
@@ -8611,14 +8611,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "bali-nusa-tenggara",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:jembrana",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q56228988",
@@ -8703,14 +8703,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "bali-nusa-tenggara",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q141804637",
+   "status_reason": "kerajaan Manggarai yang sama di Flores; item ini tanpa data lain",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q56228993",
@@ -8726,14 +8726,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "bali-nusa-tenggara",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "Belum ada sumber terbaca; dicari sebagai kerajaan di Lombok abad ke-18",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q56228994",
@@ -8772,14 +8772,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "bali-nusa-tenggara",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "Hägerdal (Candrasangkala) hanya mencatat kekalahan Payangan pada 1670 dan letaknya di Gianyar; belum jelas apakah polity",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q56228999",
@@ -9303,14 +9303,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "bali-nusa-tenggara",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:lakekun",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q57981052",
@@ -9330,14 +9330,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "bali-nusa-tenggara",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "Hägerdal hanya menyebut Naitimu dalam mitos asal-usul Belu Utara (hlm. 64)",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q65209219",
@@ -9811,10 +9811,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:mengwi",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q109436300",
@@ -10004,7 +10004,7 @@
    "seed_refs": [
     "seed:malaka"
    ],
-   "region_guess": "perbatasan",
+   "region_guess": "bali-nusa-tenggara",
    "start_raw": {
     "earliest": 1916,
     "latest": 1916,
@@ -10012,10 +10012,10 @@
    },
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:wewiku-wehali",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q120088504",
@@ -10092,10 +10092,10 @@
    },
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q56228986",
+   "status_reason": "kerajaan Gelgel yang sama di Bali; tahun 1265 di Wikidata tidak ditopang sumber yang dibaca",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q122233934",
@@ -10118,10 +10118,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q109435757",
+   "status_reason": "kerajaan Mengwi yang sama di Bali; hanya satu Mengwi di antara sembilan kerajaan menurut Farram",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q124618640",
@@ -10477,7 +10477,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "bali-nusa-tenggara",
    "start_raw": null,
    "end_raw": {
     "earliest": 1952,
@@ -10485,10 +10485,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sikka",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q138454591",
@@ -10558,7 +10558,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "bali-nusa-tenggara",
    "start_raw": {
     "earliest": 1924,
     "latest": 1924,
@@ -10570,10 +10570,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:manggarai",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   }
  ]
 }
