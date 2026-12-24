@@ -1,6 +1,6 @@
 """Write the region x century coverage matrix to docs/registry-coverage.md (R1-06).
 
-Same input gives the same file: the report date comes from the raw files, not from the clock.
+Same input gives the same file: the dates come from the registry files, not from the clock.
 Usage: python -m hag.registry.coverage [--dir D] [--out F]
 """
 from __future__ import annotations
@@ -63,12 +63,14 @@ def render(seeds: Item, candidates: Item, polities: Item, wikidata: Item, cliopa
     def linked(rows: list[tuple[str, list[str]]], key_name: bool) -> list[str]:
         return [f"{names[k] if key_name else k}: " + ", ".join(f"{names[i]} (`{i}`)" for i in ids) for k, ids in rows]
 
+    raw_date = max(wikidata["meta"]["fetched_at"], cliopatria["meta"]["fetched_at"])
+    decided = max([p["audited"] for p in entries] + [c["reviewed"] for c in queue if c["reviewed"]], default="belum ada")
     status, level = Counter(c["status"] for c in queue), Counter(p["level"] for p in entries)
     lines = [
         "# Cakupan registri polity Nusantara",
         "",
         "Dihasilkan oleh `python -m hag.registry.coverage`; jangan diedit tangan. "
-        f"Data per {max(wikidata['meta']['fetched_at'], cliopatria['meta']['fetched_at'])}.",
+        f"Data mentah per {raw_date}; keputusan terakhir {decided}.",
         "",
         "**Sel menghitung kemungkinan keberadaan. Satu polity bisa muncul di banyak abad, jadi sel tidak boleh dijumlahkan.**",
         "",

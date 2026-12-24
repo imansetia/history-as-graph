@@ -207,6 +207,8 @@ Wikidata ber-QID sama; benih cocok dengan kandidat lama; dua polity bernama sama
   - `confirmed` wajib ditopang `primary`, `academic`, atau `reference` untuk `name` dan minimal satu kolom lain. Jika
     penopangnya hanya `wiki`, maksimal `limited`. `other` hanya pelengkap; sendirian tidak cukup untuk Tingkat 1.
   - Tulis hanya sumber yang benar-benar dibuka. `accessed` = tanggal dibaca.
+  - `url` sebaiknya bisa dibuka tanpa akun (repositori kampus, DOI, salinan terbuka). Bila tidak ada, `locator` menyebut bagian yang
+    terbuka. Tanggal tidak boleh bergantung hanya pada sumber yang isinya tertutup bagi pembaca umum, kecuali tertulis di `note`.
 - `audited` = tanggal audit terakhir. Riwayat perubahan tingkat dibaca dari git; tidak disimpan di JSON.
 
 ### Tanggal dengan ketidakpastian
@@ -285,7 +287,8 @@ Kerajaan Gowa dan Kesultanan Gowa bisa jadi satu polity yang berganti agama nega
   dijumlahkan."** Tepat di bawahnya, jumlah unik entri terverifikasi dan kandidat, termasuk berapa yang tanpa tanggal.
 - Juga di atas matriks: total per status, total per tingkat, benih yang belum ditemukan, kelompok yang belum diaudit,
   benih ambigu, item Cliopatria yang hanya `overlap`, dan usulan duplikat.
-- Deterministik: input sama → berkas sama persis. Tanggal laporan = `fetched_at` terbaru di `meta` kedua berkas raw, bukan jam sistem.
+- Deterministik: input sama → berkas sama persis. Laporan memuat dua tanggal dari berkas, bukan jam
+  sistem: `fetched_at` raw terbaru, dan `audited`/`reviewed` terbaru.
 
 ## Stub percontohan
 Majapahit, Sriwijaya, Deli, Klungkung, Kutai Kertanegara, Gowa, Ternate, Kaimana.

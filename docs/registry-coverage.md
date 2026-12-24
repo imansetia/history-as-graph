@@ -1,6 +1,6 @@
 # Cakupan registri polity Nusantara
 
-Dihasilkan oleh `python -m hag.registry.coverage`; jangan diedit tangan. Data per 2026-12-23.
+Dihasilkan oleh `python -m hag.registry.coverage`; jangan diedit tangan. Data mentah per 2026-12-23; keputusan terakhir 2026-12-24.
 
 **Sel menghitung kemungkinan keberadaan. Satu polity bisa muncul di banyak abad, jadi sel tidak boleh dijumlahkan.**
 
@@ -30,7 +30,7 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 | sumatra | · | · | · | · | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 2 | 1 / 3 | 0 / 5 | 0 / 6 | 0 / 6 | 1 / 7 | 1 / 8 | 1 / 9 | 1 / 7 | 0 / 8 |
 | jawa | · | · | 0 / 1 | 0 / 1 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 6 | 0 / 4 | 1 / 4 | 1 / 2 | 1 / 4 | 1 / 6 | 0 / 3 | 0 / 5 | 0 / 4 | 0 / 3 | 0 / 4 |
 | bali-nusa-tenggara | · | · | · | · | · | · | · | · | · | · | · | · | · | · | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 1 | 0 / 11 |
-| kalimantan | · | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 1 / 1 | 1 / 2 | 1 / 2 | 1 / 4 | 1 / 5 | 1 / 8 | 1 / 8 | 1 / 6 | 0 / 11 |
+| kalimantan | · | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 1 / 2 | 1 / 2 | 1 / 4 | 1 / 5 | 1 / 8 | 1 / 8 | 1 / 6 | 0 / 11 |
 | sulawesi | · | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 2 | 0 / 4 | 0 / 4 | 0 / 5 | 0 / 5 | 0 / 5 | 0 / 4 | 1 / 10 |
 | maluku-papua | · | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 1 | 2 / 11 |
 | perbatasan | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 3 | 0 / 5 | 0 / 4 | 0 / 4 | 0 / 4 | 0 / 3 | 0 / 1 |

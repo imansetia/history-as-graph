@@ -25,7 +25,7 @@ def test_columns_for(start, end, expected) -> None:
 
 def _candidate(cid, status="unreviewed", region="jawa", start=_y(1300), end=_y(1400), **extra):
     return {"id": cid, "names": [{"text": cid}], "qid": None, "seed_refs": [], "status": status,
-            "region_guess": region, "start_raw": start, "end_raw": end, **extra}
+            "region_guess": region, "start_raw": start, "end_raw": end, "reviewed": None, **extra}
 
 
 def _render(candidates, polities=()):
@@ -41,12 +41,12 @@ def _row(text, region):
 
 def test_matrix_counts_only_open_candidates() -> None:
     decided = [_candidate(f"wd:Q{i}", status=s) for i, s in enumerate(("promoted", "duplicate", "rejected", "reference"), 5)]
-    polity = {"id": "pol:a", "level": 1, "region": "jawa", "start": _y(1350), "end": _y(1450)}
+    polity = {"id": "pol:a", "level": 1, "audited": "2026-12-25", "region": "jawa", "start": _y(1350), "end": _y(1450)}
     text = _render([_candidate("wd:Q1"), _candidate("wd:Q2", region=None, end=None), *decided], [polity])
     row = _row(text, "jawa")
     assert (row["13"], row["14"], row["15"], row["16"]) == ("0 / 1", "1 / 1", "1 / 0", "·")
     assert _row(text, UNKNOWN)["tanpa tanggal"] == "0 / 1"
-    assert "Kandidat belum diputuskan: 2, termasuk 1" in text and "Data per 2026-12-24" in text
+    assert "Kandidat belum diputuskan: 2, termasuk 1" in text and "Data mentah per 2026-12-24; keputusan terakhir 2026-12-25" in text
     for region in REGIONS:
         assert list(_row(text, region)) == COLUMNS
 
