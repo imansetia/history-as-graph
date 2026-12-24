@@ -1,6 +1,6 @@
 # Tasks (berurutan; jangan lompat kecuali tertulis "paralel")
 
-Tahap aktif: **R1** (di bawah). Tahap hackathon sudah selesai dan disimpan sebagai arsip.
+Tahap aktif: **R2** (di bawah). R1 selesai dan diaudit. Tahap hackathon sudah selesai dan disimpan sebagai arsip.
 
 # Arsip: hackathon (T-00..T-11, SELESAI 11 Des 2026)
 
@@ -39,18 +39,15 @@ Spesifikasi: `docs/05-registry.md`.
 | R1-05 | 8 stub percontohan di `polities.json` | R1-04 | tiap stub punya sumber yang dibaca, atau alasan tetap Tingkat 0 |
 | R1-06 | `coverage.py` → `docs/registry-coverage.md` | R1-04 | deterministik; semua wilayah × abad tampil |
 
-**Berhenti setelah R1-06.** Auditor memeriksa hasil impor sebelum triase dimulai.
+# Tahap v2 — Triase registri (R2)
+Spesifikasi: `docs/06-triage.md`. R1 selesai dan sudah diaudit (24 Des 2026).
 
-# Tahap berikutnya — kelengkapan registri (R2, garis besar)
-Jangan dikerjakan sebelum R1 lolos audit; rinciannya ditulis setelah jumlah kandidat nyata diketahui. Dikerjakan per wilayah.
-
-| ID | Task | Selesai bila |
-|---|---|---|
-| R2-01 | Triase kandidat | tidak ada `unreviewed` di wilayah itu |
-| R2-02 | Audit literatur, termasuk benih `group` | sumber yang diperiksa dan tanggalnya tercatat |
-| R2-03 | Stub terverifikasi untuk kandidat yang lolos | tiap kandidat lolos punya entri Tingkat 1 atau alasan tertulis |
-| R2-04 | Laporan kandidat yang belum bisa diputuskan | alasan dan sumber yang dibutuhkan tertulis |
-| R2-05 | Audit ulang matriks wilayah × abad | sel kosong dibedakan: sudah diaudit atau belum |
+| ID | Task | Bergantung | Definition of done |
+|---|---|---|---|
+| R2-00 | `region_guess` hasil triase + benih tanpa kandidat sah | R1 | tes keduanya; merge 2× identik |
+| R2-01 | Tolak kandidat yang jelas bukan polity | R2-00, persetujuan pemilik | tiap penolakan beralasan |
+| R2-02 | Percontohan Bali–Nusa Tenggara | R2-01 | kriteria selesai satu wilayah; `docs/triage/bali-nusa-tenggara.md` |
+| R2-03 dst. | Wilayah lain satu per satu | audit R2-02 | sama dengan R2-02 |
 
 # Jalur paralel — benang Mataram
 Audit Mataram Fase 1 adalah jalur pendalaman terpisah dari registri (D-10). Spesifikasinya belum ditulis; bukan tugas eksekutor sekarang.
