@@ -200,7 +200,8 @@ Wikidata ber-QID sama; benih cocok dengan kandidat lama; dua polity bernama sama
   | `dataset` | Wikidata, Cliopatria |
   | `other` | blog, situs wisata, berita, situs keluarga kerajaan |
 - **Aturan penopang.** `supports` hanya berisi `name`, `region`, `type`, `start`, `end`, dan hanya bila sumber itu menyatakannya.
-  - Untuk Tingkat 1, sumber selain `dataset` dan `other` harus menopang `name` **dan** minimal satu dari `region`, `type`, `start`, `end`.
+  - Untuk Tingkat 1, minimal **satu sumber yang sama** (selain `dataset` dan `other`) harus menopang `name` **dan** minimal satu dari
+    `region`, `type`, `start`, `end`. Sumber lain di entri itu boleh hanya menopang satu kolom.
   - Setiap kolom dari `region`, `type`, `start`, `end` yang tidak ditopang satu pun sumber selain `dataset` wajib ada di `gaps`.
   - Kolom yang terisi dan sudah ditopang tidak boleh ada di `gaps`. Sumber yang dikutip `names[]` wajib menopang `name`.
   - `start`/`end` yang terisi wajib menunjuk `source` yang `supports`-nya memuat kolom itu.

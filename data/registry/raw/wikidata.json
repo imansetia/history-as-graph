@@ -1,9 +1,8 @@
 {
  "meta": {
-  "fetched_at": "2026-12-23",
+  "fetched_at": "2026-12-24",
   "endpoints": [
    "https://qlever.cs.uni-freiburg.de/api/wikidata",
-   "https://query.wikidata.org/sparql",
    "https://www.wikidata.org/w/api.php"
   ],
   "query_version": 2,
@@ -16,9 +15,9 @@
   "license": "CC0",
   "counts": {
    "class": 207,
-   "name": 655,
-   "excluded": 32,
-   "items": 812
+   "name": 731,
+   "excluded": 39,
+   "items": 888
   }
  },
  "items": [
@@ -1264,6 +1263,68 @@
    ]
   },
   {
+   "qid": "Q11482",
+   "redirected_from": [],
+   "labels": {
+    "en": "Badung",
+    "id": "Badung"
+   },
+   "aliases": {
+    "en": [
+     "Badung Regency"
+    ],
+    "id": [
+     "Kab. Badung",
+     "Kabupaten Badung",
+     "Kabupaten Daerah Tingkat II Badung",
+     "Daerah Tingkat II Badung"
+    ]
+   },
+   "p31": [
+    "Q3191695"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.18333333,
+    -8.58333333
+   ],
+   "found_by": [
+    "name:seed:badung"
+   ]
+  },
+  {
+   "qid": "Q11491",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bangli",
+    "id": "Bangli"
+   },
+   "aliases": {
+    "en": [
+     "Bangli Regency"
+    ],
+    "id": [
+     "Kab. Bangli",
+     "Kabupaten Bangli"
+    ]
+   },
+   "p31": [
+    "Q3191695"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.33278,
+    -8.28325
+   ],
+   "found_by": [
+    "name:seed:bangli"
+   ]
+  },
+  {
    "qid": "Q11495",
    "redirected_from": [],
    "labels": {
@@ -1292,6 +1353,36 @@
    ],
    "found_by": [
     "name:seed:buleleng"
+   ]
+  },
+  {
+   "qid": "Q11496",
+   "redirected_from": [],
+   "labels": {
+    "en": "Gianyar",
+    "id": "Gianyar"
+   },
+   "aliases": {
+    "en": [
+     "Gianyar Regency"
+    ],
+    "id": [
+     "Kabupaten Gianyar",
+     "Kab. Gianyar"
+    ]
+   },
+   "p31": [
+    "Q3191695"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.28333333333,
+    -8.4666666666667
+   ],
+   "found_by": [
+    "name:seed:gianyar"
    ]
   },
   {
@@ -1354,6 +1445,36 @@
    ],
    "found_by": [
     "name:seed:klungkung"
+   ]
+  },
+  {
+   "qid": "Q11505",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tabanan",
+    "id": "Tabanan"
+   },
+   "aliases": {
+    "en": [
+     "Tabanan Regency"
+    ],
+    "id": [
+     "Kab. Tabanan",
+     "Kabupaten Tabanan"
+    ]
+   },
+   "p31": [
+    "Q3191695"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.12161388889,
+    -8.5511472222222
+   ],
+   "found_by": [
+    "name:seed:tabanan"
    ]
   },
   {
@@ -2694,7 +2815,6 @@
     12.515
    ],
    "found_by": [
-    "candidate",
     "name:seed:aru",
     "name:seed:aru-haru"
    ]
@@ -2722,6 +2842,39 @@
    "coord": null,
    "found_by": [
     "name:seed:gowa"
+   ]
+  },
+  {
+   "qid": "Q25442",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sorbian",
+    "id": "Sorbia"
+   },
+   "aliases": {
+    "en": [
+     "Wendic language",
+     "Sorbian languages",
+     "Sorbian language",
+     "Wendish",
+     "Wendic",
+     "Lusatian Sorbian",
+     "Lusatian"
+    ],
+    "id": [
+     "bahasa Sorbia",
+     "rumpun bahasa Sorbia"
+    ]
+   },
+   "p31": [
+    "Q645304"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sorbian"
    ]
   },
   {
@@ -3387,6 +3540,113 @@
    ]
   },
   {
+   "qid": "Q145129",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sorbian settlement area"
+   },
+   "aliases": {
+    "en": [
+     "Sorbian region"
+    ]
+   },
+   "p31": [
+    "Q15642541"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    14.25,
+    51.5
+   ],
+   "found_by": [
+    "name:seed:sorbian"
+   ]
+  },
+  {
+   "qid": "Q149594",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sorbian studies"
+   },
+   "aliases": {},
+   "p31": [
+    "Q11862829",
+    "Q1746438"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sorbian"
+   ]
+  },
+  {
+   "qid": "Q149887",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sorbian Institute"
+   },
+   "aliases": {
+    "en": [
+     "Serbski Institut"
+    ]
+   },
+   "p31": [
+    "Q166118",
+    "Q3152824"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+1992-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "end": null,
+   "coord": [
+    14.429029,
+    51.175469
+   ],
+   "found_by": [
+    "name:seed:sorbian"
+   ]
+  },
+  {
+   "qid": "Q152219",
+   "redirected_from": [],
+   "labels": {
+    "ce": "(3812) Лидаксум",
+    "de": "(3812) Lidaksum",
+    "es": "(3812) Lidaksum",
+    "fa": "سیارک ۳۸۱۲",
+    "fr": "(3812) Lidaksum",
+    "hy": "(3812) Լիդակսում",
+    "mul": "3812 Lidaksum",
+    "ru": "(3812) Lidaksum",
+    "tt": "(3812) Лидаксум",
+    "uk": "3812 Лідаксум",
+    "ur": "3812 لیڈاکسم",
+    "vec": "(3812) Lidaksum",
+    "zh": "小行星3812"
+   },
+   "aliases": {
+    "en": [
+     "Lidaksum"
+    ]
+   },
+   "p31": [
+    "Q3863"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:lidak"
+   ]
+  },
+  {
    "qid": "Q154190",
    "redirected_from": [],
    "labels": {
@@ -3478,6 +3738,39 @@
    "coord": null,
    "found_by": [
     "name:seed:deli"
+   ]
+  },
+  {
+   "qid": "Q165278",
+   "redirected_from": [],
+   "labels": {
+    "en": "pike",
+    "id": "Esox lucius"
+   },
+   "aliases": {
+    "en": [
+     "Northern pike",
+     "true pike",
+     "haked",
+     "hacot",
+     "ged",
+     "luce",
+     "wolf",
+     "jack",
+     "pickerel",
+     "freshwater shark",
+     "Esox lucius"
+    ]
+   },
+   "p31": [
+    "Q16521"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:lidak"
    ]
   },
   {
@@ -3768,6 +4061,37 @@
    ],
    "found_by": [
     "name:seed:pahang"
+   ]
+  },
+  {
+   "qid": "Q192752",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tambora",
+    "id": "Tambora"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Tambora",
+     "Tambora District"
+    ],
+    "id": [
+     "Kecamatan Tambora",
+     "Tambora, Jakarta Barat"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    106.80305555556,
+    -6.1475
+   ],
+   "found_by": [
+    "name:seed:tambora"
    ]
   },
   {
@@ -4435,6 +4759,33 @@
    ]
   },
   {
+   "qid": "Q454548",
+   "redirected_from": [],
+   "labels": {
+    "en": "Amanuban",
+    "id": "Kerajaan Amanuban"
+   },
+   "aliases": {
+    "id": [
+     "Amanuban",
+     "Kerajaan amanuban"
+    ]
+   },
+   "p31": [
+    "Q1642488"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.46666667,
+    -9.81666667
+   ],
+   "found_by": [
+    "name:seed:amanuban"
+   ]
+  },
+  {
    "qid": "Q454941",
    "redirected_from": [],
    "labels": {
@@ -4948,6 +5299,30 @@
    ],
    "found_by": [
     "name:seed:berau"
+   ]
+  },
+  {
+   "qid": "Q746628",
+   "redirected_from": [],
+   "labels": {
+    "en": "studio",
+    "id": "Studio"
+   },
+   "aliases": {
+    "en": [
+     "artist's studio",
+     "ateliers (workspace)",
+     "workshop",
+     "art studio"
+    ]
+   },
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sanggar"
    ]
   },
   {
@@ -5888,6 +6263,33 @@
    ]
   },
   {
+   "qid": "Q1250673",
+   "redirected_from": [],
+   "labels": {
+    "en": "Jenilu",
+    "id": "Jenilu"
+   },
+   "aliases": {
+    "id": [
+     "Jenilu, Kakuluk Mesak, Belu",
+     "Desa Jenilu"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.874,
+    -9.009
+   ],
+   "found_by": [
+    "name:seed:jenilu"
+   ]
+  },
+  {
    "qid": "Q1317579",
    "redirected_from": [],
    "labels": {
@@ -6394,6 +6796,27 @@
    "coord": null,
    "found_by": [
     "name:seed:kedah"
+   ]
+  },
+  {
+   "qid": "Q1764625",
+   "redirected_from": [],
+   "labels": {
+    "en": "Dirma"
+   },
+   "aliases": {},
+   "p31": [
+    "Q1758856"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    -4.214722,
+    15.521389
+   ],
+   "found_by": [
+    "name:seed:dirma"
    ]
   },
   {
@@ -7213,6 +7636,28 @@
    ]
   },
   {
+   "qid": "Q2455801",
+   "redirected_from": [],
+   "labels": {
+    "en": "Badung Strait",
+    "id": "Selat Badung"
+   },
+   "aliases": {},
+   "p31": [
+    "Q37901"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.38805555556,
+    -8.6305555555556
+   ],
+   "found_by": [
+    "name:seed:badung"
+   ]
+  },
+  {
    "qid": "Q2465496",
    "redirected_from": [],
    "labels": {
@@ -7245,6 +7690,47 @@
    ],
    "found_by": [
     "name:seed:tidung"
+   ]
+  },
+  {
+   "qid": "Q2497019",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tambora culture",
+    "id": "Tambora"
+   },
+   "aliases": {},
+   "p31": [
+    "Q465299"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    118,
+    -8.25
+   ],
+   "found_by": [
+    "name:seed:tambora"
+   ]
+  },
+  {
+   "qid": "Q2554365",
+   "redirected_from": [],
+   "labels": {
+    "en": "Wehali",
+    "id": "Kerajaan Wehali"
+   },
+   "aliases": {},
+   "p31": [
+    "Q3024240"
+   ],
+   "is_polity_class": true,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "candidate"
    ]
   },
   {
@@ -7630,6 +8116,30 @@
    ],
    "found_by": [
     "name:seed:bima"
+   ]
+  },
+  {
+   "qid": "Q2812726",
+   "redirected_from": [],
+   "labels": {
+    "en": "banda music"
+   },
+   "aliases": {
+    "en": [
+     "banda",
+     "banda sinaloense",
+     "tambora"
+    ]
+   },
+   "p31": [
+    "Q188451"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:tambora"
    ]
   },
   {
@@ -9180,6 +9690,36 @@
    ]
   },
   {
+   "qid": "Q4192937",
+   "redirected_from": [],
+   "labels": {
+    "en": "South Biboki",
+    "id": "Biboki Selatan"
+   },
+   "aliases": {
+    "en": [
+     "South Biboki District"
+    ],
+    "id": [
+     "Biboki Selatan, Timor Tengah Utara",
+     "Kecamatan Biboki Selatan"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.69661817193455,
+    -9.372078424441941
+   ],
+   "found_by": [
+    "name:seed:biboki"
+   ]
+  },
+  {
    "qid": "Q4193005",
    "redirected_from": [],
    "labels": {
@@ -9208,6 +9748,36 @@
    ],
    "found_by": [
     "name:seed:sumbawa"
+   ]
+  },
+  {
+   "qid": "Q4193651",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sanggar",
+    "id": "Sanggar"
+   },
+   "aliases": {
+    "en": [
+     "Sanggar District"
+    ],
+    "id": [
+     "Sanggar, Bima",
+     "Kecamatan Sanggar"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    118.30088114543182,
+    -8.376704180874638
+   ],
+   "found_by": [
+    "name:seed:sanggar"
    ]
   },
   {
@@ -9270,6 +9840,37 @@
    ],
    "found_by": [
     "name:seed:dompu"
+   ]
+  },
+  {
+   "qid": "Q4194193",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tambora",
+    "id": "Tambora"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Tambora",
+     "Tambora District"
+    ],
+    "id": [
+     "Tambora, Bima",
+     "Kecamatan Tambora"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    117.7811961,
+    -8.1302901
+   ],
+   "found_by": [
+    "name:seed:tambora"
    ]
   },
   {
@@ -9539,6 +10140,39 @@
    ]
   },
   {
+   "qid": "Q4200392",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bangli",
+    "id": "Bangli"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Bangli",
+     "District Bangli",
+     "Bangli District"
+    ],
+    "id": [
+     "Kecamatan Bangli",
+     "Bangli, Bangli"
+    ]
+   },
+   "p31": [
+    "Q3147563",
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.35444444,
+    -8.45416667
+   ],
+   "found_by": [
+    "name:seed:bangli"
+   ]
+  },
+  {
    "qid": "Q4201392",
    "redirected_from": [],
    "labels": {
@@ -9691,6 +10325,39 @@
    ],
    "found_by": [
     "name:seed:kediri"
+   ]
+  },
+  {
+   "qid": "Q4250672",
+   "redirected_from": [],
+   "labels": {
+    "en": "Gianyar",
+    "id": "Gianyar"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Gianyar",
+     "Gianyar, Gianyar",
+     "Gianyar District"
+    ],
+    "id": [
+     "Kecamatan Gianyar",
+     "Gianyar, Gianyar"
+    ]
+   },
+   "p31": [
+    "Q3147563",
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.32508,
+    -8.549131
+   ],
+   "found_by": [
+    "name:seed:gianyar"
    ]
   },
   {
@@ -9863,6 +10530,28 @@
    "found_by": [
     "candidate",
     "class"
+   ]
+  },
+  {
+   "qid": "Q4739518",
+   "redirected_from": [],
+   "labels": {
+    "en": "Amanatun",
+    "id": "Kerajaan Amanatun"
+   },
+   "aliases": {
+    "id": [
+     "KINGS OF AMANATUN ( WEST TIMOR)",
+     "Kerajaan Amanatun (Timor Barat)"
+    ]
+   },
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:amanatun"
    ]
   },
   {
@@ -10584,6 +11273,25 @@
    ]
   },
   {
+   "qid": "Q7417949",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sanggar Mustika",
+    "id": "Sanggar Mustika"
+   },
+   "aliases": {},
+   "p31": [
+    "Q482994"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sanggar"
+   ]
+  },
+  {
    "qid": "Q7453025",
    "redirected_from": [],
    "labels": {
@@ -10777,33 +11485,6 @@
    ],
    "found_by": [
     "name:seed:waigeo"
-   ]
-  },
-  {
-   "qid": "Q7969600",
-   "redirected_from": [],
-   "labels": {
-    "en": "Warmadewa dynasty",
-    "id": "Wangsa Warmadewa"
-   },
-   "aliases": {
-    "en": [
-     "Varmadeva dynasty"
-    ],
-    "id": [
-     "Dinasti Warmadewa",
-     "Wangsa warmadewa"
-    ]
-   },
-   "p31": [
-    "Q164950"
-   ],
-   "is_polity_class": false,
-   "start": null,
-   "end": null,
-   "coord": null,
-   "found_by": [
-    "name:seed:warmadewa"
    ]
   },
   {
@@ -11187,6 +11868,36 @@
    ]
   },
   {
+   "qid": "Q11100838",
+   "redirected_from": [],
+   "labels": {
+    "en": "North Biboki",
+    "id": "Biboki Utara"
+   },
+   "aliases": {
+    "en": [
+     "North Biboki District"
+    ],
+    "id": [
+     "Biboki Utara, Timor Tengah Utara",
+     "Kecamatan Biboki Utara"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.83645087462081,
+    -9.288133220642015
+   ],
+   "found_by": [
+    "name:seed:biboki"
+   ]
+  },
+  {
    "qid": "Q11179744",
    "redirected_from": [],
    "labels": {
@@ -11294,6 +12005,37 @@
    ]
   },
   {
+   "qid": "Q11252498",
+   "redirected_from": [],
+   "labels": {
+    "en": "West Amanuban",
+    "id": "Amanuban Barat"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Amanuban Barat",
+     "West Amanuban District"
+    ],
+    "id": [
+     "Amanuban Barat, Timor Tengah Selatan",
+     "Kecamatan Amanuban Barat"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.27638888889,
+    -9.9119444444444
+   ],
+   "found_by": [
+    "name:seed:amanuban"
+   ]
+  },
+  {
    "qid": "Q11259745",
    "redirected_from": [],
    "labels": {
@@ -11323,6 +12065,34 @@
    ],
    "found_by": [
     "name:seed:galuh"
+   ]
+  },
+  {
+   "qid": "Q11298169",
+   "redirected_from": [],
+   "labels": {
+    "en": "Gianyar",
+    "id": "Gianyar"
+   },
+   "aliases": {
+    "id": [
+     "Gianyar, Gianyar, Gianyar",
+     "Kelurahan Gianyar",
+     "Gianyar"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.325,
+    -8.54888888888889
+   ],
+   "found_by": [
+    "name:seed:gianyar"
    ]
   },
   {
@@ -11562,6 +12332,131 @@
    ]
   },
   {
+   "qid": "Q12471726",
+   "redirected_from": [],
+   "labels": {
+    "en": "North Amanatun",
+    "id": "Amanatun Utara"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Amanatun Utara",
+     "North Amanatun District"
+    ],
+    "id": [
+     "Amanatun Utara, Timor Tengah Selatan",
+     "Kecamatan Amanatun Utara"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.72166666667,
+    -9.6905555555556
+   ],
+   "found_by": [
+    "name:seed:amanatun"
+   ]
+  },
+  {
+   "qid": "Q12471727",
+   "redirected_from": [],
+   "labels": {
+    "en": "South Amanatun",
+    "id": "Amanatun Selatan"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Amanatun Selatan",
+     "South Amanatun District"
+    ],
+    "id": [
+     "Amanatun Selatan, Timor Tengah Selatan",
+     "Kecamatan Amanatun Selatan"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.5715861450765,
+    -9.853123392671227
+   ],
+   "found_by": [
+    "name:seed:amanatun"
+   ]
+  },
+  {
+   "qid": "Q12471739",
+   "redirected_from": [],
+   "labels": {
+    "en": "Amanuban Tengah",
+    "id": "Amanuban Tengah"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Amanuban Tengah",
+     "Amanuban Tengah District"
+    ],
+    "id": [
+     "Amanuban Tengah, Timor Tengah Selatan",
+     "Kecamatan Amanuban Tengah"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.51277777778,
+    -9.9572222222222
+   ],
+   "found_by": [
+    "name:seed:amanatun",
+    "name:seed:amanuban"
+   ]
+  },
+  {
+   "qid": "Q12471740",
+   "redirected_from": [],
+   "labels": {
+    "en": "South Amanuban",
+    "id": "Amanuban Selatan"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Amanuban Selatan",
+     "South Amanuban District"
+    ],
+    "id": [
+     "Amanuban Selatan, Timor Tengah Selatan",
+     "Kecamatan Amanuban Selatan"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.27333333333,
+    -10.030833333333
+   ],
+   "found_by": [
+    "name:seed:amanuban"
+   ]
+  },
+  {
    "qid": "Q12472593",
    "redirected_from": [],
    "labels": {
@@ -11758,6 +12653,130 @@
    ]
   },
   {
+   "qid": "Q12476149",
+   "redirected_from": [],
+   "labels": {
+    "en": "Biboki Feotleu",
+    "id": "Biboki Feotleu"
+   },
+   "aliases": {
+    "en": [
+     "Biboki Feotleu District"
+    ],
+    "id": [
+     "Biboki Feotleu, Timor Tengah Utara",
+     "Kecamatan Biboki Feotleu"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.7497205,
+    -9.2239335
+   ],
+   "found_by": [
+    "name:seed:biboki"
+   ]
+  },
+  {
+   "qid": "Q12476150",
+   "redirected_from": [],
+   "labels": {
+    "en": "Biboki Moenleu",
+    "id": "Biboki Moenleu"
+   },
+   "aliases": {
+    "en": [
+     "Biboki Moenleu District"
+    ],
+    "id": [
+     "Biboki Moenleu, Timor Tengah Utara",
+     "Kecamatan Biboki Moenleu"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.6145920293313,
+    -9.200019140653437
+   ],
+   "found_by": [
+    "name:seed:biboki"
+   ]
+  },
+  {
+   "qid": "Q12476151",
+   "redirected_from": [],
+   "labels": {
+    "en": "Biboki Tan Pah",
+    "id": "Biboki Tan Pah"
+   },
+   "aliases": {
+    "en": [
+     "Biboki Tanpah",
+     "Biboki Tan Pah District"
+    ],
+    "id": [
+     "Biboki Tan Pah, Timor Tengah Utara",
+     "Kecamatan Biboki Tan Pah",
+     "Biboki Tanpah, Timor Tengah Utara",
+     "Kecamatan Biboki Tanpah",
+     "Biboki Tanpah"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.79343056973413,
+    -9.364354713624886
+   ],
+   "found_by": [
+    "name:seed:biboki"
+   ]
+  },
+  {
+   "qid": "Q12476153",
+   "redirected_from": [],
+   "labels": {
+    "en": "Biboki Anleu",
+    "id": "Biboki Anleu"
+   },
+   "aliases": {
+    "en": [
+     "Biboki Anleu District"
+    ],
+    "id": [
+     "Biboki Anleu, Timor Tengah Utara",
+     "Kecamatan Biboki Anleu"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.69886180063182,
+    -9.122363853161833
+   ],
+   "found_by": [
+    "name:seed:biboki"
+   ]
+  },
+  {
    "qid": "Q12476917",
    "redirected_from": [],
    "labels": {
@@ -11871,6 +12890,29 @@
    ],
    "found_by": [
     "name:seed:demak"
+   ]
+  },
+  {
+   "qid": "Q12483254",
+   "redirected_from": [],
+   "labels": {
+    "en": "gagodoh",
+    "id": "Gagodoh"
+   },
+   "aliases": {
+    "id": [
+     "gaguduh",
+     "sanggar",
+     "cakodok"
+    ]
+   },
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sanggar"
    ]
   },
   {
@@ -13061,6 +14103,63 @@
    ]
   },
   {
+   "qid": "Q12493905",
+   "redirected_from": [],
+   "labels": {
+    "en": "Langko",
+    "id": "Langko"
+   },
+   "aliases": {
+    "id": [
+     "Langko, Lingsar, Lombok Barat",
+     "Desa Langko"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    116.174,
+    -8.526
+   ],
+   "found_by": [
+    "name:seed:langko"
+   ]
+  },
+  {
+   "qid": "Q12493906",
+   "redirected_from": [],
+   "labels": {
+    "en": "Langko",
+    "id": "Langko"
+   },
+   "aliases": {
+    "en": [
+     "Desa Langko"
+    ],
+    "id": [
+     "Langko, Janapria, Lombok Tengah",
+     "Desa Langko"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    116.372,
+    -8.723
+   ],
+   "found_by": [
+    "name:seed:langko"
+   ]
+  },
+  {
    "qid": "Q12496168",
    "redirected_from": [],
    "labels": {
@@ -13663,6 +14762,57 @@
    ]
   },
   {
+   "qid": "Q12512006",
+   "redirected_from": [],
+   "labels": {
+    "id": "Sanggar"
+   },
+   "aliases": {
+    "id": [
+     "Sanggar pelatihan"
+    ]
+   },
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sanggar"
+   ]
+  },
+  {
+   "qid": "Q12512009",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sanggaran I",
+    "id": "Sanggaran I"
+   },
+   "aliases": {
+    "en": [
+     "Sanggaran 1"
+    ],
+    "id": [
+     "Sanggaran I, Sijama Polang, Humbang Hasundutan",
+     "Sanggaran I, Sijamapolang, Humbang Hasundutan",
+     "Desa Sanggaran I"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    98.677,
+    2.073
+   ],
+   "found_by": [
+    "name:seed:sanggar"
+   ]
+  },
+  {
    "qid": "Q12512011",
    "redirected_from": [],
    "labels": {
@@ -14070,7 +15220,8 @@
    "coord": null,
    "found_by": [
     "candidate",
-    "class"
+    "class",
+    "name:seed:fialaran"
    ]
   },
   {
@@ -14244,6 +15395,71 @@
    "coord": null,
    "found_by": [
     "name:seed:seram"
+   ]
+  },
+  {
+   "qid": "Q12682554",
+   "redirected_from": [],
+   "labels": {
+    "en": "East Amanuban",
+    "id": "Amanuban Timur"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Amanuban Timur",
+     "East Amanuban District"
+    ],
+    "id": [
+     "Kecamatan Amanuban Timur",
+     "Amanuban Timur, Timor Tengah Selatan"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.5865272286283,
+    -9.708791694871742
+   ],
+   "found_by": [
+    "name:seed:amanatun",
+    "name:seed:amanuban"
+   ]
+  },
+  {
+   "qid": "Q12683437",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bandung",
+    "id": "Bandung"
+   },
+   "aliases": {
+    "en": [
+     "Desa Bandung"
+    ],
+    "id": [
+     "Badung, Playen, Gunung Kidul",
+     "Desa Bandung",
+     "Bandung, Playen, Gunung Kidul",
+     "Bandung, Playen, Gunungkidul"
+    ]
+   },
+   "p31": [
+    "Q125310816",
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    110.56388888889,
+    -7.9297222222222
+   ],
+   "found_by": [
+    "name:seed:badung"
    ]
   },
   {
@@ -14566,6 +15782,38 @@
    ]
   },
   {
+   "qid": "Q13097588",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tabanan",
+    "id": "Tabanan"
+   },
+   "aliases": {
+    "en": [
+     "Tabanan District"
+    ],
+    "id": [
+     "Tabanan, Tabanan",
+     "Kecamatan Tabanan",
+     "Singasana (kota)"
+    ]
+   },
+   "p31": [
+    "Q3147563",
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.12522,
+    -8.5413
+   ],
+   "found_by": [
+    "name:seed:tabanan"
+   ]
+  },
+  {
    "qid": "Q13148811",
    "redirected_from": [],
    "labels": {
@@ -14743,6 +15991,34 @@
    ]
   },
   {
+   "qid": "Q13200572",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tambora",
+    "id": "Tambora"
+   },
+   "aliases": {
+    "id": [
+     "Kelurahan Tambora",
+     "Tambora, Tambora, Jakarta Barat",
+     "Tambora"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    106.8089,
+    -6.1451
+   ],
+   "found_by": [
+    "name:seed:tambora"
+   ]
+  },
+  {
    "qid": "Q13405341",
    "redirected_from": [],
    "labels": {
@@ -14808,6 +16084,37 @@
    ],
    "found_by": [
     "name:seed:pagaruyung-minangkabau"
+   ]
+  },
+  {
+   "qid": "Q13545527",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sanggaran II",
+    "id": "Sanggaran II"
+   },
+   "aliases": {
+    "en": [
+     "Sanggaran 2"
+    ],
+    "id": [
+     "Desa Sanggaran II",
+     "Sanggaran II, Onan Ganjang, Humbang Hasundutan",
+     "DDesa Sanggaran II"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    98.642,
+    2.043
+   ],
+   "found_by": [
+    "name:seed:sanggar"
    ]
   },
   {
@@ -14896,6 +16203,34 @@
    ],
    "found_by": [
     "name:seed:serdang"
+   ]
+  },
+  {
+   "qid": "Q14621756",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bangli",
+    "id": "Bangli"
+   },
+   "aliases": {
+    "id": [
+     "Desa Bangli",
+     "Bangli, Batu Riti, Tabanan",
+     "Bangli, Baturiti, Tabanan"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.1662,
+    -8.3245
+   ],
+   "found_by": [
+    "name:seed:bangli"
    ]
   },
   {
@@ -14996,6 +16331,33 @@
    ],
    "found_by": [
     "name:seed:kahuripan"
+   ]
+  },
+  {
+   "qid": "Q14636961",
+   "redirected_from": [],
+   "labels": {
+    "en": "Lidak",
+    "id": "Lidak"
+   },
+   "aliases": {
+    "id": [
+     "Lidak, Atambua Selatan, Belu",
+     "Kelurahan Lidak"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.883,
+    -9.123
+   ],
+   "found_by": [
+    "name:seed:lidak"
    ]
   },
   {
@@ -15147,6 +16509,34 @@
    ]
   },
   {
+   "qid": "Q14696280",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sanggaran Agung",
+    "id": "Sanggaran Agung"
+   },
+   "aliases": {
+    "id": [
+     "Desa Sanggaran Agung",
+     "Sanggaran Agung, Danau Kerinci, Kerinci",
+     "Sanggaran Agung"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    101.5253513,
+    -2.1228587
+   ],
+   "found_by": [
+    "name:seed:sanggar"
+   ]
+  },
+  {
    "qid": "Q14721068",
    "redirected_from": [],
    "labels": {
@@ -15201,6 +16591,33 @@
    ],
    "found_by": [
     "name:seed:surakarta"
+   ]
+  },
+  {
+   "qid": "Q14750373",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tambora",
+    "id": "Tambora"
+   },
+   "aliases": {
+    "id": [
+     "Tambora, Pekat, Dompu",
+     "Desa Tambora"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    117.80939746696032,
+    -8.186099217563818
+   ],
+   "found_by": [
+    "name:seed:tambora"
    ]
   },
   {
@@ -15905,6 +17322,24 @@
    "coord": null,
    "found_by": [
     "name:seed:onin-fakfak"
+   ]
+  },
+  {
+   "qid": "Q17249004",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sorbian"
+   },
+   "aliases": {},
+   "p31": [
+    "Q13406463"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sorbian"
    ]
   },
   {
@@ -16634,6 +18069,22 @@
    ]
   },
   {
+   "qid": "Q20426555",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Tambora"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:tambora"
+   ]
+  },
+  {
    "qid": "Q20426557",
    "redirected_from": [],
    "labels": {
@@ -16651,6 +18102,22 @@
    "found_by": [
     "candidate",
     "class"
+   ]
+  },
+  {
+   "qid": "Q20427303",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Sanggar"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sanggar"
    ]
   },
   {
@@ -16720,6 +18187,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:sumbawa"
    ]
   },
@@ -16949,6 +18417,48 @@
    "coord": null,
    "found_by": [
     "name:seed:pahang"
+   ]
+  },
+  {
+   "qid": "Q23963646",
+   "redirected_from": [],
+   "labels": {
+    "en": "Dirma"
+   },
+   "aliases": {},
+   "p31": [
+    "Q4022"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    39.791944444444,
+    10.878611111111
+   ],
+   "found_by": [
+    "name:seed:dirma"
+   ]
+  },
+  {
+   "qid": "Q23963657",
+   "redirected_from": [],
+   "labels": {
+    "en": "Dirma"
+   },
+   "aliases": {},
+   "p31": [
+    "Q4022"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    37.333333333333,
+    12.283333333333
+   ],
+   "found_by": [
+    "name:seed:dirma"
    ]
   },
   {
@@ -17331,6 +18841,33 @@
    ]
   },
   {
+   "qid": "Q24661980",
+   "redirected_from": [],
+   "labels": {
+    "en": "Dirma",
+    "id": "Dirma"
+   },
+   "aliases": {
+    "id": [
+     "Desa Dirma",
+     "Dirma, Malaka Timur, Malaka"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.91928179060866,
+    -9.439380512561977
+   ],
+   "found_by": [
+    "name:seed:dirma"
+   ]
+  },
+  {
    "qid": "Q24687449",
    "redirected_from": [],
    "labels": {
@@ -17624,6 +19161,33 @@
    ]
   },
   {
+   "qid": "Q25182322",
+   "redirected_from": [],
+   "labels": {
+    "en": "Langko",
+    "id": "Langko"
+   },
+   "aliases": {
+    "id": [
+     "Langko, Lindu, Sigi",
+     "Desa Langko"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    120.09499823487185,
+    -1.428136018322484
+   ],
+   "found_by": [
+    "name:seed:langko"
+   ]
+  },
+  {
    "qid": "Q25182476",
    "redirected_from": [],
    "labels": {
@@ -17712,6 +19276,37 @@
    ]
   },
   {
+   "qid": "Q25266438",
+   "redirected_from": [],
+   "labels": {
+    "en": "Badung",
+    "id": "Badung"
+   },
+   "aliases": {
+    "en": [
+     "Desa Badung"
+    ],
+    "id": [
+     "Badung, Proppo, Pamekasan",
+     "Desa Badung",
+     "Badung"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    113.36871,
+    -7.12449
+   ],
+   "found_by": [
+    "name:seed:badung"
+   ]
+  },
+  {
    "qid": "Q25293629",
    "redirected_from": [],
    "labels": {
@@ -17745,6 +19340,56 @@
    ],
    "found_by": [
     "name:seed:karangasem"
+   ]
+  },
+  {
+   "qid": "Q25300266",
+   "redirected_from": [],
+   "labels": {
+    "en": "Pulau Tabanan"
+   },
+   "aliases": {
+    "en": [
+     "Tabanan Island",
+     "Tabanan"
+    ],
+    "id": [
+     "Pulau Tabanan"
+    ]
+   },
+   "p31": [
+    "Q23442"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    99.07599,
+    -1.27835
+   ],
+   "found_by": [
+    "name:seed:tabanan"
+   ]
+  },
+  {
+   "qid": "Q25301274",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tabanan"
+   },
+   "aliases": {},
+   "p31": [
+    "Q2221906"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.12333333333,
+    -8.5380555555556
+   ],
+   "found_by": [
+    "name:seed:tabanan"
    ]
   },
   {
@@ -17980,6 +19625,31 @@
    "found_by": [
     "candidate",
     "class"
+   ]
+  },
+  {
+   "qid": "Q25462868",
+   "redirected_from": [],
+   "labels": {
+    "en": "Badung Kingdom",
+    "id": "Kerajaan Badung"
+   },
+   "aliases": {},
+   "p31": [
+    "Q12759805"
+   ],
+   "is_polity_class": true,
+   "start": {
+    "time": "+1788-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "end": {
+    "time": "+1906-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "coord": null,
+   "found_by": [
+    "name:seed:badung"
    ]
   },
   {
@@ -19282,24 +20952,6 @@
    ]
   },
   {
-   "qid": "Q52636858",
-   "redirected_from": [],
-   "labels": {
-    "en": "Warmadewa Press"
-   },
-   "aliases": {},
-   "p31": [
-    "Q45400320"
-   ],
-   "is_polity_class": false,
-   "start": null,
-   "end": null,
-   "coord": null,
-   "found_by": [
-    "name:seed:warmadewa"
-   ]
-  },
-  {
    "qid": "Q56056982",
    "redirected_from": [],
    "labels": {
@@ -20250,6 +21902,30 @@
    ]
   },
   {
+   "qid": "Q56380228",
+   "redirected_from": [],
+   "labels": {
+    "en": "Līdaka",
+    "id": "Līdaka"
+   },
+   "aliases": {
+    "en": [
+     "Līdaka (family name)",
+     "Līdaka (surname)"
+    ]
+   },
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:lidak"
+   ]
+  },
+  {
    "qid": "Q56389709",
    "redirected_from": [],
    "labels": {
@@ -20411,6 +22087,27 @@
    ]
   },
   {
+   "qid": "Q62340422",
+   "redirected_from": [],
+   "labels": {
+    "en": "Dirma"
+   },
+   "aliases": {},
+   "p31": [
+    "Q18691601"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    35.4625501,
+    -4.62195
+   ],
+   "found_by": [
+    "name:seed:dirma"
+   ]
+  },
+  {
    "qid": "Q63385692",
    "redirected_from": [],
    "labels": {
@@ -20463,6 +22160,22 @@
    "coord": null,
    "found_by": [
     "name:seed:buton"
+   ]
+  },
+  {
+   "qid": "Q65208343",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Bangli"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:bangli"
    ]
   },
   {
@@ -20550,6 +22263,55 @@
    "found_by": [
     "candidate",
     "name:seed:sunda"
+   ]
+  },
+  {
+   "qid": "Q66685771",
+   "redirected_from": [],
+   "labels": {
+    "en": "Langkow",
+    "id": "Langkow"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:langko"
+   ]
+  },
+  {
+   "qid": "Q66823419",
+   "redirected_from": [],
+   "labels": {
+    "en": "Badung River",
+    "id": "Sungai Badung"
+   },
+   "aliases": {
+    "en": [
+     "Tukad Badung",
+     "Sungai Badung"
+    ],
+    "id": [
+     "Tukad Badung"
+    ]
+   },
+   "p31": [
+    "Q4022"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.20551,
+    -8.670626
+   ],
+   "found_by": [
+    "name:seed:badung"
    ]
   },
   {
@@ -21088,6 +22850,39 @@
    ]
   },
   {
+   "qid": "Q97373247",
+   "redirected_from": [],
+   "labels": {
+    "en": "Regional House of Representatives of Gianyar Regency",
+    "id": "Dewan Perwakilan Rakyat Daerah Kabupaten Gianyar"
+   },
+   "aliases": {
+    "en": [
+     "Gianyar Regency Regional House of Representatives",
+     "Gianyar Regional House of Representatives",
+     "Regional House of Representatives of Gianyar",
+     "House of Representatives of Gianyar Regency",
+     "Gianyar Regency Council",
+     "Gianyar Regency Regional People's Representative Council",
+     "Gianyar Regency Regional Legislative Council"
+    ],
+    "id": [
+     "DPRD Kabupaten Gianyar",
+     "DPRD Gianyar"
+    ]
+   },
+   "p31": [
+    "Q19751615"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:gianyar"
+   ]
+  },
+  {
    "qid": "Q97373287",
    "redirected_from": [],
    "labels": {
@@ -21296,6 +23091,31 @@
    ]
   },
   {
+   "qid": "Q106676637",
+   "redirected_from": [],
+   "labels": {
+    "en": "Līdaku Street"
+   },
+   "aliases": {
+    "en": [
+     "Līdaku iela"
+    ]
+   },
+   "p31": [
+    "Q79007"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    24.06372,
+    56.92591
+   ],
+   "found_by": [
+    "name:seed:lidak"
+   ]
+  },
+  {
    "qid": "Q106840639",
    "redirected_from": [],
    "labels": {
@@ -21311,6 +23131,24 @@
    "coord": null,
    "found_by": [
     "name:seed:kei"
+   ]
+  },
+  {
+   "qid": "Q107217714",
+   "redirected_from": [],
+   "labels": {
+    "mul": "Dîrmă"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:dirma"
    ]
   },
   {
@@ -21479,6 +23317,24 @@
    ]
   },
   {
+   "qid": "Q109440976",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Gianyar"
+   },
+   "aliases": {},
+   "p31": [
+    "Q12491027"
+   ],
+   "is_polity_class": true,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:gianyar"
+   ]
+  },
+  {
    "qid": "Q109540744",
    "redirected_from": [],
    "labels": {
@@ -21587,6 +23443,40 @@
    "coord": null,
    "found_by": [
     "name:seed:malaka"
+   ]
+  },
+  {
+   "qid": "Q110978455",
+   "redirected_from": [],
+   "labels": {
+    "en": "Keramas Sacred River Village"
+   },
+   "aliases": {
+    "en": [
+     "Keramas Sacred River Village Gianyar",
+     "Keramas Sacred River Village Bed & breakfast",
+     "Bed & breakfast Keramas Sacred River Village Gianyar",
+     "Keramas Sacred River Village B&B Gianyar",
+     "Keramas Sacred River Village Bed & breakfast Gianyar",
+     "Keramas Sacred River Village B&B",
+     "Bed & breakfast Keramas Sacred River Village",
+     "11Sacred River Village",
+     "Gianyar Keramas Sacred River Village Bed & breakfast"
+    ]
+   },
+   "p31": [
+    "Q27686",
+    "Q2880255"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.32871,
+    -8.5861
+   ],
+   "found_by": [
+    "name:seed:gianyar"
    ]
   },
   {
@@ -21707,7 +23597,7 @@
    ]
   },
   {
-   "qid": "Q115404454",
+   "qid": "Q115372964",
    "redirected_from": [],
    "labels": {
     "en": "Pontianak Island",
@@ -21725,11 +23615,37 @@
    "start": null,
    "end": null,
    "coord": [
-    121.9236111,
-    -0.4905556
+    104.0915417,
+    0.963425
    ],
    "found_by": [
     "name:seed:pontianak"
+   ]
+  },
+  {
+   "qid": "Q115373760",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sanggar Island",
+    "id": "Pulau Sanggar"
+   },
+   "aliases": {
+    "id": [
+     "Sanggar"
+    ]
+   },
+   "p31": [
+    "Q207524"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    106.051111111111,
+    2.50277777777778
+   ],
+   "found_by": [
+    "name:seed:sanggar"
    ]
   },
   {
@@ -21823,6 +23739,42 @@
    "coord": null,
    "found_by": [
     "name:seed:melayu"
+   ]
+  },
+  {
+   "qid": "Q118060797",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sorbian"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sorbian"
+   ]
+  },
+  {
+   "qid": "Q118087650",
+   "redirected_from": [],
+   "labels": {
+    "en": "Lidak"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:lidak"
    ]
   },
   {
@@ -22464,6 +24416,32 @@
    ]
   },
   {
+   "qid": "Q135093687",
+   "redirected_from": [],
+   "labels": {
+    "en": "Singasana",
+    "id": "Singasana (kota)"
+   },
+   "aliases": {
+    "en": [
+     "Tabanan District"
+    ],
+    "id": [
+     "Tabanan",
+     "Tabanan, Tabanan",
+     "Kecamatan Tabanan"
+    ]
+   },
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:tabanan"
+   ]
+  },
+  {
    "qid": "Q135184658",
    "redirected_from": [],
    "labels": {
@@ -22721,6 +24699,24 @@
    ]
   },
   {
+   "qid": "Q141129627",
+   "redirected_from": [],
+   "labels": {
+    "mul": "Langko"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:langko"
+   ]
+  },
+  {
    "qid": "Q141356377",
    "redirected_from": [],
    "labels": {
@@ -22763,6 +24759,25 @@
    "found_by": [
     "candidate",
     "class"
+   ]
+  },
+  {
+   "qid": "Q142936561",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kerajaan Tambora: Sejarah Kekuasaan, Diplomasi, Masyarakat, dan Kehancuran 1815",
+    "id": "Kerajaan Tambora: Sejarah Kekuasaan, Diplomasi, Masyarakat, dan Kehancuran 1815"
+   },
+   "aliases": {},
+   "p31": [
+    "Q47461344"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:tambora"
    ]
   }
  ]

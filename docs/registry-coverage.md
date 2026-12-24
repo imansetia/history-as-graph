@@ -1,26 +1,26 @@
 # Cakupan registri polity Nusantara
 
-Dihasilkan oleh `python -m hag.registry.coverage`; jangan diedit tangan. Data mentah per 2026-12-23; keputusan terakhir 2026-12-24.
+Dihasilkan oleh `python -m hag.registry.coverage`; jangan diedit tangan. Data mentah per 2026-12-24; keputusan terakhir 2026-12-24.
 
 **Sel menghitung kemungkinan keberadaan. Satu polity bisa muncul di banyak abad, jadi sel tidak boleh dijumlahkan.**
 
-- Entri terverifikasi: 27, termasuk 19 tanpa rentang tanggal lengkap.
-- Kandidat belum diputuskan: 230, termasuk 143 tanpa rentang tanggal lengkap.
+- Entri terverifikasi: 44, termasuk 34 tanpa rentang tanggal lengkap.
+- Kandidat belum diputuskan: 225, termasuk 139 tanpa rentang tanggal lengkap.
 
 ## Status kandidat
 | Status | Jumlah |
 | --- | --- |
-| `unreviewed` | 230 |
-| `promoted` | 27 |
-| `duplicate` | 4 |
-| `rejected` | 27 |
+| `unreviewed` | 225 |
+| `promoted` | 44 |
+| `duplicate` | 5 |
+| `rejected` | 33 |
 | `reference` | 5 |
 
 ## Tingkat kedalaman
 | Tingkat | Jumlah |
 | --- | --- |
-| 0 (kandidat belum diputuskan) | 230 |
-| 1 | 27 |
+| 0 (kandidat belum diputuskan) | 225 |
+| 1 | 44 |
 
 ## Matriks wilayah × abad
 Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bukan bukti tidak ada.
@@ -29,7 +29,7 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | sumatra | · | · | · | · | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 2 | 1 / 3 | 0 / 5 | 0 / 6 | 0 / 6 | 1 / 7 | 1 / 8 | 1 / 9 | 1 / 7 | 0 / 6 |
 | jawa | · | · | 0 / 1 | 0 / 1 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 6 | 0 / 4 | 1 / 4 | 1 / 2 | 1 / 4 | 1 / 6 | 0 / 3 | 0 / 5 | 0 / 4 | 0 / 3 | 0 / 4 |
-| bali-nusa-tenggara | · | · | · | · | · | 1 / 0 | 1 / 0 | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 1 | 2 / 1 | 1 / 1 | 1 / 1 | 3 / 1 | 2 / 1 | 2 / 1 | 2 / 1 | 16 / 6 |
+| bali-nusa-tenggara | · | · | · | · | · | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 2 / 0 | 2 / 0 | 1 / 0 | 1 / 0 | 4 / 0 | 3 / 0 | 3 / 0 | 3 / 0 | 31 / 2 |
 | kalimantan | · | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 1 / 2 | 1 / 2 | 1 / 4 | 1 / 5 | 1 / 8 | 1 / 8 | 1 / 6 | 0 / 9 |
 | sulawesi | · | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 2 | 0 / 4 | 0 / 4 | 0 / 5 | 0 / 5 | 0 / 5 | 0 / 4 | 1 / 9 |
 | maluku-papua | · | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 1 | 2 / 11 |
@@ -48,9 +48,9 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 - Raja Ampat (`seed:raja-ampat`, maluku-papua)
 - Sangir (`seed:sangir`, sulawesi)
 - Seram (`seed:seram`, maluku-papua)
+- Sorbian (`seed:sorbian`, bali-nusa-tenggara)
 - Talaud (`seed:talaud`, sulawesi)
 - Waigeo (`seed:waigeo`, maluku-papua)
-- Warmadewa (`seed:warmadewa`, bali-nusa-tenggara)
 
 ## Kelompok yang belum diaudit
 - Batak (sumatra)
@@ -82,7 +82,6 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 - Gowa: Sultanate of Gowa (`wd:Q1408641`), Kingdom of Gowa (`wd:Q20581170`)
 - Jailolo: Kesultanan Jailolo (`wd:Q56229013`), Sultanate of Jailolo (`wd:Q98115359`)
 - Jambi: Jambi Sultanate (`wd:Q1679856`), Melayu (`wd:Q3112053`)
-- Malaka: Malacca sultanate (`wd:Q46652`), Malaka Kingdom (`wd:Q118713901`)
 - Pahang: Pahang Sultanate (`wd:Q30592233`), Pahang Kingdom (`wd:Q48724193`)
 - Palembang: Palembang Sultanate (`wd:Q3503555`), Kingdom of Palembang (`wd:Q112963228`)
 - Sambas: Sultanate of Sambas (`wd:Q3109927`), Kerajaan Sambas (`wd:Q12491052`)
@@ -108,7 +107,6 @@ Hanya usulan berdasarkan nama atau QID yang sama; penggabungan diputuskan manusi
 - kota pinang: Tasik (`wd:Q11950939`), Kota Pinang (`wd:Q15824305`)
 - kutai: Kutai (`wd:Q1794655`), Kutai Sultanate (`wd:Q12491399`)
 - makassar: Sultanate of Gowa (`wd:Q1408641`), Kesultanan Makasar (`wd:Q16770423`)
-- malaka: Malacca sultanate (`wd:Q46652`), Malaka Kingdom (`wd:Q118713901`)
 - malaya: Federation of Malaya (`wd:Q1479726`), Langkasuka (`wd:Q2320075`)
 - mataram: Mataram Sultanate (`wd:Q402145`), Mataram kingdom (`wd:Q402580`)
 - pahang: Pahang Sultanate (`wd:Q30592233`), Pahang Kingdom (`wd:Q48724193`)

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "origin": "Dokumen pemilik: Registri Lengkap Kerajaan dan Polity Nusantara, bagian 5 (22 Des 2026)",
+  "origin": "Dokumen pemilik: Registri Lengkap Kerajaan dan Polity Nusantara, bagian 5 (22 Des 2026); 15 benih Bali–Nusa Tenggara dari docs/triage/bali-nusa-tenggara.md (D-14)",
   "note": "Benih audit, bukan daftar final dan bukan klaim terverifikasi"
  },
  "seeds": [
@@ -324,13 +324,6 @@
    "region": "jawa"
   },
   {
-   "id": "seed:warmadewa",
-   "kind": "polity",
-   "name": "Warmadewa",
-   "variants": [],
-   "region": "bali-nusa-tenggara"
-  },
-  {
    "id": "seed:bedahulu",
    "kind": "polity",
    "name": "Bedahulu",
@@ -404,6 +397,111 @@
    "id": "seed:sumbawa",
    "kind": "polity",
    "name": "Sumbawa",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:badung",
+   "kind": "polity",
+   "name": "Badung",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:bangli",
+   "kind": "polity",
+   "name": "Bangli",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:gianyar",
+   "kind": "polity",
+   "name": "Gianyar",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:tabanan",
+   "kind": "polity",
+   "name": "Tabanan",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:langko",
+   "kind": "polity",
+   "name": "Langko",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:sanggar",
+   "kind": "polity",
+   "name": "Sanggar",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:tambora",
+   "kind": "polity",
+   "name": "Tambora",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:amanatun",
+   "kind": "polity",
+   "name": "Amanatun",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:amanuban",
+   "kind": "polity",
+   "name": "Amanuban",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:biboki",
+   "kind": "polity",
+   "name": "Biboki",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:dirma",
+   "kind": "polity",
+   "name": "Dirma",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:fialaran",
+   "kind": "polity",
+   "name": "Fialaran",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:jenilu",
+   "kind": "polity",
+   "name": "Jenilu",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:lidak",
+   "kind": "polity",
+   "name": "Lidak",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:sorbian",
+   "kind": "polity",
+   "name": "Sorbian",
    "variants": [],
    "region": "bali-nusa-tenggara"
   },

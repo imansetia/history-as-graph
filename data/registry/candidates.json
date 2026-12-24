@@ -1,6 +1,31 @@
 {
  "candidates": [
   {
+   "id": "seed:amanuban",
+   "names": [
+    {
+     "text": "Amanuban",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:amanuban"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "promoted",
+   "status_ref": "pol:amanuban",
+   "status_reason": null,
+   "reviewed": "2026-12-24"
+  },
+  {
    "id": "seed:banda",
    "names": [
     {
@@ -24,6 +49,81 @@
    "status_ref": null,
    "status_reason": null,
    "reviewed": null
+  },
+  {
+   "id": "seed:biboki",
+   "names": [
+    {
+     "text": "Biboki",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:biboki"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "promoted",
+   "status_ref": "pol:biboki",
+   "status_reason": null,
+   "reviewed": "2026-12-24"
+  },
+  {
+   "id": "seed:dirma",
+   "names": [
+    {
+     "text": "Dirma",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:dirma"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "promoted",
+   "status_ref": "pol:dirma",
+   "status_reason": null,
+   "reviewed": "2026-12-24"
+  },
+  {
+   "id": "seed:jenilu",
+   "names": [
+    {
+     "text": "Jenilu",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:jenilu"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "promoted",
+   "status_ref": "pol:jenilu",
+   "status_reason": null,
+   "reviewed": "2026-12-24"
   },
   {
    "id": "seed:kampar",
@@ -98,6 +198,56 @@
    "status": "duplicate",
    "status_ref": "wd:Q12491399",
    "status_reason": "Label Indonesia Q12491399 adalah \"Kesultanan Kutai Kartanegara ing Martadipura\"; polity yang sama dengan ejaan berbeda",
+   "reviewed": "2026-12-24"
+  },
+  {
+   "id": "seed:langko",
+   "names": [
+    {
+     "text": "Langko",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:langko"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "promoted",
+   "status_ref": "pol:langko",
+   "status_reason": null,
+   "reviewed": "2026-12-24"
+  },
+  {
+   "id": "seed:lidak",
+   "names": [
+    {
+     "text": "Lidak",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:lidak"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "promoted",
+   "status_ref": "pol:lidak",
+   "status_reason": null,
    "reviewed": "2026-12-24"
   },
   {
@@ -305,6 +455,56 @@
    "reviewed": null
   },
   {
+   "id": "seed:sorbian",
+   "names": [
+    {
+     "text": "Sorbian",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:sorbian"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": "Hägerdal memakai Sorbian terutama sebagai nama kawasan di utara Timor Barat yang kemudian disebut Amfoan (hlm. 76-77 dan 102-103); belum jelas apakah polity",
+   "reviewed": "2026-12-24"
+  },
+  {
+   "id": "seed:tabanan",
+   "names": [
+    {
+     "text": "Tabanan",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:tabanan"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "promoted",
+   "status_ref": "pol:tabanan",
+   "status_reason": null,
+   "reviewed": "2026-12-24"
+  },
+  {
    "id": "seed:talaud",
    "names": [
     {
@@ -367,16 +567,14 @@
    "discovered_via": [
     "seed"
    ],
-   "seed_refs": [
-    "seed:warmadewa"
-   ],
+   "seed_refs": [],
    "region_guess": "bali-nusa-tenggara",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": "Dinasti, bukan nama polity: prasasti Blanjong (abad ke-10) menyebut Raja Sri Kesari Warmadewa. Wikipedia mengaitkannya dengan Bedahulu. Pemilik perlu memutuskan apakah benih ini dihapus",
+   "status_reason": "nama dinasti, bukan polity; benihnya dihapus (D-14)",
    "reviewed": "2026-12-24"
   },
   {
@@ -2098,6 +2296,49 @@
    "reviewed": null
   },
   {
+   "id": "wd:Q746628",
+   "names": [
+    {
+     "text": "studio",
+     "lang": "en"
+    },
+    {
+     "text": "Studio",
+     "lang": "id"
+    },
+    {
+     "text": "artist's studio",
+     "lang": "en"
+    },
+    {
+     "text": "ateliers (workspace)",
+     "lang": "en"
+    },
+    {
+     "text": "workshop",
+     "lang": "en"
+    },
+    {
+     "text": "art studio",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q746628",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "rejected",
+   "status_ref": null,
+   "status_reason": "bukan polity: ruang kerja (studio)",
+   "reviewed": "2026-12-24"
+  },
+  {
    "id": "wd:Q756895",
    "names": [
     {
@@ -3083,7 +3324,7 @@
    ],
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": "Hägerdal menyebutnya desa atau negeri di bawah Sonbai yang menjadi pusat perlawanan setelah 1749; belum jelas apakah polity tersendiri",
+   "status_reason": "Hägerdal (hlm. 356 dan 370): desa dataran tinggi yang bergantung pada Sonbai, lalu pusat perlawanan setelah 1749; belum jelas apakah polity tersendiri",
    "reviewed": "2026-12-24"
   },
   {
@@ -3645,6 +3886,33 @@
    "status_ref": null,
    "status_reason": null,
    "reviewed": null
+  },
+  {
+   "id": "wd:Q2554365",
+   "names": [
+    {
+     "text": "Wehali",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Wehali",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q2554365",
+   "qid_aliases": [],
+   "discovered_via": [
+    "audit"
+   ],
+   "seed_refs": [],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "promoted",
+   "status_ref": "pol:wewiku-wehali",
+   "status_reason": null,
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q2625496",
@@ -4819,6 +5087,44 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "wd:Q4739518",
+   "names": [
+    {
+     "text": "Amanatun",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Amanatun",
+     "lang": "id"
+    },
+    {
+     "text": "KINGS OF AMANATUN ( WEST TIMOR)",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Amanatun (Timor Barat)",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q4739518",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:amanatun"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "promoted",
+   "status_ref": "pol:amanatun",
+   "status_reason": null,
+   "reviewed": "2026-12-24"
+  },
+  {
    "id": "wd:Q5269336",
    "names": [
     {
@@ -5600,6 +5906,48 @@
    "reviewed": null
   },
   {
+   "id": "wd:Q12483254",
+   "names": [
+    {
+     "text": "gagodoh",
+     "lang": "en"
+    },
+    {
+     "text": "Gagodoh",
+     "lang": "id"
+    },
+    {
+     "text": "gaguduh",
+     "lang": "id"
+    },
+    {
+     "text": "sanggar",
+     "lang": "id"
+    },
+    {
+     "text": "cakodok",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12483254",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:sanggar"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "rejected",
+   "status_ref": null,
+   "status_reason": "bukan polity: makanan (gagodoh)",
+   "reviewed": "2026-12-24"
+  },
+  {
    "id": "wd:Q12488402",
    "names": [
     {
@@ -5767,9 +6115,9 @@
     115.079,
     -8.4262
    ],
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": "Istilah payung untuk deretan kerajaan di Bali (Wikipedia: \"a series of Hindu-Buddhist kingdoms\"). Usul: ditolak, karena kerajaannya dicatat satu per satu",
+   "status_reason": "istilah payung untuk deretan kerajaan di Bali; kerajaannya dicatat satu per satu (D-14)",
    "reviewed": "2026-12-24"
   },
   {
@@ -6644,6 +6992,36 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "wd:Q12512006",
+   "names": [
+    {
+     "text": "Sanggar",
+     "lang": "id"
+    },
+    {
+     "text": "Sanggar pelatihan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12512006",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:sanggar"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "rejected",
+   "status_ref": null,
+   "status_reason": "bukan polity: tempat pelatihan",
+   "reviewed": "2026-12-24"
+  },
+  {
    "id": "wd:Q12512880",
    "names": [
     {
@@ -6700,16 +7078,20 @@
    "qid": "Q12520053",
    "qid_aliases": [],
    "discovered_via": [
-    "wikidata:class"
+    "seed",
+    "wikidata:class",
+    "wikidata:name"
    ],
-   "seed_refs": [],
+   "seed_refs": [
+    "seed:fialaran"
+   ],
    "region_guess": "bali-nusa-tenggara",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": "Wikidata menyamakan Tasifeto dengan Fialaran. Hägerdal mencatat Fialaran sebagai kerajaan Tetun; Therik (ANU Press) memuat susunan swapraja Belu Tasifeto 1916. Baca Therik hlm. 25 sebelum memutuskan",
+   "status": "promoted",
+   "status_ref": "pol:fialaran",
+   "status_reason": null,
    "reviewed": "2026-12-24"
   },
   {
@@ -7492,6 +7874,32 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "wd:Q20426555",
+   "names": [
+    {
+     "text": "Kerajaan Tambora",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q20426555",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:tambora"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "promoted",
+   "status_ref": "pol:tambora",
+   "status_reason": null,
+   "reviewed": "2026-12-24"
+  },
+  {
    "id": "wd:Q20426557",
    "names": [
     {
@@ -7517,6 +7925,32 @@
    "status_ref": null,
    "status_reason": null,
    "reviewed": null
+  },
+  {
+   "id": "wd:Q20427303",
+   "names": [
+    {
+     "text": "Kerajaan Sanggar",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q20427303",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:sanggar"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "promoted",
+   "status_ref": "pol:sanggar",
+   "status_reason": null,
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q20427315",
@@ -7873,6 +8307,44 @@
    "status_ref": null,
    "status_reason": null,
    "reviewed": null
+  },
+  {
+   "id": "wd:Q25462868",
+   "names": [
+    {
+     "text": "Badung Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Badung",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q25462868",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:badung"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": {
+    "earliest": 1788,
+    "latest": 1788,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 1906,
+    "latest": 1906,
+    "via": "wikidata"
+   },
+   "coord": null,
+   "status": "promoted",
+   "status_ref": "pol:badung",
+   "status_reason": null,
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q25463226",
@@ -8730,9 +9202,9 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": "Belum ada sumber terbaca; dicari sebagai kerajaan di Lombok abad ke-18",
+   "status": "promoted",
+   "status_ref": "pol:pagesangan",
+   "status_reason": null,
    "reviewed": "2026-12-24"
   },
   {
@@ -8776,9 +9248,9 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": "Hägerdal (Candrasangkala) hanya mencatat kekalahan Payangan pada 1670 dan letaknya di Gianyar; belum jelas apakah polity",
+   "status": "promoted",
+   "status_ref": "pol:payangan",
+   "status_reason": null,
    "reviewed": "2026-12-24"
   },
   {
@@ -9334,9 +9806,35 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": "Hägerdal hanya menyebut Naitimu dalam mitos asal-usul Belu Utara (hlm. 64)",
+   "status": "promoted",
+   "status_ref": "pol:naitimu",
+   "status_reason": null,
+   "reviewed": "2026-12-24"
+  },
+  {
+   "id": "wd:Q65208343",
+   "names": [
+    {
+     "text": "Kerajaan Bangli",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q65208343",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:bangli"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "promoted",
+   "status_ref": "pol:bangli",
+   "status_reason": null,
    "reviewed": "2026-12-24"
   },
   {
@@ -9863,6 +10361,32 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "wd:Q109440976",
+   "names": [
+    {
+     "text": "Kerajaan Gianyar",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q109440976",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:gianyar"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "promoted",
+   "status_ref": "pol:gianyar",
+   "status_reason": null,
+   "reviewed": "2026-12-24"
+  },
+  {
    "id": "wd:Q112963228",
    "names": [
     {
@@ -10012,9 +10536,9 @@
    },
    "end_raw": null,
    "coord": null,
-   "status": "promoted",
-   "status_ref": "pol:wewiku-wehali",
-   "status_reason": null,
+   "status": "duplicate",
+   "status_ref": "wd:Q2554365",
+   "status_reason": "Beralias Wewiku-Wehali; tahun 1916 merujuk pada swapraja Malaka bentukan Belanda yang mencakup Wehali (Therik, hlm. 26-27)",
    "reviewed": "2026-12-24"
   },
   {
@@ -10120,7 +10644,7 @@
    "coord": null,
    "status": "duplicate",
    "status_ref": "wd:Q109435757",
-   "status_reason": "kerajaan Mengwi yang sama di Bali; hanya satu Mengwi di antara sembilan kerajaan menurut Farram",
+   "status_reason": "kerajaan Mengwi yang sama di Bali; hanya satu Mengwi di antara sembilan kerajaan menurut Farram; item ini tanpa data lain",
    "reviewed": "2026-12-24"
   },
   {
@@ -10350,6 +10874,52 @@
    "status_ref": null,
    "status_reason": null,
    "reviewed": null
+  },
+  {
+   "id": "wd:Q135093687",
+   "names": [
+    {
+     "text": "Singasana",
+     "lang": "en"
+    },
+    {
+     "text": "Singasana (kota)",
+     "lang": "id"
+    },
+    {
+     "text": "Tabanan District",
+     "lang": "en"
+    },
+    {
+     "text": "Tabanan",
+     "lang": "id"
+    },
+    {
+     "text": "Tabanan, Tabanan",
+     "lang": "id"
+    },
+    {
+     "text": "Kecamatan Tabanan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q135093687",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:tabanan"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "rejected",
+   "status_ref": null,
+   "status_reason": "bukan polity: kota atau kecamatan Tabanan masa kini, bukan kerajaannya",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q135184658",
