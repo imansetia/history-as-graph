@@ -104,7 +104,9 @@ def _keys(names: Iterable[str]) -> set[str]:
 
 
 def _merge_seeds(candidates: dict[str, Item], seeds: list[Item]) -> None:
-    imported = [(c, _keys(n["text"] for n in c["names"])) for c in candidates.values() if not c["id"].startswith("seed:")]
+    # A rejected hit does not count as finding the seed: "Obi" the island must not vanish behind obi the sash.
+    imported = [(c, _keys(n["text"] for n in c["names"])) for c in candidates.values()
+                if not c["id"].startswith("seed:") and c["status"] != "rejected"]
     for seed in seeds:
         names = [seed["name"], *seed["variants"]]
         hits = [c for c, keys in imported if keys & _keys(names)]
@@ -117,7 +119,8 @@ def _merge_seeds(candidates: dict[str, Item], seeds: list[Item]) -> None:
             _add(c["discovered_via"], ["seed"])
     regions = {s["id"]: s["region"] for s in seeds}
     for c in candidates.values():
-        c["region_guess"] = guess_region(c["seed_refs"], regions)
+        if c["reviewed"] is None:  # after review the region is a human decision
+            c["region_guess"] = guess_region(c["seed_refs"], regions)
 
 
 def merge(seeds: list[Item], wikidata: list[Item], cliopatria: list[Item], existing: list[Item]) -> list[Item]:
@@ -138,11 +141,14 @@ def merge(seeds: list[Item], wikidata: list[Item], cliopatria: list[Item], exist
     return sorted(candidates.values(), key=order)
 
 
+OUT = ("duplicate", "rejected", "reference")
+
+
 def duplicate_proposals(candidates: list[Item]) -> list[tuple[str, list[str]]]:
     """(shared key, ids) for undecided candidates that share a normalized name or a QID. Never applied automatically."""
     groups: dict[str, list[str]] = defaultdict(list)
     for c in candidates:
-        if c["status"] in ("duplicate", "rejected", "reference"):
+        if c["status"] in OUT:
             continue
         for key in _keys(n["text"] for n in c["names"]) | ({c["qid"]} if c["qid"] else set()):
             groups[key].append(c["id"])
@@ -157,14 +163,14 @@ def ambiguous_seeds(candidates: list[Item]) -> list[tuple[str, list[str]]]:
     """Seeds attached to several candidates."""
     by_seed: dict[str, list[str]] = defaultdict(list)
     for c in candidates:
-        for seed in c["seed_refs"]:
+        for seed in c["seed_refs"] if c["status"] not in OUT else ():
             by_seed[seed].append(c["id"])
     return sorted((s, ids) for s, ids in by_seed.items() if len(ids) > 1)
 
 
 def contested_candidates(candidates: list[Item]) -> list[tuple[str, list[str]]]:
     """Candidates claimed by several seeds."""
-    return [(c["id"], c["seed_refs"]) for c in candidates if len(c["seed_refs"]) > 1]
+    return [(c["id"], c["seed_refs"]) for c in candidates if len(c["seed_refs"]) > 1 and c["status"] not in OUT]
 
 
 def not_in_raw(candidates: list[Item], wikidata: list[Item]) -> list[str]:

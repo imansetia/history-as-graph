@@ -244,7 +244,7 @@ def _check_candidate(
     for seed in c["seed_refs"]:
         if seed not in regions:
             errors.append(f"{ctx}: unknown seed {seed}")
-    if c["region_guess"] != guess_region(c["seed_refs"], regions):
+    if c["reviewed"] is None and c["region_guess"] != guess_region(c["seed_refs"], regions):
         errors.append(f"{ctx}: region_guess must be the single region of its seeds, or null")
     for field in ("start_raw", "end_raw"):
         if c[field]:

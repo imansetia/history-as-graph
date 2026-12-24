@@ -118,7 +118,8 @@ Kolom yang tidak diketahui diisi `null` dan disebut di `gaps`. Kolom yang terisi
 - **Kandidat tidak pernah dihapus.** Impor ulang hanya menambah kandidat dan melengkapi data mentah. `status`,
   `status_ref`, `status_reason`, `reviewed`, dan nama yang ditambahkan manusia tidak boleh tertimpa.
 - `region_guess` hanya dari kecocokan benih; selain itu `null`. Jangan menebak wilayah dari koordinat.
-  Validator menolak nilai yang tidak sama dengan wilayah tunggal dari `seed_refs`.
+  Setelah `reviewed` terisi, wilayah boleh ditetapkan manusia dan tidak ditimpa `merge.py`; sebelum itu validator menolak nilai
+  yang tidak sama dengan wilayah tunggal dari `seed_refs`.
 
 ## Identitas kandidat (aturan `merge.py`)
 Diproses berurutan: Wikidata, Cliopatria, lalu benih.
@@ -131,7 +132,7 @@ Diproses berurutan: Wikidata, Cliopatria, lalu benih.
 | Cliopatria dengan QID | kandidat dengan `qid`/`qid_aliases` sama | lengkapi kandidat itu |
 | Cliopatria dengan QID | tidak ada | kandidat baru `wd:<QID>`, juga bila `p31`-nya di raw bukan kelas polity (D-12) |
 | Cliopatria tanpa QID | `id` `clio:<slug>` yang sama | lengkapi; jika belum ada, buat baru |
-| Benih polity | nama ternormalisasi sama dengan kandidat selain `seed:` | tambah `seed_refs` + `region_guess` ke **semua** yang cocok; lebih dari satu = ambigu, cetak di laporan |
+| Benih polity | nama ternormalisasi sama dengan kandidat selain `seed:` dan `rejected` | tambah `seed_refs` + `region_guess` ke **semua** yang cocok; lebih dari satu = ambigu, cetak di laporan |
 | Benih polity | tidak ada | kandidat baru `seed:<slug>` |
 
 - **"Lengkapi"** = menambah `names`, `discovered_via`, `seed_refs`, dan mengisi kolom mentah. Status triase tidak disentuh.

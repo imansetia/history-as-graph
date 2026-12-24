@@ -40,7 +40,8 @@ def test_reimport_is_identical_and_keeps_triage() -> None:
     again = merge(seeds, [_wd("Q1", "Label baru")], [], first)
     assert {k: _by_id(again)["wd:Q1"][k] for k in TRIAGE} == TRIAGE
     assert {"Nama dari manusia", "Label baru", "Kerajaan A"} <= {n["text"] for n in _by_id(again)["wd:Q1"]["names"]}
-    assert set(_by_id(again)) == set(_by_id(first))  # missing from the new import, still kept
+    # Missing from the new import, still kept; seed:a is back because its only hit was rejected.
+    assert set(_by_id(again)) == {*_by_id(first), "seed:a"}
 
 
 def test_redirected_qid_keeps_candidate_id() -> None:
@@ -92,6 +93,23 @@ def test_seed_attaches_to_existing_candidate() -> None:
     assert second["wd:Q1"]["seed_refs"] == ["seed:deli"] and second["wd:Q1"]["region_guess"] == "sumatra"
     assert "seed:deli" in second  # kept, and proposed as a duplicate
     assert duplicate_proposals(list(second.values())) == [("deli", ["seed:deli", "wd:Q1"])]
+
+
+def test_rejected_hit_does_not_hide_the_seed() -> None:
+    seeds, wikidata = [_seed("seed:obi", "Obi", "maluku-papua")], [_wd("Q1", "Obi")]
+    first = merge(seeds, wikidata, [], [])
+    assert set(_by_id(first)) == {"wd:Q1"}
+    _by_id(first)["wd:Q1"].update(TRIAGE)
+    second = merge(seeds, wikidata, [], first)
+    assert set(_by_id(second)) == {"wd:Q1", "seed:obi"}
+    assert merge(seeds, wikidata, [], second) == second
+    assert ambiguous_seeds(second) == [] and duplicate_proposals(second) == []
+
+
+def test_region_set_in_review_survives_merge() -> None:
+    first = merge([], [_wd("Q1", "A")], [], [])
+    first[0].update(region_guess="jawa", reviewed="2026-12-24", status_reason="belum ada sumber")
+    assert merge([], [_wd("Q1", "A")], [], first) == first
 
 
 def test_same_name_different_polities_stay_apart() -> None:

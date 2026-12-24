@@ -178,7 +178,8 @@ def test_raw_items_must_be_sorted() -> None:
 
 def test_undecided_candidate_may_carry_a_note() -> None:
     docs = _docs()
-    docs["candidates"]["candidates"][2].update(reviewed="2026-12-23", status_reason="menunggu sumber")
+    docs["candidates"]["candidates"][2].update(
+        reviewed="2026-12-23", status_reason="menunggu sumber", region_guess="sumatra")
     assert validate(**docs) == []
 
 

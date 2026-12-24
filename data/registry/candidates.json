@@ -151,6 +151,31 @@
    "reviewed": null
   },
   {
+   "id": "seed:obi",
+   "names": [
+    {
+     "text": "Obi",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:obi"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:onin-fakfak",
    "names": [
     {
@@ -758,10 +783,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity: konsep umum (transportasi)",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q27842",
@@ -1383,10 +1408,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity: strategi militer",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q213467",
@@ -1951,10 +1976,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity: satuan sosial di Bali",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q646374",
@@ -2157,10 +2182,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity: sabuk pakaian Jepang",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q887803",
@@ -4862,10 +4887,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity: artikel sejarah; kesultanannya adalah wd:Q1317579",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q5519387",
@@ -4972,10 +4997,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity: jenis polity, bukan satu polity",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q6412603",
@@ -5130,10 +5155,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity: cerita rakyat",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q7097882",
@@ -5185,10 +5210,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity: makhluk dalam penglihatan Yehezkiel",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q7636765",
@@ -5324,10 +5349,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity: negeri dongeng dalam catatan Tiongkok",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q11237141",
@@ -6613,10 +6638,10 @@
     110.37619444,
     -7.80102778
    ],
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity: bangunan istana; kadipatennya adalah wd:Q3177663",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q12512880",
@@ -6647,10 +6672,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity: artikel sejarah; kesultanannya adalah wd:Q12491396",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q12520053",
@@ -7250,10 +7275,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity: marga Karo",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q19746028",
@@ -7461,10 +7486,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity: teknik memasak Kanton",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q20426557",
@@ -9332,10 +9357,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity: tanah milik Pakualaman; kadipatennya adalah wd:Q3177663",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q65343031",
@@ -9522,10 +9547,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity: dialek Melayu",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q97228254",
@@ -9832,10 +9857,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity: cerita rakyat",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q112963228",
@@ -9941,10 +9966,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity: acara wisata",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q118713901",
