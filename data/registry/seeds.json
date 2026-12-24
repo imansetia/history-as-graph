@@ -1,6 +1,6 @@
 {
  "meta": {
-  "origin": "Dokumen pemilik: Registri Lengkap Kerajaan dan Polity Nusantara, bagian 5 (22 Des 2026); 31 benih Bali–Nusa Tenggara dari docs/triage/bali-nusa-tenggara.md (D-14, D-15)",
+  "origin": "Dokumen pemilik: Registri Lengkap Kerajaan dan Polity Nusantara, bagian 5 (22 Des 2026); 31 benih Bali–Nusa Tenggara dari docs/triage/bali-nusa-tenggara.md (D-14, D-15); 35 benih Sulawesi dan kelompok Talaud dari docs/triage/sulawesi.md (D-16)",
   "note": "Benih audit, bukan daftar final dan bukan klaim terverifikasi"
  },
  "seeds": [
@@ -849,13 +849,6 @@
    "region": "sulawesi"
   },
   {
-   "id": "seed:sangir",
-   "kind": "polity",
-   "name": "Sangir",
-   "variants": [],
-   "region": "sulawesi"
-  },
-  {
    "id": "seed:siau",
    "kind": "polity",
    "name": "Siau",
@@ -863,8 +856,253 @@
    "region": "sulawesi"
   },
   {
-   "id": "seed:talaud",
+   "id": "seed:sawitto",
    "kind": "polity",
+   "name": "Sawitto",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:alitta",
+   "kind": "polity",
+   "name": "Alitta",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:letta",
+   "kind": "polity",
+   "name": "Letta",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:barru",
+   "kind": "polity",
+   "name": "Barru",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:tanete",
+   "kind": "polity",
+   "name": "Tanete",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:soppengriaja",
+   "kind": "polity",
+   "name": "Soppengriaja",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:malusetasi",
+   "kind": "polity",
+   "name": "Malusetasi",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:cina-sulawesi-selatan",
+   "kind": "polity",
+   "name": "Cina (Sulawesi Selatan)",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:majene",
+   "kind": "polity",
+   "name": "Majene",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:pambauang",
+   "kind": "polity",
+   "name": "Pambauang",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:cenrana",
+   "kind": "polity",
+   "name": "Cenrana",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:mamuju",
+   "kind": "polity",
+   "name": "Mamuju",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:tappalang",
+   "kind": "polity",
+   "name": "Tappalang",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:balanipa",
+   "kind": "polity",
+   "name": "Balanipa",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:binuang",
+   "kind": "polity",
+   "name": "Binuang",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:buol",
+   "kind": "polity",
+   "name": "Buol",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:tolitoli",
+   "kind": "polity",
+   "name": "Tolitoli",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:lore",
+   "kind": "polity",
+   "name": "Lore",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:tojo",
+   "kind": "polity",
+   "name": "Tojo",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:unauna",
+   "kind": "polity",
+   "name": "Unauna",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:banawa",
+   "kind": "polity",
+   "name": "Banawa",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:tawaeli",
+   "kind": "polity",
+   "name": "Tawaeli",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:sigi-dolo",
+   "kind": "polity",
+   "name": "Sigi-Dolo",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:kulawi",
+   "kind": "polity",
+   "name": "Kulawi",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:parigi",
+   "kind": "polity",
+   "name": "Parigi",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:atinggola",
+   "kind": "polity",
+   "name": "Atinggola",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:boalemo",
+   "kind": "polity",
+   "name": "Boalemo",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:bintauna",
+   "kind": "polity",
+   "name": "Bintauna",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:kaidipang",
+   "kind": "polity",
+   "name": "Kaidipang",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:bolaang-uki",
+   "kind": "polity",
+   "name": "Bolaang Uki",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:bolaang-itang",
+   "kind": "polity",
+   "name": "Bolaang Itang",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:tabukan",
+   "kind": "polity",
+   "name": "Tabukan",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:manganitu",
+   "kind": "polity",
+   "name": "Manganitu",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:kendahe",
+   "kind": "polity",
+   "name": "Kendahe",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:tahuna",
+   "kind": "polity",
+   "name": "Tahuna",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "group:talaud",
+   "kind": "group",
    "name": "Talaud",
    "variants": [],
    "region": "sulawesi"

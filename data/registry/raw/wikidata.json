@@ -3,6 +3,7 @@
   "fetched_at": "2026-12-24",
   "endpoints": [
    "https://qlever.cs.uni-freiburg.de/api/wikidata",
+   "https://query.wikidata.org/sparql",
    "https://www.wikidata.org/w/api.php"
   ],
   "query_version": 2,
@@ -15,9 +16,9 @@
   "license": "CC0",
   "counts": {
    "class": 207,
-   "name": 762,
-   "excluded": 42,
-   "items": 919
+   "name": 896,
+   "excluded": 43,
+   "items": 1053
   }
  },
  "items": [
@@ -2086,6 +2087,39 @@
    ]
   },
   {
+   "qid": "Q14508",
+   "redirected_from": [],
+   "labels": {
+    "en": "Boalemo",
+    "id": "Boalemo"
+   },
+   "aliases": {
+    "en": [
+     "Boalemo Regency"
+    ],
+    "id": [
+     "Kab. Boalemo",
+     "Kabupaten Boalemo"
+    ]
+   },
+   "p31": [
+    "Q3191695"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+1999-10-04T00:00:00Z",
+    "precision": 11
+   },
+   "end": null,
+   "coord": [
+    122.31666667,
+    0.65
+   ],
+   "found_by": [
+    "name:seed:boalemo"
+   ]
+  },
+  {
    "qid": "Q14521",
    "redirected_from": [],
    "labels": {
@@ -2150,6 +2184,39 @@
    ],
    "found_by": [
     "name:seed:gorontalo"
+   ]
+  },
+  {
+   "qid": "Q14593",
+   "redirected_from": [],
+   "labels": {
+    "en": "Barru",
+    "id": "Barru"
+   },
+   "aliases": {
+    "en": [
+     "Kabupaten Barru",
+     "Barru Regency"
+    ],
+    "id": [
+     "Kab. Barru",
+     "Kabupaten Barru",
+     "Daerah Tingkat II Barru"
+    ]
+   },
+   "p31": [
+    "Q12479774",
+    "Q3191695"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.69502,
+    -4.44041
+   ],
+   "found_by": [
+    "name:seed:barru"
    ]
   },
   {
@@ -2324,6 +2391,75 @@
    ]
   },
   {
+   "qid": "Q15344",
+   "redirected_from": [],
+   "labels": {
+    "en": "Majene",
+    "id": "Majene"
+   },
+   "aliases": {
+    "en": [
+     "Majene Regency"
+    ],
+    "id": [
+     "Kab. Majene",
+     "Kabupaten Majene",
+     "Daerah Tingkat II Majene",
+     "Daerah Tingkat II Madjene"
+    ]
+   },
+   "p31": [
+    "Q12479774",
+    "Q3191695"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    118.957853,
+    -3.547545
+   ],
+   "found_by": [
+    "name:seed:majene"
+   ]
+  },
+  {
+   "qid": "Q15349",
+   "redirected_from": [],
+   "labels": {
+    "en": "Mamuju",
+    "id": "Mamuju"
+   },
+   "aliases": {
+    "en": [
+     "Mamuju Regency"
+    ],
+    "id": [
+     "Kab. Mamuju",
+     "Kabupaten Mamuju",
+     "Daerah Tingkat II Mamuju",
+     "Daerah Tingkat II Mamudju"
+    ]
+   },
+   "p31": [
+    "Q12479774",
+    "Q3191695"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+1540-07-14T00:00:00Z",
+    "precision": 11
+   },
+   "end": null,
+   "coord": [
+    118.9,
+    -2.68333333
+   ],
+   "found_by": [
+    "name:seed:mamuju"
+   ]
+  },
+  {
    "qid": "Q15357",
    "redirected_from": [],
    "labels": {
@@ -2420,6 +2556,121 @@
    ],
    "found_by": [
     "name:seed:muna"
+   ]
+  },
+  {
+   "qid": "Q15813",
+   "redirected_from": [],
+   "labels": {
+    "en": "Buol",
+    "id": "Buol"
+   },
+   "aliases": {
+    "en": [
+     "Buol Regency"
+    ],
+    "id": [
+     "Kab. Buol",
+     "Kabupaten Buol"
+    ]
+   },
+   "p31": [
+    "Q3191695"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+1999-10-04T00:00:00Z",
+    "precision": 11
+   },
+   "end": null,
+   "coord": [
+    121.35425,
+    1.010469
+   ],
+   "found_by": [
+    "name:seed:buol"
+   ]
+  },
+  {
+   "qid": "Q15823",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tojo Una-Una",
+    "id": "Tojo Una-Una"
+   },
+   "aliases": {
+    "en": [
+     "Tojo Una-Una Regency",
+     "Tojo Una Una Regency"
+    ],
+    "id": [
+     "Tojo Una-una",
+     "Kabupaten Tojo Una-una",
+     "Kab. Tojo Una Una",
+     "Tojo Una-una, Sulawesi Tengah",
+     "Tojo Una Una, Sulawesi Tengah",
+     "Kab. Tojo Una-una",
+     "Kabupaten Tojo Una Una",
+     "Kabupaten Tojo Una-Una"
+    ]
+   },
+   "p31": [
+    "Q3191695"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+2003-12-18T00:00:00Z",
+    "precision": 11
+   },
+   "end": null,
+   "coord": [
+    121.63,
+    -0.875556
+   ],
+   "found_by": [
+    "name:seed:tojo"
+   ]
+  },
+  {
+   "qid": "Q15824",
+   "redirected_from": [],
+   "labels": {
+    "en": "Toli-Toli",
+    "id": "Toli-Toli"
+   },
+   "aliases": {
+    "en": [
+     "Tolitoli Regency",
+     "Tolitoli",
+     "Toli-Toli",
+     "Tontolie",
+     "Tontoli",
+     "Toli Toli Regency"
+    ],
+    "id": [
+     "Tolitoli, Sulawesi Tengah",
+     "Kab. Toli-Toli",
+     "Toli-toli",
+     "Kab. Toli Toli",
+     "Toli-Toli",
+     "Kabupaten Tolitoli",
+     "Tolitoli",
+     "Kabupaten Toli-Toli",
+     "Kabupaten Toli Toli"
+    ]
+   },
+   "p31": [
+    "Q3191695"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    120.818,
+    1.03861
+   ],
+   "found_by": [
+    "name:seed:tolitoli"
    ]
   },
   {
@@ -2529,44 +2780,6 @@
    ]
   },
   {
-   "qid": "Q15839",
-   "redirected_from": [],
-   "labels": {
-    "en": "Sangihe Islands",
-    "id": "Kepulauan Sangihe"
-   },
-   "aliases": {
-    "en": [
-     "Sanghir",
-     "Sangihe",
-     "Sangir",
-     "Sangihe Islands Regency"
-    ],
-    "id": [
-     "Kab. Kepulauan Sangihe",
-     "Kab. Kep. Sangihe",
-     "Kabupaten Kep. Sangihe",
-     "Sangihe, Sulawesi Utara",
-     "Kabupaten Kepulauan Sangihe",
-     "Daerah Tingkat II Kepulauan Sangihe"
-    ]
-   },
-   "p31": [
-    "Q12479774",
-    "Q3191695"
-   ],
-   "is_polity_class": false,
-   "start": null,
-   "end": null,
-   "coord": [
-    125.5,
-    3
-   ],
-   "found_by": [
-    "name:seed:sangir"
-   ]
-  },
-  {
    "qid": "Q15841",
    "redirected_from": [],
    "labels": {
@@ -2597,43 +2810,6 @@
    ],
    "found_by": [
     "name:seed:bolaang-mongondow"
-   ]
-  },
-  {
-   "qid": "Q15844",
-   "redirected_from": [],
-   "labels": {
-    "en": "Talaud Islands",
-    "id": "Kepulauan Talaud"
-   },
-   "aliases": {
-    "en": [
-     "Pulau-Pulau Talaud",
-     "Talaut",
-     "Salibabu Islands",
-     "Talaud-Eilanden",
-     "Tarauru Island",
-     "Talaur",
-     "Talauer"
-    ],
-    "id": [
-     "Talaud, Sulawesi Utara",
-     "Talaut",
-     "Pulau-pulau Talaud"
-    ]
-   },
-   "p31": [
-    "Q33837"
-   ],
-   "is_polity_class": false,
-   "start": null,
-   "end": null,
-   "coord": [
-    126.76861111111111,
-    4.0925
-   ],
-   "found_by": [
-    "name:seed:talaud"
    ]
   },
   {
@@ -2980,6 +3156,38 @@
    ]
   },
   {
+   "qid": "Q27642",
+   "redirected_from": [],
+   "labels": {
+    "en": "Parigi",
+    "id": "Parigi"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Parigi",
+     "Parigi District"
+    ],
+    "id": [
+     "Parigi, Pangandaran",
+     "Kecamatan Parigi"
+    ]
+   },
+   "p31": [
+    "Q3147563",
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    108.50388888889,
+    -7.6594444444444
+   ],
+   "found_by": [
+    "name:seed:parigi"
+   ]
+  },
+  {
    "qid": "Q27842",
    "redirected_from": [],
    "labels": {
@@ -3102,6 +3310,33 @@
    ]
   },
   {
+   "qid": "Q36192",
+   "redirected_from": [],
+   "labels": {
+    "en": "folklore",
+    "id": "budaya rakyat"
+   },
+   "aliases": {
+    "en": [
+     "lore",
+     "Janapada Literature"
+    ],
+    "id": [
+     "folklor"
+    ]
+   },
+   "p31": [
+    "Q483394"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:lore"
+   ]
+  },
+  {
    "qid": "Q39614",
    "redirected_from": [],
    "labels": {
@@ -3135,6 +3370,34 @@
    ]
   },
   {
+   "qid": "Q40080",
+   "redirected_from": [],
+   "labels": {
+    "en": "beach",
+    "id": "pantai"
+   },
+   "aliases": {
+    "en": [
+     "beaches",
+     "strand"
+    ],
+    "id": [
+     "garis pantai"
+    ]
+   },
+   "p31": [
+    "Q12046615",
+    "Q125824188"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:tahuna"
+   ]
+  },
+  {
    "qid": "Q40452",
    "redirected_from": [],
    "labels": {
@@ -3154,6 +3417,38 @@
    ],
    "found_by": [
     "name:seed:ternate"
+   ]
+  },
+  {
+   "qid": "Q43445",
+   "redirected_from": [],
+   "labels": {
+    "en": "female organism",
+    "id": "betina"
+   },
+   "aliases": {
+    "en": [
+     "sex — female",
+     "female",
+     "female creature",
+     "female sex"
+    ],
+    "id": [
+     "perempuan",
+     "organisme betina",
+     "indukan"
+    ]
+   },
+   "p31": [
+    "Q136772242",
+    "Q290"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:tojo"
    ]
   },
   {
@@ -4687,6 +4982,25 @@
    ]
   },
   {
+   "qid": "Q421583",
+   "redirected_from": [],
+   "labels": {
+    "en": "Lore",
+    "id": "Lore"
+   },
+   "aliases": {},
+   "p31": [
+    "Q11424"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:lore"
+   ]
+  },
+  {
    "qid": "Q422065",
    "redirected_from": [],
    "labels": {
@@ -5039,6 +5353,37 @@
    ]
   },
   {
+   "qid": "Q613602",
+   "redirected_from": [],
+   "labels": {
+    "en": "Queenstown",
+    "id": "Queenstown, Selandia Baru"
+   },
+   "aliases": {
+    "en": [
+     "Queenstown, New Zealand",
+     "Tāhuna"
+    ]
+   },
+   "p31": [
+    "Q515",
+    "Q702492"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+1863-01-00T00:00:00Z",
+    "precision": 10
+   },
+   "end": null,
+   "coord": [
+    168.6625,
+    -45.031111111111
+   ],
+   "found_by": [
+    "name:seed:tahuna"
+   ]
+  },
+  {
    "qid": "Q618026",
    "redirected_from": [],
    "labels": {
@@ -5148,39 +5493,56 @@
    ]
   },
   {
-   "qid": "Q687975",
+   "qid": "Q679700",
    "redirected_from": [],
    "labels": {
-    "en": "Karakelang Island",
-    "id": "Pulau Karakelang"
+    "en": "Barru"
    },
    "aliases": {
     "en": [
-     "Karakelang",
-     "Karakelong Island"
-    ],
-    "id": [
-     "Pulau Karakelong",
-     "Poelau Karakelang",
-     "Poelau Karakellang",
-     "Pulau Karakelonga",
-     "Pulau Talaud",
-     "Karakelang",
-     "Pulau Karakelang"
+     "Barro"
     ]
    },
    "p31": [
-    "Q23442"
+    "Q13526752",
+    "Q55102916",
+    "Q8776398"
    ],
    "is_polity_class": false,
    "start": null,
    "end": null,
    "coord": [
-    126.806792,
-    4.306992
+    -4.83064154,
+    43.43477281
    ],
    "found_by": [
-    "name:seed:talaud"
+    "name:seed:barru"
+   ]
+  },
+  {
+   "qid": "Q700727",
+   "redirected_from": [],
+   "labels": {
+    "en": "Nakajima Ki-44 Shōki"
+   },
+   "aliases": {
+    "en": [
+     "Tojo",
+     "Nakajima Ki-44",
+     "Shōki",
+     "Nakajima Shoki",
+     "Army Type 2 Single-Seat Fighter"
+    ]
+   },
+   "p31": [
+    "Q15056993"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:tojo"
    ]
   },
   {
@@ -5596,6 +5958,24 @@
    ],
    "found_by": [
     "name:seed:bacan"
+   ]
+  },
+  {
+   "qid": "Q798514",
+   "redirected_from": [],
+   "labels": {
+    "en": "Alitta virens"
+   },
+   "aliases": {},
+   "p31": [
+    "Q16521"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:alitta"
    ]
   },
   {
@@ -6058,6 +6438,32 @@
     "candidate",
     "class",
     "name:seed:aceh"
+   ]
+  },
+  {
+   "qid": "Q1070920",
+   "redirected_from": [],
+   "labels": {
+    "en": "Mamuju",
+    "id": "Kota Mamuju"
+   },
+   "aliases": {
+    "id": [
+     "Mamuju"
+    ]
+   },
+   "p31": [
+    "Q3147563"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    118.89333333333,
+    -2.6786111111111
+   ],
+   "found_by": [
+    "name:seed:mamuju"
    ]
   },
   {
@@ -7012,6 +7418,31 @@
    ]
   },
   {
+   "qid": "Q1870257",
+   "redirected_from": [],
+   "labels": {
+    "en": "Loreta",
+    "id": "Loreta"
+   },
+   "aliases": {
+    "en": [
+     "Loreta (first name)",
+     "Loreta (given name)",
+     "lore"
+    ]
+   },
+   "p31": [
+    "Q11879590"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:lore"
+   ]
+  },
+  {
    "qid": "Q1895349",
    "redirected_from": [],
    "labels": {
@@ -7819,6 +8250,89 @@
    ]
   },
   {
+   "qid": "Q2465819",
+   "redirected_from": [],
+   "labels": {
+    "en": "Alitta succinea"
+   },
+   "aliases": {},
+   "p31": [
+    "Q16521"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:alitta"
+   ]
+  },
+  {
+   "qid": "Q2482083",
+   "redirected_from": [],
+   "labels": {
+    "en": "Buol",
+    "id": "Buol"
+   },
+   "aliases": {
+    "id": [
+     "Buol, Biau, Buol",
+     "Kelurahan Buol",
+     "Buol"
+    ]
+   },
+   "p31": [
+    "Q3147563",
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    121.43333333,
+    1.16666667
+   ],
+   "found_by": [
+    "name:seed:buol"
+   ]
+  },
+  {
+   "qid": "Q2492259",
+   "redirected_from": [],
+   "labels": {
+    "en": "Unauna Island",
+    "id": "Pulau Unauna"
+   },
+   "aliases": {
+    "en": [
+     "Unauna",
+     "Una-Una Island",
+     "Pulau Una-Una",
+     "Binangoenang",
+     "Pulau Unauna"
+    ],
+    "id": [
+     "Pulau Una-Una",
+     "Unauna",
+     "Poelau Oenaoena",
+     "Pulau Unauna"
+    ]
+   },
+   "p31": [
+    "Q23442"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    121.609442,
+    -0.171942
+   ],
+   "found_by": [
+    "name:seed:unauna"
+   ]
+  },
+  {
    "qid": "Q2497019",
    "redirected_from": [],
    "labels": {
@@ -8301,6 +8815,24 @@
    ]
   },
   {
+   "qid": "Q2837225",
+   "redirected_from": [],
+   "labels": {
+    "en": "Alitta"
+   },
+   "aliases": {},
+   "p31": [
+    "Q16521"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:alitta"
+   ]
+  },
+  {
    "qid": "Q2880038",
    "redirected_from": [],
    "labels": {
@@ -8387,6 +8919,41 @@
    ],
    "found_by": [
     "name:seed:barus"
+   ]
+  },
+  {
+   "qid": "Q2928278",
+   "redirected_from": [],
+   "labels": {
+    "en": "Buol",
+    "id": "bahasa Buol"
+   },
+   "aliases": {
+    "en": [
+     "Buol language"
+    ],
+    "id": [
+     "Buol",
+     "Bual",
+     "bahasa Bual",
+     "Bwo’ol",
+     "bahasa Bwo’ol",
+     "Bwool",
+     "bahasa Bwool",
+     "Di",
+     "bahasa Di",
+     "Bahasa Buol"
+    ]
+   },
+   "p31": [
+    "Q1288568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:buol"
    ]
   },
   {
@@ -8541,47 +9108,6 @@
    "coord": null,
    "found_by": [
     "name:seed:bolaang-mongondow"
-   ]
-  },
-  {
-   "qid": "Q3100064",
-   "redirected_from": [],
-   "labels": {
-    "en": "Sangihe Island",
-    "id": "Pulau Sangihe"
-   },
-   "aliases": {
-    "en": [
-     "Sangir",
-     "Pulau Sangir",
-     "Sangiru Island",
-     "Pulau Sangihe Besar",
-     "Sangihe",
-     "Sangi",
-     "Sangir Island",
-     "Sanghir",
-     "Sangihe Besar Island"
-    ],
-    "id": [
-     "Pulau Sangihe Besar",
-     "Poelau Sangi",
-     "Pulau Sangir",
-     "Sangihe",
-     "Pulau Sangihe"
-    ]
-   },
-   "p31": [
-    "Q23442"
-   ],
-   "is_polity_class": false,
-   "start": null,
-   "end": null,
-   "coord": [
-    125.548894,
-    3.554753
-   ],
-   "found_by": [
-    "name:seed:sangir"
    ]
   },
   {
@@ -9067,6 +9593,36 @@
    ]
   },
   {
+   "qid": "Q3435696",
+   "redirected_from": [],
+   "labels": {
+    "en": "Binuang",
+    "id": "Binuang"
+   },
+   "aliases": {
+    "en": [
+     "Binuang District"
+    ],
+    "id": [
+     "Binuang, Serang",
+     "Kecamatan Binuang"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    106.33585064818902,
+    -6.117316253678023
+   ],
+   "found_by": [
+    "name:seed:binuang"
+   ]
+  },
+  {
    "qid": "Q3446211",
    "redirected_from": [],
    "labels": {
@@ -9535,6 +10091,37 @@
    ]
   },
   {
+   "qid": "Q3937265",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tahunan",
+    "id": "Tahunan"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Tahunan",
+     "Tahunan District"
+    ],
+    "id": [
+     "Tahunan, Jepara",
+     "Kecamatan Tahunan"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    110.68277777778,
+    -6.6211111111111
+   ],
+   "found_by": [
+    "name:seed:tahuna"
+   ]
+  },
+  {
    "qid": "Q4069046",
    "redirected_from": [],
    "labels": {
@@ -10000,6 +10587,98 @@
    ]
   },
   {
+   "qid": "Q4194382",
+   "redirected_from": [],
+   "labels": {
+    "en": "Cenrana",
+    "id": "Cenrana"
+   },
+   "aliases": {
+    "en": [
+     "Cenrana District"
+    ],
+    "id": [
+     "Cenrana, Maros",
+     "Kecamatan Cenrana"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.77043136511911,
+    -5.004441241501211
+   ],
+   "found_by": [
+    "name:seed:cenrana"
+   ]
+  },
+  {
+   "qid": "Q4194780",
+   "redirected_from": [],
+   "labels": {
+    "en": "Mallusetasi",
+    "id": "Mallusetasi"
+   },
+   "aliases": {
+    "en": [
+     "Malusetasi",
+     "Mallusetasi District"
+    ],
+    "id": [
+     "Mallusetasi, Barru",
+     "Kecamatan Malusetasi",
+     "Kecamatan Mallusetasi"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.63642256798944,
+    -4.180158639692265
+   ],
+   "found_by": [
+    "name:seed:malusetasi"
+   ]
+  },
+  {
+   "qid": "Q4194854",
+   "redirected_from": [],
+   "labels": {
+    "en": "Binuang",
+    "id": "Binuang"
+   },
+   "aliases": {
+    "en": [
+     "Binuang District"
+    ],
+    "id": [
+     "Binuang, Polewali Mandar",
+     "Kecamatan Binuang"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.40248923716058,
+    -3.4484196580212827
+   ],
+   "found_by": [
+    "name:seed:binuang"
+   ]
+  },
+  {
    "qid": "Q4194865",
    "redirected_from": [],
    "labels": {
@@ -10090,6 +10769,36 @@
    ]
   },
   {
+   "qid": "Q4195195",
+   "redirected_from": [],
+   "labels": {
+    "en": "Cenrana",
+    "id": "Cenrana"
+   },
+   "aliases": {
+    "en": [
+     "Cenrana District"
+    ],
+    "id": [
+     "Cenrana, Bone",
+     "Kecamatan Cenrana"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    120.33972222222,
+    -4.3155555555556
+   ],
+   "found_by": [
+    "name:seed:cenrana"
+   ]
+  },
+  {
    "qid": "Q4195363",
    "redirected_from": [],
    "labels": {
@@ -10148,6 +10857,37 @@
    ]
   },
   {
+   "qid": "Q4195420",
+   "redirected_from": [],
+   "labels": {
+    "en": "Barru",
+    "id": "Barru"
+   },
+   "aliases": {
+    "en": [
+     "Barru District"
+    ],
+    "id": [
+     "Barru, Barru",
+     "Kecamatan Barru"
+    ]
+   },
+   "p31": [
+    "Q3147563",
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.68861111111,
+    -4.4241666666667
+   ],
+   "found_by": [
+    "name:seed:barru"
+   ]
+  },
+  {
    "qid": "Q4195570",
    "redirected_from": [],
    "labels": {
@@ -10175,6 +10915,321 @@
    ]
   },
   {
+   "qid": "Q4195673",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bintauna",
+    "id": "Bintauna"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Bintauna",
+     "Bintauna District"
+    ],
+    "id": [
+     "Bintauna, Bolaang Mongondow Utara",
+     "Kecamatan Bintauna"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    123.618,
+    0.7116
+   ],
+   "found_by": [
+    "name:seed:bintauna"
+   ]
+  },
+  {
+   "qid": "Q4195828",
+   "redirected_from": [],
+   "labels": {
+    "en": "South Tabukan",
+    "id": "Tabukan Selatan"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Tabukan Selatan",
+     "South Tabukan District"
+    ],
+    "id": [
+     "Tabukan Selatan, Kepulauan Sangihe",
+     "Kecamatan Tabukan Selatan"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    125.62444444444,
+    3.4708333333333
+   ],
+   "found_by": [
+    "name:seed:tabukan"
+   ]
+  },
+  {
+   "qid": "Q4195867",
+   "redirected_from": [],
+   "labels": {
+    "en": "West Bolangitang",
+    "id": "Bolangitang Barat"
+   },
+   "aliases": {
+    "en": [
+     "Bolaang Itang Barat",
+     "West Bolangitang District"
+    ],
+    "id": [
+     "Bolangitang Barat, Bolaang Mongondow Utara",
+     "Bolaang Itang Barat, Bolaang Mongondow Utara",
+     "Kecamatan Bolangitang Barat",
+     "Kecamatan Bolaang Itang Barat",
+     "Bolang Itang Barat",
+     "Bolang Itang Barat, Bolaang Mongondow Utara",
+     "Kecamatan Bolang Itang Barat"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    123.3061482520254,
+    0.9056517093179731
+   ],
+   "found_by": [
+    "name:seed:bolaang-itang"
+   ]
+  },
+  {
+   "qid": "Q4195888",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tahuna",
+    "id": "Tahuna"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Tahuna",
+     "Tahuna District"
+    ],
+    "id": [
+     "Tahuna, Kepulauan Sangihe",
+     "Kecamatan Tahuna"
+    ]
+   },
+   "p31": [
+    "Q3147563",
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    125.46361111111,
+    3.6363888888889
+   ],
+   "found_by": [
+    "name:seed:tahuna"
+   ]
+  },
+  {
+   "qid": "Q4195943",
+   "redirected_from": [],
+   "labels": {
+    "en": "Manganitu",
+    "id": "Manganitu"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Manganitu",
+     "Manganitu District"
+    ],
+    "id": [
+     "Manganitu, Kepulauan Sangihe",
+     "Kecamatan Manganitu"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    125.51464526993698,
+    3.5656870952385455
+   ],
+   "found_by": [
+    "name:seed:manganitu"
+   ]
+  },
+  {
+   "qid": "Q4196046",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tabukan Tengah",
+    "id": "Tabukan Tengah"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Tabukan Tengah",
+     "Tabukan Tengah District"
+    ],
+    "id": [
+     "Tabukan Tengah, Kepulauan Sangihe",
+     "Kecamatan Tabukan Tengah"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    125.55861111111,
+    3.5636111111111
+   ],
+   "found_by": [
+    "name:seed:tabukan"
+   ]
+  },
+  {
+   "qid": "Q4196110",
+   "redirected_from": [],
+   "labels": {
+    "en": "South Manganitu",
+    "id": "Manganitu Selatan"
+   },
+   "aliases": {
+    "en": [
+     "South Manganitu District"
+    ],
+    "id": [
+     "Manganitu Selatan, Kepulauan Sangihe",
+     "Kecamatan Manganitu Selatan"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    125.59068214992537,
+    3.3994605578869246
+   ],
+   "found_by": [
+    "name:seed:manganitu"
+   ]
+  },
+  {
+   "qid": "Q4196240",
+   "redirected_from": [],
+   "labels": {
+    "en": "North Tabukan",
+    "id": "Tabukan Utara"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Tabukan Utara",
+     "North Tabukan District"
+    ],
+    "id": [
+     "Tabukan Utara, Kepulauan Sangihe",
+     "Kecamatan Tabukan Utara"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    125.50916666667,
+    3.6822222222222
+   ],
+   "found_by": [
+    "name:seed:tabukan"
+   ]
+  },
+  {
+   "qid": "Q4196797",
+   "redirected_from": [],
+   "labels": {
+    "en": "Parigi",
+    "id": "Parigi"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Parigi",
+     "Parigi District"
+    ],
+    "id": [
+     "Parigi, Muna",
+     "Kecamatan Parigi"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    122.42055555556,
+    -5.1169444444444
+   ],
+   "found_by": [
+    "name:seed:parigi"
+   ]
+  },
+  {
+   "qid": "Q4196969",
+   "redirected_from": [],
+   "labels": {
+    "en": "Banawa",
+    "id": "Banawa"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Banawa",
+     "Banawa District"
+    ],
+    "id": [
+     "Banawa, Donggala",
+     "Kecamatan Banawa"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.69416666667,
+    -0.83222222222222
+   ],
+   "found_by": [
+    "name:seed:banawa"
+   ]
+  },
+  {
    "qid": "Q4198288",
    "redirected_from": [],
    "labels": {
@@ -10198,6 +11253,40 @@
    ],
    "found_by": [
     "name:seed:sambas"
+   ]
+  },
+  {
+   "qid": "Q4198875",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tojo",
+    "id": "Tojo"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Tojo",
+     "Tojo District"
+    ],
+    "id": [
+     "Tojo, Tojo Una Una",
+     "Tojo, Tojo Una-Una",
+     "Kecamatan Tojo",
+     "Tojo, Poso",
+     "Tojo, Tojo Una-una"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    121.11769837102206,
+    -1.4260791468831184
+   ],
+   "found_by": [
+    "name:seed:tojo"
    ]
   },
   {
@@ -10230,6 +11319,36 @@
    ],
    "found_by": [
     "name:seed:pajang"
+   ]
+  },
+  {
+   "qid": "Q4199154",
+   "redirected_from": [],
+   "labels": {
+    "en": "Binuang",
+    "id": "Binuang"
+   },
+   "aliases": {
+    "en": [
+     "Binuang District"
+    ],
+    "id": [
+     "Binuang, Tapin",
+     "Kecamatan Binuang"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.09006582714991,
+    -3.1400071084117545
+   ],
+   "found_by": [
+    "name:seed:binuang"
    ]
   },
   {
@@ -10420,6 +11539,63 @@
    ]
   },
   {
+   "qid": "Q4208686",
+   "redirected_from": [],
+   "labels": {
+    "en": "Parigi",
+    "id": "Parigi"
+   },
+   "aliases": {
+    "en": [
+     "Parigi District"
+    ],
+    "id": [
+     "Parigi, Gowa",
+     "Kecamatan Parigi"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.8393119662963,
+    -5.28706267336945
+   ],
+   "found_by": [
+    "name:seed:parigi"
+   ]
+  },
+  {
+   "qid": "Q4212540",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tabukan Raya",
+    "id": "Tabukan Raya"
+   },
+   "aliases": {
+    "id": [
+     "Tabukan Raya, Tabukan, Barito Kuala",
+     "Desa Tabukan Raya"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    114.63844740168773,
+    -2.8109252650152627
+   ],
+   "found_by": [
+    "name:seed:tabukan"
+   ]
+  },
+  {
    "qid": "Q4216024",
    "redirected_from": [],
    "labels": {
@@ -10449,6 +11625,128 @@
    ],
    "found_by": [
     "name:seed:kubu"
+   ]
+  },
+  {
+   "qid": "Q4250377",
+   "redirected_from": [],
+   "labels": {
+    "en": "Balanipa",
+    "id": "Balanipa"
+   },
+   "aliases": {
+    "en": [
+     "Balanipa District"
+    ],
+    "id": [
+     "Balanipa, Polewali Mandar",
+     "Kecamatan Balanipa"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.0576298,
+    -3.4782973
+   ],
+   "found_by": [
+    "name:seed:balanipa"
+   ]
+  },
+  {
+   "qid": "Q4250507",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kulawi",
+    "id": "Kulawi"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Kulawi",
+     "Kulawi District"
+    ],
+    "id": [
+     "Kulawi, Sigi",
+     "Kecamatan Kulawi"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.93361111111,
+    -1.5741666666667
+   ],
+   "found_by": [
+    "name:seed:kulawi"
+   ]
+  },
+  {
+   "qid": "Q4250571",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kendahe",
+    "id": "Kendahe"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Kendahe",
+     "Kendahe District"
+    ],
+    "id": [
+     "Kendahe, Kepulauan Sangihe",
+     "Kecamatan Kendahe"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    125.42361111111,
+    3.6969444444444
+   ],
+   "found_by": [
+    "name:seed:kendahe"
+   ]
+  },
+  {
+   "qid": "Q4250580",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bualemo",
+    "id": "Bualemo"
+   },
+   "aliases": {
+    "en": [
+     "Bualemo District"
+    ],
+    "id": [
+     "Bualemo, Banggai",
+     "Kecamatan Bualemo"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    123.15563297101478,
+    -0.5832787577019868
+   ],
+   "found_by": [
+    "name:seed:boalemo"
    ]
   },
   {
@@ -10514,6 +11812,68 @@
    ],
    "found_by": [
     "name:seed:gianyar"
+   ]
+  },
+  {
+   "qid": "Q4250678",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kaidipang",
+    "id": "Kaidipang"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Kaidipang",
+     "Kaidipang District"
+    ],
+    "id": [
+     "Kaidipang, Bolaang Mongondow Utara",
+     "Kecamatan Kaidipang"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    123.23333333333,
+    0.88833333333333
+   ],
+   "found_by": [
+    "name:seed:kaidipang"
+   ]
+  },
+  {
+   "qid": "Q4250871",
+   "redirected_from": [],
+   "labels": {
+    "en": "Parigi",
+    "id": "Parigi"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Parigi",
+     "Parigi District"
+    ],
+    "id": [
+     "Parigi, Parigi Moutong",
+     "Kecamatan Parigi"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    120.26388888889,
+    -1.0066666666667
+   ],
+   "found_by": [
+    "name:seed:parigi"
    ]
   },
   {
@@ -10641,6 +12001,25 @@
    ],
    "found_by": [
     "name:seed:melayu"
+   ]
+  },
+  {
+   "qid": "Q4267021",
+   "redirected_from": [],
+   "labels": {
+    "en": "Lorenzo",
+    "id": "Lorenzo"
+   },
+   "aliases": {},
+   "p31": [
+    "Q12308941"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:lore"
    ]
   },
   {
@@ -10801,6 +12180,38 @@
    ]
   },
   {
+   "qid": "Q4815828",
+   "redirected_from": [],
+   "labels": {
+    "en": "Atinggola",
+    "id": "Atinggola"
+   },
+   "aliases": {
+    "en": [
+     "Atiangola",
+     "Atinggota",
+     "Atinggola District"
+    ],
+    "id": [
+     "Atinggola, Gorontalo Utara",
+     "Kecamatan Atinggola"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    123.11972222,
+    0.8875
+   ],
+   "found_by": [
+    "name:seed:atinggola"
+   ]
+  },
+  {
    "qid": "Q4865927",
    "redirected_from": [],
    "labels": {
@@ -10859,6 +12270,51 @@
    ]
   },
   {
+   "qid": "Q4896160",
+   "redirected_from": [],
+   "labels": {
+    "en": "Barruera"
+   },
+   "aliases": {},
+   "p31": [
+    "Q130261443",
+    "Q3055118"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    0.801189,
+    42.5055
+   ],
+   "found_by": [
+    "name:seed:barru"
+   ]
+  },
+  {
+   "qid": "Q4914533",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bintauna",
+    "id": "Bahasa Bintauna"
+   },
+   "aliases": {
+    "en": [
+     "Bintauna language"
+    ]
+   },
+   "p31": [
+    "Q1288568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:bintauna"
+   ]
+  },
+  {
    "qid": "Q4925684",
    "redirected_from": [],
    "labels": {
@@ -10882,6 +12338,42 @@
    "coord": null,
    "found_by": [
     "name:seed:kedah"
+   ]
+  },
+  {
+   "qid": "Q4997992",
+   "redirected_from": [],
+   "labels": {
+    "en": "Buol Island",
+    "id": "Pulau Buol"
+   },
+   "aliases": {
+    "en": [
+     "Pulau Buol",
+     "Buol",
+     "Paligisan"
+    ],
+    "id": [
+     "Buol Island",
+     "Poelau Bul",
+     "Pulau Bool",
+     "Buol",
+     "Poelau Bool",
+     "Pulau Buol"
+    ]
+   },
+   "p31": [
+    "Q23442"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    120.6375,
+    1.050278
+   ],
+   "found_by": [
+    "name:seed:buol"
    ]
   },
   {
@@ -11066,6 +12558,35 @@
    ]
   },
   {
+   "qid": "Q6347611",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kaidipang",
+    "id": "Bahasa Kaidipang"
+   },
+   "aliases": {
+    "en": [
+     "Kaidipang language"
+    ],
+    "id": [
+     "Bahasa kaidipang"
+    ]
+   },
+   "p31": [
+    "Q1288568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    123.21666666666667,
+    0.85
+   ],
+   "found_by": [
+    "name:seed:kaidipang"
+   ]
+  },
+  {
    "qid": "Q6382511",
    "redirected_from": [],
    "labels": {
@@ -11219,6 +12740,89 @@
     "candidate",
     "class",
     "name:seed:sintang"
+   ]
+  },
+  {
+   "qid": "Q6683968",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tabukan",
+    "id": "Tabukan"
+   },
+   "aliases": {
+    "en": [
+     "Tabukan District"
+    ],
+    "id": [
+     "Tabukan, Barito Kuala",
+     "Kecamatan Tabukan"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    114.63954351405442,
+    -2.806864366198432
+   ],
+   "found_by": [
+    "name:seed:tabukan"
+   ]
+  },
+  {
+   "qid": "Q6737653",
+   "redirected_from": [],
+   "labels": {
+    "en": "Majene",
+    "id": "Majene"
+   },
+   "aliases": {
+    "id": [
+     "Kota Majene",
+     "Majene"
+    ]
+   },
+   "p31": [
+    "Q3147563"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    118.95944129294662,
+    -3.548123343747191
+   ],
+   "found_by": [
+    "name:seed:majene"
+   ]
+  },
+  {
+   "qid": "Q6746004",
+   "redirected_from": [],
+   "labels": {
+    "en": "Mamuju",
+    "id": "Mamuju"
+   },
+   "aliases": {
+    "en": [
+     "Mamuju language"
+    ],
+    "id": [
+     "bahasa Mamuju"
+    ]
+   },
+   "p31": [
+    "Q1288568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:mamuju"
    ]
   },
   {
@@ -11581,26 +13185,28 @@
    ]
   },
   {
-   "qid": "Q7678964",
+   "qid": "Q7675690",
    "redirected_from": [],
    "labels": {
-    "en": "Talaud",
-    "id": "Bahasa Talaud"
+    "en": "Tahuna"
    },
    "aliases": {
     "en": [
-     "Talaud language"
+     "Tahuna, Waikato"
     ]
    },
    "p31": [
-    "Q1288568"
+    "Q3257686"
    ],
    "is_polity_class": false,
    "start": null,
    "end": null,
-   "coord": null,
+   "coord": [
+    175.494,
+    -37.5015
+   ],
    "found_by": [
-    "name:seed:talaud"
+    "name:seed:tahuna"
    ]
   },
   {
@@ -11635,6 +13241,37 @@
    ],
    "found_by": [
     "name:seed:tarumanagara"
+   ]
+  },
+  {
+   "qid": "Q7828387",
+   "redirected_from": [],
+   "labels": {
+    "en": "Totoli",
+    "id": "Bahasa Totoli"
+   },
+   "aliases": {
+    "en": [
+     "Totoli language"
+    ],
+    "id": [
+     "Bahasa totoli",
+     "Gage",
+     "bahasa Gage",
+     "bahasa Tolitoli",
+     "bahasa Tontoli",
+     "bahasa Totoli"
+    ]
+   },
+   "p31": [
+    "Q1288568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:tolitoli"
    ]
   },
   {
@@ -11724,38 +13361,6 @@
    "found_by": [
     "candidate",
     "name:seed:sriwijaya"
-   ]
-  },
-  {
-   "qid": "Q8266761",
-   "redirected_from": [],
-   "labels": {
-    "en": "Sangir",
-    "id": "Sangir"
-   },
-   "aliases": {
-    "en": [
-     "Kecamatan Sangir",
-     "Sangir District"
-    ],
-    "id": [
-     "Sangir, Solok Selatan",
-     "Kecamatan Sangir",
-     "Sangir, Solok"
-    ]
-   },
-   "p31": [
-    "Q3700011"
-   ],
-   "is_polity_class": false,
-   "start": null,
-   "end": null,
-   "coord": [
-    101.26171188835475,
-    -1.5327540396730603
-   ],
-   "found_by": [
-    "name:seed:sangir"
    ]
   },
   {
@@ -12438,6 +14043,33 @@
    ]
   },
   {
+   "qid": "Q12005169",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tanete",
+    "id": "Tanete"
+   },
+   "aliases": {
+    "id": [
+     "Tanete, Tanete Rilau, Barru",
+     "Kelurahan Tanete"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.609298,
+    -4.473685
+   ],
+   "found_by": [
+    "name:seed:tanete"
+   ]
+  },
+  {
    "qid": "Q12032704",
    "redirected_from": [],
    "labels": {
@@ -12539,6 +14171,33 @@
    ],
    "found_by": [
     "name:seed:kampar"
+   ]
+  },
+  {
+   "qid": "Q12471519",
+   "redirected_from": [],
+   "labels": {
+    "en": "Alitta",
+    "id": "Alitta"
+   },
+   "aliases": {
+    "id": [
+     "Alitta, Mattiro Bulu, Pinrang",
+     "Desa Alitta"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.6958232438747,
+    -3.889606587182876
+   ],
+   "found_by": [
+    "name:seed:alitta"
    ]
   },
   {
@@ -12776,6 +14435,33 @@
    ]
   },
   {
+   "qid": "Q12473717",
+   "redirected_from": [],
+   "labels": {
+    "en": "Balanipa",
+    "id": "Balanipa"
+   },
+   "aliases": {
+    "id": [
+     "Balanipa, Balanipa, Polewali Mandar",
+     "Kelurahan Balanipa"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.04479349285515,
+    -3.486955213549566
+   ],
+   "found_by": [
+    "name:seed:balanipa"
+   ]
+  },
+  {
    "qid": "Q12473954",
    "redirected_from": [],
    "labels": {
@@ -12984,6 +14670,121 @@
    ],
    "found_by": [
     "name:seed:biboki"
+   ]
+  },
+  {
+   "qid": "Q12476373",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bintauna",
+    "id": "Bintauna"
+   },
+   "aliases": {
+    "id": [
+     "Bintauna, Bintauna, Bolaang Mongondow Utara",
+     "Kelurahan Bintauna"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    123.54989243189767,
+    0.880806420331981
+   ],
+   "found_by": [
+    "name:seed:bintauna"
+   ]
+  },
+  {
+   "qid": "Q12476374",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bintauna Pantai",
+    "id": "Bintauna Pantai"
+   },
+   "aliases": {
+    "id": [
+     "Desa Bintauna Pantai",
+     "Bintauna Pantai, Bintauna, Bolaang Mongondow Utara"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    123.58852904230552,
+    0.892899948684766
+   ],
+   "found_by": [
+    "name:seed:bintauna"
+   ]
+  },
+  {
+   "qid": "Q12476384",
+   "redirected_from": [],
+   "labels": {
+    "en": "Binuang",
+    "id": "Binuang"
+   },
+   "aliases": {
+    "id": [
+     "Binuang, Binuang, Tapin",
+     "Binuang, binuang, tapin",
+     "Kelurahan Binuang"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.08797569494669,
+    -3.1569446792318443
+   ],
+   "found_by": [
+    "name:seed:binuang"
+   ]
+  },
+  {
+   "qid": "Q12476831",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bolaang Uki",
+    "id": "Bolaang Uki"
+   },
+   "aliases": {
+    "en": [
+     "Kota Bolaang Uki",
+     "Kecamatan Bolaang Uki",
+     "Bolaang Uki District"
+    ],
+    "id": [
+     "Bolaang Uki, Bolaang Mongondow Selatan",
+     "Kecamatan Bolaang Uki"
+    ]
+   },
+   "p31": [
+    "Q3147563",
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    123.63388888889,
+    0.42333333333333
+   ],
+   "found_by": [
+    "name:seed:bolaang-uki"
    ]
   },
   {
@@ -13420,6 +15221,70 @@
    ],
    "found_by": [
     "name:seed:karangasem"
+   ]
+  },
+  {
+   "qid": "Q12490833",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kendahe II",
+    "id": "Kendahe II"
+   },
+   "aliases": {
+    "en": [
+     "Kendahe 2"
+    ],
+    "id": [
+     "Kendahe II, Kendahe, Kepulauan Sangihe",
+     "Desa Kendahe II",
+     "Kendahe Dua",
+     "Kendahe Dua, Kendahe, Kepulauan Sangihe"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    125.4234481694093,
+    3.681909350649785
+   ],
+   "found_by": [
+    "name:seed:kendahe"
+   ]
+  },
+  {
+   "qid": "Q12490835",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kendahe I",
+    "id": "Kendahe I"
+   },
+   "aliases": {
+    "en": [
+     "Kendahe 1"
+    ],
+    "id": [
+     "Kendahe I, Kendahe, Kepulauan Sangihe",
+     "Desa Kendahe I",
+     "Kendahe Satu",
+     "Kendahe Satu, Kendahe, Kepulauan Sangihe"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    125.42139293361517,
+    3.663203238239664
+   ],
+   "found_by": [
+    "name:seed:kendahe"
    ]
   },
   {
@@ -14314,6 +16179,36 @@
    ]
   },
   {
+   "qid": "Q12492869",
+   "redirected_from": [],
+   "labels": {
+    "en": "South Kulawi",
+    "id": "Kulawi Selatan"
+   },
+   "aliases": {
+    "en": [
+     "South Kulawi District"
+    ],
+    "id": [
+     "Kulawi Selatan, Sigi",
+     "Kecamatan Kulawi Selatan"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    120.04171512807179,
+    -1.6172243900734469
+   ],
+   "found_by": [
+    "name:seed:kulawi"
+   ]
+  },
+  {
    "qid": "Q12493905",
    "redirected_from": [],
    "labels": {
@@ -14368,6 +16263,33 @@
    ],
    "found_by": [
     "name:seed:langko"
+   ]
+  },
+  {
+   "qid": "Q12494598",
+   "redirected_from": [],
+   "labels": {
+    "en": "Letta",
+    "id": "Letta"
+   },
+   "aliases": {
+    "id": [
+     "Letta, Bantaeng, Bantaeng",
+     "Kelurahan Letta"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.9542324273166,
+    -5.551416504787047
+   ],
+   "found_by": [
+    "name:seed:letta"
    ]
   },
   {
@@ -15145,47 +17067,22 @@
    ]
   },
   {
-   "qid": "Q12512031",
+   "qid": "Q12512493",
    "redirected_from": [],
    "labels": {
-    "en": "Sangir",
-    "id": "Sangir"
+    "en": "Sawitto",
+    "id": "Sawitto"
    },
    "aliases": {
     "en": [
-     "Sangir Village"
+     "Sawito"
     ],
     "id": [
-     "Gampong Sangir",
-     "Sangir, Dabun Gelang, Gayo Lues"
-    ]
-   },
-   "p31": [
-    "Q4285979"
-   ],
-   "is_polity_class": false,
-   "start": null,
-   "end": null,
-   "coord": [
-    97.441,
-    3.995
-   ],
-   "found_by": [
-    "name:seed:sangir"
-   ]
-  },
-  {
-   "qid": "Q12512033",
-   "redirected_from": [],
-   "labels": {
-    "en": "Sangir",
-    "id": "Sangir"
-   },
-   "aliases": {
-    "id": [
-     "Sangir, Kayu Aro, Kerinci",
-     "Desa Sangir",
-     "Sangir"
+     "Desa Sawito",
+     "Sawito, Bungin, Enrekang",
+     "Sawito",
+     "Sawitto, Bungin, Enrekang",
+     "Desa Sawitto"
     ]
    },
    "p31": [
@@ -15195,11 +17092,11 @@
    "start": null,
    "end": null,
    "coord": [
-    101.3066211,
-    -1.7708799
+    120.03498889479103,
+    -3.491025694574606
    ],
    "found_by": [
-    "name:seed:sangir"
+    "name:seed:sawitto"
    ]
   },
   {
@@ -15406,6 +17303,36 @@
    ]
   },
   {
+   "qid": "Q12518505",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tabukan Selatan Tengah",
+    "id": "Tabukan Selatan Tengah"
+   },
+   "aliases": {
+    "en": [
+     "Tabukan Selatan Tengah District"
+    ],
+    "id": [
+     "Tabukan Selatan Tengah, Kepulauan Sangihe",
+     "Kecamatan Tabukan Selatan Tengah"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    125.663311964774,
+    3.4767918292486413
+   ],
+   "found_by": [
+    "name:seed:tabukan"
+   ]
+  },
+  {
    "qid": "Q12518779",
    "redirected_from": [],
    "labels": {
@@ -15462,6 +17389,34 @@
    ],
    "found_by": [
     "name:seed:tallo"
+   ]
+  },
+  {
+   "qid": "Q12519239",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tanete",
+    "id": "Tanete"
+   },
+   "aliases": {
+    "id": [
+     "Desa Tanete",
+     "Tanete, simbang, maros",
+     "Tanete, Simbang, Maros"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.62389261268378,
+    -5.03778295303835
+   ],
+   "found_by": [
+    "name:seed:tanete"
    ]
   },
   {
@@ -15611,6 +17566,87 @@
    ],
    "found_by": [
     "name:seed:tidung"
+   ]
+  },
+  {
+   "qid": "Q12521914",
+   "redirected_from": [],
+   "labels": {
+    "en": "North Tolitoli",
+    "id": "Tolitoli Utara"
+   },
+   "aliases": {
+    "en": [
+     "Tolitoli Utara",
+     "Kecamatan Tolitoli Utara",
+     "North Toli-Toli District",
+     "Toli Toli Utara"
+    ],
+    "id": [
+     "Toli-Toli Utara, Tolitoli",
+     "Kecamatan Toli-Toli Utara",
+     "Tolitoli Utara",
+     "Toli-Toli Utara, Toli Toli",
+     "Tolitoli Utara, Toli-Toli",
+     "Kecamatan Tolitoli Utara",
+     "Tolitoli Utara, Tolitoli"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    120.98138888889,
+    1.2658333333333
+   ],
+   "found_by": [
+    "name:seed:tolitoli"
+   ]
+  },
+  {
+   "qid": "Q12523230",
+   "redirected_from": [],
+   "labels": {
+    "en": "Una-Una",
+    "id": "Una Una"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Unauna",
+     "Unauna",
+     "Una - Una",
+     "Una-Una District",
+     "Una-Una"
+    ],
+    "id": [
+     "Una Una, Tojo Una Una",
+     "Una-Una, Tojo Una-Una",
+     "Kecamatan Una Una",
+     "Kecamatan Una-Una",
+     "Una-Una",
+     "Una - Una",
+     "Una Una, Tojo Una-una",
+     "Una Una, Poso",
+     "Una-Una, Tojo Una Una",
+     "Kecamatan Una - Una",
+     "Una - Una, Tojo Una-Una"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    121.85194444444,
+    -0.45333333333333
+   ],
+   "found_by": [
+    "name:seed:unauna"
    ]
   },
   {
@@ -15765,6 +17801,44 @@
    ]
   },
   {
+   "qid": "Q12684157",
+   "redirected_from": [],
+   "labels": {
+    "en": "East Bolangitang",
+    "id": "Bolangitang Timur"
+   },
+   "aliases": {
+    "en": [
+     "Bolaangitang Timur",
+     "Bolaang Itang Timur",
+     "East Bolangitang District"
+    ],
+    "id": [
+     "Kecamatan Bolangitang Timur",
+     "Bolangitang Timur, Bolaang Mongondow Utara",
+     "Bolaang Itang Timur, Bolaang Mongondow Utara",
+     "Kecamatan Bolaang Itang Timur",
+     "Bolaangitang Timur",
+     "Bolang Itang Timur",
+     "Bolang Itang Timur, Bolaang Mongondow Utara",
+     "Kecamatan Bolang Itang Timur"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    123.45630794346597,
+    0.8806157047034301
+   ],
+   "found_by": [
+    "name:seed:bolaang-itang"
+   ]
+  },
+  {
    "qid": "Q12684485",
    "redirected_from": [],
    "labels": {
@@ -15853,6 +17927,37 @@
    ]
   },
   {
+   "qid": "Q12696786",
+   "redirected_from": [],
+   "labels": {
+    "en": "Mamuju",
+    "id": "Mamuju"
+   },
+   "aliases": {
+    "en": [
+     "Kota Mamuju",
+     "Mamuju District"
+    ],
+    "id": [
+     "Mamuju, Mamuju",
+     "Kecamatan Mamuju"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    118.89048809065943,
+    -2.676233423060267
+   ],
+   "found_by": [
+    "name:seed:mamuju"
+   ]
+  },
+  {
    "qid": "Q12697607",
    "redirected_from": [],
    "labels": {
@@ -15908,6 +18013,34 @@
    ],
    "found_by": [
     "name:seed:serdang"
+   ]
+  },
+  {
+   "qid": "Q12711668",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tojo",
+    "id": "Tojo"
+   },
+   "aliases": {
+    "id": [
+     "Desa Tojo",
+     "Tojo, Tojo, Tojo Una Una",
+     "Tojo, Tojo, Tojo Una-Una"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    121.3381006008109,
+    -1.349813198970914
+   ],
+   "found_by": [
+    "name:seed:tojo"
    ]
   },
   {
@@ -16113,6 +18246,39 @@
    ],
    "found_by": [
     "name:seed:tabanan"
+   ]
+  },
+  {
+   "qid": "Q13097782",
+   "redirected_from": [],
+   "labels": {
+    "en": "Labuan",
+    "id": "Labuan"
+   },
+   "aliases": {
+    "en": [
+     "Tawaeli",
+     "Labuan District"
+    ],
+    "id": [
+     "Labuan, Donggala",
+     "Kecamatan Labuan",
+     "Tawaeli",
+     "Kecamatan Tawaeli"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.82691661540052,
+    -0.6720132347740508
+   ],
+   "found_by": [
+    "name:seed:tawaeli"
    ]
   },
   {
@@ -16361,6 +18527,35 @@
    ]
   },
   {
+   "qid": "Q13490892",
+   "redirected_from": [],
+   "labels": {
+    "en": "Binuang",
+    "id": "Binuang"
+   },
+   "aliases": {
+    "id": [
+     "Desa Binuang",
+     "Binuang, Bangkinang, Kampar",
+     "Desa   Binuang",
+     "Binuang,   Bangkinang,  Kampar"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    101.001,
+    0.376
+   ],
+   "found_by": [
+    "name:seed:binuang"
+   ]
+  },
+  {
    "qid": "Q13545129",
    "redirected_from": [],
    "labels": {
@@ -16588,47 +18783,6 @@
    ],
    "found_by": [
     "name:seed:haitimuk"
-   ]
-  },
-  {
-   "qid": "Q14630786",
-   "redirected_from": [],
-   "labels": {
-    "en": "Sangihe Islands",
-    "id": "Kepulauan Sangihe"
-   },
-   "aliases": {
-    "en": [
-     "Sangihe Eilanden",
-     "Sangihe",
-     "איי סנגי",
-     "סנגי",
-     "סנגיר",
-     "Sangihe Islands",
-     "Sangi Islands"
-    ],
-    "id": [
-     "Kepulauan Sangi",
-     "Kepulauan Sangir",
-     "Pulau-Pulau Sangihe",
-     "Pulau-pulau Sangir",
-     "Pulau-pulau Sangihe",
-     "Kepulauan Sangihe"
-    ]
-   },
-   "p31": [
-    "Q13426043",
-    "Q33837"
-   ],
-   "is_polity_class": false,
-   "start": null,
-   "end": null,
-   "coord": [
-    125.5,
-    3
-   ],
-   "found_by": [
-    "name:seed:sangir"
    ]
   },
   {
@@ -16890,6 +19044,38 @@
    ],
    "found_by": [
     "name:seed:pagaruyung-minangkabau"
+   ]
+  },
+  {
+   "qid": "Q14656214",
+   "redirected_from": [],
+   "labels": {
+    "en": "Parigi",
+    "id": "Parigi"
+   },
+   "aliases": {
+    "en": [
+     "Perigi Lama"
+    ],
+    "id": [
+     "Parigi, Pondok Aren, Tangerang Selatan",
+     "Kelurahan Parigi",
+     "Perigi",
+     "Perigi, Pondok Aren, Tangerang Selatan"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    106.69694444444445,
+    -6.265555555555555
+   ],
+   "found_by": [
+    "name:seed:parigi"
    ]
   },
   {
@@ -17684,40 +19870,6 @@
    ]
   },
   {
-   "qid": "Q17056608",
-   "redirected_from": [],
-   "labels": {
-    "en": "Talaud Islands",
-    "id": "Kepulauan Talaud"
-   },
-   "aliases": {
-    "en": [
-     "Talaud Islands Regency"
-    ],
-    "id": [
-     "Kab. Kepulauan Talaud",
-     "Kab. Kep. Talaud",
-     "Kabupaten Kepulauan Talaud"
-    ]
-   },
-   "p31": [
-    "Q3191695"
-   ],
-   "is_polity_class": false,
-   "start": {
-    "time": "+2002-04-10T00:00:00Z",
-    "precision": 11
-   },
-   "end": null,
-   "coord": [
-    126.78085,
-    4.31178
-   ],
-   "found_by": [
-    "name:seed:talaud"
-   ]
-  },
-  {
    "qid": "Q17133955",
    "redirected_from": [],
    "labels": {
@@ -17869,6 +20021,28 @@
    ]
   },
   {
+   "qid": "Q18506456",
+   "redirected_from": [],
+   "labels": {
+    "en": "Lore",
+    "id": "Lore"
+   },
+   "aliases": {},
+   "p31": [
+    "Q486972"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    11.53465,
+    45.7779
+   ],
+   "found_by": [
+    "name:seed:lore"
+   ]
+  },
+  {
    "qid": "Q18524206",
    "redirected_from": [],
    "labels": {
@@ -17938,6 +20112,63 @@
    "coord": null,
    "found_by": [
     "name:seed:muna"
+   ]
+  },
+  {
+   "qid": "Q19724172",
+   "redirected_from": [],
+   "labels": {
+    "en": "Banawa Tengah",
+    "id": "Banawa Tengah"
+   },
+   "aliases": {
+    "en": [
+     "Banawa Tengah District"
+    ],
+    "id": [
+     "Banawa Tengah, Donggala",
+     "Kecamatan Banawa Tengah"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.7310213,
+    -0.7616102
+   ],
+   "found_by": [
+    "name:seed:banawa"
+   ]
+  },
+  {
+   "qid": "Q19724705",
+   "redirected_from": [],
+   "labels": {
+    "en": "Cenrana",
+    "id": "Cenrana"
+   },
+   "aliases": {
+    "id": [
+     "Desa Cenrana",
+     "Cenrana, Camba, Maros"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.85741618890694,
+    -4.964001592379651
+   ],
+   "found_by": [
+    "name:seed:cenrana"
    ]
   },
   {
@@ -18173,6 +20404,38 @@
    ]
   },
   {
+   "qid": "Q19732006",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sawitto",
+    "id": "Sawitto"
+   },
+   "aliases": {
+    "en": [
+     "Sawito"
+    ],
+    "id": [
+     "Kelurahan Sawitto",
+     "Sawito, Watang Sawito, Pinrang",
+     "Sawitto, Watang Sawitto, Pinrang",
+     "Kelurahan Sawito"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.65368248269769,
+    -3.791069226394809
+   ],
+   "found_by": [
+    "name:seed:sawitto"
+   ]
+  },
+  {
    "qid": "Q19740661",
    "redirected_from": [],
    "labels": {
@@ -18199,6 +20462,35 @@
    ],
    "found_by": [
     "name:seed:sriwijaya"
+   ]
+  },
+  {
+   "qid": "Q19745625",
+   "redirected_from": [],
+   "labels": {
+    "en": "Cenrana",
+    "id": "Cenrana"
+   },
+   "aliases": {
+    "id": [
+     "Cenrana, Kahu, Bone",
+     "Desa Cenrana",
+     "Cenranae",
+     "Cenranae, Kahu, Bone"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    120.0995290680307,
+    -4.949904278897008
+   ],
+   "found_by": [
+    "name:seed:cenrana"
    ]
   },
   {
@@ -18517,6 +20809,48 @@
    ]
   },
   {
+   "qid": "Q19967620",
+   "redirected_from": [],
+   "labels": {
+    "en": "Lore",
+    "id": "Lore"
+   },
+   "aliases": {
+    "en": [
+     "Lore (first name)",
+     "Lore (given name)"
+    ]
+   },
+   "p31": [
+    "Q11879590"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:lore"
+   ]
+  },
+  {
+   "qid": "Q19998595",
+   "redirected_from": [],
+   "labels": {
+    "en": "Alitta (Pauly-Wissowa)"
+   },
+   "aliases": {},
+   "p31": [
+    "Q1302249"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:alitta"
+   ]
+  },
+  {
    "qid": "Q20426555",
    "redirected_from": [],
    "labels": {
@@ -18711,6 +21045,30 @@
    ]
   },
   {
+   "qid": "Q21146196",
+   "redirected_from": [],
+   "labels": {
+    "en": "Letta",
+    "id": "Letta"
+   },
+   "aliases": {
+    "en": [
+     "Letta (given name)",
+     "Letta (first name)"
+    ]
+   },
+   "p31": [
+    "Q11879590"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:letta"
+   ]
+  },
+  {
    "qid": "Q21292903",
    "redirected_from": [],
    "labels": {
@@ -18735,6 +21093,25 @@
    ],
    "found_by": [
     "name:seed:sriwijaya"
+   ]
+  },
+  {
+   "qid": "Q21449007",
+   "redirected_from": [],
+   "labels": {
+    "en": "Letta",
+    "id": "Letta"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:letta"
    ]
   },
   {
@@ -19400,6 +21777,36 @@
    ]
   },
   {
+   "qid": "Q24631398",
+   "redirected_from": [],
+   "labels": {
+    "en": "Majener",
+    "id": "Majener"
+   },
+   "aliases": {
+    "en": [
+     "Majener, Salawati, Sorong"
+    ],
+    "id": [
+     "Majener, Salawati, Sorong",
+     "Kelurahan Majener"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    131.2434586739138,
+    -1.157111243998981
+   ],
+   "found_by": [
+    "name:seed:majene"
+   ]
+  },
+  {
    "qid": "Q24632548",
    "redirected_from": [],
    "labels": {
@@ -19513,6 +21920,32 @@
    ],
    "found_by": [
     "name:seed:salawati"
+   ]
+  },
+  {
+   "qid": "Q24828008",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tolitoli Bay",
+    "id": "Teluk Tolitoli"
+   },
+   "aliases": {
+    "en": [
+     "Tolitoli Bay"
+    ]
+   },
+   "p31": [
+    "Q39594"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    120.80111111111,
+    1.0416666666667
+   ],
+   "found_by": [
+    "name:seed:tolitoli"
    ]
   },
   {
@@ -19645,6 +22078,40 @@
    ]
   },
   {
+   "qid": "Q24881106",
+   "redirected_from": [],
+   "labels": {
+    "en": "Karampuang Island",
+    "id": "Pulau Karampuang"
+   },
+   "aliases": {
+    "en": [
+     "Mamuju",
+     "Karampuang"
+    ],
+    "id": [
+     "Poelau Mamoedjoe",
+     "Pulau Mamudju",
+     "Pulau Mamuju",
+     "Karampuang",
+     "Pulau Karampuang"
+    ]
+   },
+   "p31": [
+    "Q23442"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    118.8875,
+    -2.633889
+   ],
+   "found_by": [
+    "name:seed:mamuju"
+   ]
+  },
+  {
    "qid": "Q24990009",
    "redirected_from": [],
    "labels": {
@@ -19695,6 +22162,39 @@
    "coord": null,
    "found_by": [
     "name:seed:kotawaringin"
+   ]
+  },
+  {
+   "qid": "Q25052212",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tawaeli",
+    "id": "Tawaeli"
+   },
+   "aliases": {
+    "en": [
+     "Tawaeli District"
+    ],
+    "id": [
+     "Kecamatan Tawaeli",
+     "Tawaeli, Palu"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+2012-04-18T00:00:00Z",
+    "precision": 11
+   },
+   "end": null,
+   "coord": [
+    119.868798424598,
+    -0.7326936642556948
+   ],
+   "found_by": [
+    "name:seed:tawaeli"
    ]
   },
   {
@@ -19933,6 +22433,34 @@
    ]
   },
   {
+   "qid": "Q25299156",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tolitoli Ferry Port",
+    "id": "Pelabuhan Tolitoli"
+   },
+   "aliases": {
+    "id": [
+     "Pelabuhan Tanjung Batu",
+     "Pelabuhan Tanjungbatu"
+    ]
+   },
+   "p31": [
+    "Q10952797",
+    "Q44782"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    120.80666666667,
+    1.0383333333333
+   ],
+   "found_by": [
+    "name:seed:tolitoli"
+   ]
+  },
+  {
    "qid": "Q25300266",
    "redirected_from": [],
    "labels": {
@@ -20096,6 +22624,22 @@
    ]
   },
   {
+   "qid": "Q25459950",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Banawa"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:banawa"
+   ]
+  },
+  {
    "qid": "Q25459956",
    "redirected_from": [],
    "labels": {
@@ -20140,6 +22684,22 @@
    "found_by": [
     "candidate",
     "class"
+   ]
+  },
+  {
+   "qid": "Q25459964",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Buol"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:buol"
    ]
   },
   {
@@ -20282,6 +22842,41 @@
    ]
   },
   {
+   "qid": "Q25466171",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Tawaeli"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:tawaeli"
+   ]
+  },
+  {
+   "qid": "Q25470963",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tahuna",
+    "id": "Tahuna"
+   },
+   "aliases": {},
+   "p31": [
+    "Q486972"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:tahuna"
+   ]
+  },
+  {
    "qid": "Q25634252",
    "redirected_from": [],
    "labels": {
@@ -20310,50 +22905,70 @@
    ]
   },
   {
-   "qid": "Q25714758",
+   "qid": "Q25713907",
    "redirected_from": [],
    "labels": {
-    "en": "Sangirese",
-    "id": "Sangihe"
+    "en": "Letta",
+    "id": "Letta"
    },
    "aliases": {
-    "en": [
-     "Sangir language",
-     "Sangir",
-     "Sangihe",
-     "Sangihé",
-     "Sangi",
-     "Sangih"
-    ],
     "id": [
-     "Sangi",
-     "Sangih",
-     "Sangihé",
-     "Sangir"
+     "Desa Letta",
+     "Letta, Lembang, Pinrang"
     ]
    },
    "p31": [
-    "Q1288568"
+    "Q26211545"
    ],
    "is_polity_class": false,
    "start": null,
    "end": null,
-   "coord": null,
+   "coord": [
+    119.64875207038804,
+    -3.521733520915599
+   ],
    "found_by": [
-    "name:seed:sangir"
+    "name:seed:letta"
    ]
   },
   {
-   "qid": "Q25714760",
+   "qid": "Q25785343",
    "redirected_from": [],
    "labels": {
-    "id": "Talaud"
+    "en": "Tanete",
+    "id": "Tanete"
    },
    "aliases": {
     "id": [
-     "bahasa Talaud",
-     "bahasa Talaut",
-     "bahasa Talodda"
+     "Kelurahan Tanete",
+     "Tanete, Anggeraja, Enrekang",
+     "Kelurahan  Tanete"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.79829458199328,
+    -3.432775801775257
+   ],
+   "found_by": [
+    "name:seed:tanete"
+   ]
+  },
+  {
+   "qid": "Q25803511",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kulawi"
+   },
+   "aliases": {
+    "id": [
+     "bahasa Kulawi",
+     "bahasa Momabu"
     ]
    },
    "p31": [
@@ -20364,7 +22979,7 @@
    "end": null,
    "coord": null,
    "found_by": [
-    "name:seed:talaud"
+    "name:seed:kulawi"
    ]
   },
   {
@@ -20417,6 +23032,28 @@
    ]
   },
   {
+   "qid": "Q25819597",
+   "redirected_from": [],
+   "labels": {
+    "id": "Bintauna"
+   },
+   "aliases": {
+    "id": [
+     "bahasa Bintauna"
+    ]
+   },
+   "p31": [
+    "Q34770"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:bintauna"
+   ]
+  },
+  {
    "qid": "Q25855882",
    "redirected_from": [],
    "labels": {
@@ -20465,6 +23102,40 @@
    ],
    "found_by": [
     "name:seed:siak"
+   ]
+  },
+  {
+   "qid": "Q26085390",
+   "redirected_from": [],
+   "labels": {
+    "en": "Cenrana",
+    "id": "Cenrana"
+   },
+   "aliases": {
+    "en": [
+     "Ujung Tanah"
+    ],
+    "id": [
+     "Ujung Tanah, Cenrana, Bone",
+     "Kelurahan Ujung Tanah",
+     "Kelurahan Cenrana",
+     "Cenrana, Cenrana, Bone",
+     "Cenrana"
+    ]
+   },
+   "p31": [
+    "Q26211545",
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    120.32291301800204,
+    -4.330660321014986
+   ],
+   "found_by": [
+    "name:seed:cenrana"
    ]
   },
   {
@@ -20755,6 +23426,34 @@
    ]
   },
   {
+   "qid": "Q26240437",
+   "redirected_from": [],
+   "labels": {
+    "en": "Banawa",
+    "id": "Banawa"
+   },
+   "aliases": {
+    "id": [
+     "Kampung Banawa",
+     "Desa Banawa",
+     "Banawa, Yapen Selatan, Kepulauan Yapen"
+    ]
+   },
+   "p31": [
+    "Q12488913"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    136.2298062906362,
+    -1.882320202556805
+   ],
+   "found_by": [
+    "name:seed:banawa"
+   ]
+  },
+  {
    "qid": "Q26240587",
    "redirected_from": [],
    "labels": {
@@ -20791,6 +23490,30 @@
    "coord": null,
    "found_by": [
     "name:seed:waigeo"
+   ]
+  },
+  {
+   "qid": "Q26240939",
+   "redirected_from": [],
+   "labels": {
+    "id": "Atinggola"
+   },
+   "aliases": {
+    "id": [
+     "Suku Atinggola"
+    ]
+   },
+   "p31": [
+    "Q1945590",
+    "Q41710",
+    "Q83828"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:atinggola"
    ]
   },
   {
@@ -20948,6 +23671,25 @@
    ]
   },
   {
+   "qid": "Q26242472",
+   "redirected_from": [],
+   "labels": {
+    "id": "Bintauna"
+   },
+   "aliases": {},
+   "p31": [
+    "Q1945590",
+    "Q83828"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:bintauna"
+   ]
+  },
+  {
    "qid": "Q26242474",
    "redirected_from": [],
    "labels": {
@@ -20967,19 +23709,34 @@
    ]
   },
   {
-   "qid": "Q26242483",
+   "qid": "Q26242475",
    "redirected_from": [],
    "labels": {
-    "en": "Talaud",
-    "id": "Talaud"
+    "id": "Bolaang Uki"
+   },
+   "aliases": {},
+   "p31": [
+    "Q1945590",
+    "Q83828"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:bolaang-uki"
+   ]
+  },
+  {
+   "qid": "Q26242477",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kaidipang",
+    "id": "Kaidipang"
    },
    "aliases": {
-    "en": [
-     "Talaud people"
-    ],
     "id": [
-     "suku Talaud",
-     "Suku Talaud"
+     "suku Kaidipang"
     ]
    },
    "p31": [
@@ -20992,7 +23749,26 @@
    "end": null,
    "coord": null,
    "found_by": [
-    "name:seed:talaud"
+    "name:seed:kaidipang"
+   ]
+  },
+  {
+   "qid": "Q26242745",
+   "redirected_from": [],
+   "labels": {
+    "id": "Tojo"
+   },
+   "aliases": {},
+   "p31": [
+    "Q1945590",
+    "Q83828"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:tojo"
    ]
   },
   {
@@ -21016,6 +23792,63 @@
    "coord": null,
    "found_by": [
     "name:seed:langkat"
+   ]
+  },
+  {
+   "qid": "Q26300016",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tanete",
+    "id": "Tanete"
+   },
+   "aliases": {
+    "id": [
+     "Desa Tanete",
+     "Tanete, Tompo Bulu, Gowa",
+     "Tanete, Tompobulu, Gowa",
+     "Tanete, Tompobullu, Gowa"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.84957658309816,
+    -5.454832599930719
+   ],
+   "found_by": [
+    "name:seed:tanete"
+   ]
+  },
+  {
+   "qid": "Q26337305",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tanete",
+    "id": "Tanete"
+   },
+   "aliases": {
+    "id": [
+     "Kelurahan Tanete",
+     "Desa Tanete",
+     "Tanete, Bulukumpa, Bulukumba"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    120.13040731658732,
+    -5.338315916345017
+   ],
+   "found_by": [
+    "name:seed:tanete"
    ]
   },
   {
@@ -21197,6 +24030,70 @@
    ]
   },
   {
+   "qid": "Q27449267",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kendahena"
+   },
+   "aliases": {},
+   "p31": [
+    "Q14757767"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    80.343055555556,
+    7.3711111111111
+   ],
+   "found_by": [
+    "name:seed:kendahe"
+   ]
+  },
+  {
+   "qid": "Q27766511",
+   "redirected_from": [],
+   "labels": {
+    "en": "Majenene Dambo"
+   },
+   "aliases": {},
+   "p31": [
+    "Q30198"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    34.166666666667,
+    -11.783333333333
+   ],
+   "found_by": [
+    "name:seed:majene"
+   ]
+  },
+  {
+   "qid": "Q28041017",
+   "redirected_from": [],
+   "labels": {
+    "en": "Letta"
+   },
+   "aliases": {},
+   "p31": [
+    "Q126723715",
+    "Q486972"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    13.8333,
+    4.9333
+   ],
+   "found_by": [
+    "name:seed:letta"
+   ]
+  },
+  {
    "qid": "Q28163856",
    "redirected_from": [],
    "labels": {
@@ -21243,6 +24140,27 @@
    "found_by": [
     "candidate",
     "name:seed:pahang"
+   ]
+  },
+  {
+   "qid": "Q28522819",
+   "redirected_from": [],
+   "labels": {
+    "en": "Külawıl"
+   },
+   "aliases": {},
+   "p31": [
+    "Q5084"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    66.493387,
+    56.896961
+   ],
+   "found_by": [
+    "name:seed:kulawi"
    ]
   },
   {
@@ -21351,6 +24269,25 @@
    ]
   },
   {
+   "qid": "Q31212603",
+   "redirected_from": [],
+   "labels": {
+    "en": "Parigi",
+    "id": "Parigi"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:parigi"
+   ]
+  },
+  {
    "qid": "Q31230120",
    "redirected_from": [],
    "labels": {
@@ -21390,6 +24327,27 @@
    ],
    "found_by": [
     "name:seed:makir"
+   ]
+  },
+  {
+   "qid": "Q31931942",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tahuna"
+   },
+   "aliases": {},
+   "p31": [
+    "Q23442"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    -149.13333333333,
+    -17.8
+   ],
+   "found_by": [
+    "name:seed:tahuna"
    ]
   },
   {
@@ -21481,6 +24439,25 @@
    ]
   },
   {
+   "qid": "Q36912391",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kulawiak",
+    "id": "Kulawiak"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:kulawi"
+   ]
+  },
+  {
    "qid": "Q37136835",
    "redirected_from": [],
    "labels": {
@@ -21538,6 +24515,63 @@
    ]
   },
   {
+   "qid": "Q37315141",
+   "redirected_from": [],
+   "labels": {
+    "en": "Lore",
+    "id": "Lore"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:lore"
+   ]
+  },
+  {
+   "qid": "Q37476412",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tojo",
+    "id": "Tojo"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:tojo"
+   ]
+  },
+  {
+   "qid": "Q37496993",
+   "redirected_from": [],
+   "labels": {
+    "en": "Banawa",
+    "id": "Banawa"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:banawa"
+   ]
+  },
+  {
    "qid": "Q37503689",
    "redirected_from": [],
    "labels": {
@@ -21592,6 +24626,44 @@
    "coord": null,
    "found_by": [
     "name:seed:deli"
+   ]
+  },
+  {
+   "qid": "Q37556662",
+   "redirected_from": [],
+   "labels": {
+    "en": "Buol",
+    "id": "Buol"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:buol"
+   ]
+  },
+  {
+   "qid": "Q37563744",
+   "redirected_from": [],
+   "labels": {
+    "en": "Lettau",
+    "id": "Lettau"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:letta"
    ]
   },
   {
@@ -21655,6 +24727,31 @@
    "coord": null,
    "found_by": [
     "name:seed:amabi"
+   ]
+  },
+  {
+   "qid": "Q55474743",
+   "redirected_from": [],
+   "labels": {
+    "en": "Līdaku Street"
+   },
+   "aliases": {
+    "en": [
+     "Līdaku iela"
+    ]
+   },
+   "p31": [
+    "Q79007"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    23.62056053265,
+    56.960991214057
+   ],
+   "found_by": [
+    "name:seed:lidak"
    ]
   },
   {
@@ -22632,6 +25729,22 @@
    ]
   },
   {
+   "qid": "Q56389667",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Parigi"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:parigi"
+   ]
+  },
+  {
    "qid": "Q56389709",
    "redirected_from": [],
    "labels": {
@@ -22888,6 +26001,22 @@
    ]
   },
   {
+   "qid": "Q65204408",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Balanipa"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:balanipa"
+   ]
+  },
+  {
    "qid": "Q65208343",
    "redirected_from": [],
    "labels": {
@@ -22948,6 +26077,62 @@
    ]
   },
   {
+   "qid": "Q65212132",
+   "redirected_from": [],
+   "labels": {
+    "en": "Atinggola",
+    "id": "Bahasa Atinggola"
+   },
+   "aliases": {
+    "en": [
+     "Atinggola language"
+    ]
+   },
+   "p31": [
+    "Q33384"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:atinggola"
+   ]
+  },
+  {
+   "qid": "Q65213988",
+   "redirected_from": [],
+   "labels": {
+    "en": "Regional House of Representatives of Boalemo Regency",
+    "id": "Dewan Perwakilan Rakyat Daerah Kabupaten Boalemo"
+   },
+   "aliases": {
+    "en": [
+     "Boalemo Regency Regional House of Representatives",
+     "Boalemo Regional House of Representatives",
+     "Regional House of Representatives of Boalemo",
+     "House of Representatives of Boalemo Regency",
+     "Boalemo Regency Council",
+     "Boalemo Regency Regional People's Representative Council",
+     "Boalemo Regency Regional Legislative Council"
+    ],
+    "id": [
+     "DPRD Kabupaten Boalemo",
+     "DPRD Boalemo"
+    ]
+   },
+   "p31": [
+    "Q19751615"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:boalemo"
+   ]
+  },
+  {
    "qid": "Q65325262",
    "redirected_from": [],
    "labels": {
@@ -22989,6 +26174,46 @@
    "found_by": [
     "candidate",
     "name:seed:sunda"
+   ]
+  },
+  {
+   "qid": "Q65534857",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kulawik",
+    "id": "Kulawik"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:kulawi"
+   ]
+  },
+  {
+   "qid": "Q65923803",
+   "redirected_from": [],
+   "labels": {
+    "en": "benawa",
+    "id": "Benawa"
+   },
+   "aliases": {
+    "en": [
+     "banawa"
+    ]
+   },
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:banawa"
    ]
   },
   {
@@ -23194,6 +26419,22 @@
    ],
    "found_by": [
     "name:seed:langkat"
+   ]
+  },
+  {
+   "qid": "Q89382740",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Tojo"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:tojo"
    ]
   },
   {
@@ -23835,31 +27076,6 @@
    ]
   },
   {
-   "qid": "Q106676637",
-   "redirected_from": [],
-   "labels": {
-    "en": "Līdaku Street"
-   },
-   "aliases": {
-    "en": [
-     "Līdaku iela"
-    ]
-   },
-   "p31": [
-    "Q79007"
-   ],
-   "is_polity_class": false,
-   "start": null,
-   "end": null,
-   "coord": [
-    24.06372,
-    56.92591
-   ],
-   "found_by": [
-    "name:seed:lidak"
-   ]
-  },
-  {
    "qid": "Q106840639",
    "redirected_from": [],
    "labels": {
@@ -24044,6 +27260,38 @@
    ]
   },
   {
+   "qid": "Q109439274",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Barru"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:barru"
+   ]
+  },
+  {
+   "qid": "Q109440118",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Sawitto"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sawitto"
+   ]
+  },
+  {
    "qid": "Q109440233",
    "redirected_from": [],
    "labels": {
@@ -24077,6 +27325,22 @@
    "found_by": [
     "candidate",
     "name:seed:gianyar"
+   ]
+  },
+  {
+   "qid": "Q109442112",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Alitta"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:alitta"
    ]
   },
   {
@@ -24249,6 +27513,37 @@
    ]
   },
   {
+   "qid": "Q112507423",
+   "redirected_from": [],
+   "labels": {
+    "en": "Majene Earthquake",
+    "id": "Gempa bumi Majene"
+   },
+   "aliases": {
+    "en": [
+     "Gempa bumi Majene"
+    ],
+    "id": [
+     "Earthquake in Majene"
+    ]
+   },
+   "p31": [
+    "Q3839081",
+    "Q7944",
+    "Q8065"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    118.5,
+    2.75
+   ],
+   "found_by": [
+    "name:seed:majene"
+   ]
+  },
+  {
    "qid": "Q112963228",
    "redirected_from": [],
    "labels": {
@@ -24342,32 +27637,6 @@
    ]
   },
   {
-   "qid": "Q115372964",
-   "redirected_from": [],
-   "labels": {
-    "en": "Pontianak Island",
-    "id": "Pulau Pontianak"
-   },
-   "aliases": {
-    "id": [
-     "Pontianak"
-    ]
-   },
-   "p31": [
-    "Q207524"
-   ],
-   "is_polity_class": false,
-   "start": null,
-   "end": null,
-   "coord": [
-    104.0915417,
-    0.963425
-   ],
-   "found_by": [
-    "name:seed:pontianak"
-   ]
-  },
-  {
    "qid": "Q115373760",
    "redirected_from": [],
    "labels": {
@@ -24394,6 +27663,58 @@
    ]
   },
   {
+   "qid": "Q115404454",
+   "redirected_from": [],
+   "labels": {
+    "en": "Pontianak Island",
+    "id": "Pulau Pontianak"
+   },
+   "aliases": {
+    "id": [
+     "Pontianak"
+    ]
+   },
+   "p31": [
+    "Q207524"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    121.9236111,
+    -0.4905556
+   ],
+   "found_by": [
+    "name:seed:pontianak"
+   ]
+  },
+  {
+   "qid": "Q115404690",
+   "redirected_from": [],
+   "labels": {
+    "en": "Banawa Island",
+    "id": "Pulau Banawa"
+   },
+   "aliases": {
+    "id": [
+     "Banawa"
+    ]
+   },
+   "p31": [
+    "Q207524"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    123.6049111,
+    -5.4252667
+   ],
+   "found_by": [
+    "name:seed:banawa"
+   ]
+  },
+  {
    "qid": "Q115515660",
    "redirected_from": [],
    "labels": {
@@ -24416,6 +27737,28 @@
     "candidate",
     "class",
     "name:seed:salawati"
+   ]
+  },
+  {
+   "qid": "Q115568087",
+   "redirected_from": [],
+   "labels": {
+    "en": "Manganitu Kingdom"
+   },
+   "aliases": {
+    "en": [
+     "Kerajaan Manganitu"
+    ]
+   },
+   "p31": [
+    "Q1250464"
+   ],
+   "is_polity_class": true,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:manganitu"
    ]
   },
   {
@@ -24468,6 +27811,31 @@
    ]
   },
   {
+   "qid": "Q117224728",
+   "redirected_from": [],
+   "labels": {
+    "en": "El Barru"
+   },
+   "aliases": {
+    "en": [
+     "Barrio"
+    ]
+   },
+   "p31": [
+    "Q5084"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    -5.348325,
+    43.182868
+   ],
+   "found_by": [
+    "name:seed:barru"
+   ]
+  },
+  {
    "qid": "Q118019199",
    "redirected_from": [],
    "labels": {
@@ -24502,6 +27870,24 @@
    "coord": null,
    "found_by": [
     "name:seed:sorbian"
+   ]
+  },
+  {
+   "qid": "Q118072668",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kulawiec"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:kulawi"
    ]
   },
   {
@@ -24593,6 +27979,40 @@
    ]
   },
   {
+   "qid": "Q121535142",
+   "redirected_from": [],
+   "labels": {
+    "en": "Binuang Kingdom",
+    "id": "Kerajaan Binuang"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:binuang"
+   ]
+  },
+  {
+   "qid": "Q121535896",
+   "redirected_from": [],
+   "labels": {
+    "en": "Binuang Kingdom",
+    "id": "Kerajaan Binuang"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:binuang"
+   ]
+  },
+  {
    "qid": "Q122118517",
    "redirected_from": [],
    "labels": {
@@ -24631,6 +28051,28 @@
    "found_by": [
     "candidate",
     "name:seed:mengwi"
+   ]
+  },
+  {
+   "qid": "Q122785307",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sawitto"
+   },
+   "aliases": {
+    "en": [
+     "IMO 7522356"
+    ]
+   },
+   "p31": [
+    "Q11446"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sawitto"
    ]
   },
   {
@@ -24787,6 +28229,28 @@
    "found_by": [
     "candidate",
     "class"
+   ]
+  },
+  {
+   "qid": "Q126540340",
+   "redirected_from": [],
+   "labels": {
+    "en": "Barru"
+   },
+   "aliases": {},
+   "p31": [
+    "Q13526752",
+    "Q3055118"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    -4.82755,
+    43.4341
+   ],
+   "found_by": [
+    "name:seed:barru"
    ]
   },
   {
@@ -25208,6 +28672,23 @@
    ]
   },
   {
+   "qid": "Q135269755",
+   "redirected_from": [],
+   "labels": {
+    "en": "Lore Kingdom",
+    "id": "Kerajaan Lore"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:lore"
+   ]
+  },
+  {
    "qid": "Q135273967",
    "redirected_from": [],
    "labels": {
@@ -25311,6 +28792,29 @@
    "found_by": [
     "candidate",
     "class"
+   ]
+  },
+  {
+   "qid": "Q137525864",
+   "redirected_from": [],
+   "labels": {
+    "en": "Port of Tappalang",
+    "id": "Pelabuhan Tappalang"
+   },
+   "aliases": {
+    "en": [
+     "Tappalang Port"
+    ]
+   },
+   "p31": [
+    "Q44782"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:tappalang"
    ]
   },
   {

@@ -6,8 +6,8 @@ Tanggal: 2026-12-24. Kandidat diperiksa: 39. Gowa sudah diproses di R1-05; tahun
 |---|---|
 | Naik ke Tingkat 1 | 30 |
 | Duplikat | 4 |
-| Ditolak | 2 |
-| Belum cukup sumber | 3 |
+| Ditolak | 4 |
+| Belum cukup sumber | 1 |
 
 17 dari 30 entri baru punya rentang tanggal lengkap, terutama berkat UU No. 29 Tahun 1959 yang membubarkan semua swapraja di Sulawesi.
 
@@ -56,16 +56,16 @@ Tanggal: 2026-12-24. Kandidat diperiksa: 39. Gowa sudah diproses di R1-05; tahun
 | Kerajaan Manado (`wd:Q85992093`) | duplikat `wd:Q25459978` | Henley (hlm. 40): penerus raja Manado dikenal sebagai raja Bolaang Mongondow; Dunnebier menyebut Loloda Mokoagow sebagai penguasa Manado. Perubahan nama dan pusat bukan polity baru |
 | Sejarah Buton (Wolio) (`wd:Q12512880`) | ditolak | bukan polity: artikel sejarah; kesultanannya adalah wd:Q12491396 |
 | Kerajaan Bugis (`wd:Q56228981`) | ditolak | nama kelompok etnis; kerajaan-kerajaan Bugis dicatat satu per satu |
+| Sangir (`seed:sangir`) | ditolak | bukan satu kerajaan: Lapian mencatat beberapa kerajaan di Sangir; benihnya diganti Tabukan, Manganitu, Kendahe, dan Tahuna (D-16) |
+| Talaud (`seed:talaud`) | ditolak | nama kepulauan yang wilayahnya diklaim kerajaan-kerajaan Sangir; benihnya diganti kelompok group:talaud (D-16) |
 
 ## Belum cukup sumber
 | Kandidat | Temuan dan yang dibutuhkan |
 |---|---|
-| Sangir (`seed:sangir`) | Bukan satu kerajaan: Lapian mencatat dua kerajaan yang pecah menjadi sembilan, lalu Tabukan, Manganitu, Kendahe, dan Tahuna pada abad ke-19. Usul: ganti dengan benih masing-masing |
-| Talaud (`seed:talaud`) | Lopez dan Lapian: wilayahnya diklaim kerajaan-kerajaan Sangir. Baru menjadi landschap tersendiri pada abad ke-20 (Sejarah Kebangkitan Nasional, hlm. 68); perlu sumber lain |
 | Kerajaan Tolinggula (`wd:Q136525733`) | Status polity diragukan: satu-satunya sumber (Wikipedia, tanpa rujukan) menyebut penguasanya jogugu yang memerintah di bawah Sultan Gorontalo, jadi mungkin wilayah bawahan, bukan kerajaan sendiri |
 
-## Usulan benih baru
-Disebut sumber yang dibaca, tetapi belum ada di registri. **Belum ditambahkan; menunggu pemilik (Q-16).**
+## Benih baru
+Disebut sumber yang dibaca, tetapi belum ada di registri. **Ditambahkan ke antrean atas persetujuan pemilik (D-16); belum ditriase.**
 
 | Wilayah | Usulan | Sumber |
 |---|---|---|
@@ -75,7 +75,7 @@ Disebut sumber yang dibaca, tetapi belum ada di registri. **Belum ditambahkan; m
 | Gorontalo dan utara | Atinggola, Boalemo, Bintauna, Kaidipang, Bolaang Uki, Bolaang Itang | Damis; Umar; Podomi |
 | Sangihe | Tabukan, Manganitu, Kendahe, Tahuna (menggantikan benih Sangir) | Lapian |
 
-Kelompok `group:toraja` belum diaudit.
+Kelompok `group:toraja` dan `group:talaud` belum diaudit.
 
 ## Cara membaca sumber
 Pada putaran pertama, sebagian besar sumber hanya dibaca lewat kutipan hasil pencarian. Audit menemukan ini tidak memenuhi spec. Pada putaran perbaikan (24 Des 2026) publikasinya dibuka, sering kali lewat salinan Wayback Machine karena situs aslinya menolak unduhan:

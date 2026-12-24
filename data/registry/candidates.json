@@ -51,6 +51,31 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "seed:atinggola",
+   "names": [
+    {
+     "text": "Atinggola",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:atinggola"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:banda",
    "names": [
     {
@@ -124,6 +149,156 @@
    "status_ref": "pol:biboki",
    "status_reason": null,
    "reviewed": "2026-12-24"
+  },
+  {
+   "id": "seed:bintauna",
+   "names": [
+    {
+     "text": "Bintauna",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:bintauna"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:boalemo",
+   "names": [
+    {
+     "text": "Boalemo",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:boalemo"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:bolaang-itang",
+   "names": [
+    {
+     "text": "Bolaang Itang",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:bolaang-itang"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:bolaang-uki",
+   "names": [
+    {
+     "text": "Bolaang Uki",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:bolaang-uki"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:cenrana",
+   "names": [
+    {
+     "text": "Cenrana",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:cenrana"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:cina-sulawesi-selatan",
+   "names": [
+    {
+     "text": "Cina (Sulawesi Selatan)",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:cina-sulawesi-selatan"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "seed:dirma",
@@ -276,6 +451,31 @@
    "reviewed": null
   },
   {
+   "id": "seed:kaidipang",
+   "names": [
+    {
+     "text": "Kaidipang",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:kaidipang"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:kampar",
    "names": [
     {
@@ -317,6 +517,56 @@
     "seed:kei"
    ],
    "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:kendahe",
+   "names": [
+    {
+     "text": "Kendahe",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:kendahe"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:kulawi",
+   "names": [
+    {
+     "text": "Kulawi",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:kulawi"
+   ],
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
@@ -426,6 +676,31 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "seed:letta",
+   "names": [
+    {
+     "text": "Letta",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:letta"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:lidak",
    "names": [
     {
@@ -451,6 +726,31 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "seed:majene",
+   "names": [
+    {
+     "text": "Majene",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:majene"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:makir",
    "names": [
     {
@@ -467,6 +767,56 @@
     "seed:makir"
    ],
    "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:malusetasi",
+   "names": [
+    {
+     "text": "Malusetasi",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:malusetasi"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:mamuju",
+   "names": [
+    {
+     "text": "Mamuju",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:mamuju"
+   ],
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
@@ -680,6 +1030,31 @@
    "reviewed": null
   },
   {
+   "id": "seed:pambauang",
+   "names": [
+    {
+     "text": "Pambauang",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:pambauang"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:pane",
    "names": [
     {
@@ -742,16 +1117,14 @@
    "discovered_via": [
     "seed"
    ],
-   "seed_refs": [
-    "seed:sangir"
-   ],
+   "seed_refs": [],
    "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": "Bukan satu kerajaan: Lapian mencatat dua kerajaan yang pecah menjadi sembilan, lalu Tabukan, Manganitu, Kendahe, dan Tahuna pada abad ke-19. Usul: ganti dengan benih masing-masing",
+   "status_reason": "bukan satu kerajaan: Lapian mencatat beberapa kerajaan di Sangir; benihnya diganti Tabukan, Manganitu, Kendahe, dan Tahuna (D-16)",
    "reviewed": "2026-12-24"
   },
   {
@@ -805,6 +1178,31 @@
    "reviewed": null
   },
   {
+   "id": "seed:sigi-dolo",
+   "names": [
+    {
+     "text": "Sigi-Dolo",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:sigi-dolo"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:silawan",
    "names": [
     {
@@ -821,6 +1219,31 @@
     "seed:silawan"
    ],
    "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:soppengriaja",
+   "names": [
+    {
+     "text": "Soppengriaja",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:soppengriaja"
+   ],
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
@@ -880,6 +1303,31 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "seed:tabukan",
+   "names": [
+    {
+     "text": "Tabukan",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:tabukan"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:taebenu",
    "names": [
     {
@@ -905,6 +1353,31 @@
    "reviewed": null
   },
   {
+   "id": "seed:tahuna",
+   "names": [
+    {
+     "text": "Tahuna",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:tahuna"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:talaud",
    "names": [
     {
@@ -917,8 +1390,31 @@
    "discovered_via": [
     "seed"
    ],
+   "seed_refs": [],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "rejected",
+   "status_ref": null,
+   "status_reason": "nama kepulauan yang wilayahnya diklaim kerajaan-kerajaan Sangir; benihnya diganti kelompok group:talaud (D-16)",
+   "reviewed": "2026-12-24"
+  },
+  {
+   "id": "seed:tanete",
+   "names": [
+    {
+     "text": "Tanete",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
    "seed_refs": [
-    "seed:talaud"
+    "seed:tanete"
    ],
    "region_guess": "sulawesi",
    "start_raw": null,
@@ -926,8 +1422,83 @@
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": "Lopez dan Lapian: wilayahnya diklaim kerajaan-kerajaan Sangir. Baru menjadi landschap tersendiri pada abad ke-20 (Sejarah Kebangkitan Nasional, hlm. 68); perlu sumber lain",
-   "reviewed": "2026-12-24"
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:tappalang",
+   "names": [
+    {
+     "text": "Tappalang",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:tappalang"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:tolitoli",
+   "names": [
+    {
+     "text": "Tolitoli",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:tolitoli"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:unauna",
+   "names": [
+    {
+     "text": "Unauna",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:unauna"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "seed:waigeo",
@@ -8547,6 +9118,32 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "wd:Q25459950",
+   "names": [
+    {
+     "text": "Kerajaan Banawa",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q25459950",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:banawa"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "wd:Q25459956",
    "names": [
     {
@@ -8607,6 +9204,32 @@
    "status_ref": "pol:banggai",
    "status_reason": null,
    "reviewed": "2026-12-24"
+  },
+  {
+   "id": "wd:Q25459964",
+   "names": [
+    {
+     "text": "Kerajaan Buol",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q25459964",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:buol"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "wd:Q25459967",
@@ -8784,6 +9407,32 @@
    ],
    "seed_refs": [],
    "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q25466171",
+   "names": [
+    {
+     "text": "Kerajaan Tawaeli",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q25466171",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:tawaeli"
+   ],
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
@@ -10046,6 +10695,32 @@
    "reviewed": null
   },
   {
+   "id": "wd:Q56389667",
+   "names": [
+    {
+     "text": "Kerajaan Parigi",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56389667",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:parigi"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "wd:Q56389709",
    "names": [
     {
@@ -10212,6 +10887,32 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "wd:Q65204408",
+   "names": [
+    {
+     "text": "Kerajaan Balanipa",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q65204408",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:balanipa"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "wd:Q65208343",
    "names": [
     {
@@ -10278,6 +10979,40 @@
     "seed:sunda"
    ],
    "region_guess": "jawa",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q65923803",
+   "names": [
+    {
+     "text": "benawa",
+     "lang": "en"
+    },
+    {
+     "text": "Benawa",
+     "lang": "id"
+    },
+    {
+     "text": "banawa",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q65923803",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:banawa"
+   ],
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
@@ -10381,6 +11116,32 @@
    "status_ref": "pol:gorontalo",
    "status_reason": null,
    "reviewed": "2026-12-24"
+  },
+  {
+   "id": "wd:Q89382740",
+   "names": [
+    {
+     "text": "Kerajaan Tojo",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q89382740",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:tojo"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "wd:Q96386468",
@@ -10738,6 +11499,58 @@
    "reviewed": null
   },
   {
+   "id": "wd:Q109439274",
+   "names": [
+    {
+     "text": "Kerajaan Barru",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q109439274",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:barru"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q109440118",
+   "names": [
+    {
+     "text": "Kerajaan Sawitto",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q109440118",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:sawitto"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "wd:Q109440233",
    "names": [
     {
@@ -10785,6 +11598,32 @@
    "status_ref": "pol:gianyar",
    "status_reason": null,
    "reviewed": "2026-12-24"
+  },
+  {
+   "id": "wd:Q109442112",
+   "names": [
+    {
+     "text": "Kerajaan Alitta",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q109442112",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:alitta"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "wd:Q112963228",
@@ -10864,6 +11703,36 @@
     "seed:salawati"
    ],
    "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q115568087",
+   "names": [
+    {
+     "text": "Manganitu Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Manganitu",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q115568087",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:manganitu"
+   ],
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
@@ -10983,6 +11852,66 @@
    ],
    "seed_refs": [],
    "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q121535142",
+   "names": [
+    {
+     "text": "Binuang Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Binuang",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q121535142",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:binuang"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q121535896",
+   "names": [
+    {
+     "text": "Binuang Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Binuang",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q121535896",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:binuang"
+   ],
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
@@ -11340,6 +12269,36 @@
    ],
    "seed_refs": [],
    "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q135269755",
+   "names": [
+    {
+     "text": "Lore Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Lore",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q135269755",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:lore"
+   ],
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,

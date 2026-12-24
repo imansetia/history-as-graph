@@ -5,21 +5,21 @@ Dihasilkan oleh `python -m hag.registry.coverage`; jangan diedit tangan. Data me
 **Sel menghitung kemungkinan keberadaan. Satu polity bisa muncul di banyak abad, jadi sel tidak boleh dijumlahkan.**
 
 - Entri terverifikasi: 75, termasuk 47 tanpa rentang tanggal lengkap.
-- Kandidat belum diputuskan: 205, termasuk 128 tanpa rentang tanggal lengkap.
+- Kandidat belum diputuskan: 240, termasuk 163 tanpa rentang tanggal lengkap.
 
 ## Status kandidat
 | Status | Jumlah |
 | --- | --- |
-| `unreviewed` | 205 |
+| `unreviewed` | 240 |
 | `promoted` | 75 |
 | `duplicate` | 9 |
-| `rejected` | 34 |
+| `rejected` | 36 |
 | `reference` | 5 |
 
 ## Tingkat kedalaman
 | Tingkat | Jumlah |
 | --- | --- |
-| 0 (kandidat belum diputuskan) | 205 |
+| 0 (kandidat belum diputuskan) | 240 |
 | 1 | 75 |
 
 ## Matriks wilayah × abad
@@ -31,23 +31,37 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 | jawa | · | · | 0 / 1 | 0 / 1 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 6 | 0 / 4 | 1 / 4 | 1 / 2 | 1 / 4 | 1 / 6 | 0 / 3 | 0 / 5 | 0 / 4 | 0 / 3 | 0 / 4 |
 | bali-nusa-tenggara | · | · | · | · | · | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 2 / 0 | 2 / 0 | 1 / 0 | 1 / 0 | 4 / 0 | 3 / 0 | 3 / 0 | 3 / 0 | 32 / 17 |
 | kalimantan | · | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 1 / 2 | 1 / 2 | 1 / 4 | 1 / 5 | 1 / 8 | 1 / 8 | 1 / 6 | 0 / 9 |
-| sulawesi | · | · | · | · | · | · | · | · | · | · | 3 / 0 | 9 / 0 | 12 / 0 | 14 / 0 | 16 / 0 | 17 / 0 | 18 / 0 | 15 / 0 | 13 / 3 |
+| sulawesi | · | · | · | · | · | · | · | · | · | · | 3 / 0 | 9 / 0 | 12 / 0 | 14 / 0 | 16 / 0 | 17 / 0 | 18 / 0 | 15 / 0 | 13 / 38 |
 | maluku-papua | · | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 1 | 2 / 11 |
 | perbatasan | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 3 | 0 / 5 | 0 / 4 | 0 / 4 | 0 / 4 | 0 / 3 | · |
 | belum ditentukan | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 4 | 0 / 4 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 5 | 0 / 7 | 0 / 7 | 0 / 6 | 0 / 10 | 0 / 15 | 0 / 17 | 0 / 14 | 0 / 78 |
 
 ## Benih yang belum ditemukan di Wikidata atau Cliopatria
 - Amabi (`seed:amabi`, bali-nusa-tenggara)
+- Atinggola (`seed:atinggola`, sulawesi)
 - Banda (`seed:banda`, maluku-papua)
+- Bintauna (`seed:bintauna`, sulawesi)
+- Boalemo (`seed:boalemo`, sulawesi)
+- Bolaang Itang (`seed:bolaang-itang`, sulawesi)
+- Bolaang Uki (`seed:bolaang-uki`, sulawesi)
+- Cenrana (`seed:cenrana`, sulawesi)
+- Cina (Sulawesi Selatan) (`seed:cina-sulawesi-selatan`, sulawesi)
 - Fatuaruin (`seed:fatuaruin`, bali-nusa-tenggara)
 - Haitimuk (`seed:haitimuk`, bali-nusa-tenggara)
 - Harneno (`seed:harneno`, bali-nusa-tenggara)
 - Kadiri (Lombok) (`seed:kadiri-lombok`, bali-nusa-tenggara)
+- Kaidipang (`seed:kaidipang`, sulawesi)
 - Kampar (`seed:kampar`, sumatra)
 - Kei (`seed:kei`, maluku-papua)
+- Kendahe (`seed:kendahe`, sulawesi)
+- Kulawi (`seed:kulawi`, sulawesi)
 - Lamaknen (`seed:lamaknen`, bali-nusa-tenggara)
 - Lamaksanulu (`seed:lamaksanulu`, bali-nusa-tenggara)
+- Letta (`seed:letta`, sulawesi)
+- Majene (`seed:majene`, sulawesi)
 - Makir (`seed:makir`, bali-nusa-tenggara)
+- Malusetasi (`seed:malusetasi`, sulawesi)
+- Mamuju (`seed:mamuju`, sulawesi)
 - Mande'u (`seed:mande-u`, bali-nusa-tenggara)
 - Mataram (Lombok) (`seed:mataram-lombok`, bali-nusa-tenggara)
 - Maukatar (`seed:maukatar`, bali-nusa-tenggara)
@@ -56,15 +70,22 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 - Obi (`seed:obi`, maluku-papua)
 - Onin (`seed:onin-fakfak`, maluku-papua)
 - Pagutan (`seed:pagutan`, bali-nusa-tenggara)
+- Pambauang (`seed:pambauang`, sulawesi)
 - Pane (`seed:pane`, sumatra)
 - Raja Ampat (`seed:raja-ampat`, maluku-papua)
-- Sangir (`seed:sangir`, sulawesi)
 - Sengkongo (`seed:sengkongo`, bali-nusa-tenggara)
 - Seram (`seed:seram`, maluku-papua)
+- Sigi-Dolo (`seed:sigi-dolo`, sulawesi)
 - Silawan (`seed:silawan`, bali-nusa-tenggara)
+- Soppengriaja (`seed:soppengriaja`, sulawesi)
 - Sorbian (`seed:sorbian`, bali-nusa-tenggara)
+- Tabukan (`seed:tabukan`, sulawesi)
 - Taebenu (`seed:taebenu`, bali-nusa-tenggara)
-- Talaud (`seed:talaud`, sulawesi)
+- Tahuna (`seed:tahuna`, sulawesi)
+- Tanete (`seed:tanete`, sulawesi)
+- Tappalang (`seed:tappalang`, sulawesi)
+- Tolitoli (`seed:tolitoli`, sulawesi)
+- Unauna (`seed:unauna`, sulawesi)
 - Waigeo (`seed:waigeo`, maluku-papua)
 
 ## Kelompok yang belum diaudit
@@ -83,6 +104,7 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 - Timor (bali-nusa-tenggara)
 - Kepulauan sekitar Nusa Tenggara (bali-nusa-tenggara)
 - Kalimantan sungai/pedalaman lain (kalimantan)
+- Talaud (sulawesi)
 - Toraja (sulawesi)
 - Sulawesi tengah/tenggara (sulawesi)
 - Papua pesisir lain (maluku-papua)
@@ -92,7 +114,9 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 - Pasifik terkait (perbatasan)
 
 ## Benih dengan beberapa kandidat
+- Banawa: Kerajaan Banawa (`wd:Q25459950`), benawa (`wd:Q65923803`)
 - Berau: Sultanate of Bulungan (`wd:Q3503548`), Kesultanan Berau (`wd:Q12491395`)
+- Binuang: Binuang Kingdom (`wd:Q121535142`), Binuang Kingdom (`wd:Q121535896`)
 - Demak: Sultanate of Demak (`wd:Q49322`), kerajaan demak (`wd:Q20581158`)
 - Jailolo: Kesultanan Jailolo (`wd:Q56229013`), Sultanate of Jailolo (`wd:Q98115359`)
 - Jambi: Jambi Sultanate (`wd:Q1679856`), Melayu (`wd:Q3112053`)
@@ -111,7 +135,9 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 ## Usulan duplikat
 Hanya usulan berdasarkan nama atau QID yang sama; penggabungan diputuskan manusia.
 
+- banawa: Kerajaan Banawa (`wd:Q25459950`), benawa (`wd:Q65923803`)
 - berau: Sultanate of Bulungan (`wd:Q3503548`), Kesultanan Berau (`wd:Q12491395`)
+- binuang: Binuang Kingdom (`wd:Q121535142`), Binuang Kingdom (`wd:Q121535896`)
 - demak: Sultanate of Demak (`wd:Q49322`), kerajaan demak (`wd:Q20581158`)
 - jailolo: Kesultanan Jailolo (`wd:Q56229013`), Sultanate of Jailolo (`wd:Q98115359`)
 - jambi: Jambi Sultanate (`wd:Q1679856`), Melayu (`wd:Q3112053`)
