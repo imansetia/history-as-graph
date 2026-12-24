@@ -15,9 +15,9 @@
   "license": "CC0",
   "counts": {
    "class": 207,
-   "name": 731,
-   "excluded": 39,
-   "items": 888
+   "name": 762,
+   "excluded": 42,
+   "items": 919
   }
  },
  "items": [
@@ -2097,7 +2097,6 @@
      "Gorontalo Regency"
     ],
     "id": [
-     "Kab. Gorontalo",
      "Kabupaten Gorontalo",
      "Daerah Tingkat II Gorontalo"
     ]
@@ -4759,6 +4758,28 @@
    ]
   },
   {
+   "qid": "Q451677",
+   "redirected_from": [],
+   "labels": {
+    "en": "Amabi",
+    "id": "Kerajaan Amabi"
+   },
+   "aliases": {},
+   "p31": [
+    "Q1642488"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": {
+    "time": "+1917-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "coord": null,
+   "found_by": [
+    "name:seed:amabi"
+   ]
+  },
+  {
    "qid": "Q454548",
    "redirected_from": [],
    "labels": {
@@ -5163,6 +5184,32 @@
    ]
   },
   {
+   "qid": "Q714573",
+   "redirected_from": [],
+   "labels": {
+    "en": "Makira",
+    "id": "Makira"
+   },
+   "aliases": {
+    "en": [
+     "San Cristobal"
+    ]
+   },
+   "p31": [
+    "Q23442"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    161.82805555556,
+    -10.551111111111
+   ],
+   "found_by": [
+    "name:seed:makir"
+   ]
+  },
+  {
    "qid": "Q734024",
    "redirected_from": [],
    "labels": {
@@ -5322,6 +5369,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:sanggar"
    ]
   },
@@ -6039,6 +6087,31 @@
    ]
   },
   {
+   "qid": "Q1116700",
+   "redirected_from": [],
+   "labels": {
+    "en": "Makira-Ulawa Province",
+    "id": "Provinsi Makira-Ulawa"
+   },
+   "aliases": {},
+   "p31": [
+    "Q1025116"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+1981-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "end": null,
+   "coord": [
+    161.78517,
+    -10.55751
+   ],
+   "found_by": [
+    "name:seed:makir"
+   ]
+  },
+  {
    "qid": "Q1130350",
    "redirected_from": [],
    "labels": {
@@ -6600,6 +6673,37 @@
    ]
   },
   {
+   "qid": "Q1642069",
+   "redirected_from": [],
+   "labels": {
+    "en": "Lamaknen",
+    "id": "Lamaknen"
+   },
+   "aliases": {
+    "en": [
+     "Lamakmen",
+     "Lamaknen District"
+    ],
+    "id": [
+     "Lamaknen, Belu",
+     "Kecamatan Lamaknen"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    125.10318993284831,
+    -9.094765457168116
+   ],
+   "found_by": [
+    "name:seed:lamaknen"
+   ]
+  },
+  {
    "qid": "Q1658411",
    "redirected_from": [],
    "labels": {
@@ -6741,6 +6845,28 @@
     "candidate",
     "class",
     "name:seed:jambi"
+   ]
+  },
+  {
+   "qid": "Q1718757",
+   "redirected_from": [],
+   "labels": {
+    "en": "Maucatar administrative post",
+    "id": "Maucatar"
+   },
+   "aliases": {},
+   "p31": [
+    "Q1512109"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    125.23333333333,
+    -9.2166666666667
+   ],
+   "found_by": [
+    "name:seed:maukatar"
    ]
   },
   {
@@ -10107,6 +10233,36 @@
    ]
   },
   {
+   "qid": "Q4199314",
+   "redirected_from": [],
+   "labels": {
+    "en": "East Amabi Oefeto",
+    "id": "Amabi Oefeto Timur"
+   },
+   "aliases": {
+    "en": [
+     "East Amabi Oefeto District"
+    ],
+    "id": [
+     "Amabi Oefeto Timur, Kupang",
+     "Kecamatan Amabi Oefeto Timur"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.11674007125124,
+    -10.086758379697926
+   ],
+   "found_by": [
+    "name:seed:amabi"
+   ]
+  },
+  {
    "qid": "Q4200388",
    "redirected_from": [],
    "labels": {
@@ -10533,6 +10689,59 @@
    ]
   },
   {
+   "qid": "Q4645658",
+   "redirected_from": [],
+   "labels": {
+    "en": "South Lamaknen",
+    "id": "Lamaknen Selatan"
+   },
+   "aliases": {
+    "en": [
+     "Lamakmen Selatan",
+     "South Lamaknen District"
+    ],
+    "id": [
+     "Lamaknen Selatan, Belu",
+     "Kecamatan Lamaknen Selatan"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    125.16222222,
+    -9.14055556
+   ],
+   "found_by": [
+    "name:seed:lamaknen"
+   ]
+  },
+  {
+   "qid": "Q4738985",
+   "redirected_from": [],
+   "labels": {
+    "en": "Amabie",
+    "id": "Amabie"
+   },
+   "aliases": {},
+   "p31": [
+    "Q15773317",
+    "Q2927074",
+    "Q386208",
+    "Q503186"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:amabi"
+   ]
+  },
+  {
    "qid": "Q4739518",
    "redirected_from": [],
    "labels": {
@@ -10551,6 +10760,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:amanatun"
    ]
   },
@@ -12912,6 +13122,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:sanggar"
    ]
   },
@@ -14426,6 +14637,96 @@
    ]
   },
   {
+   "qid": "Q12502017",
+   "redirected_from": [],
+   "labels": {
+    "en": "Pagutan",
+    "id": "Pagutan"
+   },
+   "aliases": {
+    "en": [
+     "Desa Pagutan"
+    ],
+    "id": [
+     "Pagutan, Arjosari, Pacitan",
+     "Desa Pagutan",
+     "Pagutan, Arjo Sari, Pacitan"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    111.16222222222,
+    -8.1425
+   ],
+   "found_by": [
+    "name:seed:pagutan"
+   ]
+  },
+  {
+   "qid": "Q12502018",
+   "redirected_from": [],
+   "labels": {
+    "en": "Pagutan",
+    "id": "Pagutan"
+   },
+   "aliases": {
+    "en": [
+     "Desa Pagutan"
+    ],
+    "id": [
+     "Desa Pagutan",
+     "Pagutan, Batukliang, Lombok Tengah",
+     "Pagutan, Batu Kliang, Lombok Tengah"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    116.27777777778,
+    -8.6363888888889
+   ],
+   "found_by": [
+    "name:seed:pagutan"
+   ]
+  },
+  {
+   "qid": "Q12502021",
+   "redirected_from": [],
+   "labels": {
+    "en": "Pagutan",
+    "id": "Pagutan"
+   },
+   "aliases": {
+    "id": [
+     "Kelurahan Pagutan",
+     "Pagutan, Manyaran, Wonogiri",
+     "Pagutan"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    110.79138888889,
+    -7.8288888888889
+   ],
+   "found_by": [
+    "name:seed:pagutan"
+   ]
+  },
+  {
    "qid": "Q12502027",
    "redirected_from": [],
    "labels": {
@@ -14778,6 +15079,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:sanggar"
    ]
   },
@@ -16234,6 +16536,61 @@
    ]
   },
   {
+   "qid": "Q14627714",
+   "redirected_from": [],
+   "labels": {
+    "en": "Fatuaruin",
+    "id": "Fatuaruin"
+   },
+   "aliases": {
+    "id": [
+     "Fatuaruin, Sasitamean, Malaka",
+     "Desa Fatuaruin",
+     "Fatuaruin, Sasita Mean, Malaka"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.824,
+    -9.529
+   ],
+   "found_by": [
+    "name:seed:fatuaruin"
+   ]
+  },
+  {
+   "qid": "Q14630535",
+   "redirected_from": [],
+   "labels": {
+    "en": "Haitimuk",
+    "id": "Haitimuk"
+   },
+   "aliases": {
+    "id": [
+     "Haitimuk, Weliman, Malaka",
+     "Desa Haitimuk"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.854,
+    -9.611
+   ],
+   "found_by": [
+    "name:seed:haitimuk"
+   ]
+  },
+  {
    "qid": "Q14630786",
    "redirected_from": [],
    "labels": {
@@ -16358,6 +16715,33 @@
    ],
    "found_by": [
     "name:seed:lidak"
+   ]
+  },
+  {
+   "qid": "Q14640538",
+   "redirected_from": [],
+   "labels": {
+    "en": "Makir",
+    "id": "Makir"
+   },
+   "aliases": {
+    "id": [
+     "Makir, Lamaknen, Belu",
+     "Desa Makir"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    125.167,
+    -9.044
+   ],
+   "found_by": [
+    "name:seed:makir"
    ]
   },
   {
@@ -16561,6 +16945,34 @@
    ],
    "found_by": [
     "name:seed:serdang"
+   ]
+  },
+  {
+   "qid": "Q14724468",
+   "redirected_from": [],
+   "labels": {
+    "en": "Silawan",
+    "id": "Silawan"
+   },
+   "aliases": {
+    "id": [
+     "Desa Silawan",
+     "Silawan, Tasifeto Timur, Belu"
+    ]
+   },
+   "p31": [
+    "Q26211545",
+    "Q902814"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.928,
+    -8.987
+   ],
+   "found_by": [
+    "name:seed:silawan"
    ]
   },
   {
@@ -17395,6 +17807,24 @@
    ]
   },
   {
+   "qid": "Q18222843",
+   "redirected_from": [],
+   "labels": {
+    "en": "Makir"
+   },
+   "aliases": {},
+   "p31": [
+    "Q20643955"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:makir"
+   ]
+  },
+  {
    "qid": "Q18429384",
    "redirected_from": [],
    "labels": {
@@ -17466,6 +17896,24 @@
     "candidate",
     "class",
     "name:seed:tallo"
+   ]
+  },
+  {
+   "qid": "Q18693119",
+   "redirected_from": [],
+   "labels": {
+    "en": "Amabiliidae"
+   },
+   "aliases": {},
+   "p31": [
+    "Q16521"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:amabi"
    ]
   },
   {
@@ -18081,6 +18529,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:tambora"
    ]
   },
@@ -18117,6 +18566,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:sanggar"
    ]
   },
@@ -18376,6 +18826,30 @@
    ],
    "found_by": [
     "name:seed:kampar"
+   ]
+  },
+  {
+   "qid": "Q22704832",
+   "redirected_from": [],
+   "labels": {
+    "en": "Amabile",
+    "id": "Amabile"
+   },
+   "aliases": {
+    "en": [
+     "Amabile (given name)",
+     "Amabile (first name)"
+    ]
+   },
+   "p31": [
+    "Q202444"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:amabi"
    ]
   },
   {
@@ -18745,6 +19219,66 @@
    ]
   },
   {
+   "qid": "Q24573643",
+   "redirected_from": [],
+   "labels": {
+    "en": "Taebenu",
+    "id": "Taebenu"
+   },
+   "aliases": {
+    "en": [
+     "Taebenu District"
+    ],
+    "id": [
+     "Taebenu, Kupang",
+     "Kecamatan Taebenu"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    123.70460615085578,
+    -10.213009841129331
+   ],
+   "found_by": [
+    "name:seed:taebenu"
+   ]
+  },
+  {
+   "qid": "Q24573796",
+   "redirected_from": [],
+   "labels": {
+    "en": "Amabi Oefeto",
+    "id": "Amabi Oefeto"
+   },
+   "aliases": {
+    "en": [
+     "Amabi Oefeto District"
+    ],
+    "id": [
+     "Amabi Oefeto, Kupang",
+     "Kecamatan Amabi Oefeto"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    123.8964576614121,
+    -10.172472489449724
+   ],
+   "found_by": [
+    "name:seed:amabi"
+   ]
+  },
+  {
    "qid": "Q24578250",
    "redirected_from": [],
    "labels": {
@@ -18807,6 +19341,62 @@
    ],
    "found_by": [
     "name:seed:pontianak"
+   ]
+  },
+  {
+   "qid": "Q24612146",
+   "redirected_from": [],
+   "labels": {
+    "en": "Pagutan",
+    "id": "Pagutan"
+   },
+   "aliases": {
+    "id": [
+     "Kelurahan Pagutan",
+     "Pagutan, Mataram, Mataram",
+     "Pagutan"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    116.11583333333,
+    -8.6108333333333
+   ],
+   "found_by": [
+    "name:seed:pagutan"
+   ]
+  },
+  {
+   "qid": "Q24612738",
+   "redirected_from": [],
+   "labels": {
+    "en": "West Pagutan",
+    "id": "Pagutan Barat"
+   },
+   "aliases": {
+    "id": [
+     "Kelurahan Pagutan Barat",
+     "Pagutan Barat, Mataram, Mataram",
+     "Pagutan Barat"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    116.10721435621167,
+    -8.609158835257093
+   ],
+   "found_by": [
+    "name:seed:pagutan"
    ]
   },
   {
@@ -19649,6 +20239,7 @@
    },
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:badung"
    ]
   },
@@ -19688,6 +20279,34 @@
    "found_by": [
     "candidate",
     "class"
+   ]
+  },
+  {
+   "qid": "Q25634252",
+   "redirected_from": [],
+   "labels": {
+    "en": "Makiri",
+    "id": "Makiri"
+   },
+   "aliases": {
+    "id": [
+     "Kampung Makiri",
+     "Makiri, Aifat Timur Selatan, Maybrat",
+     "Desa Makiri"
+    ]
+   },
+   "p31": [
+    "Q12488913"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    132.54930470045167,
+    -1.719170956792787
+   ],
+   "found_by": [
+    "name:seed:makir"
    ]
   },
   {
@@ -20540,6 +21159,25 @@
    ]
   },
   {
+   "qid": "Q27042702",
+   "redirected_from": [],
+   "labels": {
+    "en": "Amabile",
+    "id": "Amabile"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:amabi"
+   ]
+  },
+  {
    "qid": "Q27258383",
    "redirected_from": [],
    "labels": {
@@ -20734,6 +21372,27 @@
    ]
   },
   {
+   "qid": "Q31812121",
+   "redirected_from": [],
+   "labels": {
+    "en": "Makir"
+   },
+   "aliases": {},
+   "p31": [
+    "Q486972"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.30416666667,
+    7.0308333333333
+   ],
+   "found_by": [
+    "name:seed:makir"
+   ]
+  },
+  {
    "qid": "Q32164489",
    "redirected_from": [],
    "labels": {
@@ -20748,6 +21407,35 @@
    "found_by": [
     "candidate",
     "name:seed:galuh"
+   ]
+  },
+  {
+   "qid": "Q32253640",
+   "redirected_from": [],
+   "labels": {
+    "en": "Makirikiri Scenic Reserve"
+   },
+   "aliases": {
+    "en": [
+     "Makirikiri Reserve"
+    ]
+   },
+   "p31": [
+    "Q62059246",
+    "Q63248569"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": {
+    "time": "+2023-03-07T00:00:00Z",
+    "precision": 11
+   },
+   "coord": [
+    176.094,
+    -40.229
+   ],
+   "found_by": [
+    "name:seed:makir"
    ]
   },
   {
@@ -20949,6 +21637,24 @@
    "found_by": [
     "candidate",
     "name:seed:pahang"
+   ]
+  },
+  {
+   "qid": "Q50701031",
+   "redirected_from": [],
+   "labels": {
+    "en": "Amabilia"
+   },
+   "aliases": {},
+   "p31": [
+    "Q16521"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:amabi"
    ]
   },
   {
@@ -22126,6 +22832,25 @@
    ]
   },
   {
+   "qid": "Q63486104",
+   "redirected_from": [],
+   "labels": {
+    "en": "Amabili",
+    "id": "Amabili"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:amabi"
+   ]
+  },
+  {
    "qid": "Q65037197",
    "redirected_from": [],
    "labels": {
@@ -22175,6 +22900,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:bangli"
    ]
   },
@@ -22332,6 +23058,24 @@
    "coord": null,
    "found_by": [
     "name:seed:sunda"
+   ]
+  },
+  {
+   "qid": "Q69986775",
+   "redirected_from": [],
+   "labels": {
+    "en": "Silawan Branch Post Office"
+   },
+   "aliases": {},
+   "p31": [
+    "Q61443690"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:silawan"
    ]
   },
   {
@@ -23331,6 +24075,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:gianyar"
    ]
   },
@@ -24438,6 +25183,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:tabanan"
    ]
   },
@@ -24565,6 +25311,45 @@
    "found_by": [
     "candidate",
     "class"
+   ]
+  },
+  {
+   "qid": "Q137611953",
+   "redirected_from": [],
+   "labels": {
+    "es": "Mande usted, señor presidente"
+   },
+   "aliases": {},
+   "p31": [
+    "Q47461344"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+2024-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:mande-u"
+   ]
+  },
+  {
+   "qid": "Q137614334",
+   "redirected_from": [],
+   "labels": {
+    "es": "Mande usted, señor presidente"
+   },
+   "aliases": {},
+   "p31": [
+    "Q3331189"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:mande-u"
    ]
   },
   {

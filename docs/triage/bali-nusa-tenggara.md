@@ -1,11 +1,11 @@
 # Triase Bali–Nusa Tenggara (R2-02, percontohan)
 
-Terakhir diperbarui: 2026-12-24, setelah audit R2-00..02 dan D-14. Kandidat diperiksa: 48, yaitu 29 pada putaran pertama
-(12 sudah punya wilayah: 11 Bali–Nusa Tenggara dan 1 perbatasan; 17 tanpa wilayah), ditambah Wehali dan kandidat dari 15 benih baru.
+Terakhir diperbarui: 2026-12-24, setelah audit R2-00..02 dan D-14. Kandidat diperiksa: 49, yaitu 29 pada putaran pertama
+(12 sudah punya wilayah: 11 Bali–Nusa Tenggara dan 1 perbatasan; 17 tanpa wilayah), ditambah Wehali kandidat dari 15 benih baru, dan Belu Tasifeto (D-15).
 
 | Keputusan | Jumlah |
 |---|---|
-| Naik ke Tingkat 1 | 36 |
+| Naik ke Tingkat 1 | 37 |
 | Duplikat | 4 |
 | Ditolak | 6 |
 | Belum cukup sumber | 2 |
@@ -51,6 +51,7 @@ Klungkung sudah diproses di R1-05.
 | Dirma (`pol:dirma`) | `principality` | – | 1915 | `confirmed` | hagerdal-timor, therik |
 | Jenilu (`pol:jenilu`) | `principality` | – | 1914 | `confirmed` | hagerdal-timor, therik |
 | Lidak (`pol:lidak`) | `principality` | – | 1913–1914 | `confirmed` | hagerdal-timor, therik |
+| Belu Tasifeto (`pol:belu-tasifeto`) | `other` | 1916 | – | `confirmed` | therik |
 
 `–` berarti belum bersumber dan tercatat di `gaps`. Sitasi lengkap ada di `data/registry/polities.json`.
 
@@ -78,21 +79,21 @@ Klungkung sudah diproses di R1-05.
 | Sorbian (`seed:sorbian`) | Hägerdal memakai Sorbian terutama sebagai nama kawasan di utara Timor Barat yang kemudian disebut Amfoan (hlm. 76-77 dan 102-103); belum jelas apakah polity |
 | Noimuti (`wd:Q1995514`) | Hägerdal (hlm. 356 dan 370): desa dataran tinggi yang bergantung pada Sonbai, lalu pusat perlawanan setelah 1749; belum jelas apakah polity tersendiri |
 
-## Usulan benih baru (putaran kedua)
-Disebut sumber yang dibaca, tetapi belum ada di registri. **Belum ditambahkan; menunggu pemilik (Q-14).**
+## Antrean putaran kedua (D-15)
+Sudah menjadi benih dan kandidat, **belum ditriase**. Tidak satu pun ditemukan di Wikidata sebagai polity.
 
-| Kelompok | Usulan benih | Sumber |
+| Kelompok | Benih | Sumber |
 |---|---|---|
 | Lombok | Kadiri, Pagutan, Sengkongo, Mataram (Lombok) | Hägerdal, Candrasangkala, hlm. 159-164 dan 203 |
 | Timor | Amabi, Taebenu | Hägerdal, Lords of the Land |
 | Belu | Fatuaruin, Haitimuk, Harneno, Lamaknen, Lamaksanulu, Makir, Mande'u, Maukatar, Silawan | Therik, hlm. 24 |
 
-Swapraja gabungan bentukan Belanda (Kakuluk Mesak, Belu Tasifeto, Malaka, Belu) belum diusulkan; perlu diputuskan apakah termasuk pemerintahan kolonial (D-13).
+Belu Tasifeto masuk registri sebagai swapraja gabungan berpemerintahan lokal (D-15). Kakuluk Mesak, Malaka, dan Belu menunggu keputusan pemilik (Q-15).
 
 Belum diaudit: Sumba, Flores selain Larantuka, Sikka, dan Manggarai, serta Rote, Sabu, Solor, dan Alor.
 
 ## Keterbatasan
-- 31 dari 36 entri belum punya rentang tanggal lengkap (12 tanpa tahun sama sekali), jadi tampil di kolom "tanpa tanggal".
+- 32 dari 37 entri belum punya rentang tanggal lengkap (12 tanpa tahun sama sekali), jadi tampil di kolom "tanpa tanggal".
 - Akhir domain di Belu adalah tahun penggabungan administratif ke swapraja yang lebih besar; penguasanya sering tetap ada sebagai kepala distrik.
 - Farram dan Suwitha tidak dapat diunduh langsung; angka dari Farram hlm. 10 dan 58 mengikuti pembacaan auditor.
 - Buku Hägerdal tentang Timor dibaca lewat teks OCR di archive.org.

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "origin": "Dokumen pemilik: Registri Lengkap Kerajaan dan Polity Nusantara, bagian 5 (22 Des 2026); 15 benih Bali–Nusa Tenggara dari docs/triage/bali-nusa-tenggara.md (D-14)",
+  "origin": "Dokumen pemilik: Registri Lengkap Kerajaan dan Polity Nusantara, bagian 5 (22 Des 2026); 31 benih Bali–Nusa Tenggara dari docs/triage/bali-nusa-tenggara.md (D-14, D-15)",
   "note": "Benih audit, bukan daftar final dan bukan klaim terverifikasi"
  },
  "seeds": [
@@ -502,6 +502,118 @@
    "id": "seed:sorbian",
    "kind": "polity",
    "name": "Sorbian",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:kadiri-lombok",
+   "kind": "polity",
+   "name": "Kadiri (Lombok)",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:pagutan",
+   "kind": "polity",
+   "name": "Pagutan",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:sengkongo",
+   "kind": "polity",
+   "name": "Sengkongo",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:mataram-lombok",
+   "kind": "polity",
+   "name": "Mataram (Lombok)",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:amabi",
+   "kind": "polity",
+   "name": "Amabi",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:taebenu",
+   "kind": "polity",
+   "name": "Taebenu",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:fatuaruin",
+   "kind": "polity",
+   "name": "Fatuaruin",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:haitimuk",
+   "kind": "polity",
+   "name": "Haitimuk",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:harneno",
+   "kind": "polity",
+   "name": "Harneno",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:lamaknen",
+   "kind": "polity",
+   "name": "Lamaknen",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:lamaksanulu",
+   "kind": "polity",
+   "name": "Lamaksanulu",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:makir",
+   "kind": "polity",
+   "name": "Makir",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:mande-u",
+   "kind": "polity",
+   "name": "Mande'u",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:maukatar",
+   "kind": "polity",
+   "name": "Maukatar",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:silawan",
+   "kind": "polity",
+   "name": "Silawan",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:belu-tasifeto",
+   "kind": "polity",
+   "name": "Belu Tasifeto",
    "variants": [],
    "region": "bali-nusa-tenggara"
   },

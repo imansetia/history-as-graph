@@ -2541,6 +2541,59 @@
    ],
    "notes": null,
    "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:belu-tasifeto",
+   "level": 1,
+   "name": "Belu Tasifeto",
+   "names": [
+    {
+     "text": "Belu Tasifeto",
+     "lang": "en",
+     "source": "src:therik"
+    },
+    {
+     "text": "Tasifeto",
+     "lang": "en",
+     "source": "src:therik"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "other",
+   "type_notes": "Swapraja gabungan berpemerintahan lokal, bukan kerajaan tunggal; penguasa pertamanya Jozef da Costa dari Jenilu.",
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1916,
+    "latest": 1916,
+    "precision": "year",
+    "source": "src:therik",
+    "note": "Therik: dibentuk pada 1916 dari gabungan domain Belu utara; pembagiannya disahkan 22 Februari 1917."
+   },
+   "end": null,
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:therik",
+     "citation": "Tom Therik, Wehali: The Female Land. Traditions of a Timorese Ritual Centre, ANU Press.",
+     "url": "https://press-files.anu.edu.au/downloads/press/n9794/pdf/book.pdf",
+     "locator": "Hlm. 24-29",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    }
+   ],
+   "gaps": [
+    "end"
+   ],
+   "notes": "Konteks kolonial: dibentuk lewat kebijakan Belanda untuk mengurangi jumlah domain, bekerja sama dengan penguasa setempat (D-15). Pendahulunya tetap entri terpisah: Lidak, Jenilu, dan Naitimu (sebelumnya tergabung dalam Kakuluk Mesak), Fialaran, serta Lamaknen, Makir, dan Lamaksanulu yang masih kandidat. Dilebur ke swapraja Belu dengan keputusan 28 November 1924, muncul lagi pada masa Jepang (1942-1945), dan berlanjut di bawah pemerintah Indonesia; tahun akhirnya belum bersumber. Berbeda dari Kerajaan Tasifeto di Wikipedia Indonesia, yang merujuk ke Fialaran.",
+   "audited": "2026-12-24"
   }
  ]
 }

@@ -1,6 +1,31 @@
 {
  "candidates": [
   {
+   "id": "seed:amabi",
+   "names": [
+    {
+     "text": "Amabi",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:amabi"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:amanuban",
    "names": [
     {
@@ -49,6 +74,31 @@
    "status_ref": null,
    "status_reason": null,
    "reviewed": null
+  },
+  {
+   "id": "seed:belu-tasifeto",
+   "names": [
+    {
+     "text": "Belu Tasifeto",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:belu-tasifeto"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "promoted",
+   "status_ref": "pol:belu-tasifeto",
+   "status_reason": null,
+   "reviewed": "2026-12-24"
   },
   {
    "id": "seed:biboki",
@@ -101,6 +151,81 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "seed:fatuaruin",
+   "names": [
+    {
+     "text": "Fatuaruin",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:fatuaruin"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:haitimuk",
+   "names": [
+    {
+     "text": "Haitimuk",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:haitimuk"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:harneno",
+   "names": [
+    {
+     "text": "Harneno",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:harneno"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:jenilu",
    "names": [
     {
@@ -124,6 +249,31 @@
    "status_ref": "pol:jenilu",
    "status_reason": null,
    "reviewed": "2026-12-24"
+  },
+  {
+   "id": "seed:kadiri-lombok",
+   "names": [
+    {
+     "text": "Kadiri (Lombok)",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:kadiri-lombok"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "seed:kampar",
@@ -201,6 +351,56 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "seed:lamaknen",
+   "names": [
+    {
+     "text": "Lamaknen",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:lamaknen"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:lamaksanulu",
+   "names": [
+    {
+     "text": "Lamaksanulu",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:lamaksanulu"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:langko",
    "names": [
     {
@@ -249,6 +449,106 @@
    "status_ref": "pol:lidak",
    "status_reason": null,
    "reviewed": "2026-12-24"
+  },
+  {
+   "id": "seed:makir",
+   "names": [
+    {
+     "text": "Makir",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:makir"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:mande-u",
+   "names": [
+    {
+     "text": "Mande'u",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:mande-u"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:mataram-lombok",
+   "names": [
+    {
+     "text": "Mataram (Lombok)",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:mataram-lombok"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:maukatar",
+   "names": [
+    {
+     "text": "Maukatar",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:maukatar"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "seed:medang",
@@ -355,6 +655,31 @@
    "reviewed": null
   },
   {
+   "id": "seed:pagutan",
+   "names": [
+    {
+     "text": "Pagutan",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:pagutan"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:pane",
    "names": [
     {
@@ -430,6 +755,31 @@
    "reviewed": null
   },
   {
+   "id": "seed:sengkongo",
+   "names": [
+    {
+     "text": "Sengkongo",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:sengkongo"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:seram",
    "names": [
     {
@@ -446,6 +796,31 @@
     "seed:seram"
    ],
    "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:silawan",
+   "names": [
+    {
+     "text": "Silawan",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:silawan"
+   ],
+   "region_guess": "bali-nusa-tenggara",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
@@ -503,6 +878,31 @@
    "status_ref": "pol:tabanan",
    "status_reason": null,
    "reviewed": "2026-12-24"
+  },
+  {
+   "id": "seed:taebenu",
+   "names": [
+    {
+     "text": "Taebenu",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:taebenu"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "seed:talaud",
