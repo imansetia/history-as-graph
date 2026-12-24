@@ -30,5 +30,5 @@
   23 Des 2026):** benih polity `seed:sumbawa` ditambahkan; `group:sumbawa` tetap ada untuk polity lain di pulau itu.
 - ~~Q-12 (audit S-12) Negara modern dan kekuasaan luar di antrean kandidat.~~ **Terjawab (pemilik, 24 Des 2026): D-13.** Diterapkan pada
   16 kandidat: 10 `rejected`, 5 `reference`, Federasi Malaya tetap `unreviewed` dengan catatan.
-- Q-13 Usulan 15 benih baru dari percontohan Bali–Nusa Tenggara (daftar di `docs/triage/bali-nusa-tenggara.md`), nasib benih `Warmadewa`
-  (dinasti, bukan nama polity), dan usul menolak `wd:Q12491027` "Kerajaan Bali" karena istilah payung. Menunggu pemilik.
+- ~~Q-13 Benih baru dan dua entri dari percontohan Bali–Nusa Tenggara.~~ **Terjawab (pemilik, 24 Des 2026): D-14.** Belum diterapkan;
+  dikerjakan bersama perbaikan audit R2-00..02 supaya data yang sedang diaudit tidak berubah dan impor cukup diulang sekali.
