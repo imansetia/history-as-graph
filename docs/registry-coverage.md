@@ -4,22 +4,22 @@ Dihasilkan oleh `python -m hag.registry.coverage`; jangan diedit tangan. Data me
 
 **Sel menghitung kemungkinan keberadaan. Satu polity bisa muncul di banyak abad, jadi sel tidak boleh dijumlahkan.**
 
-- Entri terverifikasi: 75, termasuk 46 tanpa rentang tanggal lengkap.
-- Kandidat belum diputuskan: 206, termasuk 128 tanpa rentang tanggal lengkap.
+- Entri terverifikasi: 75, termasuk 47 tanpa rentang tanggal lengkap.
+- Kandidat belum diputuskan: 205, termasuk 128 tanpa rentang tanggal lengkap.
 
 ## Status kandidat
 | Status | Jumlah |
 | --- | --- |
-| `unreviewed` | 206 |
+| `unreviewed` | 205 |
 | `promoted` | 75 |
-| `duplicate` | 8 |
+| `duplicate` | 9 |
 | `rejected` | 34 |
 | `reference` | 5 |
 
 ## Tingkat kedalaman
 | Tingkat | Jumlah |
 | --- | --- |
-| 0 (kandidat belum diputuskan) | 206 |
+| 0 (kandidat belum diputuskan) | 205 |
 | 1 | 75 |
 
 ## Matriks wilayah × abad
@@ -31,7 +31,7 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 | jawa | · | · | 0 / 1 | 0 / 1 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 6 | 0 / 4 | 1 / 4 | 1 / 2 | 1 / 4 | 1 / 6 | 0 / 3 | 0 / 5 | 0 / 4 | 0 / 3 | 0 / 4 |
 | bali-nusa-tenggara | · | · | · | · | · | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 2 / 0 | 2 / 0 | 1 / 0 | 1 / 0 | 4 / 0 | 3 / 0 | 3 / 0 | 3 / 0 | 32 / 17 |
 | kalimantan | · | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 1 / 2 | 1 / 2 | 1 / 4 | 1 / 5 | 1 / 8 | 1 / 8 | 1 / 6 | 0 / 9 |
-| sulawesi | · | · | · | · | · | · | · | · | · | · | 3 / 0 | 9 / 1 | 12 / 1 | 14 / 1 | 16 / 1 | 18 / 0 | 19 / 0 | 16 / 0 | 12 / 3 |
+| sulawesi | · | · | · | · | · | · | · | · | · | · | 3 / 0 | 9 / 0 | 12 / 0 | 14 / 0 | 16 / 0 | 17 / 0 | 18 / 0 | 15 / 0 | 13 / 3 |
 | maluku-papua | · | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 1 | 2 / 11 |
 | perbatasan | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 3 | 0 / 5 | 0 / 4 | 0 / 4 | 0 / 4 | 0 / 3 | · |
 | belum ditentukan | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 4 | 0 / 4 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 5 | 0 / 7 | 0 / 7 | 0 / 6 | 0 / 10 | 0 / 15 | 0 / 17 | 0 / 14 | 0 / 78 |

@@ -10316,9 +10316,9 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": "Henley (hlm. 40): para penerus raja Manado dikenal sebagai raja Bolaang Mongondow, dan Loloda Mokoagow disebut raja Manado. Belum jelas apakah polity tersendiri atau tahap awal Bolaang Mongondow",
+   "status": "duplicate",
+   "status_ref": "wd:Q25459978",
+   "status_reason": "Henley (hlm. 40): penerus raja Manado dikenal sebagai raja Bolaang Mongondow; Dunnebier menyebut Loloda Mokoagow sebagai penguasa Manado. Perubahan nama dan pusat bukan polity baru",
    "reviewed": "2026-12-24"
   },
   {
@@ -11426,7 +11426,7 @@
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": "Hanya Wikipedia, yang menyebutnya bawahan Gorontalo di bawah seorang jogugu; perlu sumber lain",
+   "status_reason": "Status polity diragukan: satu-satunya sumber (Wikipedia, tanpa rujukan) menyebut penguasanya jogugu yang memerintah di bawah Sultan Gorontalo, jadi mungkin wilayah bawahan, bukan kerajaan sendiri",
    "reviewed": "2026-12-24"
   },
   {

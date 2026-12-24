@@ -31,7 +31,7 @@ Klungkung sudah diproses di R1-05.
 | Insana (`pol:insana`) | `principality` | – | – | `confirmed` | hagerdal-timor |
 | Lakekun (`pol:lakekun`) | `principality` | – | 1915 | `confirmed` | hagerdal-timor, therik |
 | Wewiku-Wehali (`pol:wewiku-wehali`) | `kingdom` | – | – | `confirmed` | hagerdal-timor |
-| Sikka (`pol:sikka`) | `kingdom` | 1607 | 1954 | `confirmed` | lewis, wiki-sikka |
+| Sikka (`pol:sikka`) | `kingdom` | 1607 | 1954–1958 | `confirmed` | lewis, wiki-sikka |
 | Larantuka (`pol:larantuka`) | `kingdom` | – | 1962 | `confirmed` | barnes |
 | Manggarai (`pol:manggarai`) | `kingdom` | 1924–1930 | 1960 | `limited` | worldmark, wiki-manggarai |
 | Fialaran (`pol:fialaran`) | `principality` | – | 1916 | `confirmed` | hagerdal-timor, therik |
