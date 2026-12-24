@@ -224,9 +224,9 @@ def _check_polity(p: dict[str, Any], ctx: str, errors: list[str]) -> None:
             errors.append(f"{ctx}: '{claim}' has no supporting source and is not in gaps")
         if claim in p["gaps"] and p[claim] is not None and claim in supported(SOURCE_KINDS - {"dataset"}):
             errors.append(f"{ctx}: '{claim}' is filled in and supported, so it is not a gap")
-    read = supported(SOURCE_KINDS - {"dataset", "other"})
-    if "name" not in read or len(read) < 2:
-        errors.append(f"{ctx}: level 1 needs a read source for name and one more field (dataset/other do not count)")
+    read = [set(s["supports"]) for s in p["sources"] if s["kind"] not in ("dataset", "other")]
+    if not any("name" in claims and len(claims) > 1 for claims in read):
+        errors.append(f"{ctx}: level 1 needs one read source for both name and another field (dataset/other do not count)")
     strong = supported(STRONG_KINDS)
     if p["evidence_status"] == "confirmed" and ("name" not in strong or len(strong) < 2):
         errors.append(f"{ctx}: 'confirmed' needs a primary, academic or reference source for name and one more field")

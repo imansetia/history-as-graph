@@ -9,6 +9,7 @@ import argparse
 from collections import defaultdict
 from collections.abc import Callable, Iterable
 from datetime import datetime, timezone
+import http.client
 from pathlib import Path
 import re
 import sys
@@ -201,7 +202,7 @@ def _live_api(client: SparqlClient) -> Api:
                 retry_after = exc.headers.get("Retry-After") if exc.headers else None
                 if retry_after and retry_after.isdigit():
                     wait = min(int(retry_after), 60)
-            except (urllib.error.URLError, TimeoutError) as exc:
+            except (OSError, http.client.HTTPException, ValueError) as exc:  # reset, timeout, truncated reply
                 problem = exc
             time.sleep(wait)
         raise RuntimeError(f"Wikidata API failed for {params}: {problem}")

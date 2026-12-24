@@ -113,6 +113,19 @@ def test_api_error_in_200_response_is_retried(monkeypatch) -> None:
     assert fw._live_api(client)({"action": "x"}) == {"search": []}
 
 
+def test_dropped_connection_is_retried(monkeypatch) -> None:
+    replies = [ConnectionResetError("putus"), {"search": []}]
+
+    def get(*_):
+        reply = replies.pop(0)
+        if isinstance(reply, Exception):
+            raise reply
+        return reply
+
+    monkeypatch.setattr(fw.time, "sleep", lambda _: None)
+    assert fw._live_api(type("C", (), {"_http_get_json": get})())({"action": "x"}) == {"search": []}
+
+
 def test_failed_fetch_keeps_old_file(tmp_path, monkeypatch) -> None:
     dump(tmp_path / "seeds.json", {"seeds": SEEDS})
     dump(tmp_path / "candidates.json", {"candidates": []})

@@ -130,9 +130,9 @@ CASES = [
     (("polities", "polities", 0), {"start": {**YEARS, "precision": "decade"}}, "full decade"),
     (("polities", "polities", 0), {"end": {**YEARS, "earliest": 1101, "latest": 1200}}, "after end.latest"),
     (("polities", "polities", 0), {"sources": []}, "invalid 'sources'"),
-    (("polities", "polities", 0, "sources", 0), {"kind": "dataset"}, "level 1 needs a read source"),
-    (("polities", "polities", 0, "sources", 0), {"kind": "other"}, "level 1 needs a read source"),
-    (("polities", "polities", 0, "sources", 0), {"supports": ["start"]}, "level 1 needs a read source"),
+    (("polities", "polities", 0, "sources", 0), {"kind": "dataset"}, "level 1 needs one read source"),
+    (("polities", "polities", 0, "sources", 0), {"kind": "other"}, "level 1 needs one read source"),
+    (("polities", "polities", 0, "sources", 0), {"supports": ["start"]}, "level 1 needs one read source"),
     (("polities", "polities", 0, "sources", 0), {"kind": "wiki"}, "'confirmed' needs"),
     (("polities", "polities", 0, "sources", 1), {"id": "src:buku"}, "duplicate source id"),
     (("polities", "polities", 0), {"start": {**YEARS, "earliest": 1300, "latest": 1201}}, "earliest > latest"),
@@ -199,6 +199,16 @@ def test_committed_candidates_were_all_fetched() -> None:
     """Otherwise their dates silently stay Cliopatria map years (audit A-01)."""
     candidates = load(DEFAULT_DIR / "candidates.json")["candidates"]
     assert not_in_raw(candidates, load(DEFAULT_DIR / "raw" / "wikidata.json")["items"]) == []
+
+
+def test_level_one_needs_a_single_source_for_name_and_more() -> None:
+    docs = _docs()
+    polity = docs["polities"]["polities"][0]
+    polity["evidence_status"] = "limited"
+    polity["sources"][0]["supports"] = ["name"]
+    polity["sources"].append({**polity["sources"][0], "id": "src:lain", "supports": ["start"]})
+    polity["start"]["source"] = "src:lain"
+    assert any("needs one read source" in e for e in validate(**docs))
 
 
 def test_wiki_source_allows_limited() -> None:
