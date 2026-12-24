@@ -304,11 +304,11 @@
     "note": "Murjani: dibangun sejak abad ke-14. Masykhur menulis berdiri pada abad ke-13 dengan raja pertama Aji Batara Agung Dewa Sakti (1300-1325), tetapi isi tulisannya tidak terbuka bagi pembaca umum, jadi tidak dipakai sebagai batas."
    },
    "end": {
-    "earliest": 1960,
+    "earliest": 1959,
     "latest": 1960,
-    "precision": "year",
-    "source": "src:murjani",
-    "note": "Murjani: 21 Januari 1960, sidang DPRD menghapus Daerah Istimewa Kutai berdasarkan UU No. 27 Tahun 1959."
+    "precision": "range",
+    "source": "src:uu27",
+    "note": "UU 27/1959 (berlaku 4 Juli 1959): wilayah swapraja menjadi daerah tingkat II, aturan swapraja dicabut, dan penguasanya disebut bekas Kepala Swapraja. Murjani: sidang DPRD menghapus Daerah Istimewa Kutai pada 21 Januari 1960 berdasarkan undang-undang itu."
    },
    "external_ids": {
     "wikidata": "Q12491399"
@@ -338,6 +338,19 @@
       "region",
       "type",
       "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:uu27",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
+     "locator": "Hlm. 5 (Pasal 1 angka 21); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
       "end"
      ]
     }
@@ -4818,6 +4831,2013 @@
     "end"
    ],
    "notes": "Nourse (hlm. 141): raja terakhir, Tombolotutu, menjabat sampai 1964. UU 29/1959 membubarkan semua swapraja di Sulawesi, tetapi tidak menyebut Moutong. Belum jelas apakah jabatan sesudah 1959 masih jabatan swapraja, jadi tahun akhir dikosongkan.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:kutai-martadipura",
+   "level": 1,
+   "name": "Kutai Martadipura",
+   "names": [
+    {
+     "text": "Kutai",
+     "lang": "en",
+     "source": "src:anu-kutai"
+    },
+    {
+     "text": "Martapura",
+     "lang": "id",
+     "source": "src:sarip"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 351,
+    "latest": 500,
+    "precision": "range",
+    "source": "src:anu-kutai",
+    "note": "Bab ANU Press: prasasti yupa Raja Mulawarman bertarikh paruh kedua abad ke-4 menurut bentuk hurufnya. Sarip: abad ke-5. Ini usia prasasti; dinastinya didirikan Aswawarman, ayah Mulawarman."
+   },
+   "end": {
+    "earliest": 1635,
+    "latest": 1635,
+    "precision": "year",
+    "source": "src:sarip",
+    "note": "Sarip, berdasarkan Salasilah Kutai (selesai ditulis 1849): dinasti ini runtuh pada 1635."
+   },
+   "external_ids": {
+    "wikidata": "Q1794655"
+   },
+   "sources": [
+    {
+     "id": "src:anu-kutai",
+     "citation": "\"The Earliest Indic State: Kutai\", bab dalam buku ANU Press (p69411).",
+     "url": "https://press-files.anu.edu.au/downloads/press/p69411/html/ch15s02.html",
+     "locator": "Seluruh bagian",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:sarip",
+     "citation": "Muhammad Sarip, \"Kajian Etimologis Kerajaan (Kutai) Martapura di Muara Kaman, Kalimantan Timur\", Yupa: Historical Studies Journal 4(2), 2020, hlm. 50-61.",
+     "url": "https://doi.org/10.30872/yupa.v4i2.264",
+     "locator": "Abstrak",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Prasasti yupa tidak menyebut nama kerajaannya. Berbeda dari Kutai Kertanegara (pol:kutai-kertanegara), yang menaklukkannya.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:negara-dipa",
+   "level": 1,
+   "name": "Negara Dipa (Negara Daha)",
+   "names": [
+    {
+     "text": "Nagara Dipa",
+     "lang": "en",
+     "source": "src:damayanti"
+    },
+    {
+     "text": "Negara Dipa",
+     "lang": "id",
+     "source": "src:hikayat-banjar"
+    },
+    {
+     "text": "Negara Daha",
+     "lang": "id",
+     "source": "src:hikayat-banjar"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1526,
+    "latest": 1526,
+    "precision": "year",
+    "source": "src:damayanti",
+    "note": "Kesultanan Banjar diperkirakan berdiri pada 1526, setelah Pangeran Samudera mengalahkan Negara Daha dengan bantuan Demak."
+   },
+   "external_ids": {
+    "wikidata": "Q12491044"
+   },
+   "sources": [
+    {
+     "id": "src:damayanti",
+     "citation": "Vera D. Damayanti, \"The Political Economy of Banjarmasin's River Landscape during the Sultanate Period (1526-1860)\", dalam River Cities in Asia, 2025, hlm. 85-109.",
+     "url": "https://doi.org/10.5117/9789463721851_ch04",
+     "locator": "Bagian \"The Role of Banjarmasin in the Pepper Trade\"",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:hikayat-banjar",
+     "citation": "Rosyadi, Sri Mintosih, dan Soeloso, Hikayat Banjar dan Kotaringin, Departemen Pendidikan dan Kebudayaan, 1993.",
+     "url": "https://repositori.kemenbud.go.id/id/eprint/1430/1/Hikayat%20banjar%20dan%20kotaringin.PDF",
+     "locator": "PDF 168",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 261",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Hikayat Banjar: Raden Sari Kaburangan memindahkan pusat kerajaan dan namanya menjadi Negara Daha, jadi dicatat sebagai satu polity. Taniputera mencatat versi lain: serangan dari Jawa mengakhiri Dipa. Hikayat tidak memuat angka tahun.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:banjar",
+   "level": 1,
+   "name": "Kesultanan Banjar",
+   "names": [
+    {
+     "text": "Sultanate of Banjarmasin",
+     "lang": "en",
+     "source": "src:damayanti"
+    },
+    {
+     "text": "Kesultanan Banjar",
+     "lang": "id",
+     "source": "src:sahriansyah"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1526,
+    "latest": 1526,
+    "precision": "year",
+    "source": "src:damayanti",
+    "note": "Damayanti: diperkirakan berdiri pada 1526."
+   },
+   "end": {
+    "earliest": 1860,
+    "latest": 1860,
+    "precision": "year",
+    "source": "src:sahriansyah",
+    "note": "Sahriansyah: digabungkan ke Hindia Belanda pada 11 Juni 1860. Perlawanan keluarga kerajaan berlanjut sesudahnya."
+   },
+   "external_ids": {
+    "wikidata": "Q1660566"
+   },
+   "sources": [
+    {
+     "id": "src:damayanti",
+     "citation": "Vera D. Damayanti, \"The Political Economy of Banjarmasin's River Landscape during the Sultanate Period (1526-1860)\", dalam River Cities in Asia, 2025, hlm. 85-109.",
+     "url": "https://doi.org/10.5117/9789463721851_ch04",
+     "locator": "Bagian \"The Role of Banjarmasin in the Pepper Trade\"",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:sahriansyah",
+     "citation": "Sahriansyah, Sejarah Kesultanan dan Budaya Banjar, IAIN Antasari Press, 2015.",
+     "url": "https://idr.uin-antasari.ac.id/id/eprint/5256/1/Sejarah%20Kesultanan%20dan%20Budaya%20Banjar.pdf",
+     "locator": "Hlm. 1-2 (PDF 5-6)",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 261",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Penerus Negara Daha dengan pusat, cabang dinasti, dan agama baru; dicatat terpisah karena lahir dari perang melawan Daha.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:tanjungpura",
+   "level": 1,
+   "name": "Tanjungpura (Sukadana, Matan)",
+   "names": [
+    {
+     "text": "Tanjungpura",
+     "lang": "en",
+     "source": "src:yogi"
+    },
+    {
+     "text": "Sukadana",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Matan",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1301,
+    "latest": 1487,
+    "precision": "range",
+    "source": "src:yogi",
+    "note": "Yogi dan Awantara: Tanjungpura disebut dalam Nagarakretagama (abad ke-14). Taniputera: Raja Baparung digantikan Karang Tunjung pada 1431 atau 1487. Tahun berdirinya tidak diketahui."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1960,
+    "precision": "range",
+    "source": "src:uu27",
+    "note": "UU 27/1959 (berlaku 4 Juli 1959): wilayah swapraja menjadi daerah tingkat II, aturan swapraja dicabut, dan penguasanya disebut bekas Kepala Swapraja. Taniputera: anggota majelis Kerajaan Matan dipindahkan ke kabupaten dengan ketetapan 29 Februari 1960."
+   },
+   "external_ids": {
+    "wikidata": "Q3446232"
+   },
+   "sources": [
+    {
+     "id": "src:yogi",
+     "citation": "Ida Bagus Putu Prajna Yogi dan I Gede Awantara, \"Trade in the 14th Century AD to the 20th AD on the Southwest Coast of Borneo\", Atlantis Press.",
+     "url": "https://www.atlantis-press.com/article/125997220.pdf",
+     "locator": "PDF 1-2",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "start"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 239-248",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:uu27",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
+     "locator": "Hlm. 4 (Pasal 1 angka 16); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Nama berganti mengikuti ibu kota: Tanjungpura, Sukadana, Matan. Berbeda dari Kerajaan Sukadana baru yang dibentuk Belanda untuk Raja Akil sekitar 1827-1829 (Taniputera, hlm. 237-238).",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:simpang",
+   "level": 1,
+   "name": "Simpang",
+   "names": [
+    {
+     "text": "Simpang",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1735,
+    "latest": 1735,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: pecahan Tanjungpura; Pangeran Ratu Agung memulai pemerintahannya pada 1735."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu27",
+    "note": "UU 27/1959 (berlaku 4 Juli 1959): wilayah swapraja menjadi daerah tingkat II, aturan swapraja dicabut, dan penguasanya disebut bekas Kepala Swapraja. Taniputera hanya menyebut era 1960-an."
+   },
+   "external_ids": {
+    "wikidata": "Q56229009"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 216-222",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:uu27",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
+     "locator": "Hlm. 4 (Pasal 1 angka 16); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:landak",
+   "level": 1,
+   "name": "Landak",
+   "names": [
+    {
+     "text": "Landak",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu27",
+    "note": "UU 27/1959 (berlaku 4 Juli 1959): wilayah swapraja menjadi daerah tingkat II, aturan swapraja dicabut, dan penguasanya disebut bekas Kepala Swapraja."
+   },
+   "external_ids": {
+    "wikidata": "Q19727609"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 164-171",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:heidhues98",
+     "citation": "Mary Somers Heidhues, \"The First Two Sultans of Pontianak\", Archipel 56, 1998, hlm. 273-294.",
+     "url": "https://www.persee.fr/doc/arch_0044-8613_1998_num_56_1_3491",
+     "locator": "Bagian \"Borneo's West Coast in the 18th Century\"",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu27",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
+     "locator": "Hlm. 4 (Pasal 1 angka 15); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Tahun tertua di Taniputera adalah masa Raden Ismahayana (1472-1542), putra Raja Pulang Pali VII, jadi kerajaannya sudah ada sebelumnya. Angka 1292 di Wikidata tidak ditemukan di sumber yang dibuka.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:sambas-kuno",
+   "level": 1,
+   "name": "Kerajaan Sambas (sebelum kesultanan)",
+   "names": [
+    {
+     "text": "Kerajaan Sambas",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q12491052"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 200",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Kerajaan Ratu Sepudak; raja terakhirnya Raden Mas Dungun di Kota Balai. Sempat berdampingan dengan pusat baru Raden Sulaiman, jadi dicatat terpisah dari kesultanan. Hanya satu sumber.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:sambas",
+   "level": 1,
+   "name": "Kesultanan Sambas",
+   "names": [
+    {
+     "text": "Kesultanan Sambas",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Sambas",
+     "lang": "en",
+     "source": "src:heidhues98"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu27",
+    "note": "UU 27/1959 (berlaku 4 Juli 1959): wilayah swapraja menjadi daerah tingkat II, aturan swapraja dicabut, dan penguasanya disebut bekas Kepala Swapraja."
+   },
+   "external_ids": {
+    "wikidata": "Q3109927"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 200-207",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:heidhues98",
+     "citation": "Mary Somers Heidhues, \"The First Two Sultans of Pontianak\", Archipel 56, 1998, hlm. 273-294.",
+     "url": "https://www.persee.fr/doc/arch_0044-8613_1998_num_56_1_3491",
+     "locator": "Bagian \"Borneo's West Coast in the 18th Century\"",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    },
+    {
+     "id": "src:uu27",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
+     "locator": "Hlm. 4 (Pasal 1 angka 14); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Pendirinya Raden Sulaiman (Sultan Muhammad Syafiuddin I), yang sudah memerintah pada 1687 (Taniputera, hlm. 201). Tahun pendirian belum ditemukan di sumber yang dibuka; Wikidata menulis 1609.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:mempawah",
+   "level": 1,
+   "name": "Mempawah",
+   "names": [
+    {
+     "text": "Mempawah",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Mampawah",
+     "lang": "id",
+     "source": "src:uu27"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1610,
+    "latest": 1740,
+    "precision": "range",
+    "source": "src:taniputera",
+    "note": "Taniputera: Panembahan Kudong memimpin sejak sekitar 1610. Daeng Manambun, pendiri dinasti Bugis, naik takhta pada 1740; Heidhues menyebut Mempawah pendatang baru. Legenda tentang kerajaan Dayak abad ke-14 tidak dipakai."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu27",
+    "note": "UU 27/1959 (berlaku 4 Juli 1959): wilayah swapraja menjadi daerah tingkat II, aturan swapraja dicabut, dan penguasanya disebut bekas Kepala Swapraja."
+   },
+   "external_ids": {
+    "wikidata": "Q19746028"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 173-179",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:heidhues98",
+     "citation": "Mary Somers Heidhues, \"The First Two Sultans of Pontianak\", Archipel 56, 1998, hlm. 273-294.",
+     "url": "https://www.persee.fr/doc/arch_0044-8613_1998_num_56_1_3491",
+     "locator": "Bagian \"Borneo's West Coast in the 18th Century\"",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu27",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
+     "locator": "Hlm. 4 (Pasal 1 angka 15); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:pontianak",
+   "level": 1,
+   "name": "Kesultanan Pontianak",
+   "names": [
+    {
+     "text": "Kesultanan Pontianak",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Pontianak",
+     "lang": "en",
+     "source": "src:heidhues98"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1771,
+    "latest": 1778,
+    "precision": "range",
+    "source": "src:taniputera",
+    "note": "Taniputera: Syarif Abdurrahman membuka Pontianak pada 23 Oktober 1771 dan dinobatkan sebagai sultan pada 1778."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu27",
+    "note": "UU 27/1959 (berlaku 4 Juli 1959): wilayah swapraja menjadi daerah tingkat II, aturan swapraja dicabut, dan penguasanya disebut bekas Kepala Swapraja."
+   },
+   "external_ids": {
+    "wikidata": "Q3048747"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 180-197",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:heidhues98",
+     "citation": "Mary Somers Heidhues, \"The First Two Sultans of Pontianak\", Archipel 56, 1998, hlm. 273-294.",
+     "url": "https://www.persee.fr/doc/arch_0044-8613_1998_num_56_1_3491",
+     "locator": "Judul dan bagian pembuka",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu27",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
+     "locator": "Hlm. 4 (Pasal 1 angka 15); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:kubu",
+   "level": 1,
+   "name": "Kubu",
+   "names": [
+    {
+     "text": "Kubu",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1775,
+    "latest": 1775,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: menjadi kerajaan pada 1775 dengan raja pertama Syarif Idrus."
+   },
+   "end": {
+    "earliest": 1958,
+    "latest": 1959,
+    "precision": "range",
+    "source": "src:uu27",
+    "note": "UU 27/1959 (berlaku 4 Juli 1959): wilayah swapraja menjadi daerah tingkat II, aturan swapraja dicabut, dan penguasanya disebut bekas Kepala Swapraja. Taniputera: berakhir pada 1958."
+   },
+   "external_ids": {
+    "wikidata": "Q12491039"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 160-163",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:uu27",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
+     "locator": "Hlm. 4 (Pasal 1 angka 15); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:ambawang",
+   "level": 1,
+   "name": "Ambawang",
+   "names": [
+    {
+     "text": "Ambawang",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": {
+    "earliest": 1837,
+    "latest": 1837,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: setelah Syarif Khalid wafat pada 1837, kerajaan dihapus dan disatukan lagi dengan Kubu."
+   },
+   "external_ids": {
+    "wikidata": "Q134268374"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 164",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Didirikan Syarif Alwi bin Idrus dari Kubu, jadi sesudah 1775. Hanya satu sumber.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:tayan",
+   "level": 1,
+   "name": "Tayan",
+   "names": [
+    {
+     "text": "Tayan",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1960,
+    "precision": "range",
+    "source": "src:uu27",
+    "note": "UU 27/1959 (berlaku 4 Juli 1959): wilayah swapraja menjadi daerah tingkat II, aturan swapraja dicabut, dan penguasanya disebut bekas Kepala Swapraja. Taniputera: Panembahan Tayan menyerahkan kekuasaan pada 1960."
+   },
+   "external_ids": {
+    "wikidata": "Q12491061"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 248-253",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:uu27",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
+     "locator": "Hlm. 4 (Pasal 1 angka 17); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Raja pertama Gusti Likar; penggantinya memerintah 1718-1751, jadi kerajaan berdiri sebelum 1718.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:meliau",
+   "level": 1,
+   "name": "Meliau",
+   "names": [
+    {
+     "text": "Meliau",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1889,
+    "latest": 1890,
+    "precision": "range",
+    "source": "src:taniputera",
+    "note": "Taniputera: raja terakhir mundur pada 2 Agustus 1889; Meliau digabung dengan Tayan lewat ketetapan 15 Januari 1890."
+   },
+   "external_ids": {
+    "wikidata": "Q120088504"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 172-173",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:uu27",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
+     "locator": "Hlm. 4 (Pasal 1 angka 17)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "\"Neo-swapraja Meliau\" dalam UU 27/1959 adalah satuan pemerintahan kemudian, bukan kelanjutan kerajaannya.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:sanggau",
+   "level": 1,
+   "name": "Sanggau",
+   "names": [
+    {
+     "text": "Kerajaan Sanggau",
+     "lang": "id",
+     "source": "src:sanggau"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1310,
+    "latest": 1310,
+    "precision": "year",
+    "source": "src:sanggau",
+    "note": "Pemerintah Kabupaten Sanggau: menurut keyakinan keturunan raja, berdiri 7 April 1310. Tahun ini tradisi."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1960,
+    "precision": "range",
+    "source": "src:uu27",
+    "note": "UU 27/1959 (berlaku 4 Juli 1959): wilayah swapraja menjadi daerah tingkat II, aturan swapraja dicabut, dan penguasanya disebut bekas Kepala Swapraja. Taniputera dan Pemerintah Kabupaten Sanggau: serah terima kekuasaan pada 2 Mei 1960."
+   },
+   "external_ids": {
+    "wikidata": "Q19752216"
+   },
+   "sources": [
+    {
+     "id": "src:sanggau",
+     "citation": "Pemerintah Kabupaten Sanggau, \"Sejarah Sanggau\".",
+     "url": "https://www.sanggau.go.id/sejarah-sanggau",
+     "locator": "Seluruh laman",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 208-211",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:heidhues98",
+     "citation": "Mary Somers Heidhues, \"The First Two Sultans of Pontianak\", Archipel 56, 1998, hlm. 273-294.",
+     "url": "https://www.persee.fr/doc/arch_0044-8613_1998_num_56_1_3491",
+     "locator": "Bagian \"Borneo's West Coast in the 18th Century\"",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu27",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
+     "locator": "Hlm. 4 (Pasal 1 angka 17); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:sekadau",
+   "level": 1,
+   "name": "Sekadau",
+   "names": [
+    {
+     "text": "Sekadau",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1952,
+    "latest": 1952,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: Gusti Adnan dan Gusti Kolen menyerahkan pemerintahan pada Juni 1952. UU 27/1959 hanya menyebut kewedanaan Sekadau, bukan swapraja."
+   },
+   "external_ids": {
+    "wikidata": "Q19746030"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 211-213",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:uu27",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
+     "locator": "Hlm. 4 (Pasal 1 angka 17)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Pendirinya Pangeran Engkong menurut satu versi, Nang Lukis menurut versi lain. Angka 1550 di Wikidata tidak ditemukan di sumber yang dibuka.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:sintang",
+   "level": 1,
+   "name": "Sintang",
+   "names": [
+    {
+     "text": "Sintang",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": "Penguasanya memakai gelar sultan sejak Sultan Nata.",
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1201,
+    "latest": 1300,
+    "precision": "century",
+    "source": "src:taniputera",
+    "note": "Taniputera dan Firmansyah: Demang Irawan memindahkan pusat kerajaan ke Sintang pada abad ke-13, menurut tradisi. Sebelumnya berpusat di Sepauk."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu27",
+    "note": "UU 27/1959 (berlaku 4 Juli 1959): wilayah swapraja menjadi daerah tingkat II, aturan swapraja dicabut, dan penguasanya disebut bekas Kepala Swapraja. Taniputera hanya menyebut era 1960-an."
+   },
+   "external_ids": {
+    "wikidata": "Q6637073"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 222-235",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:firmansyah",
+     "citation": "Andang Firmansyah, \"Sejarah Kota Sintang dari 1822-1900-an\", Historis 8(1), 2023, hlm. 15-21.",
+     "url": "https://journal.ummat.ac.id/index.php/historis/article/download/11715/pdf",
+     "locator": "Hlm. 16 (PDF 2)",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:uu27",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
+     "locator": "Hlm. 4 (Pasal 1 angka 18); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:kotawaringin",
+   "level": 1,
+   "name": "Kotawaringin",
+   "names": [
+    {
+     "text": "Kotawaringin",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Kotaringin",
+     "lang": "id",
+     "source": "src:hikayat-banjar"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1679,
+    "latest": 1679,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: berdiri pada 1679 dengan raja pertama Pangeran Adipati Antakusuma."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu27",
+    "note": "UU 27/1959 (berlaku 4 Juli 1959): wilayah swapraja menjadi daerah tingkat II, aturan swapraja dicabut, dan penguasanya disebut bekas Kepala Swapraja."
+   },
+   "external_ids": {
+    "wikidata": "Q10997467"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 288-290",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:hikayat-banjar",
+     "citation": "Rosyadi, Sri Mintosih, dan Soeloso, Hikayat Banjar dan Kotaringin, Departemen Pendidikan dan Kebudayaan, 1993.",
+     "url": "https://repositori.kemenbud.go.id/id/eprint/1430/1/Hikayat%20banjar%20dan%20kotaringin.PDF",
+     "locator": "PDF 134-139",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region"
+     ]
+    },
+    {
+     "id": "src:uu27",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
+     "locator": "Hlm. 4 (Pasal 1 angka 10); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Cabang Kesultanan Banjar.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:paser",
+   "level": 1,
+   "name": "Paser",
+   "names": [
+    {
+     "text": "Kerajaan Paser",
+     "lang": "id",
+     "source": "src:studi-paser"
+    },
+    {
+     "text": "Pasir",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Sadurangas",
+     "lang": "id",
+     "source": "src:studi-paser"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": "Kemudian menjadi kesultanan; tahun peralihannya belum bersumber.",
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1575,
+    "latest": 1575,
+    "precision": "year",
+    "source": "src:studi-paser",
+    "note": "BPCB: sekitar 1575, dengan Putri Betung sebagai raja pertama; tradisi. Angka 1516 di Wikidata tidak ditemukan di sumber yang dibuka."
+   },
+   "end": {
+    "earliest": 1906,
+    "latest": 1908,
+    "precision": "range",
+    "source": "src:studi-paser",
+    "note": "BPCB: dihapus Belanda pada 1906. Taniputera: ganti rugi dan akta penyerahan pada Oktober 1908."
+   },
+   "external_ids": {
+    "wikidata": "Q3446211"
+   },
+   "sources": [
+    {
+     "id": "src:studi-paser",
+     "citation": "Balai Pelestarian Cagar Budaya Kalimantan Timur, Studi Teknis Istana Paser Balengkong, 2018.",
+     "url": "https://repositori.kemenbud.go.id/id/eprint/2271/1/2018_Studi%20Teknis%20Istana%20Paser%20Balengkong%2C%20Kab.%20Paser.pdf",
+     "locator": "Hlm. 21 (PDF 29)",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 320-341",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:berau",
+   "level": 1,
+   "name": "Berau",
+   "names": [
+    {
+     "text": "Berau",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1301,
+    "latest": 1400,
+    "precision": "century",
+    "source": "src:taniputera",
+    "note": "Taniputera: beberapa banua bersatu kurang lebih pada abad ke-14; tradisi."
+   },
+   "end": {
+    "earliest": 1810,
+    "latest": 1834,
+    "precision": "range",
+    "source": "src:risfiana",
+    "note": "Terpecah menjadi Sambaliung dan Gunung Tabur. Risfiana dkk.: Raja Alam memerintah sejak 1810 dan Aji Kuning sejak 1834. Taniputera: sekitar 1830."
+   },
+   "external_ids": {
+    "wikidata": "Q12491395"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 290-292",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:risfiana",
+     "citation": "Ira Risfiana, Patahuddin, dan Bahri, \"Berau Masa Kolonialisme Belanda Abad XVIII-XX\", Attoriolong 19(2), 2021, hlm. 25-36.",
+     "url": "https://ojs.unm.ac.id/Attoriolong/article/download/23688/Ira%20Risfiana",
+     "locator": "Bagian D.a dan D.b",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:gunung-tabur",
+   "level": 1,
+   "name": "Gunung Tabur",
+   "names": [
+    {
+     "text": "Gunung Tabur",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1830,
+    "latest": 1834,
+    "precision": "range",
+    "source": "src:taniputera",
+    "note": "Taniputera: sekitar 1830, dari pecahan Berau. Risfiana dkk.: sultan pertama sejak 1834."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1960,
+    "precision": "range",
+    "source": "src:uu27",
+    "note": "UU 27/1959 (berlaku 4 Juli 1959): wilayah swapraja menjadi daerah tingkat II, aturan swapraja dicabut, dan penguasanya disebut bekas Kepala Swapraja. Taniputera: berlangsung hingga penghapusan swapraja pada 1960."
+   },
+   "external_ids": {
+    "wikidata": "Q12491397"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 301-305",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:risfiana",
+     "citation": "Ira Risfiana, Patahuddin, dan Bahri, \"Berau Masa Kolonialisme Belanda Abad XVIII-XX\", Attoriolong 19(2), 2021, hlm. 25-36.",
+     "url": "https://ojs.unm.ac.id/Attoriolong/article/download/23688/Ira%20Risfiana",
+     "locator": "Bagian D.b",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:uu27",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
+     "locator": "Hlm. 5 (Pasal 1 angka 24); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:sambaliung",
+   "level": 1,
+   "name": "Sambaliung",
+   "names": [
+    {
+     "text": "Sambaliung",
+     "lang": "id",
+     "source": "src:risfiana"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1810,
+    "latest": 1830,
+    "precision": "range",
+    "source": "src:risfiana",
+    "note": "Risfiana dkk.: Raja Alam memerintah sejak 1810. Taniputera: sejak 1830."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1960,
+    "precision": "range",
+    "source": "src:uu27",
+    "note": "UU 27/1959 (berlaku 4 Juli 1959): wilayah swapraja menjadi daerah tingkat II, aturan swapraja dicabut, dan penguasanya disebut bekas Kepala Swapraja. Risfiana dkk. dan Taniputera: baru terlaksana pada 1960."
+   },
+   "external_ids": {
+    "wikidata": "Q19727688"
+   },
+   "sources": [
+    {
+     "id": "src:risfiana",
+     "citation": "Ira Risfiana, Patahuddin, dan Bahri, \"Berau Masa Kolonialisme Belanda Abad XVIII-XX\", Attoriolong 19(2), 2021, hlm. 25-36.",
+     "url": "https://ojs.unm.ac.id/Attoriolong/article/download/23688/Ira%20Risfiana",
+     "locator": "Bagian D.b",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 342-347",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:uu27",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
+     "locator": "Hlm. 5 (Pasal 1 angka 24); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Semula bernama Tanjung, lalu Batu Putih; nama Sambaliung dipakai sejak 1849 (Taniputera).",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:bulungan",
+   "level": 1,
+   "name": "Kesultanan Bulungan",
+   "names": [
+    {
+     "text": "Kesultanan Bulungan",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Bulongan",
+     "lang": "id",
+     "source": "src:uu27"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": "Sebelum 1731 dipimpin penguasa bergelar wira.",
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1555,
+    "latest": 1731,
+    "precision": "range",
+    "source": "src:taniputera",
+    "note": "Taniputera: Datuk Mencang memerintah sejak 1555; gelar sultan dipakai sejak Wira Amir (1731)."
+   },
+   "end": {
+    "earliest": 1958,
+    "latest": 1959,
+    "precision": "range",
+    "source": "src:uu27",
+    "note": "UU 27/1959 (berlaku 4 Juli 1959): wilayah swapraja menjadi daerah tingkat II, aturan swapraja dicabut, dan penguasanya disebut bekas Kepala Swapraja. Taniputera: sultan terakhir wafat pada 21 Desember 1958, lalu daerah istimewanya dihapus."
+   },
+   "external_ids": {
+    "wikidata": "Q3503548"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 293-300",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:uu27",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
+     "locator": "Hlm. 5 (Pasal 1 angka 25); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:tidung",
+   "level": 1,
+   "name": "Tidung (Tarakan)",
+   "names": [
+    {
+     "text": "Kerajaan Tidung",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": "Menjadi kesultanan sejak 1557 menurut Taniputera.",
+   "evidence_status": "limited",
+   "start": {
+    "earliest": 1076,
+    "latest": 1557,
+    "precision": "range",
+    "source": "src:taniputera",
+    "note": "Taniputera: konon sudah ada kerajaan di Tarakan pada 1076; Kesultanan Tidung Islam mulai 1557. Tahun-tahun awal adalah tradisi."
+   },
+   "end": {
+    "earliest": 1916,
+    "latest": 1916,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: Datu Adil dan kerabatnya diasingkan Belanda pada 1916."
+   },
+   "external_ids": {
+    "wikidata": "Q19748973"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 348-351",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Hanya satu sumber. Sumber lain menyebut beberapa polity Tidung (Sesayap, Sembakung, Sebuku); pemisahannya belum diteliti.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:tanah-bumbu",
+   "level": 1,
+   "name": "Tanah Bumbu (Bangkalaan)",
+   "names": [
+    {
+     "text": "Tanah Bumbu",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Bangkalaan",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1660,
+    "latest": 1660,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: Pangeran Dipati Tuha memerintah sejak 1660. Effendi: permintaan bantuan kepada Banjar terjadi sekitar 1660-an."
+   },
+   "end": {
+    "earliest": 1905,
+    "latest": 1905,
+    "precision": "year",
+    "source": "src:effendi",
+    "note": "Effendi: Belanda berkuasa penuh sejak 1 Januari 1905. Taniputera: raja terakhir Bangkalaan memerintah 1884-1905."
+   },
+   "external_ids": {
+    "wikidata": "Q12491028"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 282-283",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:effendi",
+     "citation": "Rusdi Effendi, Mengenal Kerajaan Tanah Bumbu: Berporos Maritim, 2021.",
+     "url": "https://journal.fkipunlam.ac.id/index.php/plsm/article/download/301/80",
+     "locator": "PDF 28, 51, dan 97-100",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Dibagi di antara anak-anak Ratu Mas sekitar 1780; Bangkalaan adalah bagian utaranya. Cantung, Batulicin, Buntar Laut, dan lainnya diusulkan sebagai benih tersendiri.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:pagatan",
+   "level": 1,
+   "name": "Pagatan",
+   "names": [
+    {
+     "text": "Kerajaan Pagatan",
+     "lang": "id",
+     "source": "src:hendraswati"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1734,
+    "latest": 1775,
+    "precision": "range",
+    "source": "src:hendraswati",
+    "note": "Hendraswati dkk. mencatat tahun pendirian 1734, 1750, 1761, dan 1775; perbedaannya tergantung apakah dihitung dari kedatangan Puanna Dekke atau penobatan raja pertama."
+   },
+   "end": {
+    "earliest": 1908,
+    "latest": 1912,
+    "precision": "range",
+    "source": "src:hendraswati",
+    "note": "Raja terakhir wafat pada 1908; kerajaan dilebur ke pemerintahan langsung pada 1 Juli 1912 (Hendraswati dkk.; Taniputera)."
+   },
+   "external_ids": {
+    "wikidata": "Q12491045"
+   },
+   "sources": [
+    {
+     "id": "src:hendraswati",
+     "citation": "Hendraswati, J. Dalle, dan Zulfa Jamalie, Diaspora dan Ketahanan Budaya Orang Bugis di Pagatan Tanah Bumbu, Kepel Press, 2017.",
+     "url": "http://idr.uin-antasari.ac.id/13937/1/3-Diaspora%20Bugis%20Pagatan%202016.pdf",
+     "locator": "Hlm. 55-58 dan 67 (PDF 66-69 dan 78)",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 286-287",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Kerajaan orang Bugis Wajo di wilayah Kesultanan Banjar; bergabung dengan Kusan pada 1861.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:lanfang",
+   "level": 1,
+   "name": "Lanfang",
+   "names": [
+    {
+     "text": "Lanfang Kongsi",
+     "lang": "id",
+     "source": "src:kustedja"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "other",
+   "type_notes": "Kongsi pertambangan emas Tionghoa yang memerintah wilayahnya sendiri dengan pemimpin terpilih. Heidhues: kongsi-kongsi itu berjalan seperti negara merdeka. Sebutan \"republik\" berasal dari penulis Barat dan diperdebatkan (Kustedja).",
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1777,
+    "latest": 1777,
+    "precision": "year",
+    "source": "src:kustedja",
+    "note": "Kustedja: didirikan Luo Fangbo di Mandor pada 1777."
+   },
+   "end": {
+    "earliest": 1884,
+    "latest": 1884,
+    "precision": "year",
+    "source": "src:kustedja",
+    "note": "Kustedja dan Heidhues: dibubarkan pada 1884, setelah pemimpin terakhirnya wafat."
+   },
+   "external_ids": {
+    "wikidata": "Q3233989"
+   },
+   "sources": [
+    {
+     "id": "src:kustedja",
+     "citation": "Sugiri Kustedja, \"Benarkah Ada 'Republik' Lanfang Kongsi di Kalimantan Barat?\", Jurnal Sosioteknologi 15(2), 2016.",
+     "url": "https://journal-itb.org/sostek/volumes/2016/15/issues/2/benarkah-ada-republik-lanfang-kongsi-di-kalimantan-barat.html",
+     "locator": "Bagian pembentukan dan akhir Lanfang Kongsi",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:heidhues03",
+     "citation": "Mary Somers Heidhues, Golddiggers, Farmers, and Traders in the \"Chinese Districts\" of West Kalimantan, Indonesia, Cornell SEAP, 2003 (pratinjau penerbit).",
+     "url": "https://api.pageplace.de/preview/DT0400.9781501719240_A33842585/preview-9781501719240_A33842585.pdf",
+     "locator": "PDF 13",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 203-207",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Berpusat di Mandor. Dicatat karena memerintah wilayah, bukan sekadar perusahaan tambang.",
    "audited": "2026-12-24"
   }
  ]

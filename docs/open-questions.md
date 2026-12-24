@@ -37,3 +37,5 @@
   eksekutor: ya, karena ketiganya juga dipimpin penguasa setempat (Therik, hlm. 24-28). Belum ditambahkan; tidak menghambat.
 - ~~Q-16 Benih baru Sulawesi, Sangir, dan Talaud.~~ **Terjawab (pemilik, 24 Des 2026): D-16.**
 - ~~Q-17 Nama model auditor di header audit lama.~~ **Terjawab (pemilik, 24 Des 2026): D-16, butir 4.**
+- Q-18 (R2-04) 20 usulan benih baru Kalimantan di `docs/triage/kalimantan.md`: Kalimantan Barat 8, kongsi Tionghoa 2, Kalimantan Selatan 9,
+  Kalimantan Utara 1. Usul eksekutor: setuju. Belum ditambahkan; tidak menghambat audit.

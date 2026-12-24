@@ -4121,10 +4121,10 @@
     114.77378148888889,
     -3.3220047805555555
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:banjar",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q1679856",
@@ -4224,10 +4224,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:kutai-martadipura",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q1853386",
@@ -5180,10 +5180,10 @@
     109.341389,
     -0.020556
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:pontianak",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q3106846",
@@ -5266,10 +5266,10 @@
     109.3,
     1.35
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sambas",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q3112053",
@@ -5533,7 +5533,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "kalimantan",
    "start_raw": {
     "earliest": 1777,
     "latest": 1777,
@@ -5548,10 +5548,10 @@
     109.339994,
     0.348043
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:lanfang",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q3284315",
@@ -5708,10 +5708,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:paser",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q3446232",
@@ -5752,7 +5752,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "kalimantan",
    "start_raw": {
     "earliest": 1619,
     "latest": 1619,
@@ -5764,10 +5764,10 @@
     "via": "cliopatria"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:tanjungpura",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q3503548",
@@ -5829,10 +5829,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:bulungan",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q3503553",
@@ -6340,10 +6340,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sintang",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q6805133",
@@ -6603,10 +6603,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:kotawaringin",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q11179744",
@@ -7129,14 +7129,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "kalimantan",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:tanah-bumbu",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q12491030",
@@ -7347,10 +7347,10 @@
     109.3841628,
     0.4845255
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:kubu",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q12491043",
@@ -7397,7 +7397,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "kalimantan",
    "start_raw": {
     "earliest": 1387,
     "latest": 1387,
@@ -7409,10 +7409,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:negara-dipa",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q12491045",
@@ -7436,14 +7436,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "kalimantan",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:pagatan",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q12491047",
@@ -7517,10 +7517,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sambas-kuno",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q12491053",
@@ -7637,14 +7637,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "kalimantan",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:tayan",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q12491062",
@@ -7669,14 +7669,14 @@
     "wikidata:name"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "kalimantan",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q19748973",
+   "status_reason": "tahap awal Kerajaan Tidung di Tarakan; Taniputera (hlm. 348-349) mencatat garis raja yang berlanjut ke kesultanan",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q12491395",
@@ -7708,10 +7708,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:berau",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q12491396",
@@ -7774,14 +7774,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "kalimantan",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:gunung-tabur",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q12491399",
@@ -7888,14 +7888,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "kalimantan",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "Effendi menyebut Pamukan sebagai kota dan wilayah orang Dayak Samihim yang hancur sebelum Tanah Bumbu berdiri; belum jelas apakah polity tersendiri",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q12504651",
@@ -8528,10 +8528,10 @@
    },
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:landak",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q19727688",
@@ -8552,7 +8552,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "kalimantan",
    "start_raw": {
     "earliest": 1830,
     "latest": 1830,
@@ -8564,10 +8564,10 @@
     "via": "cliopatria"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sambaliung",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q19745978",
@@ -8672,10 +8672,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:mempawah",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q19746030",
@@ -8702,10 +8702,10 @@
    },
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sekadau",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q19746032",
@@ -8744,14 +8744,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "kalimantan",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "Sahriansyah (hlm. 2) hanya menyebutnya dalam mitologi Maanyan; tarikh abad ke-3 SM berasal dari sampel situs, bukan bukti kerajaan. Perlu sumber arkeologi atau sejarah",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q19748973",
@@ -8775,10 +8775,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:tidung",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q19752216",
@@ -8809,10 +8809,10 @@
     109.3227271,
     0.3537054
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sanggau",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q19807593",
@@ -9937,14 +9937,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "kalimantan",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q19748973",
+   "status_reason": "Benayuk adalah raja terakhir Menjelutung; keturunannya melanjutkan garis raja Tidung (Taniputera, hlm. 348-349)",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q56228980",
@@ -10566,14 +10566,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "kalimantan",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:simpang",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q56229010",
@@ -11164,10 +11164,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q19752216",
+   "status_reason": "kerajaan dan kesultanan Sanggau adalah satu polity; perubahan gelar bukan polity baru",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q97211641",
@@ -11828,14 +11828,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "kalimantan",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:meliau",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q120239797",
@@ -12172,14 +12172,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "kalimantan",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:ambawang",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q134600581",

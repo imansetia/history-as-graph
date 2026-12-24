@@ -4,23 +4,23 @@ Dihasilkan oleh `python -m hag.registry.coverage`; jangan diedit tangan. Data me
 
 **Sel menghitung kemungkinan keberadaan. Satu polity bisa muncul di banyak abad, jadi sel tidak boleh dijumlahkan.**
 
-- Entri terverifikasi: 75, termasuk 47 tanpa rentang tanggal lengkap.
-- Kandidat belum diputuskan: 240, termasuk 163 tanpa rentang tanggal lengkap.
+- Entri terverifikasi: 102, termasuk 55 tanpa rentang tanggal lengkap.
+- Kandidat belum diputuskan: 210, termasuk 145 tanpa rentang tanggal lengkap.
 
 ## Status kandidat
 | Status | Jumlah |
 | --- | --- |
-| `unreviewed` | 240 |
-| `promoted` | 75 |
-| `duplicate` | 9 |
+| `unreviewed` | 210 |
+| `promoted` | 102 |
+| `duplicate` | 12 |
 | `rejected` | 36 |
 | `reference` | 5 |
 
 ## Tingkat kedalaman
 | Tingkat | Jumlah |
 | --- | --- |
-| 0 (kandidat belum diputuskan) | 240 |
-| 1 | 75 |
+| 0 (kandidat belum diputuskan) | 210 |
+| 1 | 102 |
 
 ## Matriks wilayah × abad
 Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bukan bukti tidak ada.
@@ -30,11 +30,11 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 | sumatra | · | · | · | · | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 2 | 1 / 3 | 0 / 5 | 0 / 6 | 0 / 6 | 1 / 7 | 1 / 8 | 1 / 9 | 1 / 7 | 0 / 6 |
 | jawa | · | · | 0 / 1 | 0 / 1 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 6 | 0 / 4 | 1 / 4 | 1 / 2 | 1 / 4 | 1 / 6 | 0 / 3 | 0 / 5 | 0 / 4 | 0 / 3 | 0 / 4 |
 | bali-nusa-tenggara | · | · | · | · | · | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 2 / 0 | 2 / 0 | 1 / 0 | 1 / 0 | 4 / 0 | 3 / 0 | 3 / 0 | 3 / 0 | 32 / 17 |
-| kalimantan | · | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 0 / 1 | 1 / 2 | 1 / 2 | 1 / 4 | 1 / 5 | 1 / 8 | 1 / 8 | 1 / 6 | 0 / 9 |
+| kalimantan | · | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 2 / 0 | 2 / 0 | 3 / 0 | 7 / 0 | 7 / 0 | 10 / 0 | 13 / 0 | 17 / 0 | 19 / 0 | 16 / 0 | 8 / 2 |
 | sulawesi | · | · | · | · | · | · | · | · | · | · | 3 / 0 | 9 / 0 | 12 / 0 | 14 / 0 | 16 / 0 | 17 / 0 | 18 / 0 | 15 / 0 | 13 / 38 |
 | maluku-papua | · | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 1 | 2 / 11 |
 | perbatasan | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 3 | 0 / 5 | 0 / 4 | 0 / 4 | 0 / 4 | 0 / 3 | · |
-| belum ditentukan | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 4 | 0 / 4 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 5 | 0 / 7 | 0 / 7 | 0 / 6 | 0 / 10 | 0 / 15 | 0 / 17 | 0 / 14 | 0 / 78 |
+| belum ditentukan | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 4 | 0 / 4 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 5 | 0 / 6 | 0 / 6 | 0 / 6 | 0 / 9 | 0 / 13 | 0 / 14 | 0 / 14 | 0 / 67 |
 
 ## Benih yang belum ditemukan di Wikidata atau Cliopatria
 - Amabi (`seed:amabi`, bali-nusa-tenggara)
@@ -123,7 +123,6 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 - Pahang: Pahang Sultanate (`wd:Q30592233`), Pahang Kingdom (`wd:Q48724193`)
 - Palembang: Palembang Sultanate (`wd:Q3503555`), Kingdom of Palembang (`wd:Q112963228`)
 - Sambas: Sultanate of Sambas (`wd:Q3109927`), Kerajaan Sambas (`wd:Q12491052`)
-- Sanggau: Kerajaan Sanggau (`wd:Q19752216`), Kesultanan Sanggau (`wd:Q96386468`)
 - Sriwijaya: Srivijaya (`wd:Q234197`), Zabag kingdom (`wd:Q8063424`), Kerajaan Sriwijaya (`wd:Q97263896`)
 - Sunda: Sunda Kingdom (`wd:Q1469742`), Kerajaan Sunda (`wd:Q65343031`)
 
@@ -149,7 +148,6 @@ Hanya usulan berdasarkan nama atau QID yang sama; penggabungan diputuskan manusi
 - pahang: Pahang Sultanate (`wd:Q30592233`), Pahang Kingdom (`wd:Q48724193`)
 - palembang: Palembang Sultanate (`wd:Q3503555`), Kingdom of Palembang (`wd:Q112963228`)
 - sambas: Sultanate of Sambas (`wd:Q3109927`), Kerajaan Sambas (`wd:Q12491052`)
-- sanggau: Kerajaan Sanggau (`wd:Q19752216`), Kesultanan Sanggau (`wd:Q96386468`)
 - sriwijaya: Srivijaya (`wd:Q234197`), Zabag kingdom (`wd:Q8063424`), Kerajaan Sriwijaya (`wd:Q97263896`)
 - sunda: Sunda Kingdom (`wd:Q1469742`), Kerajaan Sunda (`wd:Q65343031`)
 
