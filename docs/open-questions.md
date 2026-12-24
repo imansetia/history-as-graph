@@ -32,3 +32,5 @@
   16 kandidat: 10 `rejected`, 5 `reference`, Federasi Malaya tetap `unreviewed` dengan catatan.
 - ~~Q-13 Benih baru dan dua entri dari percontohan Bali–Nusa Tenggara.~~ **Terjawab (pemilik, 24 Des 2026): D-14.** Belum diterapkan;
   dikerjakan bersama perbaikan audit R2-00..02 supaya data yang sedang diaudit tidak berubah dan impor cukup diulang sekali.
+- Q-14 Usulan 15 benih baru putaran kedua untuk Lombok, Timor, dan Belu (daftar di `docs/triage/bali-nusa-tenggara.md`), dan apakah swapraja
+  gabungan bentukan Belanda (Kakuluk Mesak, Belu Tasifeto, Malaka, Belu) masuk registri atau dianggap pemerintahan kolonial (D-13).
