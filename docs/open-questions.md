@@ -35,3 +35,6 @@
 - ~~Q-14 Benih putaran kedua dan swapraja gabungan bentukan Belanda.~~ **Terjawab (pemilik, 24 Des 2026): D-15.**
 - Q-15 Apakah perlakuan Belu Tasifeto (D-15) juga berlaku untuk Kakuluk Mesak (1914-1916), Malaka (sejak 1915), dan Belu (sejak 1924)? Usul
   eksekutor: ya, karena ketiganya juga dipimpin penguasa setempat (Therik, hlm. 24-28). Belum ditambahkan; tidak menghambat.
+- Q-16 (R2-03) Tiga keputusan dari triase Sulawesi: (a) 35 usulan benih baru di `docs/triage/sulawesi.md`; (b) benih `seed:sangir` diganti
+  Tabukan, Manganitu, Kendahe, dan Tahuna, karena Sangir bukan satu kerajaan; (c) `seed:talaud` dipertahankan sebagai polity atau dijadikan
+  kelompok. Usul eksekutor: setuju (a) dan (b); Talaud dijadikan kelompok. Belum diterapkan; tidak menghambat audit.

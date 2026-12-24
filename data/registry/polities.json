@@ -370,7 +370,13 @@
     "source": "src:bulbeck",
     "note": "Bulbeck: tampak bermula sebagai kerajaan agraris dekat pesisir pada abad ke-13 sampai ke-14."
    },
-   "end": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan pada 4 Juli 1959."
+   },
    "external_ids": {
     "wikidata": "Q1408641"
    },
@@ -400,12 +406,23 @@
       "name",
       "region"
      ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 6 (Pasal 1 angka 14)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
     }
    ],
-   "gaps": [
-    "end"
-   ],
-   "notes": "Britannica: Belanda mengalahkan penguasa Gowa pada 1669. Itu bukan akhir polity; tahun berakhirnya belum bersumber.",
+   "gaps": [],
+   "notes": "Britannica: Belanda mengalahkan penguasa Gowa pada 1669, tetapi itu bukan akhir polity.",
    "audited": "2026-12-24"
   },
   {
@@ -2593,6 +2610,2157 @@
     "end"
    ],
    "notes": "Konteks kolonial: dibentuk lewat kebijakan Belanda untuk mengurangi jumlah domain, bekerja sama dengan penguasa setempat (D-15). Pendahulunya tetap entri terpisah: Lidak, Jenilu, dan Naitimu (sebelumnya tergabung dalam Kakuluk Mesak), Fialaran, serta Lamaknen, Makir, dan Lamaksanulu yang masih kandidat. Dilebur ke swapraja Belu dengan keputusan 28 November 1924, muncul lagi pada masa Jepang (1942-1945), dan berlanjut di bawah pemerintah Indonesia; tahun akhirnya belum bersumber. Berbeda dari Kerajaan Tasifeto di Wikipedia Indonesia, yang merujuk ke Fialaran.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:bone",
+   "level": 1,
+   "name": "Bone",
+   "names": [
+    {
+     "text": "Bone",
+     "lang": "en",
+     "source": "src:zainal"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": "Menjadi kerajaan Islam setelah dikalahkan Gowa pada 1611 (Zainal Abidin).",
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1398,
+    "latest": 1398,
+    "precision": "year",
+    "source": "src:zainal",
+    "note": "Zainal Abidin: raja pertama diperkirakan memerintah 1398-1424. Zainal Abidin menghitung mundur dari masa Islam, jadi tahunnya perkiraan."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan pada 4 Juli 1959."
+   },
+   "external_ids": {
+    "wikidata": "Q892292"
+   },
+   "sources": [
+    {
+     "id": "src:zainal",
+     "citation": "Andi' Zainal Abidin, \"The Emergence of Early Kingdoms in South Sulawesi\", Southeast Asian Studies (Kyoto) 20(4), 1983.",
+     "url": "https://kyoto-seas.org/pdf/20/4/200401.pdf",
+     "locator": "Hlm. 471",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 4 dan 7 (Pasal 1 angka 19)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:wajo",
+   "level": 1,
+   "name": "Wajo",
+   "names": [
+    {
+     "text": "Wajo'",
+     "lang": "en",
+     "source": "src:zainal"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1401,
+    "latest": 1500,
+    "precision": "century",
+    "source": "src:zainal",
+    "note": "Zainal Abidin: para Arung Matoa pertama memerintah pada abad ke-15. Zainal Abidin menghitung mundur dari masa Islam, jadi tahunnya perkiraan."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan pada 4 Juli 1959 ; bekas Daerah Wajo disebut, swaprajanya tercakup ketentuan umum."
+   },
+   "external_ids": {
+    "wikidata": "Q3106846"
+   },
+   "sources": [
+    {
+     "id": "src:zainal",
+     "citation": "Andi' Zainal Abidin, \"The Emergence of Early Kingdoms in South Sulawesi\", Southeast Asian Studies (Kyoto) 20(4), 1983.",
+     "url": "https://kyoto-seas.org/pdf/20/4/200401.pdf",
+     "locator": "Hlm. 462 dan 472",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 4 dan 7 (Pasal 1 angka 20)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:soppeng",
+   "level": 1,
+   "name": "Soppeng",
+   "names": [
+    {
+     "text": "Soppeng",
+     "lang": "en",
+     "source": "src:caldwell-wellen"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1300,
+    "latest": 1560,
+    "precision": "range",
+    "source": "src:caldwell-wellen",
+    "note": "Caldwell dan Wellen: baru menjadi satu kerajaan pada pertengahan abad ke-16; sebelumnya Soppeng Barat hanya bawahan Cina. Zainal Abidin mencatat perkiraan setempat sekitar 1300."
+   },
+   "end": {
+    "earliest": 1957,
+    "latest": 1959,
+    "precision": "range",
+    "source": "src:uu29",
+    "note": "Rahmada dan Patahuddin: swapraja berakhir de facto dan de jure pada 13 Maret 1957. UU 29/1959: swapraja di Sulawesi dibubarkan pada 4 Juli 1959."
+   },
+   "external_ids": {
+    "wikidata": "Q20427320"
+   },
+   "sources": [
+    {
+     "id": "src:caldwell-wellen",
+     "citation": "Ian Caldwell dan Kathryn Wellen, \"Finding Cina: A New Paradigm for Early Bugis History\", Bijdragen tot de Taal-, Land- en Volkenkunde 173, 2017, hlm. 296-324, doi:10.1163/22134379-17302004.",
+     "url": "https://oxis.org/downloads/caldwell-and-wellen-2017.pdf",
+     "locator": "Bagian \"The Lateness of the Unification of Soppeng\"",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:zainal",
+     "citation": "Andi' Zainal Abidin, \"The Emergence of Early Kingdoms in South Sulawesi\", Southeast Asian Studies (Kyoto) 20(4), 1983.",
+     "url": "https://kyoto-seas.org/pdf/20/4/200401.pdf",
+     "locator": "Hlm. 473",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:rahmada",
+     "citation": "Dodi Doigo Rahmada dan Patahuddin, \"Dinamika Pemerintahan Soppeng pada Masa Afdeling Bone hingga Masa Pemerintahan Andi Wana 1905-1960\", Pattingalloang 7(2), 2020.",
+     "url": "https://ojs.unm.ac.id/pattingalloang/article/download/13726/pdf",
+     "locator": "Hlm. 182-183",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 7 (Pasal 1 angka 21)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:luwu",
+   "level": 1,
+   "name": "Luwu",
+   "names": [
+    {
+     "text": "Luwu'",
+     "lang": "en",
+     "source": "src:zainal"
+    },
+    {
+     "text": "Luwuq",
+     "lang": "en",
+     "source": "src:caldwell-wellen"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1201,
+    "latest": 1300,
+    "precision": "century",
+    "source": "src:zainal",
+    "note": "Zainal Abidin: beberapa pembaca lontara memperkirakan abad ke-13. Caldwell dan Wellen: pusat istananya di Malangke berdiri sekitar 1300. Perkiraan pejabat kolonial abad ke-10 sampai ke-12 tidak disertai bukti."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan pada 4 Juli 1959."
+   },
+   "external_ids": {
+    "wikidata": "Q15243157"
+   },
+   "sources": [
+    {
+     "id": "src:zainal",
+     "citation": "Andi' Zainal Abidin, \"The Emergence of Early Kingdoms in South Sulawesi\", Southeast Asian Studies (Kyoto) 20(4), 1983.",
+     "url": "https://kyoto-seas.org/pdf/20/4/200401.pdf",
+     "locator": "Hlm. 462",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:caldwell-wellen",
+     "citation": "Ian Caldwell dan Kathryn Wellen, \"Finding Cina: A New Paradigm for Early Bugis History\", Bijdragen tot de Taal-, Land- en Volkenkunde 173, 2017, hlm. 296-324, doi:10.1163/22134379-17302004.",
+     "url": "https://oxis.org/downloads/caldwell-and-wellen-2017.pdf",
+     "locator": "Bagian \"Luwuq as the Cradle of Bugis Civilization\"",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 7 (Pasal 1 angka 17)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:tallo",
+   "level": 1,
+   "name": "Tallo",
+   "names": [
+    {
+     "text": "Tallok",
+     "lang": "en",
+     "source": "src:bulbeck"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1495,
+    "latest": 1505,
+    "precision": "range",
+    "source": "src:bulbeck",
+    "note": "Bulbeck: didirikan sekitar 1500 akibat sengketa takhta di Gowa. Rentang lima tahun mewakili \"sekitar\"."
+   },
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q18524206"
+   },
+   "sources": [
+    {
+     "id": "src:bulbeck",
+     "citation": "Francis David Bulbeck, A Tale of Two Kingdoms: The Historical Archaeology of Gowa and Tallok, South Sulawesi, Indonesia, disertasi PhD, Australian National University, 1992.",
+     "url": "http://hdl.handle.net/1885/116897",
+     "locator": "Abstrak",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    }
+   ],
+   "gaps": [
+    "end"
+   ],
+   "notes": "Bulbeck: diserap Gowa, lalu muncul lagi sebagai faksi dalam negara gabungan pada abad ke-17.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:sidenreng",
+   "level": 1,
+   "name": "Sidenreng",
+   "names": [
+    {
+     "text": "Sidénréng",
+     "lang": "en",
+     "source": "src:druce"
+    },
+    {
+     "text": "Sidenreng",
+     "lang": "id",
+     "source": "src:uu29"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan pada 4 Juli 1959."
+   },
+   "external_ids": {
+    "wikidata": "Q56229008"
+   },
+   "sources": [
+    {
+     "id": "src:druce",
+     "citation": "Stephen C. Druce, The Lands West of the Lakes: A History of the Ajattappareng Kingdoms of South Sulawesi 1200 to 1600 CE, KITLV Press, 2009 (akses terbuka).",
+     "url": "https://archive.org/details/oapen-20.500.12657-34651",
+     "locator": "Bab I, pengantar",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 8 (Pasal 1 angka 28)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Druce: salah satu dari lima kerajaan Ajattappareng; kerajaan dataran rendah Sulawesi Selatan secara umum muncul sekitar 1300, tetapi tahun untuk polity ini tidak disebut.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:rappang",
+   "level": 1,
+   "name": "Rappang",
+   "names": [
+    {
+     "text": "Rappang",
+     "lang": "en",
+     "source": "src:druce"
+    },
+    {
+     "text": "Rappang",
+     "lang": "id",
+     "source": "src:uu29"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan pada 4 Juli 1959."
+   },
+   "external_ids": {
+    "wikidata": "Q56229001"
+   },
+   "sources": [
+    {
+     "id": "src:druce",
+     "citation": "Stephen C. Druce, The Lands West of the Lakes: A History of the Ajattappareng Kingdoms of South Sulawesi 1200 to 1600 CE, KITLV Press, 2009 (akses terbuka).",
+     "url": "https://archive.org/details/oapen-20.500.12657-34651",
+     "locator": "Bab I, pengantar",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 8 (Pasal 1 angka 28)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Druce: salah satu dari lima kerajaan Ajattappareng; kerajaan dataran rendah Sulawesi Selatan secara umum muncul sekitar 1300, tetapi tahun untuk polity ini tidak disebut.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:suppa",
+   "level": 1,
+   "name": "Suppa",
+   "names": [
+    {
+     "text": "Suppaq",
+     "lang": "en",
+     "source": "src:druce"
+    },
+    {
+     "text": "Suppa",
+     "lang": "id",
+     "source": "src:uu29"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan pada 4 Juli 1959."
+   },
+   "external_ids": {
+    "wikidata": "Q31173391"
+   },
+   "sources": [
+    {
+     "id": "src:druce",
+     "citation": "Stephen C. Druce, The Lands West of the Lakes: A History of the Ajattappareng Kingdoms of South Sulawesi 1200 to 1600 CE, KITLV Press, 2009 (akses terbuka).",
+     "url": "https://archive.org/details/oapen-20.500.12657-34651",
+     "locator": "Bab I, pengantar",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 8 (Pasal 1 angka 29)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Druce: salah satu dari lima kerajaan Ajattappareng; kerajaan dataran rendah Sulawesi Selatan secara umum muncul sekitar 1300, tetapi tahun untuk polity ini tidak disebut.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:enrekang",
+   "level": 1,
+   "name": "Enrekang",
+   "names": [
+    {
+     "text": "Endekan",
+     "lang": "id",
+     "source": "src:sejarah-enrekang"
+    },
+    {
+     "text": "Énrékang",
+     "lang": "en",
+     "source": "src:druce"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1401,
+    "latest": 1500,
+    "precision": "century",
+    "source": "src:sejarah-enrekang",
+    "note": "Sejarah Enrekang: berdiri kira-kira abad ke-15, berdasarkan tradisi."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan pada 4 Juli 1959."
+   },
+   "external_ids": {
+    "wikidata": "Q56228982"
+   },
+   "sources": [
+    {
+     "id": "src:sejarah-enrekang",
+     "citation": "Sejarah Enrekang, repositori Kemendikdasmen no. 16576.",
+     "url": "https://repositori.kemendikdasmen.go.id/16576/1/Sejarah%20Enrekang.pdf",
+     "locator": "Bagian 1.1.2",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:druce",
+     "citation": "Stephen C. Druce, The Lands West of the Lakes: A History of the Ajattappareng Kingdoms of South Sulawesi 1200 to 1600 CE, KITLV Press, 2009 (akses terbuka).",
+     "url": "https://archive.org/details/oapen-20.500.12657-34651",
+     "locator": "Bab I dan II",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 8 (Pasal 1 angka 30)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:maiwa",
+   "level": 1,
+   "name": "Maiwa",
+   "names": [
+    {
+     "text": "Maiwa",
+     "lang": "en",
+     "source": "src:druce"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1401,
+    "latest": 1500,
+    "precision": "century",
+    "source": "src:sejarah-enrekang",
+    "note": "Sejarah Enrekang: berdiri kira-kira abad ke-15 dengan nama Tapong, berdasarkan wawancara."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan pada 4 Juli 1959 ; ditulis \"Naiwa\"."
+   },
+   "external_ids": {
+    "wikidata": "Q56228990"
+   },
+   "sources": [
+    {
+     "id": "src:sejarah-enrekang",
+     "citation": "Sejarah Enrekang, repositori Kemendikdasmen no. 16576.",
+     "url": "https://repositori.kemendikdasmen.go.id/16576/1/Sejarah%20Enrekang.pdf",
+     "locator": "Bagian 1.2.2",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:druce",
+     "citation": "Stephen C. Druce, The Lands West of the Lakes: A History of the Ajattappareng Kingdoms of South Sulawesi 1200 to 1600 CE, KITLV Press, 2009 (akses terbuka).",
+     "url": "https://archive.org/details/oapen-20.500.12657-34651",
+     "locator": "Catatan tentang kecamatan Maiwa",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 8 (Pasal 1 angka 30)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Druce: kerajaan kecil yang menjadi bawahan Sidenreng sampai akhir abad ke-17.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:batulappa",
+   "level": 1,
+   "name": "Batulappa",
+   "names": [
+    {
+     "text": "Batulappa",
+     "lang": "id",
+     "source": "src:uu29"
+    },
+    {
+     "text": "Batu Lappa",
+     "lang": "id",
+     "source": "src:hadrayani"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1551,
+    "latest": 1600,
+    "precision": "range",
+    "source": "src:sejarah-enrekang",
+    "note": "Sejarah Enrekang: berdiri kira-kira akhir abad ke-16, berdasarkan wawancara. Dibaca sebagai paruh kedua abad itu."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan pada 4 Juli 1959."
+   },
+   "external_ids": {
+    "wikidata": "Q57981049"
+   },
+   "sources": [
+    {
+     "id": "src:sejarah-enrekang",
+     "citation": "Sejarah Enrekang, repositori Kemendikdasmen no. 16576.",
+     "url": "https://repositori.kemendikdasmen.go.id/16576/1/Sejarah%20Enrekang.pdf",
+     "locator": "Bagian 1.3.1",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:hadrayani",
+     "citation": "Ira Hadrayani dan Abd Karim, \"Masa Awal dan Terbentuknya Federasi Duri XIV\", Pangadereng 5(2), 2019, hlm. 275-290.",
+     "url": "https://doi.org/10.36869/pjhpish.v5i2.34",
+     "locator": "Hlm. 275",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 8 (Pasal 1 angka 29)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:kassa",
+   "level": 1,
+   "name": "Kassa",
+   "names": [
+    {
+     "text": "Kassa",
+     "lang": "id",
+     "source": "src:uu29"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan pada 4 Juli 1959."
+   },
+   "external_ids": {
+    "wikidata": "Q57981050"
+   },
+   "sources": [
+    {
+     "id": "src:hadrayani",
+     "citation": "Ira Hadrayani dan Abd Karim, \"Masa Awal dan Terbentuknya Federasi Duri XIV\", Pangadereng 5(2), 2019, hlm. 275-290.",
+     "url": "https://doi.org/10.36869/pjhpish.v5i2.34",
+     "locator": "Hlm. 275",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 8 (Pasal 1 angka 29)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Sejarah Enrekang (wawancara) menyebut akhir abad ke-18, tetapi Druce mencatat Kassaq sudah menjadi bagian konfederasi Massenrempulu jauh sebelumnya. Karena bertentangan, tahun mulai dikosongkan.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:duri",
+   "level": 1,
+   "name": "Federasi Duri (Tallu Batu Papan)",
+   "names": [
+    {
+     "text": "Tallu Batu Papan",
+     "lang": "id",
+     "source": "src:hadrayani"
+    },
+    {
+     "text": "Federasi Duri",
+     "lang": "id",
+     "source": "src:hadrayani"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "federation",
+   "type_notes": "Gabungan tiga kerajaan: Malua, Buntu Batu, dan Alla. Berasal dari satu Kerajaan Duri.",
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1601,
+    "latest": 1650,
+    "precision": "range",
+    "source": "src:hadrayani",
+    "note": "Hadrayani dan Karim: kemungkinan terbentuk menjelang pertengahan abad ke-17."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan pada 4 Juli 1959 ; disebut \"Pederasi Duri\"."
+   },
+   "external_ids": {
+    "wikidata": "Q56229012"
+   },
+   "sources": [
+    {
+     "id": "src:hadrayani",
+     "citation": "Ira Hadrayani dan Abd Karim, \"Masa Awal dan Terbentuknya Federasi Duri XIV\", Pangadereng 5(2), 2019, hlm. 275-290.",
+     "url": "https://doi.org/10.36869/pjhpish.v5i2.34",
+     "locator": "Hlm. 275-276 dan 283",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 8 (Pasal 1 angka 30)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:buton",
+   "level": 1,
+   "name": "Kesultanan Buton",
+   "names": [
+    {
+     "text": "Buton",
+     "lang": "en",
+     "source": "src:buton-unj"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": "Kerajaan sampai sekitar 1541-1542, lalu kesultanan; masa kesultanan lebih panjang.",
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1327,
+    "latest": 1332,
+    "precision": "range",
+    "source": "src:buton-unj",
+    "note": "Artikel UNJ: sekitar 1332. Rosdin: 1327. Keduanya bersandar pada tradisi setempat."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1960,
+    "precision": "range",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan pada 4 Juli 1959. Artikel UNJ: sultan terakhir memerintah sampai 1960."
+   },
+   "external_ids": {
+    "wikidata": "Q12491396"
+   },
+   "sources": [
+    {
+     "id": "src:buton-unj",
+     "citation": "\"From Cooperation to Confrontation: The Dynamics of the Buton Sultanate-VOC Relations (1613-1763)\", Jurnal Pendidikan Sejarah, Universitas Negeri Jakarta.",
+     "url": "https://journal.unj.ac.id/unj/index.php/jps/article/download/69334/26123/208311",
+     "locator": "Bagian \"Profile of the Buton Sultanate\"",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:rosdin",
+     "citation": "Ali Rosdin, \"Buton, Islamization, and Its Manuscripts Tradition\", UIN Sunan Gunung Djati, 2015.",
+     "url": "https://journal.uinsgd.ac.id/index.php/ijni/article/download/75/pdf_40",
+     "locator": "Abstrak",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 9 (Pasal 1 angka 34-35)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:muna",
+   "level": 1,
+   "name": "Muna",
+   "names": [
+    {
+     "text": "Kerajaan Muna",
+     "lang": "id",
+     "source": "src:sema"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1332,
+    "latest": 1417,
+    "precision": "range",
+    "source": "src:sema",
+    "note": "Wa Sema dan Aswati: sekitar 1332. Sumber lain menempatkan raja pertama pada 1417; Asliah Zainal mencatat raja kedua mulai 1467."
+   },
+   "end": {
+    "earliest": 1960,
+    "latest": 1961,
+    "precision": "range",
+    "source": "src:sema",
+    "note": "Wa Sema dan Aswati: bertahan sampai 1961. Asliah Zainal: raja terakhir, La Ode Pandu, 1947-1960."
+   },
+   "external_ids": {
+    "wikidata": "Q16187700"
+   },
+   "sources": [
+    {
+     "id": "src:sema",
+     "citation": "Wa Sema dan Aswati M., \"Perjuangan La Ode Ngkadiri di Kerajaan Muna dalam Melawan Belanda: 1626-1667\", Journal Idea of History 4(1), 2021.",
+     "url": "http://journal.fib.uho.ac.id/index.php/history/article/download/1305/1086",
+     "locator": "Bagian 3.1, hlm. 28-29",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:asliah",
+     "citation": "Asliah Zainal, \"Melacak Akar Demokrasi dalam Sistem Kerajaan Muna Masa Lampau\", Al-Qalam, 2016.",
+     "url": "https://jurnalalqalam.or.id/index.php/Alqalam/article/download/291/242",
+     "locator": "Bagian daftar raja",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "UU 29/1959 memperlakukan wilayah Muna sebagai bagian bekas Swapraja Buton.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:konawe",
+   "level": 1,
+   "name": "Konawe",
+   "names": [
+    {
+     "text": "Konawe",
+     "lang": "en",
+     "source": "src:velthoen"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "federation",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q109434019"
+   },
+   "sources": [
+    {
+     "id": "src:velthoen",
+     "citation": "Esther Velthoen, Contested Coastlines: Diasporas, Trade and Colonial Expansion in Eastern Sulawesi 1680-1905, disertasi PhD, Murdoch University, 2002.",
+     "url": "https://oxis.org/theses/velthoen-2002.pdf",
+     "locator": "Bagian tentang Konawe dan Laiwui",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:konawe-uho",
+     "citation": "Artikel tentang Pondidaha dan Kerajaan Konawe, Journal Idea of History 4(1), 2021, Universitas Halu Oleo.",
+     "url": "https://journal.fib.uho.ac.id/index.php/history/article/download/1302/1085",
+     "locator": "Hlm. 13 dst.",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Artikel UHO: konfederasi beberapa kerajaan kecil; sejak akhir abad ke-18 tidak lagi mengangkat mokole, dan ditaklukkan Belanda mulai 1906. Tahun berdirinya berbeda jauh antar-tradisi, jadi dikosongkan.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:laiwui",
+   "level": 1,
+   "name": "Laiwui",
+   "names": [
+    {
+     "text": "Laiwui",
+     "lang": "en",
+     "source": "src:velthoen"
+    },
+    {
+     "text": "Laiwoi",
+     "lang": "id",
+     "source": "src:konawe-uho"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1801,
+    "latest": 1900,
+    "precision": "century",
+    "source": "src:konawe-uho",
+    "note": "Artikel UHO: muncul pada abad ke-19. Velthoen: sudah tercatat pada 1830-an."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan pada 4 Juli 1959."
+   },
+   "external_ids": {
+    "wikidata": "Q56228989"
+   },
+   "sources": [
+    {
+     "id": "src:konawe-uho",
+     "citation": "Artikel tentang Pondidaha dan Kerajaan Konawe, Journal Idea of History 4(1), 2021, Universitas Halu Oleo.",
+     "url": "https://journal.fib.uho.ac.id/index.php/history/article/download/1302/1085",
+     "locator": "Bagian tentang Laiwui",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:velthoen",
+     "citation": "Esther Velthoen, Contested Coastlines: Diasporas, Trade and Colonial Expansion in Eastern Sulawesi 1680-1905, disertasi PhD, Murdoch University, 2002.",
+     "url": "https://oxis.org/theses/velthoen-2002.pdf",
+     "locator": "Bagian \"Konawe-Laiwui\"",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "start"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 9 (Pasal 1 angka 36)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Kerajaan pesisir yang tumbuh dari lingkungan Konawe dan diakui Belanda; dicatat terpisah dari Konawe.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:gorontalo",
+   "level": 1,
+   "name": "Gorontalo",
+   "names": [
+    {
+     "text": "Gorontalo",
+     "lang": "id",
+     "source": "src:damis"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1385,
+    "latest": 1385,
+    "precision": "year",
+    "source": "src:damis",
+    "note": "Damis: sekitar 1385, persekutuan 17 linula di bawah Ilahudu."
+   },
+   "end": {
+    "earliest": 1889,
+    "latest": 1889,
+    "precision": "year",
+    "source": "src:sejarah-sulut",
+    "note": "Sejarah Kebangkitan Nasional: kekuasaan raja-raja di Gorontalo diakhiri resmi dengan keputusan 17 April 1889 (Staatsblad 96 dan 250). Wikipedia memakai 1878, akhir masa sultan terakhir."
+   },
+   "external_ids": {
+    "wikidata": "Q85992114"
+   },
+   "sources": [
+    {
+     "id": "src:damis",
+     "citation": "Mahyudin Damis, \"Ikrar U Duluwo Limo lo Pahalaa: Bentuk Kesadaran Etnis Gorontalo Era Prakolonial\", Jurnal Holistik 9(17), 2016.",
+     "url": "https://ejournal.unsrat.ac.id/index.php/holistik/article/download/11017/10606",
+     "locator": "Hlm. 2",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:sejarah-sulut",
+     "citation": "Sejarah Kebangkitan Nasional Daerah Sulawesi Utara, Departemen Pendidikan dan Kebudayaan.",
+     "url": "https://online.flipbuilder.com/mbhd/lzmm/files/basic-html/page31.html",
+     "locator": "Hlm. 31",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:limboto",
+   "level": 1,
+   "name": "Limboto",
+   "names": [
+    {
+     "text": "Limboto",
+     "lang": "id",
+     "source": "src:damis"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1330,
+    "latest": 1330,
+    "precision": "year",
+    "source": "src:damis",
+    "note": "Damis, catatan kaki 6: 1330 menurut salah satu versi tradisi."
+   },
+   "end": {
+    "earliest": 1889,
+    "latest": 1889,
+    "precision": "year",
+    "source": "src:sejarah-sulut",
+    "note": "Sejarah Kebangkitan Nasional: kekuasaan raja-raja di Gorontalo diakhiri resmi dengan keputusan 17 April 1889 (Staatsblad 96 dan 250). Wikipedia memakai 1863."
+   },
+   "external_ids": {
+    "wikidata": "Q127237209"
+   },
+   "sources": [
+    {
+     "id": "src:damis",
+     "citation": "Mahyudin Damis, \"Ikrar U Duluwo Limo lo Pahalaa: Bentuk Kesadaran Etnis Gorontalo Era Prakolonial\", Jurnal Holistik 9(17), 2016.",
+     "url": "https://ejournal.unsrat.ac.id/index.php/holistik/article/download/11017/10606",
+     "locator": "Hlm. 2-3, catatan kaki 6",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:sejarah-sulut",
+     "citation": "Sejarah Kebangkitan Nasional Daerah Sulawesi Utara, Departemen Pendidikan dan Kebudayaan.",
+     "url": "https://online.flipbuilder.com/mbhd/lzmm/files/basic-html/page31.html",
+     "locator": "Hlm. 31",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:suwawa",
+   "level": 1,
+   "name": "Suwawa",
+   "names": [
+    {
+     "text": "Suwawa",
+     "lang": "id",
+     "source": "src:umar"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1301,
+    "latest": 1400,
+    "precision": "century",
+    "source": "src:umar",
+    "note": "Umar: sekitar abad ke-14, peleburan dari Kerajaan Wadda atau Bone."
+   },
+   "end": {
+    "earliest": 1889,
+    "latest": 1889,
+    "precision": "year",
+    "source": "src:sejarah-sulut",
+    "note": "Sejarah Kebangkitan Nasional: kekuasaan raja-raja di Gorontalo diakhiri resmi dengan keputusan 17 April 1889 (Staatsblad 96 dan 250). Raja terakhir: Wartabone dari Suwawa-Bone."
+   },
+   "external_ids": {
+    "wikidata": "Q132127774"
+   },
+   "sources": [
+    {
+     "id": "src:umar",
+     "citation": "Fatmah A.R. Umar, \"Cerminan Kehidupan Sosial Budaya Masyarakat Suwawa dalam Bingkai Tradisi dan Modernitas\", Jambura Journal of Linguistics and Literature 1(1), 2020.",
+     "url": "https://doi.org/10.37905/jjll.v1i1.6918",
+     "locator": "Bagian sejarah Suwawa",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:damis",
+     "citation": "Mahyudin Damis, \"Ikrar U Duluwo Limo lo Pahalaa: Bentuk Kesadaran Etnis Gorontalo Era Prakolonial\", Jurnal Holistik 9(17), 2016.",
+     "url": "https://ejournal.unsrat.ac.id/index.php/holistik/article/download/11017/10606",
+     "locator": "Catatan kaki 2",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:sejarah-sulut",
+     "citation": "Sejarah Kebangkitan Nasional Daerah Sulawesi Utara, Departemen Pendidikan dan Kebudayaan.",
+     "url": "https://online.flipbuilder.com/mbhd/lzmm/files/basic-html/page31.html",
+     "locator": "Hlm. 31",
+     "accessed": "2026-12-24",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:bolango",
+   "level": 1,
+   "name": "Bolango",
+   "names": [
+    {
+     "text": "Bolango",
+     "lang": "id",
+     "source": "src:hasanuddin-bolango"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1557,
+    "latest": 1557,
+    "precision": "year",
+    "source": "src:umar",
+    "note": "Umar: sekitar 1557."
+   },
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q125659289"
+   },
+   "sources": [
+    {
+     "id": "src:umar",
+     "citation": "Fatmah A.R. Umar, \"Cerminan Kehidupan Sosial Budaya Masyarakat Suwawa dalam Bingkai Tradisi dan Modernitas\", Jambura Journal of Linguistics and Literature 1(1), 2020.",
+     "url": "https://doi.org/10.37905/jjll.v1i1.6918",
+     "locator": "Bagian sejarah Suwawa",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:hasanuddin-bolango",
+     "citation": "Hasanuddin, \"Bolango: Kerajaan Tradisional di Gorontalo\", Walasuji 7(1).",
+     "url": "https://doi.org/10.36869/wjsb.v7i1.89",
+     "locator": "Abstrak",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "end"
+   ],
+   "notes": "Hasanuddin: raja dan pembesarnya pindah ke Bolaang Uki pada 1862 dan Bolango keluar dari persekutuan Limo lo Pohalaa. Apakah Bolaang Uki polity yang sama belum diputuskan.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:bolaang-mongondow",
+   "level": 1,
+   "name": "Bolaang Mongondow",
+   "names": [
+    {
+     "text": "Bolaang Mongondow",
+     "lang": "id",
+     "source": "src:podomi"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1653,
+    "latest": 1670,
+    "precision": "range",
+    "source": "src:podomi",
+    "note": "Podomi: ada sejak 1670. Dunnebier: Loloda Mokoagow, datu pertama, mungkin sudah berkuasa sejak 1653-1655."
+   },
+   "end": {
+    "earliest": 1950,
+    "latest": 1950,
+    "precision": "year",
+    "source": "src:podomi",
+    "note": "Podomi: 1670-1950. UU 29/1959 hanya menyebut Daerah Bolaang Mongondow, bukan swaprajanya."
+   },
+   "external_ids": {
+    "wikidata": "Q25459978"
+   },
+   "sources": [
+    {
+     "id": "src:podomi",
+     "citation": "Mohamad Bahrudin Podomi, tesis tentang Bolaang Mongondow, UIN Sunan Kalijaga.",
+     "url": "https://digilib.uin-suka.ac.id/id/eprint/7013/1/BAB%20I%2C%20VI%2C%20DAFTAR%20PUSTAKA.pdf",
+     "locator": "Bab I",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:dunnebier",
+     "citation": "W. Dunnebier, \"Over de Vorsten van Bolaang Mongondow\", Bijdragen tot de Taal-, Land- en Volkenkunde, 1949.",
+     "url": "https://doi.org/10.1163/22134379-90002494",
+     "locator": "Bagian tentang Loloda' Mokoagow",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:siau",
+   "level": 1,
+   "name": "Siau",
+   "names": [
+    {
+     "text": "Siau",
+     "lang": "en",
+     "source": "src:henley93"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1510,
+    "latest": 1510,
+    "precision": "year",
+    "source": "src:pareda",
+    "note": "Pareda dan Panambunan: didirikan Lokongbanua II pada 1510. Tahun ini tradisi; Henley mencatat Siau sebagai kerajaan pada 1584."
+   },
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q85992100"
+   },
+   "sources": [
+    {
+     "id": "src:henley93",
+     "citation": "David Henley, \"A Superabundance of Centers: Ternate and the Contest for North Sulawesi\", Cakalele 4, 1993, hlm. 39-60.",
+     "url": "https://oxis.org/articles-c-j/henley-1993.pdf",
+     "locator": "Hlm. 41-42",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:pareda",
+     "citation": "Herol H. Pareda dan Emelia J.C. Panambunan, \"Naming of Islands and Mountains in the Sangihe Talaud Islands Region\", JCELL 5(1), 2025, hlm. 337-355.",
+     "url": "https://doi.org/10.54012/jcell.v5i001.583",
+     "locator": "Hlm. 349",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    }
+   ],
+   "gaps": [
+    "end"
+   ],
+   "notes": "UU 29/1959 membubarkan Daerah Kepulauan Sangihe dan Talaud tanpa menyebut kerajaannya; tahun berakhirnya belum bersumber.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:tagulandang",
+   "level": 1,
+   "name": "Tagulandang",
+   "names": [
+    {
+     "text": "Tahulandang",
+     "lang": "en",
+     "source": "src:lapian"
+    },
+    {
+     "text": "Tagulandang",
+     "lang": "en",
+     "source": "src:pareda"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1570,
+    "latest": 1570,
+    "precision": "year",
+    "source": "src:pareda",
+    "note": "Pareda dan Panambunan: didirikan Ratu Lohoraung pada 1570 menurut tradisi."
+   },
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q107743968"
+   },
+   "sources": [
+    {
+     "id": "src:lapian",
+     "citation": "Adrian B. Lapian, \"Laut Sulawesi: The Celebes Sea, from Center to Peripheries\", Moussons, 2003.",
+     "url": "https://oxis.org/articles-k-z/lapian-2003.pdf",
+     "locator": "Bagian tentang Sangir dan Talaud",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:pareda",
+     "citation": "Herol H. Pareda dan Emelia J.C. Panambunan, \"Naming of Islands and Mountains in the Sangihe Talaud Islands Region\", JCELL 5(1), 2025, hlm. 337-355.",
+     "url": "https://doi.org/10.54012/jcell.v5i001.583",
+     "locator": "Hlm. 350",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    }
+   ],
+   "gaps": [
+    "end"
+   ],
+   "notes": "UU 29/1959 membubarkan Daerah Kepulauan Sangihe dan Talaud tanpa menyebut kerajaannya; tahun berakhirnya belum bersumber.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:banggai",
+   "level": 1,
+   "name": "Banggai",
+   "names": [
+    {
+     "text": "Banggai",
+     "lang": "nl",
+     "source": "src:dormeier"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan pada 4 Juli 1959."
+   },
+   "external_ids": {
+    "wikidata": "Q25459957"
+   },
+   "sources": [
+    {
+     "id": "src:dormeier",
+     "citation": "J.J. Dormeier, \"Geschiedkundige Aanteekeningen Betreffende Banggai en Gapi\", Bijdragen tot de Taal-, Land- en Volkenkunde, 1943.",
+     "url": "https://doi.org/10.1163/22134379-90001238",
+     "locator": "Abstrak dan bagian awal",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 6 (Pasal 1 angka 10)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Dormeier: tunduk pada Ternate menjelang akhir abad ke-16, jadi sudah ada sebelumnya. Velthoen mencatat pernyataan penghapusan swapraja pada 1950.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:bungku",
+   "level": 1,
+   "name": "Bungku",
+   "names": [
+    {
+     "text": "Bungku",
+     "lang": "id",
+     "source": "src:fatma"
+    },
+    {
+     "text": "Tobungku",
+     "lang": "en",
+     "source": "src:velthoen"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1961,
+    "precision": "range",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan pada 4 Juli 1959. Fatma: riwayat kerajaan berakhir pada 1961."
+   },
+   "external_ids": {
+    "wikidata": "Q25459956"
+   },
+   "sources": [
+    {
+     "id": "src:fatma",
+     "citation": "Fatma, \"Sistem Politik Kerajaan Bungku 1908-1961\", Journal Idea of History, 2023.",
+     "url": "https://journal.fib.uho.ac.id/index.php/history/article/view/2150",
+     "locator": "Abstrak",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:velthoen",
+     "citation": "Esther Velthoen, Contested Coastlines: Diasporas, Trade and Colonial Expansion in Eastern Sulawesi 1680-1905, disertasi PhD, Murdoch University, 2002.",
+     "url": "https://oxis.org/theses/velthoen-2002.pdf",
+     "locator": "Bab pendahuluan",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 6 (Pasal 1 angka 9)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Velthoen: namanya sudah muncul di sumber Eropa sejak abad ke-16.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:mori",
+   "level": 1,
+   "name": "Mori",
+   "names": [
+    {
+     "text": "Mori",
+     "lang": "id",
+     "source": "src:poelinggomang"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1551,
+    "latest": 1620,
+    "precision": "range",
+    "source": "src:poelinggomang",
+    "note": "Poelinggomang: terbentuk pada paruh kedua abad ke-16; raja pertama sekitar 1580-1620."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan pada 4 Juli 1959."
+   },
+   "external_ids": {
+    "wikidata": "Q12491043"
+   },
+   "sources": [
+    {
+     "id": "src:poelinggomang",
+     "citation": "Edward L. Poelinggomang, Kerajaan Mori: Sejarah dari Sulawesi Tengah, diterbitkan ulang di LOBO: Annals of Sulawesi Research, 2023.",
+     "url": "https://doi.org/10.25071/2563-2418.85",
+     "locator": "Abstrak dan bagian pembentukan kerajaan",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 6 (Pasal 1 angka 9)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:poso",
+   "level": 1,
+   "name": "Poso",
+   "names": [
+    {
+     "text": "Poso",
+     "lang": "id",
+     "source": "src:uu29"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan pada 4 Juli 1959."
+   },
+   "external_ids": {
+    "wikidata": "Q56389709"
+   },
+   "sources": [
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 6 (Pasal 1 angka 9)",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    },
+    {
+     "id": "src:poelinggomang",
+     "citation": "Edward L. Poelinggomang, Kerajaan Mori: Sejarah dari Sulawesi Tengah, diterbitkan ulang di LOBO: Annals of Sulawesi Research, 2023.",
+     "url": "https://doi.org/10.25071/2563-2418.85",
+     "locator": "Catatan kaki 30: raja-raja peserta muktamar 1948",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Baru terbukti sebagai swapraja abad ke-20 dengan seorang raja (W.L. Talasa); asal-usulnya belum bersumber.",
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:palu",
+   "level": 1,
+   "name": "Palu",
+   "names": [
+    {
+     "text": "Palu",
+     "lang": "en",
+     "source": "src:nadjamuddin"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1796,
+    "latest": 1796,
+    "precision": "year",
+    "source": "src:wiki-palu",
+    "note": "Wikipedia: raja pertama, Pue Nggari, memerintah 1796-1805."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1960,
+    "precision": "range",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan pada 4 Juli 1959 lewat ketentuan umum \"semua Daerah-daerah Swapraja\"; polity ini tidak disebut namanya. Pemerintah Kota Palu mencatat raja terakhir sampai 1960."
+   },
+   "external_ids": {
+    "wikidata": "Q25459967"
+   },
+   "sources": [
+    {
+     "id": "src:nadjamuddin",
+     "citation": "Lukman Nadjamuddin dkk., \"Resisting Return to Dutch Colonial Rule: Political Upheaval after Japanese Surrender during the Independence Movement in Sulawesi, Indonesia\", Histories 2, 2022, hlm. 426-438.",
+     "url": "https://doi.org/10.3390/histories2040030",
+     "locator": "Hlm. 428 dan 431",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:wiki-palu",
+     "citation": "Wikipedia bahasa Indonesia, \"Kerajaan Palu\".",
+     "url": "https://id.wikipedia.org/wiki/Kerajaan_Palu",
+     "locator": "Daftar raja",
+     "accessed": "2026-12-24",
+     "kind": "wiki",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 4, huruf B.b",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:moutong",
+   "level": 1,
+   "name": "Moutong",
+   "names": [
+    {
+     "text": "Moutong",
+     "lang": "en",
+     "source": "src:henley-caldwell"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1751,
+    "latest": 1900,
+    "precision": "range",
+    "source": "src:henley-caldwell",
+    "note": "Henley dan Caldwell: didirikan pendatang Mandar pada paruh kedua abad ke-18. Nourse: terbentuk pada abad ke-19."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan pada 4 Juli 1959 lewat ketentuan umum \"semua Daerah-daerah Swapraja\"; polity ini tidak disebut namanya."
+   },
+   "external_ids": {
+    "wikidata": "Q135273967"
+   },
+   "sources": [
+    {
+     "id": "src:henley-caldwell",
+     "citation": "David Henley dan Ian Caldwell, \"Kings and Covenants: Stranger-Kings and Social Contract in Sulawesi\", 2008.",
+     "url": "https://oxis.org/downloads/henley--caldwell-2008.pdf",
+     "locator": "Bagian tentang pendatang dari selatan",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:nourse",
+     "citation": "Jennifer W. Nourse, \"Sawerigading in Strange Places: The I La Galigo Myth in Central Sulawesi\", dalam Living through Histories, ANU, 1998, hlm. 134-150.",
+     "url": "https://scholarship.richmond.edu/cgi/viewcontent.cgi?article=1004&context=socanth-faculty-publications",
+     "locator": "Hlm. 140-141",
+     "accessed": "2026-12-24",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 4, huruf B.b",
+     "accessed": "2026-12-24",
+     "kind": "primary",
+     "supports": [
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Nourse: raja terakhir, Tombolotutu, tetap menjabat sampai 1964.",
    "audited": "2026-12-24"
   }
  ]

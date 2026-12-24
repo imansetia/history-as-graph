@@ -751,8 +751,8 @@
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "Bukan satu kerajaan: Lapian mencatat dua kerajaan yang pecah menjadi sembilan, lalu Tabukan, Manganitu, Kendahe, dan Tahuna pada abad ke-19. Usul: ganti dengan benih masing-masing",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "seed:sengkongo",
@@ -926,8 +926,8 @@
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "Lopez dan Lapian: wilayahnya diklaim kerajaan-kerajaan Sangir. Baru menjadi landschap tersendiri pada abad ke-20 (Sejarah Kebangkitan Nasional, hlm. 68); perlu sumber lain",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "seed:waigeo",
@@ -2933,10 +2933,10 @@
     120.32972222,
     -4.53861111
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:bone",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q941881",
@@ -4652,10 +4652,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:wajo",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q3109927",
@@ -6799,14 +6799,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:mori",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q12491044",
@@ -7176,10 +7176,10 @@
    },
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:buton",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q12491397",
@@ -7583,10 +7583,10 @@
     120.2,
     -3
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:luwu",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q15788609",
@@ -7761,10 +7761,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:muna",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q16188096",
@@ -7819,14 +7819,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q1408641",
+   "status_reason": "\"Makassar\" adalah sebutan untuk negara Gowa yang bergabung dengan Tallo (Bulbeck, abstrak)",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q18524206",
@@ -7865,10 +7865,10 @@
     119.4372,
     -5.1214
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:tallo",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q19727606",
@@ -8418,10 +8418,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:soppeng",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q20427322",
@@ -8541,10 +8541,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q1408641",
+   "status_reason": "Kerajaan dan Kesultanan Gowa dicatat sebagai satu polity (lihat pol:gowa); item ini tanpa data lain",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q25459956",
@@ -8564,14 +8564,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:bungku",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q25459957",
@@ -8591,7 +8591,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": {
     "earliest": 1401,
     "latest": 1500,
@@ -8603,10 +8603,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:banggai",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q25459967",
@@ -8622,7 +8622,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": {
     "earliest": 1796,
     "latest": 1796,
@@ -8634,10 +8634,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:palu",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q25459978",
@@ -8672,10 +8672,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:bolaang-mongondow",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q25460197",
@@ -8948,14 +8948,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:suppa",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q32164489",
@@ -9334,14 +9334,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "nama kelompok etnis; kerajaan-kerajaan Bugis dicatat satu per satu",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q56228982",
@@ -9357,14 +9357,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:enrekang",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q56228983",
@@ -9506,14 +9506,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q57981050",
+   "status_reason": "kerajaan Kassa yang sama di Massenrempulu; item ini tanpa data lain",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q56228989",
@@ -9529,14 +9529,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:laiwui",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q56228990",
@@ -9552,14 +9552,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:maiwa",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q56228991",
@@ -9713,14 +9713,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:rappang",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q56229002",
@@ -9894,14 +9894,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sidenreng",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q56229009",
@@ -9986,14 +9986,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:duri",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q56229013",
@@ -10071,14 +10071,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:poso",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q56393926",
@@ -10121,14 +10121,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:batulappa",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q57981050",
@@ -10148,14 +10148,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:kassa",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q57981051",
@@ -10304,7 +10304,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": {
     "earliest": 1399,
     "latest": 1399,
@@ -10318,8 +10318,8 @@
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "Henley (hlm. 40): para penerus raja Manado dikenal sebagai raja Bolaang Mongondow, dan Loloda Mokoagow disebut raja Manado. Belum jelas apakah polity tersendiri atau tahap awal Bolaang Mongondow",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q85992100",
@@ -10347,10 +10347,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:siau",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q85992114",
@@ -10377,10 +10377,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:gorontalo",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q96386468",
@@ -10640,7 +10640,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": {
     "earliest": 1570,
     "latest": 1570,
@@ -10652,10 +10652,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:tagulandang",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q109434019",
@@ -10678,10 +10678,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:konawe",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q109435757",
@@ -11096,14 +11096,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:bolango",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q125668212",
@@ -11173,14 +11173,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:limboto",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q132127774",
@@ -11212,14 +11212,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:suwawa",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q134268374",
@@ -11366,14 +11366,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:moutong",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q135298076",
@@ -11420,14 +11420,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "Hanya Wikipedia, yang menyebutnya bawahan Gorontalo di bawah seorang jogugu; perlu sumber lain",
+   "reviewed": "2026-12-24"
   },
   {
    "id": "wd:Q137163847",
