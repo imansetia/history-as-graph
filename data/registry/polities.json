@@ -6723,11 +6723,11 @@
     "note": "Taniputera: Pangeran Dipati Tuha memerintah sejak 1660. Effendi: permintaan bantuan kepada Banjar terjadi sekitar 1660-an."
    },
    "end": {
-    "earliest": 1905,
+    "earliest": 1903,
     "latest": 1905,
-    "precision": "year",
+    "precision": "range",
     "source": "src:effendi",
-    "note": "Effendi: Belanda berkuasa penuh sejak 1 Januari 1905. Taniputera: raja terakhir Bangkalaan memerintah 1884-1905."
+    "note": "Effendi: keputusan 3 April 1903 menetapkan pemerintahan langsung mulai 1 Juli 1903; ganti rugi diterima pada 1 Januari 1905. Taniputera: raja terakhir Bangkalaan memerintah 1884-1905."
    },
    "external_ids": {
     "wikidata": "Q12491028"
@@ -6765,8 +6765,8 @@
     }
    ],
    "gaps": [],
-   "notes": "Dibagi di antara anak-anak Ratu Mas sekitar 1780; Bangkalaan adalah bagian utaranya. Cantung, Batulicin, Buntar Laut, dan lainnya diusulkan sebagai benih tersendiri.",
-   "audited": "2026-12-24"
+   "notes": "Dibagi di antara anak-anak Ratu Mas sekitar 1780; Bangkalaan adalah bagian utaranya. Cantung, Batulicin, Buntar Laut, Cingal, Manunggul, dan Sampanahan punya entri tersendiri.",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:pagatan",
@@ -9184,6 +9184,1489 @@
    ],
    "notes": "Rajanya menghadiri Konferensi Tamajarra pada 1580, jadi kerajaannya sudah ada sebelumnya. Anggota persekutuan Pitu Ba'bana Binanga (Taniputera, hlm. 760).",
    "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:sukadana",
+   "level": 1,
+   "name": "Sukadana (dinasti Raja Akil)",
+   "names": [
+    {
+     "text": "Sukadana",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1827,
+    "latest": 1827,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: Belanda mengangkat Raja Akil sebagai penguasa Sukadana setelah menyerang Matan pada 1827."
+   },
+   "end": {
+    "earliest": 1956,
+    "latest": 1959,
+    "precision": "range",
+    "source": "src:uu27",
+    "note": "Taniputera: panembahan terakhir memerintah sampai 1956, saat swapraja dihapus. UU 27/1959 (berlaku 4 Juli 1959) masih menyebut swapraja Sukadana dan mencabut aturan swapraja."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 237-238 dan 246",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:uu27",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
+     "locator": "Hlm. 4 (Pasal 1 angka 16); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
+     "accessed": "2026-12-26",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Dibentuk Belanda untuk Raja Akil, keturunan Siak, di bekas pusat Kerajaan Tanjungpura; diperlakukan seperti Belu Tasifeto (D-15). Kotanya dibangun lagi dengan nama Nieuwe Brussel. Berbeda dari masa Sukadana dalam pol:tanjungpura.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:belitang-kapuas",
+   "level": 1,
+   "name": "Belitang (Kapuas)",
+   "names": [
+    {
+     "text": "Belitang",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 212-213",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:sekadaukab",
+     "citation": "Pemerintah Kabupaten Sekadau, \"Sejarah Sekadau\", laman resmi.",
+     "url": "https://sekadaukab.go.id/profil/sejarah-sekadau",
+     "locator": "Bagian masa kerajaan",
+     "accessed": "2026-12-26",
+     "kind": "other",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Cabang keluarga raja Sekadau. Pendirinya Pangeran Agong menurut Taniputera, tetapi Pangeran Senarong menurut laman Pemerintah Kabupaten Sekadau. Pada Juni 1952 Gusti Kolen dari Belitang ikut menyerahkan pemerintahan Sekadau; akhir Belitang sendiri tidak disebut.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:bunut",
+   "level": 1,
+   "name": "Bunut",
+   "names": [
+    {
+     "text": "Bunut",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1813,
+    "latest": 1821,
+    "precision": "range",
+    "source": "src:suprianto",
+    "note": "Taniputera: berdiri pada 1821. Suprianto dkk.: raja pertama, Abang Barita, memerintah sejak 1815; surat asisten residen Sintang tahun 1877 menyebut Bunut sudah berdiri 64 tahun, jadi sekitar 1813."
+   },
+   "end": {
+    "earliest": 1909,
+    "latest": 1910,
+    "precision": "range",
+    "source": "src:taniputera",
+    "note": "Taniputera: berakhir dengan pengasingan raja terakhir pada 28 Juli 1910; versi lain, juga Suprianto dkk.: 1909."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 155-158",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:suprianto",
+     "citation": "Bibi Suprianto, Zaenuddin Hudi Prasojo, dan Doli Witro, \"The History of Islamic Kingdoms in Kapuas Hulu District: A Manuscript Translation of Pangeran Kesoema Anom Soeria Negara\", Heritage of Nusantara 10(2), 2021.",
+     "url": "https://doi.org/10.31291/hn.v10i2.633",
+     "locator": "Hlm. 289-291 (PDF 16-18)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:rahmayani",
+     "citation": "Any Rahmayani, Yusri Darmadi, dan Andang Firmansyah, Dari Hulu ke Hilir: Integrasi Ekonomi di Sungai Kapuas pada 1900-1942, Balai Pelestarian Nilai Budaya dan DIVA Press, 2018.",
+     "url": "https://repositori.kemendikdasmen.go.id/30957/1/Dari%20Hulu%20Ke%20Hilir%20%20Integrasi%20Ekonomi%20Di%20Sungai%20Kapuas%20Pada%201900%20-%201942.pdf",
+     "locator": "Hlm. 32 (PDF 33)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:jongkong",
+   "level": 1,
+   "name": "Jongkong",
+   "names": [
+    {
+     "text": "Jongkong",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Ulak Lamau",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1800,
+    "latest": 1800,
+    "precision": "year",
+    "source": "src:suprianto",
+    "note": "Suprianto dkk.: raja pertama, Kiai Pati Uda (Abang Jumbo), memerintah 1800-1830; tahunnya dari daftar raja. Taniputera menyebutnya pendiri dan mencatat ia menandatangani kontrak dengan Belanda pada 1823."
+   },
+   "end": {
+    "earliest": 1917,
+    "latest": 1917,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: swapraja dihapus pada 1917. Suprianto dkk.: raja terakhir turun takhta pada 1917."
+   },
+   "external_ids": {
+    "wikidata": "Q25459946"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 159-160",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:suprianto",
+     "citation": "Bibi Suprianto, Zaenuddin Hudi Prasojo, dan Doli Witro, \"The History of Islamic Kingdoms in Kapuas Hulu District: A Manuscript Translation of Pangeran Kesoema Anom Soeria Negara\", Heritage of Nusantara 10(2), 2021.",
+     "url": "https://doi.org/10.31291/hn.v10i2.633",
+     "locator": "Hlm. 281-284 (PDF 8-11)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:rahmayani",
+     "citation": "Any Rahmayani, Yusri Darmadi, dan Andang Firmansyah, Dari Hulu ke Hilir: Integrasi Ekonomi di Sungai Kapuas pada 1900-1942, Balai Pelestarian Nilai Budaya dan DIVA Press, 2018.",
+     "url": "https://repositori.kemendikdasmen.go.id/30957/1/Dari%20Hulu%20Ke%20Hilir%20%20Integrasi%20Ekonomi%20Di%20Sungai%20Kapuas%20Pada%201900%20-%201942.pdf",
+     "locator": "Hlm. 32 dan 36 (PDF 33 dan 37)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Sebelumnya juga dikenal sebagai Ulak Lamau.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:piasa",
+   "level": 1,
+   "name": "Piasa",
+   "names": [
+    {
+     "text": "Piasa",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Piasak",
+     "lang": "en",
+     "source": "src:suprianto"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1916,
+    "latest": 1917,
+    "precision": "range",
+    "source": "src:suprianto",
+    "note": "Suprianto dkk.: dihapus Belanda pada 24 Mei 1916. Taniputera: berakhir setelah raja terakhir diasingkan pada 1917."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 179-180",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:suprianto",
+     "citation": "Bibi Suprianto, Zaenuddin Hudi Prasojo, dan Doli Witro, \"The History of Islamic Kingdoms in Kapuas Hulu District: A Manuscript Translation of Pangeran Kesoema Anom Soeria Negara\", Heritage of Nusantara 10(2), 2021.",
+     "url": "https://doi.org/10.31291/hn.v10i2.633",
+     "locator": "Hlm. 292-293 (PDF 19-20)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:rahmayani",
+     "citation": "Any Rahmayani, Yusri Darmadi, dan Andang Firmansyah, Dari Hulu ke Hilir: Integrasi Ekonomi di Sungai Kapuas pada 1900-1942, Balai Pelestarian Nilai Budaya dan DIVA Press, 2018.",
+     "url": "https://repositori.kemendikdasmen.go.id/30957/1/Dari%20Hulu%20Ke%20Hilir%20%20Integrasi%20Ekonomi%20Di%20Sungai%20Kapuas%20Pada%201900%20-%201942.pdf",
+     "locator": "Hlm. 32 dan 36 (PDF 33 dan 37)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Pendiriannya hanya diketahui dari legenda Raden Jaka Lemana. Abang Suara menandatangani kontrak dengan Belanda pada 1823 (Taniputera), tetapi menurut Suprianto dkk. ia baru memerintah 1847-1850.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:selimbau",
+   "level": 1,
+   "name": "Selimbau",
+   "names": [
+    {
+     "text": "Selimbau",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1917,
+    "latest": 1923,
+    "precision": "range",
+    "source": "src:taniputera",
+    "note": "Taniputera: dihapus Belanda pada 1923. Suprianto dkk.: raja terakhir memerintah sampai 1917 dan wafat pada 1923."
+   },
+   "external_ids": {
+    "wikidata": "Q19746031"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 213-216",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:suprianto",
+     "citation": "Bibi Suprianto, Zaenuddin Hudi Prasojo, dan Doli Witro, \"The History of Islamic Kingdoms in Kapuas Hulu District: A Manuscript Translation of Pangeran Kesoema Anom Soeria Negara\", Heritage of Nusantara 10(2), 2021.",
+     "url": "https://doi.org/10.31291/hn.v10i2.633",
+     "locator": "Hlm. 284-288 (PDF 11-15)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:rahmayani",
+     "citation": "Any Rahmayani, Yusri Darmadi, dan Andang Firmansyah, Dari Hulu ke Hilir: Integrasi Ekonomi di Sungai Kapuas pada 1900-1942, Balai Pelestarian Nilai Budaya dan DIVA Press, 2018.",
+     "url": "https://repositori.kemendikdasmen.go.id/30957/1/Dari%20Hulu%20Ke%20Hilir%20%20Integrasi%20Ekonomi%20Di%20Sungai%20Kapuas%20Pada%201900%20-%201942.pdf",
+     "locator": "Hlm. 32 dan 36 (PDF 33 dan 37)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Tahun berdiri tidak pasti: Taniputera menulis konon sekitar abad ke-18, sedangkan daftar raja dalam Suprianto dkk. dimulai pada 1500 dengan masa pemerintahan yang dibulatkan per 10 atau 20 tahun. Kontrak dengan Belanda sejak 1823.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:silat",
+   "level": 1,
+   "name": "Silat",
+   "names": [
+    {
+     "text": "Silat",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Jempulin Panjang",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1910,
+    "latest": 1910,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: berakhir pada 1910 dan diperintah langsung oleh Belanda sebagai kademangan."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 216",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:rahmayani",
+     "citation": "Any Rahmayani, Yusri Darmadi, dan Andang Firmansyah, Dari Hulu ke Hilir: Integrasi Ekonomi di Sungai Kapuas pada 1900-1942, Balai Pelestarian Nilai Budaya dan DIVA Press, 2018.",
+     "url": "https://repositori.kemendikdasmen.go.id/30957/1/Dari%20Hulu%20Ke%20Hilir%20%20Integrasi%20Ekonomi%20Di%20Sungai%20Kapuas%20Pada%201900%20-%201942.pdf",
+     "locator": "Hlm. 32 dan 36 (PDF 33 dan 37)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:suprianto",
+     "citation": "Bibi Suprianto, Zaenuddin Hudi Prasojo, dan Doli Witro, \"The History of Islamic Kingdoms in Kapuas Hulu District: A Manuscript Translation of Pangeran Kesoema Anom Soeria Negara\", Heritage of Nusantara 10(2), 2021.",
+     "url": "https://doi.org/10.31291/hn.v10i2.633",
+     "locator": "Hlm. 279 dan 281 (PDF 6 dan 8)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Sebelumnya bernama Jempulin Panjang. Asal-usulnya hanya diketahui dari legenda.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:suhaid",
+   "level": 1,
+   "name": "Suhaid",
+   "names": [
+    {
+     "text": "Suhaid",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1700,
+    "latest": 1700,
+    "precision": "year",
+    "source": "src:suprianto",
+    "note": "Suprianto dkk.: raja pertama, Abang Ripong, memerintah 1700-1720; tahunnya dari daftar raja dan bersifat tradisi. Taniputera menyebut Ripong sebagai pemimpin perkampungan Dayak tanpa tahun."
+   },
+   "end": {
+    "earliest": 1910,
+    "latest": 1916,
+    "precision": "range",
+    "source": "src:taniputera",
+    "note": "Taniputera: dihapus Belanda pada 1910. Suprianto dkk.: raja terakhir memerintah sampai 1916."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 236-237",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:suprianto",
+     "citation": "Bibi Suprianto, Zaenuddin Hudi Prasojo, dan Doli Witro, \"The History of Islamic Kingdoms in Kapuas Hulu District: A Manuscript Translation of Pangeran Kesoema Anom Soeria Negara\", Heritage of Nusantara 10(2), 2021.",
+     "url": "https://doi.org/10.31291/hn.v10i2.633",
+     "locator": "Hlm. 294-295 (PDF 21-22)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:rahmayani",
+     "citation": "Any Rahmayani, Yusri Darmadi, dan Andang Firmansyah, Dari Hulu ke Hilir: Integrasi Ekonomi di Sungai Kapuas pada 1900-1942, Balai Pelestarian Nilai Budaya dan DIVA Press, 2018.",
+     "url": "https://repositori.kemendikdasmen.go.id/30957/1/Dari%20Hulu%20Ke%20Hilir%20%20Integrasi%20Ekonomi%20Di%20Sungai%20Kapuas%20Pada%201900%20-%201942.pdf",
+     "locator": "Hlm. 32 dan 36 (PDF 33 dan 37)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Dinasti berikutnya berasal dari Jongkong: Abang Usman, putra Kiai Pati Uda, memerintah sejak 1804 (Taniputera) atau 1809 (Suprianto dkk.).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:heshun",
+   "level": 1,
+   "name": "Heshun",
+   "names": [
+    {
+     "text": "Heshun",
+     "lang": "en",
+     "source": "src:yuan1"
+    },
+    {
+     "text": "Fosjoen",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "federation",
+   "type_notes": "Persekutuan kongsi pertambangan emas Tionghoa yang memerintah wilayahnya sendiri; lihat pol:lanfang.",
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1776,
+    "latest": 1807,
+    "precision": "range",
+    "source": "src:yuan1",
+    "note": "Yuan: 14 kongsi membentuk Heshun zongting pada 1776. Ji menulis akhir 1807, setelah tujuh kongsi menonjol."
+   },
+   "end": {
+    "earliest": 1853,
+    "latest": 1854,
+    "precision": "range",
+    "source": "src:yuan6",
+    "note": "Yuan dan Ji: dibubarkan dengan keputusan Andresen setelah Montrado direbut pada Juni 1854. Taniputera: upacara pembubaran Taikong pada 14 Januari 1853."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:yuan1",
+     "citation": "Yuan Bingling, Chinese Democracies: A Study of the Kongsis of West Borneo (1776-1884), Research School of Asian, African, and Amerindian Studies, Universiteit Leiden, 2000 (salinan daring di situs penulis), bab 1.",
+     "url": "http://xiguan.org/yuanbingling/004.htm",
+     "locator": "Bagian The Founding of the Heshun Zongting",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:yuan6",
+     "citation": "Yuan Bingling, Chinese Democracies: A Study of the Kongsis of West Borneo (1776-1884), Research School of Asian, African, and Amerindian Studies, Universiteit Leiden, 2000 (salinan daring di situs penulis), bab 6.",
+     "url": "http://xiguan.org/yuanbingling/009.htm",
+     "locator": "Bagian Montrado's Last Stand",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    },
+    {
+     "id": "src:ji",
+     "citation": "Fangchao Ji, The Chinese Kongsis in West Borneo: the Rise of the Chinese in Global Trade in the Early and Mid-19th Century, tesis magister, Brandeis University, 2018.",
+     "url": "https://scholarworks.brandeis.edu/view/pdfCoverPage?download=true&filePid=13419033970001921&instCode=01BRAND_INST",
+     "locator": "Hlm. 62-63 dan 91 (PDF 70-71 dan 99)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 203-206",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Berpusat di Montrado. Kongsi Dagang (Taikong) adalah anggota yang kemudian paling kuat, sampai namanya dipakai untuk seluruh persekutuan (Yuan, bab 1).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:santiaogou",
+   "level": 1,
+   "name": "Santiaogou",
+   "names": [
+    {
+     "text": "Santiaogou",
+     "lang": "en",
+     "source": "src:yuan2"
+    },
+    {
+     "text": "Samtiaokioe",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "other",
+   "type_notes": "Kongsi pertambangan emas Tionghoa yang memerintah wilayahnya sendiri; lihat pol:lanfang.",
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1819,
+    "latest": 1822,
+    "precision": "range",
+    "source": "src:yuan2",
+    "note": "Taniputera: memisahkan diri dari Fosjoen pada 1819. Ji: menyatakan lepas pada 1820. Yuan: meninggalkan Montrado pada 23 Juni 1822, lalu berpusat di Sepang."
+   },
+   "end": {
+    "earliest": 1850,
+    "latest": 1850,
+    "precision": "year",
+    "source": "src:yuan4",
+    "note": "Yuan: Sepang direbut pasukan Dagang pada 15 Juli 1850 dan penduduknya mengungsi ke Sarawak. Kelompoknya masih ada sesudah itu, tetapi tidak lagi menguasai wilayahnya."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:yuan2",
+     "citation": "Yuan Bingling, Chinese Democracies: A Study of the Kongsis of West Borneo (1776-1884), Research School of Asian, African, and Amerindian Studies, Universiteit Leiden, 2000 (salinan daring di situs penulis), bab 2.",
+     "url": "http://xiguan.org/yuanbingling/005.htm",
+     "locator": "Bagian perselisihan Santiaogou dan Dagang",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:yuan4",
+     "citation": "Yuan Bingling, Chinese Democracies: A Study of the Kongsis of West Borneo (1776-1884), Research School of Asian, African, and Amerindian Studies, Universiteit Leiden, 2000 (salinan daring di situs penulis), bab 4.",
+     "url": "http://xiguan.org/yuanbingling/007.htm",
+     "locator": "Bagian penyerangan Sepang, Juli 1850",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    },
+    {
+     "id": "src:ji",
+     "citation": "Fangchao Ji, The Chinese Kongsis in West Borneo: the Rise of the Chinese in Global Trade in the Early and Mid-19th Century, tesis magister, Brandeis University, 2018.",
+     "url": "https://scholarworks.brandeis.edu/view/pdfCoverPage?download=true&filePid=13419033970001921&instCode=01BRAND_INST",
+     "locator": "Hlm. 62-63 dan 82 (PDF 70-71 dan 90)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 203-206",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Sudah ada sebelumnya sebagai anggota Heshun; tahun mulai yang dipakai adalah saat berdiri sendiri. Dicatat karena memerintah wilayah, bukan sekadar perusahaan tambang.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:cantung",
+   "level": 1,
+   "name": "Cantung",
+   "names": [
+    {
+     "text": "Cantung",
+     "lang": "id",
+     "source": "src:effendi"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1780,
+    "latest": 1825,
+    "precision": "range",
+    "source": "src:effendi",
+    "note": "Ratu Intan menerima Cantung dan Batulicin saat Tanah Bumbu dibagi sekitar 1780 (Effendi; Taniputera). Keduanya diperintah terpisah setelah masa Gusti Besar, yang berkuasa sampai sekitar 1825."
+   },
+   "end": {
+    "earliest": 1903,
+    "latest": 1905,
+    "precision": "range",
+    "source": "src:effendi",
+    "note": "Effendi: keputusan 3 April 1903 menetapkan pemerintahan langsung mulai 1 Juli 1903; ganti rugi diterima pada 1 Januari 1905."
+   },
+   "external_ids": {
+    "wikidata": "Q12491032"
+   },
+   "sources": [
+    {
+     "id": "src:effendi",
+     "citation": "Rusdi Effendi, Mengenal Kerajaan Tanah Bumbu: Berporos Maritim, 2021.",
+     "url": "https://journal.fkipunlam.ac.id/index.php/plsm/article/download/301/80",
+     "locator": "PDF 88-92, 94, dan 97-100",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 283-284",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Sempat disatukan Aji Jawa dengan daerah Tanah Bumbu lain (1825-1841), lalu menjadi bagian Aji Madura.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:batulicin",
+   "level": 1,
+   "name": "Batulicin",
+   "names": [
+    {
+     "text": "Batulicin",
+     "lang": "id",
+     "source": "src:effendi"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1780,
+    "latest": 1825,
+    "precision": "range",
+    "source": "src:effendi",
+    "note": "Ratu Intan menerima Cantung dan Batulicin saat Tanah Bumbu dibagi sekitar 1780 (Effendi; Taniputera). Keduanya diperintah terpisah setelah masa Gusti Besar, yang berkuasa sampai sekitar 1825."
+   },
+   "end": {
+    "earliest": 1903,
+    "latest": 1905,
+    "precision": "range",
+    "source": "src:effendi",
+    "note": "Effendi: keputusan 3 April 1903 menetapkan pemerintahan langsung mulai 1 Juli 1903; ganti rugi diterima pada 1 Januari 1905."
+   },
+   "external_ids": {
+    "wikidata": "Q12491029"
+   },
+   "sources": [
+    {
+     "id": "src:effendi",
+     "citation": "Rusdi Effendi, Mengenal Kerajaan Tanah Bumbu: Berporos Maritim, 2021.",
+     "url": "https://journal.fkipunlam.ac.id/index.php/plsm/article/download/301/80",
+     "locator": "PDF 88-92 dan 94-100",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 283-284",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Diserahkan Sultan Banjar kepada Hindia Belanda pada 1826; sejak 1860 dipimpin Syarif Hamid dan keturunannya sebagai swapraja (Effendi).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:buntar-laut",
+   "level": 1,
+   "name": "Buntar Laut",
+   "names": [
+    {
+     "text": "Buntar Laut",
+     "lang": "id",
+     "source": "src:effendi"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1780,
+    "latest": 1780,
+    "precision": "year",
+    "source": "src:effendi",
+    "note": "Effendi: bagian Pangeran Layah saat Tanah Bumbu dibagi sekitar 1780."
+   },
+   "end": {
+    "earliest": 1846,
+    "latest": 1846,
+    "precision": "year",
+    "source": "src:effendi",
+    "note": "Effendi: Gusti Dandai wafat tanpa anak pada 1846 dan daerahnya diambil alih Aji Madura dari Cantung."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:effendi",
+     "citation": "Rusdi Effendi, Mengenal Kerajaan Tanah Bumbu: Berporos Maritim, 2021.",
+     "url": "https://journal.fkipunlam.ac.id/index.php/plsm/article/download/301/80",
+     "locator": "PDF 88-90, 94, dan 97",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 284",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:cingal",
+   "level": 1,
+   "name": "Cingal",
+   "names": [
+    {
+     "text": "Cengal",
+     "lang": "id",
+     "source": "src:effendi"
+    },
+    {
+     "text": "Cingal",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1800,
+    "latest": 1800,
+    "precision": "year",
+    "source": "src:effendi",
+    "note": "Effendi: menjadi bagian Pangeran Seria setelah Pangeran Prabu (1780-1800) wafat. Taniputera juga menyebut Pangeran Seria raja pertama."
+   },
+   "end": {
+    "earliest": 1903,
+    "latest": 1905,
+    "precision": "range",
+    "source": "src:effendi",
+    "note": "Effendi: keputusan 3 April 1903 menetapkan pemerintahan langsung mulai 1 Juli 1903; ganti rugi diterima pada 1 Januari 1905."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:effendi",
+     "citation": "Rusdi Effendi, Mengenal Kerajaan Tanah Bumbu: Berporos Maritim, 2021.",
+     "url": "https://journal.fkipunlam.ac.id/index.php/plsm/article/download/301/80",
+     "locator": "PDF 89, 92-94, dan 97-100",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 285",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Pada abad ke-19 diperintah satu penguasa bersama Bangkalaan dan Manunggul, tetapi sumber tetap menyebutnya daerah atau kerajaan tersendiri. Bangkalaan tercakup dalam pol:tanah-bumbu.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:manunggul",
+   "level": 1,
+   "name": "Manunggul",
+   "names": [
+    {
+     "text": "Manunggul",
+     "lang": "id",
+     "source": "src:effendi"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1800,
+    "latest": 1820,
+    "precision": "range",
+    "source": "src:effendi",
+    "note": "Effendi: bersama Bangkalaan dan Sampanahan menjadi bagian Pangeran Nata setelah 1800. Taniputera: penguasa pertamanya Ratu Agung Gusti Besar (1820-1830)."
+   },
+   "end": {
+    "earliest": 1903,
+    "latest": 1905,
+    "precision": "range",
+    "source": "src:effendi",
+    "note": "Effendi: keputusan 3 April 1903 menetapkan pemerintahan langsung mulai 1 Juli 1903; ganti rugi diterima pada 1 Januari 1905."
+   },
+   "external_ids": {
+    "wikidata": "Q12496829"
+   },
+   "sources": [
+    {
+     "id": "src:effendi",
+     "citation": "Rusdi Effendi, Mengenal Kerajaan Tanah Bumbu: Berporos Maritim, 2021.",
+     "url": "https://journal.fkipunlam.ac.id/index.php/plsm/article/download/301/80",
+     "locator": "PDF 89, 92-94, dan 97-100",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 286",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Pada abad ke-19 diperintah satu penguasa bersama Bangkalaan dan Cingal, tetapi sumber tetap menyebutnya daerah atau kerajaan tersendiri. Bangkalaan tercakup dalam pol:tanah-bumbu.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:sampanahan",
+   "level": 1,
+   "name": "Sampanahan",
+   "names": [
+    {
+     "text": "Sampanahan",
+     "lang": "id",
+     "source": "src:effendi"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1820,
+    "latest": 1841,
+    "precision": "range",
+    "source": "src:effendi",
+    "note": "Taniputera: penguasa pertamanya Ratu Agung Gusti Besar, yang memerintah Manunggul 1820-1830. Effendi: diberikan turun-temurun kepada Gusti Ali pada masa Aji Jawa (1825-1841)."
+   },
+   "end": {
+    "earliest": 1903,
+    "latest": 1905,
+    "precision": "range",
+    "source": "src:effendi",
+    "note": "Effendi: keputusan 3 April 1903 menetapkan pemerintahan langsung mulai 1 Juli 1903; ganti rugi diterima pada 1 Januari 1905."
+   },
+   "external_ids": {
+    "wikidata": "Q19944180"
+   },
+   "sources": [
+    {
+     "id": "src:effendi",
+     "citation": "Rusdi Effendi, Mengenal Kerajaan Tanah Bumbu: Berporos Maritim, 2021.",
+     "url": "https://journal.fkipunlam.ac.id/index.php/plsm/article/download/301/80",
+     "locator": "PDF 88-89, 92, 94, dan 97-100",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 286 dan 288",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Sebelumnya pusat Kerajaan Tanah Bumbu (Effendi).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:kusan",
+   "level": 1,
+   "name": "Kusan",
+   "names": [
+    {
+     "text": "Kusan",
+     "lang": "id",
+     "source": "src:mansyur"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1861,
+    "latest": 1861,
+    "precision": "year",
+    "source": "src:mansyur",
+    "note": "Mansyur: Pagatan mengambil alih Kusan dan bergabung menjadi Pagatan-Kusan pada 1861. Taniputera: Pangeran Abdul Kadir memerintah Kusan 1845-1861."
+   },
+   "external_ids": {
+    "wikidata": "Q16187997"
+   },
+   "sources": [
+    {
+     "id": "src:mansyur",
+     "citation": "Mansyur, \"Dinamika Kerajaan Bugis Pagatan di Landschap Tanah Bumbu Tahun 1842-1900\", dalam Hairiyadi dan Helmi Akmal (ed.), Lintasan Sejarah Maritim Kalimantan Selatan, Universitas Lambung Mangkurat, 2020.",
+     "url": "https://repo-dosen.ulm.ac.id/bitstream/handle/123456789/19009/Lintasan%20Sejarah%20Maritim%20Kalimantan%20Selatan.pdf?sequence=1&isAllowed=y",
+     "locator": "Hlm. 215 dan 231 (PDF 230 dan 246)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 285-287",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:effendi",
+     "citation": "Rusdi Effendi, Mengenal Kerajaan Tanah Bumbu: Berporos Maritim, 2021.",
+     "url": "https://journal.fkipunlam.ac.id/index.php/plsm/article/download/301/80",
+     "locator": "PDF 91, 94, dan 96",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Pangeran Amir dari Banjar menyingkir ke Kusan Hulu sebelum menyerang Banjar pada 1787, dan putranya menggantikannya sebagai Raja Kusan (Taniputera); tahun berdirinya tidak disebut. Swapraja gabungan Pagatan-Kusan tercakup dalam pol:pagatan.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:pulau-laut",
+   "level": 1,
+   "name": "Pulau Laut",
+   "names": [
+    {
+     "text": "Pulau Laut",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1850,
+    "latest": 1850,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: didirikan Pangeran Jaya Sumitra, memerintah 1850-1861. Yahya dan Effendi: berkembang sejak 1850 dengan Jaya Sumitra sebagai raja pertama."
+   },
+   "end": {
+    "earliest": 1903,
+    "latest": 1905,
+    "precision": "range",
+    "source": "src:effendi",
+    "note": "Effendi: keputusan 3 April 1903 menetapkan pemerintahan langsung mulai 1 Juli 1903; ganti rugi diterima pada 1 Januari 1905. Taniputera: penguasa terakhir memerintah sampai 1905."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 287",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:yahya",
+     "citation": "David Yahya dan Rusdi Effendi, \"Ornamental Variety of Tombs of Sigam Kings in 1855-1900 in the Wetland Area of Sigam Sea Island, Kotabaru Regency\", Historia 12(2), 2024, doi:10.24127/hj.v12i2.10182.",
+     "url": "https://ojs.fkip.ummetro.ac.id/index.php/sejarah/article/download/10182/pdf",
+     "locator": "Hlm. 672-674 (PDF 2-4)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:effendi",
+     "citation": "Rusdi Effendi, Mengenal Kerajaan Tanah Bumbu: Berporos Maritim, 2021.",
+     "url": "https://journal.fkipunlam.ac.id/index.php/plsm/article/download/301/80",
+     "locator": "PDF 99-100",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Pindah dari Kusan ke Salino, lalu Sigam (Yahya dan Effendi).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:sabamban",
+   "level": 1,
+   "name": "Sabamban",
+   "names": [
+    {
+     "text": "Sabamban",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Sebamban",
+     "lang": "id",
+     "source": "src:effendi"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1903,
+    "latest": 1905,
+    "precision": "range",
+    "source": "src:effendi",
+    "note": "Effendi: keputusan 3 April 1903 menetapkan pemerintahan langsung mulai 1 Juli 1903; ganti rugi diterima pada 1 Januari 1905. Setelah itu digabungkan dengan distrik Satui."
+   },
+   "external_ids": {
+    "wikidata": "Q12511383"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 284 dan 287-288",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:effendi",
+     "citation": "Rusdi Effendi, Mengenal Kerajaan Tanah Bumbu: Berporos Maritim, 2021.",
+     "url": "https://journal.fkipunlam.ac.id/index.php/plsm/article/download/301/80",
+     "locator": "PDF 99-100",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Taniputera menulis pendirinya, Syarif Ali Al-Idrus, berkuasa kurang lebih abad ke-18, tetapi juga menyebut ibunya saudari Sultan Adam dari Banjar (memerintah 1825-1857 menurut Effendi). Karena tidak selaras, tahun mulai dikosongkan.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:sebuku-tidung",
+   "level": 1,
+   "name": "Sebuku (Tidung)",
+   "names": [
+    {
+     "text": "Sebuku",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "kalimantan",
+   "other_regions": [],
+   "scope": "core",
+   "type": "federation",
+   "type_notes": "Taniputera menyebutnya kerajaan dan juga aliansi enam kepala suku.",
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 351-354",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Penduduknya tercerai-berai karena serangan pada masa Sultan Bulungan Muhammad Kaharuddin I (1817-1861), lalu Negeri Sebuku dibangun lagi sekitar 50 tahun kemudian oleh Pangeran Anum (wafat 1918) dengan izin Bulungan. Hanya satu sumber; artikel Okushima yang dirujuknya belum dibuka.",
+   "audited": "2026-12-26"
   }
  ]
 }

@@ -39,3 +39,5 @@
 - ~~Q-17 Nama model auditor di header audit lama.~~ **Terjawab (pemilik, 24 Des 2026): D-16, butir 4.**
 - ~~Q-18 Benih baru Kalimantan.~~ **Terjawab (pemilik, 25 Des 2026): D-18.**
 - ~~Q-19 Benih baru Sulawesi putaran ketiga.~~ **Terjawab (pemilik, 26 Des 2026): D-19.**
+- Q-20 (R2-06) 6 usulan benih baru di `docs/triage/kalimantan-2.md`: Hulu Aik, neo-swapraja Pinoh dan Kapuas Hulu, serta Mandul, Sembawang, dan Sesayap.
+  Usul eksekutor: setuju. Belum ditambahkan; tidak menghambat audit.
