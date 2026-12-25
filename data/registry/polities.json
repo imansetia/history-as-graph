@@ -295,13 +295,13 @@
    "scope": "core",
    "type": "kingdom",
    "type_notes": "Kerajaan sejak awal; menurut Murjani gelar sultan baru dipakai raja ke-14, Aji Muhammad Idris (1732-1739). Masa kerajaan lebih panjang daripada masa kesultanan.",
-   "evidence_status": "limited",
+   "evidence_status": "confirmed",
    "start": {
-    "earliest": 1301,
+    "earliest": 1300,
     "latest": 1400,
-    "precision": "century",
+    "precision": "range",
     "source": "src:murjani",
-    "note": "Murjani: dibangun sejak abad ke-14. Masykhur menulis berdiri pada abad ke-13 dengan raja pertama Aji Batara Agung Dewa Sakti (1300-1325), tetapi isi tulisannya tidak terbuka bagi pembaca umum, jadi tidak dipakai sebagai batas."
+    "note": "Murjani: dibangun sejak abad ke-14. Sarip, berdasarkan Salasilah Kutai: 1300. Masykhur menulis abad ke-13, tetapi isi tulisannya tidak terbuka bagi pembaca umum, jadi tidak dipakai sebagai batas."
    },
    "end": {
     "earliest": 1959,
@@ -330,7 +330,7 @@
      "id": "src:murjani",
      "citation": "Murjani, \"Interaksi Agama dan Politik Hukum Kesultanan Kutai Kartanegara: Studi Keagamaan Etnis Dayak-Kutai\", Mazahib, STAIN Samarinda.",
      "url": "https://journal.uinsi.ac.id/index.php/mazahib/article/view/106/83",
-     "locator": "Bagian B, \"Sekilas tentang Kerajaan Kutai\"",
+     "locator": "Hlm. 16-18 (Bagian B)",
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
@@ -343,7 +343,7 @@
     },
     {
      "id": "src:uu27",
-     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
      "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
      "locator": "Hlm. 5 (Pasal 1 angka 21); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
      "accessed": "2026-12-24",
@@ -353,10 +353,25 @@
       "region",
       "end"
      ]
+    },
+    {
+     "id": "src:sarip",
+     "citation": "Muhammad Sarip, \"Kajian Etimologis Kerajaan (Kutai) Martapura di Muara Kaman, Kalimantan Timur\", Yupa: Historical Studies Journal 4(2), 2020, hlm. 50-61.",
+     "url": "https://jurnal.fkip.unmul.ac.id/index.php/yupa/article/download/264/184",
+     "locator": "Hlm. 51 dan 56 (PDF 2 dan 7)",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
     }
    ],
    "gaps": [],
-   "notes": "Berbeda dari Kutai Martadipura (kerajaan Mulawarman, sejak abad ke-4, pusat di Muara Kaman), yang ditaklukkan Kutai Kertanegara pada abad ke-17. Edisi Salasila Kutai di repositori Kemendikdasmen (repositori.kemendikdasmen.go.id/24531) belum terbaca; periksa untuk tahun berdiri di Tingkat 2.",
+   "notes": "Berbeda dari Kutai Martadipura (kerajaan Mulawarman, sejak abad ke-4, pusat di Muara Kaman), yang ditaklukkan Kutai Kertanegara pada abad ke-17. Edisi Salasila Kutai di repositori Kemendikdasmen (repositori.kemendikdasmen.go.id/24531) belum terbaca; periksa untuk tahun berdiri di Tingkat 2. Angka masa pemerintahan di Murjani tidak konsisten (Aji Muhammad Idris 1732-1739 di hlm. 17, 1735-1778 di hlm. 26).",
    "audited": "2026-12-24"
   },
   {
@@ -2722,7 +2737,7 @@
     "latest": 1959,
     "precision": "year",
     "source": "src:uu29",
-    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959 ; bekas Daerah Wajo disebut, swaprajanya tercakup ketentuan umum."
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959; bekas Daerah Wajo disebut, swaprajanya tercakup ketentuan umum."
    },
    "external_ids": {
     "wikidata": "Q3106846"
@@ -3305,7 +3320,7 @@
     "latest": 1959,
     "precision": "year",
     "source": "src:uu29",
-    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959 ; ditulis \"Naiwa\"."
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959; ditulis \"Naiwa\"."
    },
    "external_ids": {
     "wikidata": "Q56228990"
@@ -3561,7 +3576,7 @@
     "latest": 1959,
     "precision": "year",
     "source": "src:uu29",
-    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959 ; disebut \"Pederasi Duri\"."
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959; disebut \"Pederasi Duri\"."
    },
    "external_ids": {
     "wikidata": "Q56229012"
@@ -4194,13 +4209,7 @@
    "type": "kingdom",
    "type_notes": null,
    "evidence_status": "confirmed",
-   "start": {
-    "earliest": 1614,
-    "latest": 1670,
-    "precision": "range",
-    "source": "src:henley93",
-    "note": "Henley: raja Manado, yang penerusnya dikenal sebagai raja Bolaang Mongondow, sudah ada pada 1614. Itu penyebutan tertua, bukan tahun pendirian. Dunnebier: Loloda Mokoagow berkuasa sejak 1653 atau 1655. Podomi: ada sejak 1670."
-   },
+   "start": null,
    "end": {
     "earliest": 1950,
     "latest": 1950,
@@ -4223,7 +4232,6 @@
       "name",
       "region",
       "type",
-      "start",
       "end"
      ]
     },
@@ -4237,8 +4245,7 @@
      "supports": [
       "name",
       "region",
-      "type",
-      "start"
+      "type"
      ]
     },
     {
@@ -4251,13 +4258,14 @@
      "supports": [
       "name",
       "region",
-      "type",
-      "start"
+      "type"
      ]
     }
    ],
-   "gaps": [],
-   "notes": "Manado dan Bolaang Mongondow dicatat sebagai satu polity: Henley menyebut raja-raja Bolaang Mongondow sebagai penerus raja Manado, dan Dunnebier menyebut Loloda Mokoagow sebagai penguasa Manado.",
+   "gaps": [
+    "start"
+   ],
+   "notes": "Tahun berdiri tidak diketahui: raja Manado sudah ada pada 1614 (Henley), Loloda Mokoagow berkuasa sejak 1653 atau 1655 (Dunnebier), dan Podomi memakai 1670. Semuanya penyebutan atau awal pemerintahan, bukan pendirian. Manado dan Bolaang Mongondow dicatat sebagai satu polity: Henley menyebut raja-raja Bolaang Mongondow sebagai penerus raja Manado, dan Dunnebier menyebut Loloda Mokoagow sebagai penguasa Manado.",
    "audited": "2026-12-24"
   },
   {
@@ -4659,7 +4667,7 @@
      "id": "src:poelinggomang",
      "citation": "Edward L. Poelinggomang, Kerajaan Mori: Sejarah dari Sulawesi Tengah, LOBO: Annals of Sulawesi Research 3, Suplemen 3, 2019 (laman DOI diunggah 2023; edisi pertama Komunitas Bambu, 2008).",
      "url": "https://doi.org/10.25071/2563-2418.85",
-     "locator": "Catatan kaki 30: raja-raja peserta muktamar 1948",
+     "locator": "Hlm. 186, catatan kaki 30: raja-raja peserta muktamar 1948",
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
@@ -4672,7 +4680,7 @@
    "gaps": [
     "start"
    ],
-   "notes": "Baru terbukti sebagai swapraja abad ke-20 dengan seorang raja (W.L. Talasa); asal-usulnya belum bersumber.",
+   "notes": "Baru terbukti sebagai swapraja abad ke-20 dengan seorang raja; asal-usulnya belum bersumber. Nama raja pada muktamar 1948 berbeda antarsumber: R. Masehe (Poelinggomang, hlm. 186, dibaca auditor) dan W.L. Talasa (Haliadi dan Agustino, doi:10.24198/cosmogov.v1i2.11843).",
    "audited": "2026-12-24"
   },
   {
@@ -4734,7 +4742,8 @@
       "name",
       "region",
       "type",
-      "start"
+      "start",
+      "end"
      ]
     },
     {
@@ -4755,7 +4764,7 @@
      "url": "https://palukota.go.id/profil/",
      "locator": "Bagian daftar raja dan penghapusan swapraja",
      "accessed": "2026-12-24",
-     "kind": "reference",
+     "kind": "other",
      "supports": [
       "name",
       "region",
@@ -4860,7 +4869,7 @@
     "latest": 500,
     "precision": "range",
     "source": "src:anu-kutai",
-    "note": "Bab ANU Press: prasasti yupa Raja Mulawarman bertarikh paruh kedua abad ke-4 menurut bentuk hurufnya. Sarip: abad ke-5. Ini usia prasasti; dinastinya didirikan Aswawarman, ayah Mulawarman."
+    "note": "Bab ANU Press: prasasti yupa Raja Mulawarman bertarikh paruh kedua abad ke-4 menurut bentuk hurufnya. Sarip merangkum pendapat lain: sekitar 400, 425, dan 450. Ini usia prasasti; dinastinya didirikan Aswawarman, ayah Mulawarman."
    },
    "end": {
     "earliest": 1635,
@@ -4890,9 +4899,9 @@
     {
      "id": "src:sarip",
      "citation": "Muhammad Sarip, \"Kajian Etimologis Kerajaan (Kutai) Martapura di Muara Kaman, Kalimantan Timur\", Yupa: Historical Studies Journal 4(2), 2020, hlm. 50-61.",
-     "url": "https://doi.org/10.30872/yupa.v4i2.264",
-     "locator": "Abstrak",
-     "accessed": "2026-12-24",
+     "url": "https://jurnal.fkip.unmul.ac.id/index.php/yupa/article/download/264/184",
+     "locator": "Hlm. 50, 53, dan 56-57 (PDF 1, 4, dan 7-8)",
+     "accessed": "2026-12-25",
      "kind": "academic",
      "supports": [
       "name",
@@ -4904,7 +4913,7 @@
     }
    ],
    "gaps": [],
-   "notes": "Prasasti yupa tidak menyebut nama kerajaannya. Berbeda dari Kutai Kertanegara (pol:kutai-kertanegara), yang menaklukkannya.",
+   "notes": "Prasasti yupa tidak menyebut nama kerajaannya. Berbeda dari Kutai Kertanegara (pol:kutai-kertanegara), yang menaklukkannya. Sarip: Salasilah Kutai memakai nama Martapura; bentuk \"Martadipura\" baru muncul pada 1980-an.",
    "audited": "2026-12-24"
   },
   {
@@ -5108,15 +5117,9 @@
    "other_regions": [],
    "scope": "core",
    "type": "kingdom",
-   "type_notes": null,
+   "type_notes": "Penguasanya memakai gelar sultan sejak Sultan Muhammad Syafiuddin (mulai 1622; Taniputera, hlm. 243), lalu panembahan pada abad ke-19.",
    "evidence_status": "confirmed",
-   "start": {
-    "earliest": 1301,
-    "latest": 1487,
-    "precision": "range",
-    "source": "src:yogi",
-    "note": "Yogi dan Awantara: Tanjungpura disebut dalam Nagarakretagama (abad ke-14). Taniputera: Raja Baparung digantikan Karang Tunjung pada 1431 atau 1487. Tahun berdirinya tidak diketahui."
-   },
+   "start": null,
    "end": {
     "earliest": 1959,
     "latest": 1960,
@@ -5130,15 +5133,14 @@
    "sources": [
     {
      "id": "src:yogi",
-     "citation": "Ida Bagus Putu Prajna Yogi dan I Gede Awantara, \"Trade in the 14th Century AD to the 20th AD on the Southwest Coast of Borneo\", Atlantis Press.",
+     "citation": "Ida Bagus Putu Prajna Yogi dan I Gede Awantara, \"Trade in the 14th Century AD to the 20th AD on the Southwest Coast of Borneo\", Proceedings of CISC 2023, ASSEHR 818, Atlantis Press, 2023, doi:10.2991/978-2-38476-186-9_29.",
      "url": "https://www.atlantis-press.com/article/125997220.pdf",
      "locator": "PDF 1-2",
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
       "name",
-      "region",
-      "start"
+      "region"
      ]
     },
     {
@@ -5152,13 +5154,12 @@
       "name",
       "region",
       "type",
-      "start",
       "end"
      ]
     },
     {
      "id": "src:uu27",
-     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
      "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
      "locator": "Hlm. 4 (Pasal 1 angka 16); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
      "accessed": "2026-12-24",
@@ -5170,8 +5171,10 @@
      ]
     }
    ],
-   "gaps": [],
-   "notes": "Nama berganti mengikuti ibu kota: Tanjungpura, Sukadana, Matan. Berbeda dari Kerajaan Sukadana baru yang dibentuk Belanda untuk Raja Akil sekitar 1827-1829 (Taniputera, hlm. 237-238).",
+   "gaps": [
+    "start"
+   ],
+   "notes": "Tahun berdiri tidak diketahui. Sudah ada pada abad ke-14, karena disebut dalam Nagarakretagama (Yogi dan Awantara); Taniputera mencatat pergantian Raja Baparung ke Karang Tunjung pada 1431 atau 1487. Nama berganti mengikuti ibu kota: Tanjungpura, Sukadana, Matan. Berbeda dari Kerajaan Sukadana baru yang dibentuk Belanda untuk Raja Akil sekitar 1827-1829 (Taniputera, hlm. 237-238).",
    "audited": "2026-12-24"
   },
   {
@@ -5196,7 +5199,7 @@
     "latest": 1735,
     "precision": "year",
     "source": "src:taniputera",
-    "note": "Taniputera: pecahan Tanjungpura; Pangeran Ratu Agung memulai pemerintahannya pada 1735."
+    "note": "Taniputera: pecahan Tanjungpura; Pangeran Ratu Agung memulai pemerintahannya pada 1735. Di hlm. 246, Taniputera juga mencatat pusat Matan dipindahkan ke Simpang pada masa Sultan Muhammad Jamaluddin (sejak 1762)."
    },
    "end": {
     "earliest": 1959,
@@ -5225,7 +5228,7 @@
     },
     {
      "id": "src:uu27",
-     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
      "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
      "locator": "Hlm. 4 (Pasal 1 angka 16); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
      "accessed": "2026-12-24",
@@ -5287,7 +5290,7 @@
      "id": "src:heidhues98",
      "citation": "Mary Somers Heidhues, \"The First Two Sultans of Pontianak\", Archipel 56, 1998, hlm. 273-294.",
      "url": "https://www.persee.fr/doc/arch_0044-8613_1998_num_56_1_3491",
-     "locator": "Bagian \"Borneo's West Coast in the 18th Century\"",
+     "locator": "Bagian \"Borneo's West Coast in the 18th Century\" (hanya halaman pertama, hlm. 273, yang dibuka)",
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
@@ -5298,7 +5301,7 @@
     },
     {
      "id": "src:uu27",
-     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
      "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
      "locator": "Hlm. 4 (Pasal 1 angka 15); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
      "accessed": "2026-12-24",
@@ -5411,7 +5414,7 @@
      "id": "src:heidhues98",
      "citation": "Mary Somers Heidhues, \"The First Two Sultans of Pontianak\", Archipel 56, 1998, hlm. 273-294.",
      "url": "https://www.persee.fr/doc/arch_0044-8613_1998_num_56_1_3491",
-     "locator": "Bagian \"Borneo's West Coast in the 18th Century\"",
+     "locator": "Bagian \"Borneo's West Coast in the 18th Century\" (hanya halaman pertama, hlm. 273, yang dibuka)",
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
@@ -5421,7 +5424,7 @@
     },
     {
      "id": "src:uu27",
-     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
      "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
      "locator": "Hlm. 4 (Pasal 1 angka 14); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
      "accessed": "2026-12-24",
@@ -5459,7 +5462,7 @@
    "other_regions": [],
    "scope": "core",
    "type": "kingdom",
-   "type_notes": null,
+   "type_notes": "Penguasanya bergelar panembahan; Taniputera juga menyebutnya kesultanan.",
    "evidence_status": "confirmed",
    "start": {
     "earliest": 1610,
@@ -5497,7 +5500,7 @@
      "id": "src:heidhues98",
      "citation": "Mary Somers Heidhues, \"The First Two Sultans of Pontianak\", Archipel 56, 1998, hlm. 273-294.",
      "url": "https://www.persee.fr/doc/arch_0044-8613_1998_num_56_1_3491",
-     "locator": "Bagian \"Borneo's West Coast in the 18th Century\"",
+     "locator": "Bagian \"Borneo's West Coast in the 18th Century\" (hanya halaman pertama, hlm. 273, yang dibuka)",
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
@@ -5508,7 +5511,7 @@
     },
     {
      "id": "src:uu27",
-     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
      "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
      "locator": "Hlm. 4 (Pasal 1 angka 15); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
      "accessed": "2026-12-24",
@@ -5582,7 +5585,7 @@
      "id": "src:heidhues98",
      "citation": "Mary Somers Heidhues, \"The First Two Sultans of Pontianak\", Archipel 56, 1998, hlm. 273-294.",
      "url": "https://www.persee.fr/doc/arch_0044-8613_1998_num_56_1_3491",
-     "locator": "Judul dan bagian pembuka",
+     "locator": "Judul dan bagian pembuka (hanya halaman pertama, hlm. 273, yang dibuka)",
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
@@ -5593,7 +5596,7 @@
     },
     {
      "id": "src:uu27",
-     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
      "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
      "locator": "Hlm. 4 (Pasal 1 angka 15); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
      "accessed": "2026-12-24",
@@ -5661,7 +5664,7 @@
     },
     {
      "id": "src:uu27",
-     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
      "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
      "locator": "Hlm. 4 (Pasal 1 angka 15); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
      "accessed": "2026-12-24",
@@ -5772,7 +5775,7 @@
     },
     {
      "id": "src:uu27",
-     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
      "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
      "locator": "Hlm. 4 (Pasal 1 angka 17); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
      "accessed": "2026-12-24",
@@ -5806,7 +5809,7 @@
    "scope": "core",
    "type": "kingdom",
    "type_notes": null,
-   "evidence_status": "confirmed",
+   "evidence_status": "limited",
    "start": null,
    "end": {
     "earliest": 1889,
@@ -5835,7 +5838,7 @@
     },
     {
      "id": "src:uu27",
-     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
      "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
      "locator": "Hlm. 4 (Pasal 1 angka 17)",
      "accessed": "2026-12-24",
@@ -5867,15 +5870,9 @@
    "other_regions": [],
    "scope": "core",
    "type": "kingdom",
-   "type_notes": null,
+   "type_notes": "Penguasanya kemudian memakai gelar sultan (Sultan Muhammad Jamaluddin) dan panembahan (Taniputera, hlm. 209-211).",
    "evidence_status": "confirmed",
-   "start": {
-    "earliest": 1310,
-    "latest": 1310,
-    "precision": "year",
-    "source": "src:sanggau",
-    "note": "Pemerintah Kabupaten Sanggau: menurut keyakinan keturunan raja, berdiri 7 April 1310. Tahun ini tradisi."
-   },
+   "start": null,
    "end": {
     "earliest": 1959,
     "latest": 1960,
@@ -5893,12 +5890,11 @@
      "url": "https://www.sanggau.go.id/sejarah-sanggau",
      "locator": "Seluruh laman",
      "accessed": "2026-12-24",
-     "kind": "reference",
+     "kind": "other",
      "supports": [
       "name",
       "region",
       "type",
-      "start",
       "end"
      ]
     },
@@ -5920,7 +5916,7 @@
      "id": "src:heidhues98",
      "citation": "Mary Somers Heidhues, \"The First Two Sultans of Pontianak\", Archipel 56, 1998, hlm. 273-294.",
      "url": "https://www.persee.fr/doc/arch_0044-8613_1998_num_56_1_3491",
-     "locator": "Bagian \"Borneo's West Coast in the 18th Century\"",
+     "locator": "Bagian \"Borneo's West Coast in the 18th Century\" (hanya halaman pertama, hlm. 273, yang dibuka)",
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
@@ -5931,7 +5927,7 @@
     },
     {
      "id": "src:uu27",
-     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
      "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
      "locator": "Hlm. 4 (Pasal 1 angka 17); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
      "accessed": "2026-12-24",
@@ -5943,8 +5939,10 @@
      ]
     }
    ],
-   "gaps": [],
-   "notes": null,
+   "gaps": [
+    "start"
+   ],
+   "notes": "Menurut keyakinan keturunan raja, kerajaan berdiri pada 7 April 1310 (laman Pemerintah Kabupaten Sanggau). Ini tradisi tanpa sumber sezaman, jadi tahun mulai dikosongkan.",
    "audited": "2026-12-24"
   },
   {
@@ -5963,7 +5961,7 @@
    "scope": "core",
    "type": "kingdom",
    "type_notes": null,
-   "evidence_status": "confirmed",
+   "evidence_status": "limited",
    "start": null,
    "end": {
     "earliest": 1952,
@@ -5992,7 +5990,7 @@
     },
     {
      "id": "src:uu27",
-     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
      "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
      "locator": "Hlm. 4 (Pasal 1 angka 17)",
      "accessed": "2026-12-24",
@@ -6074,7 +6072,7 @@
     },
     {
      "id": "src:uu27",
-     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
      "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
      "locator": "Hlm. 4 (Pasal 1 angka 18); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
      "accessed": "2026-12-24",
@@ -6113,11 +6111,11 @@
    "type_notes": null,
    "evidence_status": "confirmed",
    "start": {
-    "earliest": 1679,
+    "earliest": 1603,
     "latest": 1679,
-    "precision": "year",
-    "source": "src:taniputera",
-    "note": "Taniputera: berdiri pada 1679 dengan raja pertama Pangeran Adipati Antakusuma."
+    "precision": "range",
+    "source": "src:anwar",
+    "note": "Anwar dkk. mencatat tiga versi: 1603, 1615, dan 1679; tidak ada bukti tertulis yang memastikan. Taniputera dan pemerintah daerah memakai 1679."
    },
    "end": {
     "earliest": 1959,
@@ -6130,6 +6128,20 @@
     "wikidata": "Q10997467"
    },
    "sources": [
+    {
+     "id": "src:anwar",
+     "citation": "Khairil Anwar, Zainap Hartati, Sabarudin Ahmad, dan Muhammad Zidni Husain, \"Tracing Religious Transformations in Urban Society During the Kutaringin Kingdom Era\", Akademika: Jurnal Pemikiran Islam 29(1), 2024, doi:10.32332/akademika.v29i1.8618.",
+     "url": "https://digilib.uin-palangkaraya.ac.id/5454/1/Khairil%20anwar%20dkk%20-%20Tracing%20religious%20transformations.pdf",
+     "locator": "Hlm. 40, 42, dan 43 (PDF 2, 4, dan 5)",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
     {
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
@@ -6158,7 +6170,7 @@
     },
     {
      "id": "src:uu27",
-     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
      "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
      "locator": "Hlm. 4 (Pasal 1 angka 10); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
      "accessed": "2026-12-24",
@@ -6171,7 +6183,7 @@
     }
    ],
    "gaps": [],
-   "notes": "Cabang Kesultanan Banjar.",
+   "notes": "Cabang Kesultanan Banjar. Hikayat Banjar menyebut Pangeran Dipati Antakusuma, putra raja Banjar, sebagai pendirinya, tanpa angka tahun.",
    "audited": "2026-12-24"
   },
   {
@@ -6268,7 +6280,7 @@
    "other_regions": [],
    "scope": "core",
    "type": "kingdom",
-   "type_notes": null,
+   "type_notes": "Penguasa pada abad ke-18 sudah bergelar sultan (Risfiana dkk.).",
    "evidence_status": "confirmed",
    "start": {
     "earliest": 1301,
@@ -6278,11 +6290,11 @@
     "note": "Taniputera: beberapa banua bersatu kurang lebih pada abad ke-14; tradisi."
    },
    "end": {
-    "earliest": 1810,
+    "earliest": 1800,
     "latest": 1834,
     "precision": "range",
     "source": "src:risfiana",
-    "note": "Terpecah menjadi Sambaliung dan Gunung Tabur. Risfiana dkk.: Raja Alam memerintah sejak 1810 dan Aji Kuning sejak 1834. Taniputera: sekitar 1830."
+    "note": "Terpecah menjadi Sambaliung dan Gunung Tabur. Risfiana dkk.: perpecahan pada 1800 (abstrak); Raja Alam memerintah Sambaliung sejak 1810 dan Aji Kuning memerintah Gunung Tabur sejak 1834. Taniputera: sekitar 1830."
    },
    "external_ids": {
     "wikidata": "Q12491395"
@@ -6306,7 +6318,7 @@
      "id": "src:risfiana",
      "citation": "Ira Risfiana, Patahuddin, dan Bahri, \"Berau Masa Kolonialisme Belanda Abad XVIII-XX\", Attoriolong 19(2), 2021, hlm. 25-36.",
      "url": "https://ojs.unm.ac.id/Attoriolong/article/download/23688/Ira%20Risfiana",
-     "locator": "Bagian D.a dan D.b",
+     "locator": "Abstrak; bagian D.2.a, D.2.b, dan D.2.c",
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
@@ -6343,7 +6355,7 @@
     "latest": 1834,
     "precision": "range",
     "source": "src:taniputera",
-    "note": "Taniputera: sekitar 1830, dari pecahan Berau. Risfiana dkk.: sultan pertama sejak 1834."
+    "note": "Taniputera: sekitar 1830, dari pecahan Berau. Risfiana dkk.: sultan pertama sejak 1834. Abstrak Risfiana dkk. menyebut perpecahan Berau pada 1800, sebelum penguasa pertamanya tercatat."
    },
    "end": {
     "earliest": 1959,
@@ -6375,7 +6387,7 @@
      "id": "src:risfiana",
      "citation": "Ira Risfiana, Patahuddin, dan Bahri, \"Berau Masa Kolonialisme Belanda Abad XVIII-XX\", Attoriolong 19(2), 2021, hlm. 25-36.",
      "url": "https://ojs.unm.ac.id/Attoriolong/article/download/23688/Ira%20Risfiana",
-     "locator": "Bagian D.b",
+     "locator": "Bagian D.2.b",
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
@@ -6387,7 +6399,7 @@
     },
     {
      "id": "src:uu27",
-     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
      "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
      "locator": "Hlm. 5 (Pasal 1 angka 24); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
      "accessed": "2026-12-24",
@@ -6425,7 +6437,7 @@
     "latest": 1830,
     "precision": "range",
     "source": "src:risfiana",
-    "note": "Risfiana dkk.: Raja Alam memerintah sejak 1810. Taniputera: sejak 1830."
+    "note": "Risfiana dkk.: Raja Alam memerintah sejak 1810. Taniputera: sejak 1830. Abstrak Risfiana dkk. menyebut perpecahan Berau pada 1800, sebelum penguasa pertamanya tercatat."
    },
    "end": {
     "earliest": 1959,
@@ -6442,7 +6454,7 @@
      "id": "src:risfiana",
      "citation": "Ira Risfiana, Patahuddin, dan Bahri, \"Berau Masa Kolonialisme Belanda Abad XVIII-XX\", Attoriolong 19(2), 2021, hlm. 25-36.",
      "url": "https://ojs.unm.ac.id/Attoriolong/article/download/23688/Ira%20Risfiana",
-     "locator": "Bagian D.b",
+     "locator": "Bagian D.2.b dan D.3.a",
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
@@ -6470,7 +6482,7 @@
     },
     {
      "id": "src:uu27",
-     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
      "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
      "locator": "Hlm. 5 (Pasal 1 angka 24); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
      "accessed": "2026-12-24",
@@ -6543,7 +6555,7 @@
     },
     {
      "id": "src:uu27",
-     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat No. 3 Tahun 1953 tentang Pembentukan Daerah Tingkat II di Kalimantan sebagai Undang-Undang, diundangkan 4 Juli 1959, Lembaran Negara 1959 No. 72.",
      "url": "https://peraturan.bpk.go.id/Download/40797/UU%20Nomor%2027%20Tahun%201959.pdf",
      "locator": "Hlm. 5 (Pasal 1 angka 25); akhir swapraja: hlm. 35-36 (Pasal 54), hlm. 37 (pengundangan 4 Juli 1959)",
      "accessed": "2026-12-24",
@@ -6708,10 +6720,10 @@
    "evidence_status": "confirmed",
    "start": {
     "earliest": 1734,
-    "latest": 1775,
+    "latest": 1800,
     "precision": "range",
     "source": "src:hendraswati",
-    "note": "Hendraswati dkk. mencatat tahun pendirian 1734, 1750, 1761, dan 1775; perbedaannya tergantung apakah dihitung dari kedatangan Puanna Dekke atau penobatan raja pertama."
+    "note": "Hendraswati dkk. mencatat tahun pendirian 1734, 1750, 1761, 1775, dan 1800; perbedaannya tergantung apakah dihitung dari kedatangan Puanna Dekke atau penobatan raja pertama. Sebagian rujukan buku ini berasal dari Wikipedia dan blog."
    },
    "end": {
     "earliest": 1908,
@@ -6795,10 +6807,10 @@
    "sources": [
     {
      "id": "src:kustedja",
-     "citation": "Sugiri Kustedja, \"Benarkah Ada 'Republik' Lanfang Kongsi di Kalimantan Barat?\", Jurnal Sosioteknologi 15(2), 2016.",
-     "url": "https://journal-itb.org/sostek/volumes/2016/15/issues/2/benarkah-ada-republik-lanfang-kongsi-di-kalimantan-barat.html",
-     "locator": "Bagian pembentukan dan akhir Lanfang Kongsi",
-     "accessed": "2026-12-24",
+     "citation": "Sugiri Kustedja, \"'Republik' Lanfang Kongsi di Kalimantan Barat\", Jurnal Sosioteknologi 15(2), 2016, doi:10.5614/sostek.itbj.2016.15.02.8.",
+     "url": "https://journal-itb.org/sostek/volumes/2016/15/issues/2/sostek-sostek-2016-v15-i3-3cfa62ef.pdf",
+     "locator": "Hlm. 255 dan Tabel 1, hlm. 264 (PDF 1 dan 10)",
+     "accessed": "2026-12-25",
      "kind": "academic",
      "supports": [
       "name",
@@ -6812,7 +6824,7 @@
      "id": "src:heidhues03",
      "citation": "Mary Somers Heidhues, Golddiggers, Farmers, and Traders in the \"Chinese Districts\" of West Kalimantan, Indonesia, Cornell SEAP, 2003 (pratinjau penerbit).",
      "url": "https://api.pageplace.de/preview/DT0400.9781501719240_A33842585/preview-9781501719240_A33842585.pdf",
-     "locator": "PDF 13",
+     "locator": "Hlm. 12 (PDF 13)",
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [

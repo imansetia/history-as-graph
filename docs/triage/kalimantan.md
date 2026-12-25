@@ -1,15 +1,15 @@
 # Triase Kalimantan (R2-04)
 
-Tanggal: 2026-12-24. Kandidat diperiksa: 35, termasuk yang sudah diputuskan di R1-05 dan R2-01. Kutai Kertanegara sudah diproses di R1-05; tahun akhirnya diperbarui di sini menjadi 1959–1960.
+Tanggal: 2026-12-24. Kandidat diperiksa: 36, termasuk 4 yang sudah diputuskan di R1-05 dan R2-01. Kutai Kertanegara sudah diproses di R1-05; tahun akhirnya diperbarui di sini menjadi 1959–1960.
 
 | Keputusan | Jumlah |
 |---|---|
-| Naik ke Tingkat 1 | 27 |
+| Naik ke Tingkat 1 | 28 (27 baru, 1 dari R1-05) |
 | Duplikat | 4 |
 | Ditolak | 2 |
 | Belum cukup sumber | 2 |
 
-19 dari 27 entri baru punya rentang tanggal lengkap. Tahun akhir banyak bersandar pada UU No. 27 Tahun 1959.
+17 dari 27 entri baru punya rentang tanggal lengkap. Tahun akhir banyak bersandar pada UU No. 27 Tahun 1959.
 
 ## Naik ke Tingkat 1
 | Polity | Tipe | Mulai | Akhir | Status bukti | Sumber |
@@ -17,7 +17,7 @@ Tanggal: 2026-12-24. Kandidat diperiksa: 35, termasuk yang sudah diputuskan di R
 | Kutai Martadipura (`pol:kutai-martadipura`) | `kingdom` | 351–500 | 1635 | `confirmed` | anu-kutai, sarip |
 | Negara Dipa (Negara Daha) (`pol:negara-dipa`) | `kingdom` | – | 1526 | `confirmed` | damayanti, hikayat-banjar, taniputera |
 | Kesultanan Banjar (`pol:banjar`) | `sultanate` | 1526 | 1860 | `confirmed` | damayanti, sahriansyah, taniputera |
-| Tanjungpura (Sukadana, Matan) (`pol:tanjungpura`) | `kingdom` | 1301–1487 | 1959–1960 | `confirmed` | yogi, taniputera, uu27 |
+| Tanjungpura (Sukadana, Matan) (`pol:tanjungpura`) | `kingdom` | – | 1959–1960 | `confirmed` | yogi, taniputera, uu27 |
 | Simpang (`pol:simpang`) | `kingdom` | 1735 | 1959 | `confirmed` | taniputera, uu27 |
 | Landak (`pol:landak`) | `kingdom` | – | 1959 | `confirmed` | taniputera, heidhues98, uu27 |
 | Kerajaan Sambas (sebelum kesultanan) (`pol:sambas-kuno`) | `kingdom` | – | – | `limited` | taniputera |
@@ -27,19 +27,19 @@ Tanggal: 2026-12-24. Kandidat diperiksa: 35, termasuk yang sudah diputuskan di R
 | Kubu (`pol:kubu`) | `kingdom` | 1775 | 1958–1959 | `confirmed` | taniputera, uu27 |
 | Ambawang (`pol:ambawang`) | `kingdom` | – | 1837 | `limited` | taniputera |
 | Tayan (`pol:tayan`) | `kingdom` | – | 1959–1960 | `confirmed` | taniputera, uu27 |
-| Meliau (`pol:meliau`) | `kingdom` | – | 1889–1890 | `confirmed` | taniputera, uu27 |
-| Sanggau (`pol:sanggau`) | `kingdom` | 1310 | 1959–1960 | `confirmed` | sanggau, taniputera, heidhues98, uu27 |
-| Sekadau (`pol:sekadau`) | `kingdom` | – | 1952 | `confirmed` | taniputera, uu27 |
+| Meliau (`pol:meliau`) | `kingdom` | – | 1889–1890 | `limited` | taniputera, uu27 |
+| Sanggau (`pol:sanggau`) | `kingdom` | – | 1959–1960 | `confirmed` | sanggau, taniputera, heidhues98, uu27 |
+| Sekadau (`pol:sekadau`) | `kingdom` | – | 1952 | `limited` | taniputera, uu27 |
 | Sintang (`pol:sintang`) | `kingdom` | 1201–1300 | 1959 | `confirmed` | taniputera, firmansyah, uu27 |
-| Kotawaringin (`pol:kotawaringin`) | `kingdom` | 1679 | 1959 | `confirmed` | taniputera, hikayat-banjar, uu27 |
+| Kotawaringin (`pol:kotawaringin`) | `kingdom` | 1603–1679 | 1959 | `confirmed` | anwar, taniputera, hikayat-banjar, uu27 |
 | Paser (`pol:paser`) | `kingdom` | 1575 | 1906–1908 | `confirmed` | studi-paser, taniputera |
-| Berau (`pol:berau`) | `kingdom` | 1301–1400 | 1810–1834 | `confirmed` | taniputera, risfiana |
+| Berau (`pol:berau`) | `kingdom` | 1301–1400 | 1800–1834 | `confirmed` | taniputera, risfiana |
 | Gunung Tabur (`pol:gunung-tabur`) | `sultanate` | 1830–1834 | 1959–1960 | `confirmed` | taniputera, risfiana, uu27 |
 | Sambaliung (`pol:sambaliung`) | `sultanate` | 1810–1830 | 1959–1960 | `confirmed` | risfiana, taniputera, uu27 |
 | Kesultanan Bulungan (`pol:bulungan`) | `sultanate` | 1555–1731 | 1958–1959 | `confirmed` | taniputera, uu27 |
 | Tidung (Tarakan) (`pol:tidung`) | `kingdom` | 1076–1557 | 1916 | `limited` | taniputera |
 | Tanah Bumbu (Bangkalaan) (`pol:tanah-bumbu`) | `kingdom` | 1660 | 1905 | `confirmed` | taniputera, effendi |
-| Pagatan (`pol:pagatan`) | `kingdom` | 1734–1775 | 1908–1912 | `confirmed` | hendraswati, taniputera |
+| Pagatan (`pol:pagatan`) | `kingdom` | 1734–1800 | 1908–1912 | `confirmed` | hendraswati, taniputera |
 | Lanfang (`pol:lanfang`) | `other` | 1777 | 1884 | `confirmed` | kustedja, heidhues03, taniputera |
 
 `–` berarti belum bersumber dan tercatat di `gaps`. Sitasi lengkap ada di `data/registry/polities.json`.
@@ -74,7 +74,8 @@ Kerajaan-kerajaan Pinoh (Madung, Nanga Sokan, Kota Baru, dan lain-lain; Tanipute
 
 ## Cara membaca sumber
 - **Berkas asli dibuka dan bagian yang dikutip dicocokkan:** UU 27/1959, Taniputera, Damayanti, Sahriansyah, Hikayat Banjar dan Kotaringin, Yogi dan Awantara, Firmansyah, BPCB Paser, Risfiana dkk., Effendi, Hendraswati dkk., bab ANU Press, laman Pemerintah Kabupaten Sanggau, pratinjau Heidhues 2003.
-- **Hanya sebagian yang terbaca:** Sarip (abstrak), Heidhues 1998 (halaman pertama), dan Kustedja (kutipan panjang hasil pencarian; unduhan gagal). Ketiganya perlu didahulukan dalam audit.
+- **Hanya sebagian yang terbaca:** Heidhues 1998 (halaman pertama saja).
+- **Dibuka pada putaran perbaikan (25 Des 2026):** Sarip dan Kustedja. Pada putaran pertama keduanya hanya dibaca lewat abstrak dan kutipan hasil pencarian, dan audit menilai itu tidak memenuhi spec. Anwar dkk. ditambahkan untuk Kotawaringin.
 - Banyak entri bersandar pada Taniputera, buku rujukan sekunder yang memuat legenda dan daftar raja. Nomor halamannya adalah halaman cetak; halaman PDF = cetak + 15.
-- Tahun mulai sebelum abad ke-17 umumnya tradisi, kecuali prasasti yupa Kutai dan penyebutan Tanjungpura dalam Nagarakretagama.
+- Tahun mulai sebelum abad ke-17 umumnya tradisi, kecuali prasasti yupa Kutai. Penyebutan tertua suatu polity tidak dipakai sebagai tahun mulai.
 - Tahun akhir 1959 adalah akhir swapraja menurut hukum, bukan akhir kemerdekaan.

@@ -9,7 +9,7 @@ Tanggal: 2026-12-24. Kandidat diperiksa: 39. Gowa sudah diproses di R1-05; tahun
 | Ditolak | 4 |
 | Belum cukup sumber | 1 |
 
-17 dari 30 entri baru punya rentang tanggal lengkap, terutama berkat UU No. 29 Tahun 1959 yang membubarkan semua swapraja di Sulawesi.
+16 dari 30 entri baru punya rentang tanggal lengkap, terutama berkat UU No. 29 Tahun 1959 yang membubarkan semua swapraja di Sulawesi.
 
 ## Naik ke Tingkat 1
 | Polity | Tipe | Mulai | Akhir | Status bukti | Sumber |
@@ -35,7 +35,7 @@ Tanggal: 2026-12-24. Kandidat diperiksa: 39. Gowa sudah diproses di R1-05; tahun
 | Limboto (`pol:limboto`) | `kingdom` | 1330 | 1889 | `confirmed` | damis, sejarah-sulut |
 | Suwawa (`pol:suwawa`) | `kingdom` | 1301–1400 | 1889 | `confirmed` | umar, damis, sejarah-sulut |
 | Bolango (`pol:bolango`) | `kingdom` | 1557 | – | `confirmed` | umar, hasanuddin-bolango |
-| Bolaang Mongondow (`pol:bolaang-mongondow`) | `kingdom` | 1614–1670 | 1950 | `confirmed` | podomi, dunnebier, henley93 |
+| Bolaang Mongondow (`pol:bolaang-mongondow`) | `kingdom` | – | 1950 | `confirmed` | podomi, dunnebier, henley93 |
 | Siau (`pol:siau`) | `kingdom` | 1510 | – | `confirmed` | henley93, pareda |
 | Tagulandang (`pol:tagulandang`) | `kingdom` | 1570 | – | `confirmed` | lapian, pareda |
 | Banggai (`pol:banggai`) | `kingdom` | – | 1950–1959 | `confirmed` | dormeier, uu29, velthoen |
