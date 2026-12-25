@@ -53,7 +53,7 @@ Tanggal: 2026-12-24. Kandidat diperiksa: 39. Gowa sudah diproses di R1-05; tahun
 | Kesultanan Makasar (`wd:Q16770423`) | duplikat `wd:Q1408641` | "Makassar" adalah sebutan untuk negara Gowa yang bergabung dengan Tallo (Bulbeck, abstrak) |
 | Kerajaan Gowa (`wd:Q20581170`) | duplikat `wd:Q1408641` | Kerajaan dan Kesultanan Gowa dicatat sebagai satu polity (lihat pol:gowa); item ini tanpa data lain |
 | Kerajaan Kassa (`wd:Q56228988`) | duplikat `wd:Q57981050` | kerajaan Kassa yang sama di Massenrempulu; item ini tanpa data lain |
-| Kerajaan Manado (`wd:Q85992093`) | duplikat `wd:Q25459978` | Henley (hlm. 40): penerus raja Manado dikenal sebagai raja Bolaang Mongondow; Dunnebier menyebut Loloda Mokoagow sebagai penguasa Manado. Perubahan nama dan pusat bukan polity baru |
+| Kerajaan Manado (`wd:Q85992093`) | duplikat `wd:Q25459978` | Henley (hlm. 40): penerus raja Manado dikenal sebagai raja Bolaang Mongondow; Dunnebier menganggap Loloda Mokoagow mungkin penguasa Manado pada 1653 atau 1655. Perubahan nama dan pusat bukan polity baru |
 | Sejarah Buton (Wolio) (`wd:Q12512880`) | ditolak | bukan polity: artikel sejarah; kesultanannya adalah wd:Q12491396 |
 | Kerajaan Bugis (`wd:Q56228981`) | ditolak | nama kelompok etnis; kerajaan-kerajaan Bugis dicatat satu per satu |
 | Sangir (`seed:sangir`) | ditolak | bukan satu kerajaan: Lapian mencatat beberapa kerajaan di Sangir; benihnya diganti Tabukan, Manganitu, Kendahe, dan Tahuna (D-16) |
@@ -82,6 +82,7 @@ Pada putaran pertama, sebagian besar sumber hanya dibaca lewat kutipan hasil pen
 
 - **Dibuka eksekutor, dan bagian yang dikutip dicocokkan:** UU 29/1959, Zainal Abidin, Druce (teks OCR), Rahmada dan Patahuddin, artikel Buton UNJ, Nadjamuddin dkk., Caldwell dan Wellen, Velthoen, Henley 1993, Lapian, Henley dan Caldwell, Sejarah Enrekang, Rosdin, Sema dkk., Asliah Zainal, Suciati dkk., Damis, Podomi (Bab I), Pareda, Nourse, Hadrayani dan Karim, Umar, Hasanuddin, Dormeier, Sejarah Kebangkitan Nasional (halaman 31 penampil), laman Pemerintah Kota Palu.
 - **Hanya abstrak:** Bulbeck dan Fatma. Untuk Fatma, auditor membaca naskah lengkapnya (hlm. 71).
-- **Isi yang dikutip hanya diverifikasi auditor:** Poelinggomang (hlm. 12, 47, 186, dan 211) dan Dunnebier. Eksekutor hanya bisa membuka pengantar Poelinggomang dan pindaian Dunnebier tanpa teks.
+- **Isi yang dikutip hanya diverifikasi auditor:** Poelinggomang (hlm. 12, 47, 186, dan 211). Eksekutor hanya bisa membuka pengantarnya.
+- **Dibuka kemudian (25 Des 2026):** Dunnebier. Salinan sebelumnya terpotong; setelah utuh, kutipannya dicocokkan dan catatannya diperhalus.
 - Tahun mulai sebelum abad ke-17 umumnya berasal dari tradisi atau hitungan mundur, bukan dokumen sezaman.
 - Tahun akhir 1959 adalah akhir swapraja menurut hukum, bukan akhir kemerdekaan atau akhir dinasti.

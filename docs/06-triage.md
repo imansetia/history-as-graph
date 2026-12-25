@@ -27,7 +27,7 @@ polity tanpa tanggal, benih yang belum ditemukan (Warmadewa), dan banyak polity 
 1. **Kumpulkan.** Kandidat ber-`region_guess` wilayah itu, ditambah kandidat tanpa wilayah yang menurut sumber terletak di sana.
 2. **Duplikat dulu.** Satu polity = satu kandidat yang maju. Yang lain `duplicate` dengan alasan. Nama sama saja bukan alasan;
    sebutkan bukti (tokoh, pusat, masa, atau sumber yang menyamakan).
-3. **Cari dan baca sumber**, menurut urutan: sumber akademik atau primer yang terbuka, `reference`, lalu `wiki`.
+3. **Cari dan baca sumber** (cara membukanya di bawah), menurut urutan: sumber akademik atau primer yang terbuka, `reference`, lalu `wiki`.
 4. **Putuskan:**
    | Hasil | Status |
    |---|---|
@@ -40,6 +40,24 @@ polity tanpa tanggal, benih yang belum ditemukan (Warmadewa), dan banyak polity 
 6. **Buat ulang** laporan cakupan.
 
 Jangan memaksa entri naik tingkat. "Belum cukup sumber" adalah hasil yang sah.
+
+## Membuka dan mengurai sumber (D-17)
+Agen menjalankan alat, lalu hanya membaca teks hasilnya. Agen tidak membuka PDF utuh ke dalam sesinya.
+
+1. **Tempat.** PDF dan teks hasil uraian disimpan di `../sumber/`, di luar repo, karena repo ini publik dan banyak sumber berhak cipta.
+   Yang masuk repo hanya sitasi, locator, dan catatan.
+2. **Berkas lokal dulu.** Periksa keberadaan, ukuran, dan keutuhannya (PDF terbuka dan punya halaman). Berkas utuh tidak diunduh ulang;
+   berkas terpotong dilanjutkan unduhannya.
+3. **Urai seperlunya.** Hanya halaman yang relevan, paling banyak 50 halaman per panggilan, disimpan satu berkas markdown per halaman. Halaman
+   yang sudah terurai tidak diulang.
+4. **Urutan alat.** PyMuPDF untuk PDF digital. Halaman yang kosong atau rusak karena pindaian memakai Firecrawl dengan batas halaman; perkirakan
+   kreditnya sebelum dijalankan dan laporkan pemakaiannya. Exa hanya untuk menemukan dan membaca cepat, bukan bukti sitasi.
+   Docling baru dipasang bila ada sumber yang tidak terbaca dengan keduanya.
+5. **Batas.** Penguraian 60 detik per panggilan; unduhan 120 detik dan 150 MB. Bila terlewati: hentikan, simpan yang sudah jadi, lanjutkan dari sana.
+6. **Lapor.** Laporan wilayah menyebut sumber yang gagal dibuka atau hanya terbaca sebagian: jumlah halaman, halaman yang gagal, dan sebabnya.
+   Klaim yang bergantung padanya masuk `gaps` atau ditulis di `note`. `docs/audit/` tetap hanya untuk auditor.
+
+Perintahnya: `python urai.py unduh|urai|cari|status` di folder `../sumber/`, memakai venv folder itu. Alat ini bukan dependensi proyek.
 
 ## Laporan per wilayah
 `docs/triage/<wilayah>.md`: jumlah per keputusan, tabel kandidat (id, nama, keputusan, alasan, sumber), kandidat yang belum bisa
