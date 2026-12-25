@@ -18,18 +18,18 @@
    "type_notes": null,
    "evidence_status": "confirmed",
    "start": {
-    "earliest": 1292,
-    "latest": 1300,
-    "precision": "range",
-    "source": "src:britannica",
-    "note": "Britannica: berdiri pada abad ke-13 oleh Vijaya setelah pasukan Mongol yang datang ke Jawa pada 1292 diusir. Tahun pasti tidak disebut."
+    "earliest": 1293,
+    "latest": 1293,
+    "precision": "year",
+    "source": "src:kubontubuh-carey",
+    "note": "Carey dan Miksic: Wijaya (Kertarajasa) memerintah sejak 1293. Britannica: berdiri setelah pasukan Mongol yang datang pada 1292 diusir, tanpa tahun pasti."
    },
    "end": {
     "earliest": 1451,
     "latest": 1550,
     "precision": "range",
     "source": "src:britannica",
-    "note": "Britannica: berakhir pada akhir abad ke-15 atau awal abad ke-16. Dibaca sebagai paruh kedua abad ke-15 sampai paruh pertama abad ke-16."
+    "note": "Britannica: berakhir pada akhir abad ke-15 atau awal abad ke-16. Dibaca sebagai paruh kedua abad ke-15 sampai paruh pertama abad ke-16. Carey: 1510-an. Miksic: Girindrawardhana memerintah sampai 1527."
    },
    "external_ids": {
     "wikidata": "Q49326"
@@ -49,11 +49,26 @@
       "start",
       "end"
      ]
+    },
+    {
+     "id": "src:kubontubuh-carey",
+     "citation": "Catrini Kubontubuh dan Peter Carey (ed.), Majapahit: Inspiration for the World, Yayasan Arsari Djojohadikusumo, 2014 (bab Peter Carey dan John N. Miksic).",
+     "url": "https://direktorimajapahit.id/yad/berkas/buku/a5105e5cbdc506e8694c618f2932ef7f2.pdf",
+     "locator": "Hlm. 1, 11, dan 22 (PDF 15, 25, dan 36)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
     }
    ],
    "gaps": [],
    "notes": null,
-   "audited": "2026-12-24"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:sriwijaya",
@@ -5925,8 +5940,8 @@
    "gaps": [
     "start"
    ],
-   "notes": "\"Neo-swapraja Meliau\" dalam UU 27/1959 adalah satuan pemerintahan kemudian, bukan kelanjutan kerajaannya.",
-   "audited": "2026-12-24"
+   "notes": "\"Neo-swapraja Meliau\" dalam UU 27/1959 adalah satuan pemerintahan kemudian, bukan kelanjutan kerajaannya. Status `limited` karena hanya Taniputera yang menyebutnya sebagai kerajaan.",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:sanggau",
@@ -6077,8 +6092,8 @@
    "gaps": [
     "start"
    ],
-   "notes": "Pendirinya Pangeran Engkong menurut satu versi, Nang Lukis menurut versi lain. Angka 1550 di Wikidata tidak ditemukan di sumber yang dibuka.",
-   "audited": "2026-12-24"
+   "notes": "Pendirinya Pangeran Engkong menurut satu versi, Nang Lukis menurut versi lain. Angka 1550 di Wikidata tidak ditemukan di sumber yang dibuka. Status `limited` karena hanya Taniputera yang menyebutnya sebagai kerajaan; UU 27/1959 menyebut kewedanaan.",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:sintang",
@@ -6717,10 +6732,10 @@
    "evidence_status": "confirmed",
    "start": {
     "earliest": 1660,
-    "latest": 1660,
-    "precision": "year",
+    "latest": 1669,
+    "precision": "decade",
     "source": "src:taniputera",
-    "note": "Taniputera: Pangeran Dipati Tuha memerintah sejak 1660. Effendi: permintaan bantuan kepada Banjar terjadi sekitar 1660-an."
+    "note": "Taniputera: Pangeran Dipati Tuha memerintah sejak 1660. Effendi: sekitar 1660-an, dari perbandingan dengan masa pemerintahan sultan Banjar; laporan Schwaner (1853) tidak memuat tahun."
    },
    "end": {
     "earliest": 1903,
@@ -7026,7 +7041,7 @@
     "latest": 1911,
     "precision": "year",
     "source": "src:taniputera",
-    "note": "Taniputera: digabung menjadi Kerajaan Kaidipang Besar pada 1911. Kerajaan gabungan itu berlangsung sampai 1950 dan diusulkan sebagai benih tersendiri."
+    "note": "Taniputera: digabung menjadi Kerajaan Kaidipang Besar pada 1911. Kerajaan gabungan itu berlangsung sampai 1950 menurut Taniputera, atau sampai 4 Juli 1959 menurut laman Pengadilan Negeri Kotamobagu; benihnya sudah ada di antrean (D-19)."
    },
    "external_ids": {},
    "sources": [
@@ -7049,7 +7064,7 @@
     "start"
    ],
    "notes": "Raja pertama yang tercatat bertahun adalah Salmon Muda (1793-1823). Hanya satu sumber.",
-   "audited": "2026-12-25"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:kaidipang",
@@ -7074,7 +7089,7 @@
     "latest": 1911,
     "precision": "year",
     "source": "src:taniputera",
-    "note": "Taniputera: digabung menjadi Kerajaan Kaidipang Besar pada 1911. Kerajaan gabungan itu berlangsung sampai 1950 dan diusulkan sebagai benih tersendiri."
+    "note": "Taniputera: digabung menjadi Kerajaan Kaidipang Besar pada 1911. Kerajaan gabungan itu berlangsung sampai 1950 menurut Taniputera, atau sampai 4 Juli 1959 menurut laman Pengadilan Negeri Kotamobagu; benihnya sudah ada di antrean (D-19)."
    },
    "external_ids": {},
    "sources": [
@@ -7271,7 +7286,7 @@
     "latest": 1600,
     "precision": "year",
     "source": "src:taniputera",
-    "note": "Taniputera: pendiri dan raja pertama, Tolosang, memerintah 1600-1645 menurut daftar raja. Tahun dua raja berikutnya bertumpang tindih."
+    "note": "Taniputera: pendiri dan raja pertama, Tolosang, memerintah 1600-1645 menurut daftar raja. Tahun Don Charles Diamanti (1675-1694) dan Martin Takaengetang (1675-1725) bertumpang tindih."
    },
    "end": null,
    "external_ids": {
@@ -7705,8 +7720,8 @@
     "start",
     "end"
    ],
-   "notes": "Taniputera membahas Sigi dan Dolo sebagai dua kerajaan; maklumat 6 Mei 1950 menyebut \"Sigi Dolo\" sebagai satu. Entri ini memuat Sigi dan gabungannya; Dolo diusulkan sebagai benih tersendiri.",
-   "audited": "2026-12-25"
+   "notes": "Taniputera membahas Sigi dan Dolo sebagai dua kerajaan; maklumat 6 Mei 1950 menyebut \"Sigi Dolo\" sebagai satu. Entri ini memuat Sigi dan gabungannya; Dolo punya benih tersendiri di antrean (D-19).",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:kulawi",
@@ -9204,10 +9219,10 @@
    "evidence_status": "confirmed",
    "start": {
     "earliest": 1827,
-    "latest": 1827,
-    "precision": "year",
-    "source": "src:taniputera",
-    "note": "Taniputera: Belanda mengangkat Raja Akil sebagai penguasa Sukadana setelah menyerang Matan pada 1827."
+    "latest": 1829,
+    "precision": "range",
+    "source": "src:madjid",
+    "note": "Madjid dan Wahyudi: Belanda dan Tengku Akil berangkat menyerang Matan pada 16 Juli 1828; ia dilantik sebagai penguasa Nieuw Brussels pada 1829. Taniputera menempatkan awal kekuasaannya pada 1827."
    },
    "end": {
     "earliest": 1956,
@@ -9244,6 +9259,20 @@
       "name",
       "region",
       "end"
+     ]
+    },
+    {
+     "id": "src:madjid",
+     "citation": "M. Dien Madjid dan Johan Wahyudi, \"Stability above Instability: Trade and Anti-Colonialization in Sukadana in XIX Century\", Tawarikh: Journal of Historical Studies 12(2), 2021.",
+     "url": "https://www.journals.mindamas.com/index.php/tawarikh/article/download/1436/1222",
+     "locator": "Hlm. 184 (PDF 6)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
      ]
     }
    ],
@@ -9303,7 +9332,7 @@
     "start",
     "end"
    ],
-   "notes": "Cabang keluarga raja Sekadau. Pendirinya Pangeran Agong menurut Taniputera, tetapi Pangeran Senarong menurut laman Pemerintah Kabupaten Sekadau. Pada Juni 1952 Gusti Kolen dari Belitang ikut menyerahkan pemerintahan Sekadau; akhir Belitang sendiri tidak disebut.",
+   "notes": "Cabang keluarga raja Sekadau. Leluhur penguasanya Pangeran Agong menurut Taniputera, tetapi Pangeran Senarong menurut laman Pemerintah Kabupaten Sekadau. Pada Juni 1952 Gusti Kolen dari Belitang ikut menyerahkan pemerintahan Sekadau; akhir Belitang sendiri tidak disebut.",
    "audited": "2026-12-26"
   },
   {
@@ -9328,7 +9357,7 @@
     "latest": 1821,
     "precision": "range",
     "source": "src:suprianto",
-    "note": "Taniputera: berdiri pada 1821. Suprianto dkk.: raja pertama, Abang Barita, memerintah sejak 1815; surat asisten residen Sintang tahun 1877 menyebut Bunut sudah berdiri 64 tahun, jadi sekitar 1813."
+    "note": "Taniputera: berdiri pada 1821; pendirinya, Abang Barita, menikah pada 1815. Suprianto dkk.: Abang Barita memerintah sejak 1815; mereka juga menulis kerajaan \"didirikan\" pada 1877 lewat surat asisten residen Sintang, tetapi surat itu menyatakan Bunut sudah berdiri 64 tahun, jadi sekitar 1813."
    },
    "end": {
     "earliest": 1909,
@@ -9409,13 +9438,7 @@
    "type": "kingdom",
    "type_notes": null,
    "evidence_status": "confirmed",
-   "start": {
-    "earliest": 1800,
-    "latest": 1800,
-    "precision": "year",
-    "source": "src:suprianto",
-    "note": "Suprianto dkk.: raja pertama, Kiai Pati Uda (Abang Jumbo), memerintah 1800-1830; tahunnya dari daftar raja. Taniputera menyebutnya pendiri dan mencatat ia menandatangani kontrak dengan Belanda pada 1823."
-   },
+   "start": null,
    "end": {
     "earliest": 1917,
     "latest": 1917,
@@ -9445,14 +9468,13 @@
      "id": "src:suprianto",
      "citation": "Bibi Suprianto, Zaenuddin Hudi Prasojo, dan Doli Witro, \"The History of Islamic Kingdoms in Kapuas Hulu District: A Manuscript Translation of Pangeran Kesoema Anom Soeria Negara\", Heritage of Nusantara 10(2), 2021.",
      "url": "https://doi.org/10.31291/hn.v10i2.633",
-     "locator": "Hlm. 281-284 (PDF 8-11)",
+     "locator": "Hlm. 280-284 (PDF 7-11)",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
       "name",
       "region",
       "type",
-      "start",
       "end"
      ]
     },
@@ -9470,8 +9492,10 @@
      ]
     }
    ],
-   "gaps": [],
-   "notes": "Sebelumnya juga dikenal sebagai Ulak Lamau.",
+   "gaps": [
+    "start"
+   ],
+   "notes": "Sebelumnya juga dikenal sebagai Ulak Lamau. Tahun berdiri tidak diketahui. Taniputera menyebut Kiai Pati Uda pendirinya dan mencatat kontraknya dengan Belanda pada 1823. Suprianto dkk. menulis ia memerintah sejak 1800, tetapi sampai 1830 di satu tempat dan 1917 di tempat lain (hlm. 281), dan menyebut Jongkong dalam peristiwa yang berujung perjanjian tahun 1170 H (sekitar 1756-1757).",
    "audited": "2026-12-26"
   },
   {
@@ -9551,7 +9575,7 @@
    "gaps": [
     "start"
    ],
-   "notes": "Pendiriannya hanya diketahui dari legenda Raden Jaka Lemana. Abang Suara menandatangani kontrak dengan Belanda pada 1823 (Taniputera), tetapi menurut Suprianto dkk. ia baru memerintah 1847-1850.",
+   "notes": "Pendiriannya hanya diketahui dari legenda Raden Jaka Lemana. Abang Suara menandatangani kontrak dengan Belanda pada 1823 (Taniputera), tetapi menurut Suprianto dkk. ia baru memerintah 1847-1850. Tahun 1909 dalam judul bagian di Suprianto dkk. adalah tahun cap kerajaan, bukan pendirian.",
    "audited": "2026-12-26"
   },
   {
@@ -9656,10 +9680,10 @@
    "start": null,
    "end": {
     "earliest": 1910,
-    "latest": 1910,
-    "precision": "year",
+    "latest": 1916,
+    "precision": "range",
     "source": "src:taniputera",
-    "note": "Taniputera: berakhir pada 1910 dan diperintah langsung oleh Belanda sebagai kademangan."
+    "note": "Taniputera: berakhir pada 1910 dan diperintah langsung oleh Belanda sebagai kademangan. Suprianto dkk.: raja terakhir memerintah sampai 1916."
    },
    "external_ids": {},
    "sources": [
@@ -9694,19 +9718,21 @@
      "id": "src:suprianto",
      "citation": "Bibi Suprianto, Zaenuddin Hudi Prasojo, dan Doli Witro, \"The History of Islamic Kingdoms in Kapuas Hulu District: A Manuscript Translation of Pangeran Kesoema Anom Soeria Negara\", Heritage of Nusantara 10(2), 2021.",
      "url": "https://doi.org/10.31291/hn.v10i2.633",
-     "locator": "Hlm. 279 dan 281 (PDF 6 dan 8)",
+     "locator": "Hlm. 279, 281, dan 303-304 (PDF 6, 8, dan 30-31)",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
       "name",
-      "region"
+      "region",
+      "type",
+      "end"
      ]
     }
    ],
    "gaps": [
     "start"
    ],
-   "notes": "Sebelumnya bernama Jempulin Panjang. Asal-usulnya hanya diketahui dari legenda.",
+   "notes": "Sebelumnya bernama Jempulin (Jumpalin) Panjang. Suprianto dkk. memberi judul 1700-1916 untuk kerajaannya, tetapi juga menulis Penembahan Titi, raja ketiga, memerintah sekitar 1600; karena tidak selaras, tahun mulai dikosongkan.",
    "audited": "2026-12-26"
   },
   {
@@ -9726,13 +9752,7 @@
    "type": "kingdom",
    "type_notes": null,
    "evidence_status": "confirmed",
-   "start": {
-    "earliest": 1700,
-    "latest": 1700,
-    "precision": "year",
-    "source": "src:suprianto",
-    "note": "Suprianto dkk.: raja pertama, Abang Ripong, memerintah 1700-1720; tahunnya dari daftar raja dan bersifat tradisi. Taniputera menyebut Ripong sebagai pemimpin perkampungan Dayak tanpa tahun."
-   },
+   "start": null,
    "end": {
     "earliest": 1910,
     "latest": 1916,
@@ -9767,7 +9787,6 @@
       "name",
       "region",
       "type",
-      "start",
       "end"
      ]
     },
@@ -9785,8 +9804,10 @@
      ]
     }
    ],
-   "gaps": [],
-   "notes": "Dinasti berikutnya berasal dari Jongkong: Abang Usman, putra Kiai Pati Uda, memerintah sejak 1804 (Taniputera) atau 1809 (Suprianto dkk.).",
+   "gaps": [
+    "start"
+   ],
+   "notes": "Tahun berdiri tidak diketahui. Daftar raja dalam Suprianto dkk. dimulai Abang Ripong (1700-1720) dengan tahun yang dibulatkan, tetapi artikel yang sama (hlm. 281) menulis raja pertama Suhaid berasal dari Jongkong. Taniputera: konon semula perkampungan Dayak yang dipimpin Ripong. Dinasti dari Jongkong dimulai Abang Usman, putra Kiai Pati Uda; menurut Taniputera yang memerintah sekitar 1804-1879 adalah putranya, Pangeran Suma, sedangkan Suprianto dkk. menyebut Abang Usman sendiri sebagai Pangeran Suma dan memberinya 1809-1879.",
    "audited": "2026-12-26"
   },
   {
@@ -9813,17 +9834,17 @@
    "evidence_status": "confirmed",
    "start": {
     "earliest": 1776,
-    "latest": 1807,
-    "precision": "range",
+    "latest": 1776,
+    "precision": "year",
     "source": "src:yuan1",
-    "note": "Yuan: 14 kongsi membentuk Heshun zongting pada 1776. Ji menulis akhir 1807, setelah tujuh kongsi menonjol."
+    "note": "Yuan: 14 kongsi membentuk Heshun zongting pada 1776. Ji menulis akhir 1807 dengan merujuk Yuan, padahal Yuan sendiri menulis 1776; jadi 1807 tidak dipakai."
    },
    "end": {
-    "earliest": 1853,
+    "earliest": 1854,
     "latest": 1854,
-    "precision": "range",
+    "precision": "year",
     "source": "src:yuan6",
-    "note": "Yuan dan Ji: dibubarkan dengan keputusan Andresen setelah Montrado direbut pada Juni 1854. Taniputera: upacara pembubaran Taikong pada 14 Januari 1853."
+    "note": "Yuan dan Ji: dibubarkan dengan keputusan Andresen pada 12 Juli 1854. Upacara pembakaran cap pada 14 Januari 1853 (Taniputera; Yuan, bab 5) mengakhiri Kongsi Dagang (Taikong), bukan Heshun."
    },
    "external_ids": {},
    "sources": [
@@ -9865,7 +9886,6 @@
       "name",
       "region",
       "type",
-      "start",
       "end"
      ]
     },
@@ -9879,8 +9899,7 @@
      "supports": [
       "name",
       "region",
-      "type",
-      "end"
+      "type"
      ]
     }
    ],
@@ -9915,14 +9934,14 @@
     "latest": 1822,
     "precision": "range",
     "source": "src:yuan2",
-    "note": "Taniputera: memisahkan diri dari Fosjoen pada 1819. Ji: menyatakan lepas pada 1820. Yuan: meninggalkan Montrado pada 23 Juni 1822, lalu berpusat di Sepang."
+    "note": "Taniputera: memisahkan diri dari Fosjoen pada 1819. Ji: menyatakan lepas pada 1820. Yuan: meninggalkan Montrado pada 23 Juni 1822, mula-mula ke Lara (Bengkayang), lalu berpusat di Sepang."
    },
    "end": {
     "earliest": 1850,
     "latest": 1850,
     "precision": "year",
     "source": "src:yuan4",
-    "note": "Yuan: Sepang direbut pasukan Dagang pada 15 Juli 1850 dan penduduknya mengungsi ke Sarawak. Kelompoknya masih ada sesudah itu, tetapi tidak lagi menguasai wilayahnya."
+    "note": "Yuan: Sepang direbut pasukan Dagang pada Juli 1850 (tanggal 12 di satu tempat, 15 di tempat lain) dan penduduknya mengungsi ke Sarawak. Kelompoknya masih ada sesudah itu dengan nama Hexian zhengting (bab 5), tetapi tidak lagi menguasai wilayahnya."
    },
    "external_ids": {},
    "sources": [
@@ -9944,7 +9963,7 @@
      "id": "src:yuan4",
      "citation": "Yuan Bingling, Chinese Democracies: A Study of the Kongsis of West Borneo (1776-1884), Research School of Asian, African, and Amerindian Studies, Universiteit Leiden, 2000 (salinan daring di situs penulis), bab 4.",
      "url": "http://xiguan.org/yuanbingling/007.htm",
-     "locator": "Bagian penyerangan Sepang, Juli 1850",
+     "locator": "Bagian The Battle of Pamangkat",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -10009,14 +10028,14 @@
     "latest": 1825,
     "precision": "range",
     "source": "src:effendi",
-    "note": "Ratu Intan menerima Cantung dan Batulicin saat Tanah Bumbu dibagi sekitar 1780 (Effendi; Taniputera). Keduanya diperintah terpisah setelah masa Gusti Besar, yang berkuasa sampai sekitar 1825."
+    "note": "Ratu Intan menerima Cantung dan Batulicin saat Tanah Bumbu dibagi sekitar 1780 (Effendi; Taniputera). Keduanya diperintah terpisah setelah masa Gusti Besar, yang berkuasa sampai sekitar 1825; Aji Jawa menyatukannya lagi (1825-1841), lalu dibagi kembali pada 1841."
    },
    "end": {
     "earliest": 1903,
     "latest": 1905,
     "precision": "range",
     "source": "src:effendi",
-    "note": "Effendi: keputusan 3 April 1903 menetapkan pemerintahan langsung mulai 1 Juli 1903; ganti rugi diterima pada 1 Januari 1905."
+    "note": "Effendi: keputusan 3 April 1903 menetapkan pemerintahan langsung mulai 1 Juli 1903; ganti rugi diterima pada 1 Januari 1905. Taniputera mencatat Aji Darma sebagai raja 1863-1929, walau ia diasingkan pada 1890; ini tidak dipakai sebagai akhir kerajaannya."
    },
    "external_ids": {
     "wikidata": "Q12491032"
@@ -10041,7 +10060,7 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 283-284",
+     "locator": "Hlm. 282, 283-284",
      "accessed": "2026-12-26",
      "kind": "reference",
      "supports": [
@@ -10053,7 +10072,7 @@
     }
    ],
    "gaps": [],
-   "notes": "Sempat disatukan Aji Jawa dengan daerah Tanah Bumbu lain (1825-1841), lalu menjadi bagian Aji Madura.",
+   "notes": "Sempat disatukan Aji Jawa dengan daerah Tanah Bumbu lain (1825-1841), lalu menjadi bagian Aji Madura. Bagian Taniputera tentang daerah ini sebagian bersumber dari Wikipedia (catatan kaki hlm. 283-284), jadi tahunnya diambil dari Effendi.",
    "audited": "2026-12-26"
   },
   {
@@ -10078,7 +10097,7 @@
     "latest": 1825,
     "precision": "range",
     "source": "src:effendi",
-    "note": "Ratu Intan menerima Cantung dan Batulicin saat Tanah Bumbu dibagi sekitar 1780 (Effendi; Taniputera). Keduanya diperintah terpisah setelah masa Gusti Besar, yang berkuasa sampai sekitar 1825."
+    "note": "Ratu Intan menerima Cantung dan Batulicin saat Tanah Bumbu dibagi sekitar 1780 (Effendi; Taniputera). Keduanya diperintah terpisah setelah masa Gusti Besar, yang berkuasa sampai sekitar 1825; Aji Jawa menyatukannya lagi (1825-1841), lalu dibagi kembali pada 1841."
    },
    "end": {
     "earliest": 1903,
@@ -10110,7 +10129,7 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 283-284",
+     "locator": "Hlm. 282, 283-284",
      "accessed": "2026-12-26",
      "kind": "reference",
      "supports": [
@@ -10122,7 +10141,7 @@
     }
    ],
    "gaps": [],
-   "notes": "Diserahkan Sultan Banjar kepada Hindia Belanda pada 1826; sejak 1860 dipimpin Syarif Hamid dan keturunannya sebagai swapraja (Effendi).",
+   "notes": "Diserahkan Sultan Banjar kepada Hindia Belanda pada 1826; sejak 1860 dipimpin Syarif Hamid dan keturunannya sebagai swapraja (Effendi). Bagian Taniputera tentang daerah ini sebagian bersumber dari Wikipedia (catatan kaki hlm. 283-284), jadi tahunnya diambil dari Effendi. Naskah Pasir yang dikutip Mansyur (hlm. 220) menulis kerajaannya diresmikan pada 1190 H atau 1775; ini tradisi naskah.",
    "audited": "2026-12-26"
   },
   {
@@ -10144,10 +10163,10 @@
    "evidence_status": "confirmed",
    "start": {
     "earliest": 1780,
-    "latest": 1780,
-    "precision": "year",
+    "latest": 1789,
+    "precision": "decade",
     "source": "src:effendi",
-    "note": "Effendi: bagian Pangeran Layah saat Tanah Bumbu dibagi sekitar 1780."
+    "note": "Effendi: bagian Pangeran Layah saat Tanah Bumbu dibagi, diperkirakan 1780 atau 1780-an."
    },
    "end": {
     "earliest": 1846,
@@ -10177,18 +10196,17 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 284",
+     "locator": "Hlm. 282 dan 284",
      "accessed": "2026-12-26",
      "kind": "reference",
      "supports": [
       "name",
-      "region",
-      "type"
+      "region"
      ]
     }
    ],
    "gaps": [],
-   "notes": null,
+   "notes": "Bagian Taniputera tentang daerah ini sebagian bersumber dari Wikipedia (catatan kaki hlm. 283-284), jadi tahunnya diambil dari Effendi.",
    "audited": "2026-12-26"
   },
   {
@@ -10218,7 +10236,7 @@
     "latest": 1800,
     "precision": "year",
     "source": "src:effendi",
-    "note": "Effendi: menjadi bagian Pangeran Seria setelah Pangeran Prabu (1780-1800) wafat. Taniputera juga menyebut Pangeran Seria raja pertama."
+    "note": "Effendi: menjadi bagian Pangeran Seria setelah Pangeran Prabu (1780-1800) wafat, tetapi pembagian itu tidak bertahan lama. Taniputera juga menyebut Pangeran Seria raja pertama."
    },
    "end": {
     "earliest": 1903,
@@ -10248,9 +10266,22 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 285",
+     "locator": "Hlm. 282 dan 285",
      "accessed": "2026-12-26",
      "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:mansyur",
+     "citation": "Mansyur, \"Dinamika Kerajaan Bugis Pagatan di Landschap Tanah Bumbu Tahun 1842-1900\", dalam Hairiyadi dan Helmi Akmal (ed.), Lintasan Sejarah Maritim Kalimantan Selatan, Universitas Lambung Mangkurat, 2020.",
+     "url": "https://repo-dosen.ulm.ac.id/bitstream/handle/123456789/19009/Lintasan%20Sejarah%20Maritim%20Kalimantan%20Selatan.pdf?sequence=1&isAllowed=y",
+     "locator": "Hlm. 215 (PDF 230)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
      "supports": [
       "name",
       "region",
@@ -10259,7 +10290,7 @@
     }
    ],
    "gaps": [],
-   "notes": "Pada abad ke-19 diperintah satu penguasa bersama Bangkalaan dan Manunggul, tetapi sumber tetap menyebutnya daerah atau kerajaan tersendiri. Bangkalaan tercakup dalam pol:tanah-bumbu.",
+   "notes": "Menurut Taniputera, pendirinya Ratu Intan, putri Sultan Banjar, tanpa tahun. Pada abad ke-19 diperintah satu penguasa bersama Bangkalaan dan Manunggul, tetapi sumber tetap menyebutnya daerah atau kerajaan tersendiri. Bangkalaan tercakup dalam pol:tanah-bumbu.",
    "audited": "2026-12-26"
   },
   {
@@ -10278,14 +10309,8 @@
    "scope": "core",
    "type": "kingdom",
    "type_notes": null,
-   "evidence_status": "confirmed",
-   "start": {
-    "earliest": 1800,
-    "latest": 1820,
-    "precision": "range",
-    "source": "src:effendi",
-    "note": "Effendi: bersama Bangkalaan dan Sampanahan menjadi bagian Pangeran Nata setelah 1800. Taniputera: penguasa pertamanya Ratu Agung Gusti Besar (1820-1830)."
-   },
+   "evidence_status": "limited",
+   "start": null,
    "end": {
     "earliest": 1903,
     "latest": 1905,
@@ -10308,7 +10333,6 @@
       "name",
       "region",
       "type",
-      "start",
       "end"
      ]
     },
@@ -10316,19 +10340,33 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 286",
+     "locator": "Hlm. 282 dan 286",
      "accessed": "2026-12-26",
      "kind": "reference",
      "supports": [
       "name",
       "region",
-      "type",
-      "start"
+      "type"
+     ]
+    },
+    {
+     "id": "src:mansyur",
+     "citation": "Mansyur, \"Dinamika Kerajaan Bugis Pagatan di Landschap Tanah Bumbu Tahun 1842-1900\", dalam Hairiyadi dan Helmi Akmal (ed.), Lintasan Sejarah Maritim Kalimantan Selatan, Universitas Lambung Mangkurat, 2020.",
+     "url": "https://repo-dosen.ulm.ac.id/bitstream/handle/123456789/19009/Lintasan%20Sejarah%20Maritim%20Kalimantan%20Selatan.pdf?sequence=1&isAllowed=y",
+     "locator": "Hlm. 215 (PDF 230)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
      ]
     }
    ],
-   "gaps": [],
-   "notes": "Pada abad ke-19 diperintah satu penguasa bersama Bangkalaan dan Cingal, tetapi sumber tetap menyebutnya daerah atau kerajaan tersendiri. Bangkalaan tercakup dalam pol:tanah-bumbu.",
+   "gaps": [
+    "start"
+   ],
+   "notes": "Awalnya sebagai polity tersendiri tidak diketahui: sesudah 1800 diwarisi Pangeran Nata bersama Bangkalaan dan Sampanahan (Effendi), dan Ratu Agung Gusti Besar (1820-1830) juga memerintah ketiganya (Taniputera). Hampir selalu diperintah bersama Bangkalaan dan ganti ruginya satu paket dengan Bangkalaan dan Cingal, jadi keberadaannya sebagai polity tersendiri masih lemah. Bangkalaan tercakup dalam pol:tanah-bumbu.",
    "audited": "2026-12-26"
   },
   {
@@ -10349,11 +10387,11 @@
    "type_notes": null,
    "evidence_status": "confirmed",
    "start": {
-    "earliest": 1820,
+    "earliest": 1825,
     "latest": 1841,
     "precision": "range",
     "source": "src:effendi",
-    "note": "Taniputera: penguasa pertamanya Ratu Agung Gusti Besar, yang memerintah Manunggul 1820-1830. Effendi: diberikan turun-temurun kepada Gusti Ali pada masa Aji Jawa (1825-1841)."
+    "note": "Effendi: diberikan turun-temurun kepada Gusti Ali pada masa Aji Jawa (1825-1841); sejak itu diperintah terpisah."
    },
    "end": {
     "earliest": 1903,
@@ -10385,19 +10423,18 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 286 dan 288",
+     "locator": "Hlm. 282, 286 dan 288",
      "accessed": "2026-12-26",
      "kind": "reference",
      "supports": [
       "name",
       "region",
-      "type",
-      "start"
+      "type"
      ]
     }
    ],
    "gaps": [],
-   "notes": "Sebelumnya pusat Kerajaan Tanah Bumbu (Effendi).",
+   "notes": "Sebelumnya pusat Kerajaan Tanah Bumbu. Pangeran Prabu disebut penguasa Sampanahan pada 1780 (Effendi), dan Ratu Agung Gusti Besar memerintahnya bersama Manunggul dan Bangkalaan (Taniputera).",
    "audited": "2026-12-26"
   },
   {
@@ -10423,7 +10460,7 @@
     "latest": 1861,
     "precision": "year",
     "source": "src:mansyur",
-    "note": "Mansyur: Pagatan mengambil alih Kusan dan bergabung menjadi Pagatan-Kusan pada 1861. Taniputera: Pangeran Abdul Kadir memerintah Kusan 1845-1861."
+    "note": "Mansyur: Pagatan mengambil alih Kusan dan bergabung menjadi Pagatan-Kusan pada 1861. Taniputera: Pangeran Abdul Kadir memerintah Kusan 1845-1861 (hlm. 286), tetapi di hlm. 287 ia disebut masih merangkap Raja Kusan saat memerintah Pulau Laut (1861-1873)."
    },
    "external_ids": {
     "wikidata": "Q16187997"
@@ -10549,7 +10586,6 @@
      "supports": [
       "name",
       "region",
-      "type",
       "end"
      ]
     }
@@ -10615,7 +10651,6 @@
      "supports": [
       "name",
       "region",
-      "type",
       "end"
      ]
     }
@@ -10641,7 +10676,7 @@
    "other_regions": [],
    "scope": "core",
    "type": "federation",
-   "type_notes": "Taniputera menyebutnya kerajaan dan juga aliansi enam kepala suku.",
+   "type_notes": "Taniputera menyebutnya kerajaan dan juga aliansi enam kepala suku; Okushima: polity kecil yang terdiri dari enam kampung Tidung dan Tenggalan.",
    "evidence_status": "limited",
    "start": null,
    "end": null,
@@ -10659,13 +10694,26 @@
       "region",
       "type"
      ]
+    },
+    {
+     "id": "src:okushima",
+     "citation": "Mika Okushima, \"Commentary on the Sebuku Document: Local History from the Perspective of a Minor Polity of Coastal Northeast Borneo\", The Journal of Sophia Asian Studies 20, 2002.",
+     "url": "https://sophia.repo.nii.ac.jp/record/2005202/files/200000079942_000122000_149.pdf",
+     "locator": "PDF 1, 2, dan 7",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
     }
    ],
    "gaps": [
     "start",
     "end"
    ],
-   "notes": "Penduduknya tercerai-berai karena serangan pada masa Sultan Bulungan Muhammad Kaharuddin I (1817-1861), lalu Negeri Sebuku dibangun lagi sekitar 50 tahun kemudian oleh Pangeran Anum (wafat 1918) dengan izin Bulungan. Hanya satu sumber; artikel Okushima yang dirujuknya belum dibuka.",
+   "notes": "Penduduknya tercerai-berai karena serangan pada masa Sultan Bulungan Muhammad Kaharuddin I (1817-1861). Pangeran Anum (wafat 1918) memimpin mereka kembali pada 1265 H, 1848-1849 (Okushima), lalu membangun lagi Negeri Sebuku dengan izin Bulungan. Sebelumnya sudah ada polity Sebuku yang mandiri, jadi tahun itu bukan tahun berdiri. Status `limited` karena kedua sumber bersandar pada satu naskah, Dokumen Sebuku.",
    "audited": "2026-12-26"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "origin": "Dokumen pemilik: Registri Lengkap Kerajaan dan Polity Nusantara, bagian 5 (22 Des 2026); 31 benih Bali–Nusa Tenggara dari docs/triage/bali-nusa-tenggara.md (D-14, D-15); 35 benih Sulawesi dan kelompok Talaud dari docs/triage/sulawesi.md (D-16); 20 benih Kalimantan dari docs/triage/kalimantan.md (D-18); 17 benih Sulawesi dari docs/triage/sulawesi-2.md (D-19)",
+  "origin": "Dokumen pemilik: Registri Lengkap Kerajaan dan Polity Nusantara, bagian 5 (22 Des 2026); 31 benih Bali–Nusa Tenggara dari docs/triage/bali-nusa-tenggara.md (D-14, D-15); 35 benih Sulawesi dan kelompok Talaud dari docs/triage/sulawesi.md (D-16); 20 benih Kalimantan dari docs/triage/kalimantan.md (D-18); 17 benih Sulawesi dari docs/triage/sulawesi-2.md (D-19); 6 benih Kalimantan dari docs/triage/kalimantan-2.md (D-20)",
   "note": "Benih audit, bukan daftar final dan bukan klaim terverifikasi"
  },
  "seeds": [
@@ -906,6 +906,50 @@
    "id": "seed:sebuku-tidung",
    "kind": "polity",
    "name": "Sebuku (Tidung)",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:hulu-aik",
+   "kind": "polity",
+   "name": "Hulu Aik",
+   "variants": [
+    "Ulu Aik"
+   ],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:pinoh",
+   "kind": "polity",
+   "name": "Pinoh",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:kapuas-hulu-neo-swapraja",
+   "kind": "polity",
+   "name": "Kapuas Hulu (neo-swapraja)",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:mandul-tidung",
+   "kind": "polity",
+   "name": "Mandul (Tidung)",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:sembawang-tidung",
+   "kind": "polity",
+   "name": "Sembawang (Tidung)",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:sesayap-tidung",
+   "kind": "polity",
+   "name": "Sesayap (Tidung)",
    "variants": [],
    "region": "kalimantan"
   },

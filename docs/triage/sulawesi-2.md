@@ -76,6 +76,7 @@ Anggota Federasi Duri (Alla, Buntu Batu, Malua) juga punya bagian sendiri, tetap
 - **Hadrayani dan Karim:** pindaian tanpa lapisan teks, jadi hlm. 276 dan 278 dibaca sebagai gambar.
 - **Druce:** saat triase dipakai teks OCR archive.org karena PDF lokal terpotong. PDF utuh dipasang pada 26 Des 2026 dan nomor halamannya dipastikan (halaman cetak = halaman PDF - 19).
 - **Umar:** semula dibaca di laman jurnal; PDF-nya diurai pada 26 Des 2026.
+- **Laman web:** Pengadilan Negeri Kotamobagu, dibaca pada perbaikan audit (26 Des 2026) dan dicatat sebagai `other`.
 - **Catatan kaki Taniputera diperiksa:** daftar raja Parigi berasal dari Facebook dan daftar raja Atinggola dari Wikipedia, jadi tahunnya tidak dipakai. Tidak ada tahun mulai atau akhir lain di registri yang bersandar pada catatan kaki seperti itu.
 - Banyak tahun mulai berasal dari daftar raja di Taniputera, yang sebagian bersandar pada tradisi. Penyebutan tertua suatu polity tidak dipakai sebagai tahun mulai.
 - UU 29/1959 tidak menyebut nama kerajaan di bekas Daerah Donggala. Pembubaran umumnya dipakai sebagai dasar tahun akhir hanya bila sumber lain menunjukkan kerajaan itu masih ada menjelang 1959 (Banawa, Parigi); untuk Tawaeli, Sigi, dan Kulawi tahun akhir tetap kosong.

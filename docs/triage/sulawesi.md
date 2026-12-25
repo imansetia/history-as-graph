@@ -9,7 +9,7 @@ Tanggal: 2026-12-24. Kandidat diperiksa: 39. Gowa sudah diproses di R1-05; tahun
 | Ditolak | 4 |
 | Belum cukup sumber | 1 |
 
-16 dari 30 entri baru punya rentang tanggal lengkap, terutama berkat UU No. 29 Tahun 1959 yang membubarkan semua swapraja di Sulawesi.
+17 dari 30 entri baru punya rentang tanggal lengkap, terutama berkat UU No. 29 Tahun 1959 yang membubarkan semua swapraja di Sulawesi.
 
 ## Naik ke Tingkat 1
 | Polity | Tipe | Mulai | Akhir | Status bukti | Sumber |
@@ -65,7 +65,7 @@ Tanggal: 2026-12-24. Kandidat diperiksa: 39. Gowa sudah diproses di R1-05; tahun
 | Kerajaan Tolinggula (`wd:Q136525733`) | Status polity diragukan: satu-satunya sumber (Wikipedia, tanpa rujukan) menyebut penguasanya jogugu yang memerintah di bawah Sultan Gorontalo, jadi mungkin wilayah bawahan, bukan kerajaan sendiri |
 
 ## Benih baru
-Disebut sumber yang dibaca, tetapi belum ada di registri. **Ditambahkan ke antrean atas persetujuan pemilik (D-16); belum ditriase.**
+Disebut sumber yang dibaca, tetapi belum ada di registri. **Ditambahkan ke antrean atas persetujuan pemilik (D-16); ditriase di `docs/triage/sulawesi-2.md`.**
 
 | Wilayah | Usulan | Sumber |
 |---|---|---|

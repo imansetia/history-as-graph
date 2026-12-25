@@ -9,7 +9,7 @@ Tanggal: 2026-12-24. Kandidat diperiksa: 36, termasuk 4 yang sudah diputuskan di
 | Ditolak | 2 |
 | Belum cukup sumber | 2 |
 
-17 dari 27 entri baru punya rentang tanggal lengkap. Tahun akhir banyak bersandar pada UU No. 27 Tahun 1959.
+16 dari 27 entri baru punya rentang tanggal lengkap. Tahun akhir banyak bersandar pada UU No. 27 Tahun 1959.
 
 ## Naik ke Tingkat 1
 | Polity | Tipe | Mulai | Akhir | Status bukti | Sumber |
@@ -38,7 +38,7 @@ Tanggal: 2026-12-24. Kandidat diperiksa: 36, termasuk 4 yang sudah diputuskan di
 | Sambaliung (`pol:sambaliung`) | `sultanate` | 1800–1830 | 1959–1960 | `confirmed` | risfiana, taniputera, uu27 |
 | Kesultanan Bulungan (`pol:bulungan`) | `sultanate` | 1555–1731 | 1958–1959 | `confirmed` | taniputera, uu27 |
 | Tidung (Tarakan) (`pol:tidung`) | `kingdom` | 1076–1557 | 1916 | `limited` | taniputera |
-| Tanah Bumbu (Bangkalaan) (`pol:tanah-bumbu`) | `kingdom` | 1660 | 1903–1905 | `confirmed` | taniputera, effendi |
+| Tanah Bumbu (Bangkalaan) (`pol:tanah-bumbu`) | `kingdom` | 1660–1669 | 1903–1905 | `confirmed` | taniputera, effendi |
 | Pagatan (`pol:pagatan`) | `kingdom` | 1734–1800 | 1908–1912 | `confirmed` | hendraswati, taniputera |
 | Lanfang (`pol:lanfang`) | `other` | 1777 | 1884 | `confirmed` | kustedja, heidhues03, taniputera |
 

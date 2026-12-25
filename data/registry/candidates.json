@@ -584,6 +584,35 @@
    "reviewed": "2026-12-26"
   },
   {
+   "id": "seed:hulu-aik",
+   "names": [
+    {
+     "text": "Hulu Aik",
+     "lang": "id"
+    },
+    {
+     "text": "Ulu Aik",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:hulu-aik"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:jenilu",
    "names": [
     {
@@ -700,6 +729,31 @@
     "seed:kampar"
    ],
    "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:kapuas-hulu-neo-swapraja",
+   "names": [
+    {
+     "text": "Kapuas Hulu (neo-swapraja)",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:kapuas-hulu-neo-swapraja"
+   ],
+   "region_guess": "kalimantan",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
@@ -1159,6 +1213,31 @@
    "reviewed": null
   },
   {
+   "id": "seed:mandul-tidung",
+   "names": [
+    {
+     "text": "Mandul (Tidung)",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:mandul-tidung"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:mataram-lombok",
    "names": [
     {
@@ -1463,6 +1542,31 @@
    "reviewed": "2026-12-26"
   },
   {
+   "id": "seed:pinoh",
+   "names": [
+    {
+     "text": "Pinoh",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:pinoh"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:pulau-laut-tanah-bumbu",
    "names": [
     {
@@ -1640,6 +1744,31 @@
    "reviewed": "2026-12-26"
   },
   {
+   "id": "seed:sembawang-tidung",
+   "names": [
+    {
+     "text": "Sembawang (Tidung)",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:sembawang-tidung"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:sengkongo",
    "names": [
     {
@@ -1681,6 +1810,31 @@
     "seed:seram"
    ],
    "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:sesayap-tidung",
+   "names": [
+    {
+     "text": "Sesayap (Tidung)",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:sesayap-tidung"
+   ],
+   "region_guess": "kalimantan",
    "start_raw": null,
    "end_raw": null,
    "coord": null,

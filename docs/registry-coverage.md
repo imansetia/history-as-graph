@@ -4,13 +4,13 @@ Dihasilkan oleh `python -m hag.registry.coverage`; jangan diedit tangan. Data me
 
 **Sel menghitung kemungkinan keberadaan. Satu polity bisa muncul di banyak abad, jadi sel tidak boleh dijumlahkan.**
 
-- Entri terverifikasi: 156, termasuk 92 tanpa rentang tanggal lengkap.
-- Kandidat belum diputuskan: 192, termasuk 127 tanpa rentang tanggal lengkap.
+- Entri terverifikasi: 156, termasuk 95 tanpa rentang tanggal lengkap.
+- Kandidat belum diputuskan: 198, termasuk 133 tanpa rentang tanggal lengkap.
 
 ## Status kandidat
 | Status | Jumlah |
 | --- | --- |
-| `unreviewed` | 192 |
+| `unreviewed` | 198 |
 | `promoted` | 156 |
 | `duplicate` | 14 |
 | `rejected` | 39 |
@@ -19,7 +19,7 @@ Dihasilkan oleh `python -m hag.registry.coverage`; jangan diedit tangan. Data me
 ## Tingkat kedalaman
 | Tingkat | Jumlah |
 | --- | --- |
-| 0 (kandidat belum diputuskan) | 192 |
+| 0 (kandidat belum diputuskan) | 198 |
 | 1 | 156 |
 
 ## Matriks wilayah × abad
@@ -30,7 +30,7 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 | sumatra | · | · | · | · | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 2 | 1 / 3 | 0 / 5 | 0 / 6 | 0 / 6 | 1 / 7 | 1 / 8 | 1 / 9 | 1 / 7 | 0 / 6 |
 | jawa | · | · | 0 / 1 | 0 / 1 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 6 | 0 / 4 | 1 / 4 | 1 / 2 | 1 / 4 | 1 / 6 | 0 / 3 | 0 / 5 | 0 / 4 | 0 / 3 | 0 / 4 |
 | bali-nusa-tenggara | · | · | · | · | · | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 2 / 0 | 2 / 0 | 1 / 0 | 1 / 0 | 4 / 0 | 3 / 0 | 3 / 0 | 3 / 0 | 32 / 17 |
-| kalimantan | · | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 2 / 0 | 2 / 0 | 3 / 0 | 4 / 0 | 4 / 0 | 7 / 0 | 11 / 0 | 24 / 0 | 29 / 0 | 23 / 0 | 18 / 2 |
+| kalimantan | · | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 2 / 0 | 2 / 0 | 3 / 0 | 4 / 0 | 4 / 0 | 7 / 0 | 10 / 0 | 21 / 0 | 26 / 0 | 20 / 0 | 21 / 8 |
 | sulawesi | · | · | · | · | · | · | · | · | · | · | 3 / 0 | 9 / 0 | 12 / 0 | 17 / 0 | 19 / 0 | 21 / 0 | 23 / 0 | 20 / 0 | 40 / 20 |
 | maluku-papua | · | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 1 | 2 / 11 |
 | perbatasan | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 3 | 0 / 5 | 0 / 4 | 0 / 4 | 0 / 4 | 0 / 3 | · |
@@ -44,9 +44,11 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 - Fatuaruin (`seed:fatuaruin`, bali-nusa-tenggara)
 - Haitimuk (`seed:haitimuk`, bali-nusa-tenggara)
 - Harneno (`seed:harneno`, bali-nusa-tenggara)
+- Hulu Aik (`seed:hulu-aik`, kalimantan)
 - Kadiri (Lombok) (`seed:kadiri-lombok`, bali-nusa-tenggara)
 - Kaidipang Besar (`seed:kaidipang-besar`, sulawesi)
 - Kampar (`seed:kampar`, sumatra)
+- Kapuas Hulu (neo-swapraja) (`seed:kapuas-hulu-neo-swapraja`, kalimantan)
 - Kei (`seed:kei`, maluku-papua)
 - Kendahe-Tahuna (`seed:kendahe-tahuna`, sulawesi)
 - Kolongan (Sangihe) (`seed:kolongan-sangihe`, sulawesi)
@@ -56,6 +58,7 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 - Limau (Sangihe) (`seed:limau-sangihe`, sulawesi)
 - Makir (`seed:makir`, bali-nusa-tenggara)
 - Mande'u (`seed:mande-u`, bali-nusa-tenggara)
+- Mandul (Tidung) (`seed:mandul-tidung`, kalimantan)
 - Mataram (Lombok) (`seed:mataram-lombok`, bali-nusa-tenggara)
 - Maukatar (`seed:maukatar`, bali-nusa-tenggara)
 - Medang (`seed:medang`, jawa)
@@ -66,11 +69,14 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 - Onin (`seed:onin-fakfak`, maluku-papua)
 - Pagutan (`seed:pagutan`, bali-nusa-tenggara)
 - Pane (`seed:pane`, sumatra)
+- Pinoh (`seed:pinoh`, kalimantan)
 - Raja Ampat (`seed:raja-ampat`, maluku-papua)
 - Sanrobone (`seed:sanrobone`, sulawesi)
 - Sawang (Sangihe) (`seed:sawang-sangihe`, sulawesi)
+- Sembawang (Tidung) (`seed:sembawang-tidung`, kalimantan)
 - Sengkongo (`seed:sengkongo`, bali-nusa-tenggara)
 - Seram (`seed:seram`, maluku-papua)
+- Sesayap (Tidung) (`seed:sesayap-tidung`, kalimantan)
 - Silawan (`seed:silawan`, bali-nusa-tenggara)
 - Sorbian (`seed:sorbian`, bali-nusa-tenggara)
 - Taebenu (`seed:taebenu`, bali-nusa-tenggara)

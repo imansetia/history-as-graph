@@ -42,7 +42,7 @@ polity tanpa tanggal, benih yang belum ditemukan (Warmadewa), dan banyak polity 
 Jangan memaksa entri naik tingkat. "Belum cukup sumber" adalah hasil yang sah.
 
 ## Membuka dan mengurai sumber (D-17)
-Agen menjalankan alat, lalu hanya membaca teks hasilnya. Agen tidak membuka PDF utuh ke dalam sesinya.
+Agen menjalankan alat, lalu hanya membaca teks hasilnya, atau gambar satu halaman bila butir 7 memintanya. Agen tidak membuka PDF utuh ke dalam sesinya.
 
 1. **Tempat.** PDF dan teks hasil uraian disimpan di `../sumber/`, di luar repo, karena repo ini publik dan banyak sumber berhak cipta.
    Yang masuk repo hanya sitasi, locator, dan catatan.

@@ -2,6 +2,7 @@
  "meta": {
   "fetched_at": "2026-12-25",
   "endpoints": [
+   "https://query.wikidata.org/sparql",
    "https://qlever.cs.uni-freiburg.de/api/wikidata",
    "https://www.wikidata.org/w/api.php"
   ],
@@ -15,9 +16,9 @@
   "license": "CC0",
   "counts": {
    "class": 207,
-   "name": 1004,
+   "name": 1008,
    "excluded": 53,
-   "items": 1160
+   "items": 1164
   }
  },
  "items": [
@@ -18209,6 +18210,36 @@
    ]
   },
   {
+   "qid": "Q12505616",
+   "redirected_from": [],
+   "labels": {
+    "en": "South Pinoh",
+    "id": "Pinoh Selatan"
+   },
+   "aliases": {
+    "en": [
+     "South Pinoh District"
+    ],
+    "id": [
+     "Pinoh Selatan, Melawi",
+     "Kecamatan Pinoh Selatan"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    111.79873762804507,
+    -0.4539540984961803
+   ],
+   "found_by": [
+    "name:seed:pinoh"
+   ]
+  },
+  {
    "qid": "Q12506955",
    "redirected_from": [],
    "labels": {
@@ -19462,6 +19493,36 @@
    "coord": null,
    "found_by": [
     "name:seed:salawati"
+   ]
+  },
+  {
+   "qid": "Q12981630",
+   "redirected_from": [],
+   "labels": {
+    "en": "North Pinoh",
+    "id": "Pinoh Utara"
+   },
+   "aliases": {
+    "en": [
+     "North Pinoh District"
+    ],
+    "id": [
+     "Pinoh Utara, Melawi",
+     "Kecamatan Pinoh Utara"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    111.74245848081468,
+    -0.3283461958603086
+   ],
+   "found_by": [
+    "name:seed:pinoh"
    ]
   },
   {
@@ -21263,6 +21324,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:mekongga"
    ]
   },
@@ -23798,6 +23860,28 @@
    ],
    "found_by": [
     "name:seed:sampanahan"
+   ]
+  },
+  {
+   "qid": "Q24847435",
+   "redirected_from": [],
+   "labels": {
+    "en": "Pinoh River",
+    "id": "Sungai Pinoh"
+   },
+   "aliases": {},
+   "p31": [
+    "Q4022"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    111.75,
+    -0.33333
+   ],
+   "found_by": [
+    "name:seed:pinoh"
    ]
   },
   {
@@ -26439,6 +26523,27 @@
    ],
    "found_by": [
     "name:seed:makir"
+   ]
+  },
+  {
+   "qid": "Q31828810",
+   "redirected_from": [],
+   "labels": {
+    "en": "Pinohagan Island"
+   },
+   "aliases": {},
+   "p31": [
+    "Q23442"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.38333333333,
+    13.65
+   ],
+   "found_by": [
+    "name:seed:pinoh"
    ]
   },
   {
@@ -29636,6 +29741,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:binamu"
    ]
   },
@@ -29652,6 +29758,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:bangkala"
    ]
   },
@@ -29777,6 +29884,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:bantaeng"
    ]
   },
@@ -30788,6 +30896,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:bangkala"
    ]
   },
