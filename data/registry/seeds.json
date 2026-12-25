@@ -1,6 +1,6 @@
 {
  "meta": {
-  "origin": "Dokumen pemilik: Registri Lengkap Kerajaan dan Polity Nusantara, bagian 5 (22 Des 2026); 31 benih Bali–Nusa Tenggara dari docs/triage/bali-nusa-tenggara.md (D-14, D-15); 35 benih Sulawesi dan kelompok Talaud dari docs/triage/sulawesi.md (D-16); 20 benih Kalimantan dari docs/triage/kalimantan.md (D-18); 17 benih Sulawesi dari docs/triage/sulawesi-2.md (D-19); 6 benih Kalimantan dari docs/triage/kalimantan-2.md (D-20)",
+  "origin": "Dokumen pemilik: Registri Lengkap Kerajaan dan Polity Nusantara, bagian 5 (22 Des 2026); 31 benih Bali–Nusa Tenggara dari docs/triage/bali-nusa-tenggara.md (D-14, D-15); 35 benih Sulawesi dan kelompok Talaud dari docs/triage/sulawesi.md (D-16); 20 benih Kalimantan dari docs/triage/kalimantan.md (D-18); 17 benih Sulawesi dari docs/triage/sulawesi-2.md (D-19); 6 benih Kalimantan dari docs/triage/kalimantan-2.md (D-20); 7 benih Sulawesi dari docs/triage/sulawesi-3.md (D-21)",
   "note": "Benih audit, bukan daftar final dan bukan klaim terverifikasi"
  },
  "seeds": [
@@ -1406,6 +1406,67 @@
    "kind": "polity",
    "name": "Moronene",
    "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:siang-pangkep",
+   "kind": "polity",
+   "name": "Siang (Pangkep)",
+   "variants": [
+    "Kerajaan Siang"
+   ],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:bulo-bulo-sinjai",
+   "kind": "polity",
+   "name": "Bulo-Bulo (Sinjai)",
+   "variants": [
+    "Kerajaan Bulo-Bulo"
+   ],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:lamatti",
+   "kind": "polity",
+   "name": "Lamatti",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:tondong-sinjai",
+   "kind": "polity",
+   "name": "Tondong (Sinjai)",
+   "variants": [
+    "Kerajaan Tondong"
+   ],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:poleang-moronene",
+   "kind": "polity",
+   "name": "Poleang (Moronene)",
+   "variants": [
+    "Kerajaan Poleang"
+   ],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:rumbia-moronene",
+   "kind": "polity",
+   "name": "Rumbia (Moronene)",
+   "variants": [
+    "Kerajaan Rumbia"
+   ],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:kabaena-moronene",
+   "kind": "polity",
+   "name": "Kabaena (Moronene)",
+   "variants": [
+    "Kerajaan Kabaena"
+   ],
    "region": "sulawesi"
   },
   {

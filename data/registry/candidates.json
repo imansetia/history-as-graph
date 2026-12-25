@@ -301,6 +301,35 @@
    "reviewed": "2026-12-26"
   },
   {
+   "id": "seed:bulo-bulo-sinjai",
+   "names": [
+    {
+     "text": "Bulo-Bulo (Sinjai)",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Bulo-Bulo",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:bulo-bulo-sinjai"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:buntar-laut",
    "names": [
     {
@@ -636,6 +665,35 @@
    "status_ref": "pol:jenilu",
    "status_reason": null,
    "reviewed": "2026-12-24"
+  },
+  {
+   "id": "seed:kabaena-moronene",
+   "names": [
+    {
+     "text": "Kabaena (Moronene)",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Kabaena",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:kabaena-moronene"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "seed:kadiri-lombok",
@@ -979,6 +1037,31 @@
     "seed:lamaksanulu"
    ],
    "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:lamatti",
+   "names": [
+    {
+     "text": "Lamatti",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:lamatti"
+   ],
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
@@ -1567,6 +1650,35 @@
    "reviewed": null
   },
   {
+   "id": "seed:poleang-moronene",
+   "names": [
+    {
+     "text": "Poleang (Moronene)",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Poleang",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:poleang-moronene"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:pulau-laut-tanah-bumbu",
    "names": [
     {
@@ -1608,6 +1720,35 @@
     "seed:raja-ampat"
    ],
    "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:rumbia-moronene",
+   "names": [
+    {
+     "text": "Rumbia (Moronene)",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Rumbia",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:rumbia-moronene"
+   ],
+   "region_guess": "sulawesi",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
@@ -2265,6 +2406,35 @@
    "status_ref": "pol:tolitoli",
    "status_reason": null,
    "reviewed": "2026-12-25"
+  },
+  {
+   "id": "seed:tondong-sinjai",
+   "names": [
+    {
+     "text": "Tondong (Sinjai)",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Tondong",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:tondong-sinjai"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "seed:unauna",
@@ -8470,6 +8640,36 @@
    "status_ref": "pol:selaparang",
    "status_reason": null,
    "reviewed": "2026-12-24"
+  },
+  {
+   "id": "wd:Q12491054",
+   "names": [
+    {
+     "text": "Kingdom of Siang",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Siang",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491054",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:siang-pangkep"
+   ],
+   "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "wd:Q12491059",

@@ -2,8 +2,8 @@
  "meta": {
   "fetched_at": "2026-12-25",
   "endpoints": [
-   "https://query.wikidata.org/sparql",
    "https://qlever.cs.uni-freiburg.de/api/wikidata",
+   "https://query.wikidata.org/sparql",
    "https://www.wikidata.org/w/api.php"
   ],
   "query_version": 2,
@@ -16,9 +16,9 @@
   "license": "CC0",
   "counts": {
    "class": 207,
-   "name": 1008,
+   "name": 1014,
    "excluded": 53,
-   "items": 1164
+   "items": 1170
   }
  },
  "items": [
@@ -16964,6 +16964,26 @@
    ]
   },
   {
+   "qid": "Q12491054",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kingdom of Siang",
+    "id": "Kerajaan Siang"
+   },
+   "aliases": {},
+   "p31": [
+    "Q1250464",
+    "Q3024240"
+   ],
+   "is_polity_class": true,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:siang-pangkep"
+   ]
+  },
+  {
    "qid": "Q12491059",
    "redirected_from": [],
    "labels": {
@@ -17471,6 +17491,114 @@
    "coord": null,
    "found_by": [
     "name:seed:laikang"
+   ]
+  },
+  {
+   "qid": "Q12493657",
+   "redirected_from": [],
+   "labels": {
+    "en": "Lamatti Riaja",
+    "id": "Lamatti Riaja"
+   },
+   "aliases": {
+    "id": [
+     "Desa Lamatti Riaja",
+     "Lamatti Riaja, Bulupoddo, Sinjai"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    120.19213122983602,
+    -5.105692828813815
+   ],
+   "found_by": [
+    "name:seed:lamatti"
+   ]
+  },
+  {
+   "qid": "Q12493658",
+   "redirected_from": [],
+   "labels": {
+    "en": "Lamatti Riattang",
+    "id": "Lamatti Riattang"
+   },
+   "aliases": {
+    "id": [
+     "Desa Lamatti Riattang",
+     "Lamatti Riattang, Bulupoddo, Sinjai"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    120.1575682620154,
+    -5.098824541158756
+   ],
+   "found_by": [
+    "name:seed:lamatti"
+   ]
+  },
+  {
+   "qid": "Q12493659",
+   "redirected_from": [],
+   "labels": {
+    "en": "Lamatti Riawang",
+    "id": "Lamatti Riawang"
+   },
+   "aliases": {
+    "id": [
+     "Desa Lamatti Riawang",
+     "Lamatti Riawang, Bulupoddo, Sinjai"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    120.17763351829464,
+    -5.089613328095082
+   ],
+   "found_by": [
+    "name:seed:lamatti"
+   ]
+  },
+  {
+   "qid": "Q12493660",
+   "redirected_from": [],
+   "labels": {
+    "en": "Lamatti Rilau",
+    "id": "Lamatti Rilau"
+   },
+   "aliases": {
+    "id": [
+     "Kelurahan Lamatti Rilau",
+     "Lamatti Rilau, Sinjai Utara, Sinjai"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    120.22865289714173,
+    -5.100990974537233
+   ],
+   "found_by": [
+    "name:seed:lamatti"
    ]
   },
   {
@@ -26672,6 +26800,25 @@
    "coord": null,
    "found_by": [
     "name:seed:kulawi"
+   ]
+  },
+  {
+   "qid": "Q37003257",
+   "redirected_from": [],
+   "labels": {
+    "en": "Lamattina",
+    "id": "Lamattina"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:lamatti"
    ]
   },
   {

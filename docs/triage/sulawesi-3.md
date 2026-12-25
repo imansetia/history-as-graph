@@ -39,8 +39,8 @@ Tanggal: 2026-12-26. Lingkup: 17 benih yang ditambahkan lewat D-19, yang menghas
 
 `wd:Q121535896` (Binuang) dan `wd:Q136525733` (Tolinggula) dari putaran sebelumnya tetap menunggu sumber yang lebih baik.
 
-## Usulan benih baru
-Disebut sumber yang dibaca, tetapi belum ada di registri. **Belum ditambahkan; menunggu pemilik (Q-21).**
+## Benih baru
+Disebut sumber yang dibaca, tetapi belum ada di registri. **Ditambahkan ke antrean atas persetujuan pemilik (D-21); belum ditriase.**
 
 | Wilayah | Usulan | Sumber |
 |---|---|---|
