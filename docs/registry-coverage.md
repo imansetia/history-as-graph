@@ -4,23 +4,23 @@ Dihasilkan oleh `python -m hag.registry.coverage`; jangan diedit tangan. Data me
 
 **Sel menghitung kemungkinan keberadaan. Satu polity bisa muncul di banyak abad, jadi sel tidak boleh dijumlahkan.**
 
-- Entri terverifikasi: 102, termasuk 58 tanpa rentang tanggal lengkap.
-- Kandidat belum diputuskan: 232, termasuk 167 tanpa rentang tanggal lengkap.
+- Entri terverifikasi: 136, termasuk 83 tanpa rentang tanggal lengkap.
+- Kandidat belum diputuskan: 196, termasuk 131 tanpa rentang tanggal lengkap.
 
 ## Status kandidat
 | Status | Jumlah |
 | --- | --- |
-| `unreviewed` | 232 |
-| `promoted` | 102 |
-| `duplicate` | 12 |
-| `rejected` | 37 |
+| `unreviewed` | 196 |
+| `promoted` | 136 |
+| `duplicate` | 13 |
+| `rejected` | 38 |
 | `reference` | 5 |
 
 ## Tingkat kedalaman
 | Tingkat | Jumlah |
 | --- | --- |
-| 0 (kandidat belum diputuskan) | 232 |
-| 1 | 102 |
+| 0 (kandidat belum diputuskan) | 196 |
+| 1 | 136 |
 
 ## Matriks wilayah × abad
 Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bukan bukti tidak ada.
@@ -31,42 +31,28 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 | jawa | · | · | 0 / 1 | 0 / 1 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 6 | 0 / 4 | 1 / 4 | 1 / 2 | 1 / 4 | 1 / 6 | 0 / 3 | 0 / 5 | 0 / 4 | 0 / 3 | 0 / 4 |
 | bali-nusa-tenggara | · | · | · | · | · | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 2 / 0 | 2 / 0 | 1 / 0 | 1 / 0 | 4 / 0 | 3 / 0 | 3 / 0 | 3 / 0 | 32 / 17 |
 | kalimantan | · | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 2 / 0 | 2 / 0 | 4 / 0 | 5 / 0 | 5 / 0 | 8 / 0 | 11 / 0 | 15 / 0 | 17 / 0 | 14 / 0 | 10 / 23 |
-| sulawesi | · | · | · | · | · | · | · | · | · | · | 3 / 0 | 9 / 0 | 12 / 0 | 14 / 0 | 15 / 0 | 16 / 0 | 17 / 0 | 14 / 0 | 14 / 38 |
+| sulawesi | · | · | · | · | · | · | · | · | · | · | 3 / 0 | 9 / 0 | 13 / 0 | 18 / 0 | 21 / 0 | 23 / 0 | 25 / 0 | 21 / 0 | 39 / 2 |
 | maluku-papua | · | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 1 | 2 / 11 |
 | perbatasan | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 3 | 0 / 5 | 0 / 4 | 0 / 4 | 0 / 4 | 0 / 3 | · |
 | belum ditentukan | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 4 | 0 / 4 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 5 | 0 / 6 | 0 / 6 | 0 / 6 | 0 / 9 | 0 / 13 | 0 / 14 | 0 / 14 | 0 / 68 |
 
 ## Benih yang belum ditemukan di Wikidata atau Cliopatria
 - Amabi (`seed:amabi`, bali-nusa-tenggara)
-- Atinggola (`seed:atinggola`, sulawesi)
 - Banda (`seed:banda`, maluku-papua)
 - Belitang (Kapuas) (`seed:belitang-kapuas`, kalimantan)
-- Bintauna (`seed:bintauna`, sulawesi)
-- Boalemo (`seed:boalemo`, sulawesi)
-- Bolaang Itang (`seed:bolaang-itang`, sulawesi)
-- Bolaang Uki (`seed:bolaang-uki`, sulawesi)
 - Buntar Laut (`seed:buntar-laut`, kalimantan)
 - Bunut (`seed:bunut`, kalimantan)
-- Cenrana (`seed:cenrana`, sulawesi)
-- Cina (Sulawesi Selatan) (`seed:cina-sulawesi-selatan`, sulawesi)
 - Cingal (`seed:cingal`, kalimantan)
 - Fatuaruin (`seed:fatuaruin`, bali-nusa-tenggara)
 - Haitimuk (`seed:haitimuk`, bali-nusa-tenggara)
 - Harneno (`seed:harneno`, bali-nusa-tenggara)
 - Heshun (`seed:heshun`, kalimantan)
 - Kadiri (Lombok) (`seed:kadiri-lombok`, bali-nusa-tenggara)
-- Kaidipang (`seed:kaidipang`, sulawesi)
 - Kampar (`seed:kampar`, sumatra)
 - Kei (`seed:kei`, maluku-papua)
-- Kendahe (`seed:kendahe`, sulawesi)
-- Kulawi (`seed:kulawi`, sulawesi)
 - Lamaknen (`seed:lamaknen`, bali-nusa-tenggara)
 - Lamaksanulu (`seed:lamaksanulu`, bali-nusa-tenggara)
-- Letta (`seed:letta`, sulawesi)
-- Majene (`seed:majene`, sulawesi)
 - Makir (`seed:makir`, bali-nusa-tenggara)
-- Malusetasi (`seed:malusetasi`, sulawesi)
-- Mamuju (`seed:mamuju`, sulawesi)
 - Mande'u (`seed:mande-u`, bali-nusa-tenggara)
 - Mataram (Lombok) (`seed:mataram-lombok`, bali-nusa-tenggara)
 - Maukatar (`seed:maukatar`, bali-nusa-tenggara)
@@ -75,7 +61,6 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 - Obi (`seed:obi`, maluku-papua)
 - Onin (`seed:onin-fakfak`, maluku-papua)
 - Pagutan (`seed:pagutan`, bali-nusa-tenggara)
-- Pambauang (`seed:pambauang`, sulawesi)
 - Pane (`seed:pane`, sumatra)
 - Piasa (Kapuas Hulu) (`seed:piasa-kapuas-hulu`, kalimantan)
 - Pulau Laut (Tanah Bumbu) (`seed:pulau-laut-tanah-bumbu`, kalimantan)
@@ -84,20 +69,12 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 - Sebuku (Tidung) (`seed:sebuku-tidung`, kalimantan)
 - Sengkongo (`seed:sengkongo`, bali-nusa-tenggara)
 - Seram (`seed:seram`, maluku-papua)
-- Sigi-Dolo (`seed:sigi-dolo`, sulawesi)
 - Silat (Kapuas Hulu) (`seed:silat-kapuas-hulu`, kalimantan)
 - Silawan (`seed:silawan`, bali-nusa-tenggara)
-- Soppengriaja (`seed:soppengriaja`, sulawesi)
 - Sorbian (`seed:sorbian`, bali-nusa-tenggara)
 - Suhaid (`seed:suhaid`, kalimantan)
 - Sukadana (dinasti Raja Akil) (`seed:sukadana-dinasti-raja-akil`, kalimantan)
-- Tabukan (`seed:tabukan`, sulawesi)
 - Taebenu (`seed:taebenu`, bali-nusa-tenggara)
-- Tahuna (`seed:tahuna`, sulawesi)
-- Tanete (`seed:tanete`, sulawesi)
-- Tappalang (`seed:tappalang`, sulawesi)
-- Tolitoli (`seed:tolitoli`, sulawesi)
-- Unauna (`seed:unauna`, sulawesi)
 - Waigeo (`seed:waigeo`, maluku-papua)
 
 ## Kelompok yang belum diaudit
@@ -126,7 +103,6 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 - Pasifik terkait (perbatasan)
 
 ## Benih dengan beberapa kandidat
-- Banawa: Kerajaan Banawa (`wd:Q25459950`), benawa (`wd:Q65923803`)
 - Berau: Sultanate of Bulungan (`wd:Q3503548`), Kesultanan Berau (`wd:Q12491395`)
 - Binuang: Binuang Kingdom (`wd:Q121535142`), Binuang Kingdom (`wd:Q121535896`)
 - Demak: Sultanate of Demak (`wd:Q49322`), kerajaan demak (`wd:Q20581158`)
@@ -147,7 +123,6 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 ## Usulan duplikat
 Hanya usulan berdasarkan nama atau QID yang sama; penggabungan diputuskan manusia.
 
-- banawa: Kerajaan Banawa (`wd:Q25459950`), benawa (`wd:Q65923803`)
 - batoe litjin: Kerajaan Batulicin (`wd:Q12491029`), Kerajaan Cantung (`wd:Q12491032`)
 - berau: Sultanate of Bulungan (`wd:Q3503548`), Kesultanan Berau (`wd:Q12491395`)
 - binuang: Binuang Kingdom (`wd:Q121535142`), Binuang Kingdom (`wd:Q121535896`)

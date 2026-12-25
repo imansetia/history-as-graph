@@ -70,10 +70,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:atinggola",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "seed:banda",
@@ -195,10 +195,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:bintauna",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "seed:boalemo",
@@ -220,10 +220,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:boalemo",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "seed:bolaang-itang",
@@ -245,10 +245,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:bolaang-itang",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "seed:bolaang-uki",
@@ -270,10 +270,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q125659289",
+   "status_reason": "kelanjutan Bolango: rajanya pindah dari Tapa ke Bolaang Uki pada 1862 (Hasanuddin; Taniputera, hlm. 380-381)",
+   "reviewed": "2026-12-25"
   },
   {
    "id": "seed:buntar-laut",
@@ -345,10 +345,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:cenrana",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "seed:cina-sulawesi-selatan",
@@ -370,10 +370,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:cina-sulawesi-selatan",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "seed:cingal",
@@ -603,10 +603,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:kaidipang",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "seed:kampar",
@@ -678,10 +678,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:kendahe",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "seed:kulawi",
@@ -703,10 +703,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:kulawi",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "seed:kutai-kertanegara",
@@ -828,10 +828,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:letta",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "seed:lidak",
@@ -878,10 +878,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:majene",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "seed:makir",
@@ -928,10 +928,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:malusetasi",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "seed:mamuju",
@@ -953,10 +953,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:mamuju",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "seed:mande-u",
@@ -1182,10 +1182,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:pambauang",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "seed:pane",
@@ -1434,10 +1434,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sigi-dolo",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "seed:silat-kapuas-hulu",
@@ -1509,10 +1509,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:soppengriaja",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "seed:sorbian",
@@ -1634,10 +1634,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:tabukan",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "seed:taebenu",
@@ -1684,10 +1684,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:tahuna",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "seed:talaud",
@@ -1732,10 +1732,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:tanete",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "seed:tappalang",
@@ -1757,10 +1757,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:tappalang",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "seed:tolitoli",
@@ -1782,10 +1782,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:tolitoli",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "seed:unauna",
@@ -1807,10 +1807,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:unauna",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "seed:waigeo",
@@ -9740,10 +9740,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:banawa",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "wd:Q25459956",
@@ -9828,10 +9828,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:buol",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "wd:Q25459967",
@@ -10038,10 +10038,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:tawaeli",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "wd:Q26726727",
@@ -11317,10 +11317,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:parigi",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "wd:Q56389709",
@@ -11509,10 +11509,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:balanipa",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "wd:Q65208343",
@@ -11618,10 +11618,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity: jenis kapal dari Gowa",
+   "reviewed": "2026-12-25"
   },
   {
    "id": "wd:Q75012728",
@@ -11766,10 +11766,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:tojo",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "wd:Q96386468",
@@ -12147,10 +12147,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:barru",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "wd:Q109440118",
@@ -12173,10 +12173,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sawitto",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "wd:Q109440233",
@@ -12248,10 +12248,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:alitta",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "wd:Q112963228",
@@ -12364,10 +12364,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:manganitu",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "wd:Q116266136",
@@ -12513,10 +12513,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:binuang",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "wd:Q121535896",
@@ -12545,8 +12545,8 @@
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "Item tanpa deskripsi, hanya terhubung ke Wikibooks; belum jelas apakah Binuang di Sulawesi Barat (wd:Q121535142) atau tempat lain bernama sama",
+   "reviewed": "2026-12-25"
   },
   {
    "id": "wd:Q122118517",
@@ -12930,10 +12930,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:lore",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-25"
   },
   {
    "id": "wd:Q135273967",

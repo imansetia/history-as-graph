@@ -4133,6 +4133,11 @@
      "text": "Bolango",
      "lang": "id",
      "source": "src:hasanuddin-bolango"
+    },
+    {
+     "text": "Bolaang Uki",
+     "lang": "id",
+     "source": "src:taniputera"
     }
    ],
    "region": "sulawesi",
@@ -4179,12 +4184,25 @@
       "region",
       "type"
      ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 380-381",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
     }
    ],
    "gaps": [
     "end"
    ],
-   "notes": "Hasanuddin: raja dan pembesarnya pindah ke Bolaang Uki pada 1862 dan Bolango keluar dari persekutuan Limo lo Pohalaa. Apakah Bolaang Uki polity yang sama belum diputuskan.",
+   "notes": "Hasanuddin: raja dan pembesarnya pindah dari Tapa ke Bolaang Uki pada 1862, sehingga Bolango keluar dari Limo lo Pohalaa. Taniputera mencatat garis raja Bolaang Uki yang juga pernah berpusat di Tapa dan berlanjut sampai masa Jepang. Karena itu keduanya dicatat sebagai satu polity.",
    "audited": "2026-12-24"
   },
   {
@@ -6851,6 +6869,2191 @@
    "gaps": [],
    "notes": "Berpusat di Mandor. Dicatat karena memerintah wilayah, bukan sekadar perusahaan tambang.",
    "audited": "2026-12-24"
+  },
+  {
+   "id": "pol:bintauna",
+   "level": 1,
+   "name": "Bintauna",
+   "names": [
+    {
+     "text": "Bintauna",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 366-367",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Raja Pattilima dinobatkan di Ternate pada 1783; Muhamad Turadju Datunsolang memerintah 1895-1948. Hanya satu sumber.",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:bolaang-itang",
+   "level": 1,
+   "name": "Bolaang Itang",
+   "names": [
+    {
+     "text": "Boolang Itang",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": {
+    "earliest": 1911,
+    "latest": 1911,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: digabung menjadi Kerajaan Kaidipang Besar pada 1911. Kerajaan gabungan itu berlangsung sampai 1950 dan diusulkan sebagai benih tersendiri."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 368",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Raja pertama yang tercatat bertahun adalah Salmon Muda (1793-1823). Hanya satu sumber.",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:kaidipang",
+   "level": 1,
+   "name": "Kaidipang",
+   "names": [
+    {
+     "text": "Kaidipang",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": {
+    "earliest": 1677,
+    "latest": 1677,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: raja pertama, Mauritz (Datu Binangkol Korompot), sekitar 1677."
+   },
+   "end": {
+    "earliest": 1911,
+    "latest": 1911,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: digabung menjadi Kerajaan Kaidipang Besar pada 1911. Kerajaan gabungan itu berlangsung sampai 1950 dan diusulkan sebagai benih tersendiri."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 381-382",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Hanya satu sumber.",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:kendahe",
+   "level": 1,
+   "name": "Kendahe",
+   "names": [
+    {
+     "text": "Kendahe",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Kandahar",
+     "lang": "en",
+     "source": "src:lapian"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1893,
+    "latest": 1898,
+    "precision": "range",
+    "source": "src:taniputera",
+    "note": "Taniputera: digabung dengan Tahuna pada 1898; versi lain yang dicatatnya menyebut 1893."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 382-384",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:lapian",
+     "citation": "Adrian B. Lapian, \"Laut Sulawesi: The Celebes Sea, from Center to Peripheries\", Moussons, 2003.",
+     "url": "https://oxis.org/articles-k-z/lapian-2003.pdf",
+     "locator": "PDF 4 dan 8",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Sudah ada pada abad ke-17: perjanjian VOC 1677 (Lapian) dan hadiah VOC kepada Raja Boeisang pada 1688 (Taniputera). Lapian menulis \"Kandahar\".",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:tahuna",
+   "level": 1,
+   "name": "Tahuna",
+   "names": [
+    {
+     "text": "Tahuna",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Taruna",
+     "lang": "en",
+     "source": "src:lapian"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1580,
+    "latest": 1600,
+    "precision": "range",
+    "source": "src:taniputera",
+    "note": "Taniputera: Tetehawoba memerintah sejak 1580 (hlm. 396); di hlm. 384 ia disebut mendirikan Tahuna sekitar 1600."
+   },
+   "end": {
+    "earliest": 1893,
+    "latest": 1898,
+    "precision": "range",
+    "source": "src:taniputera",
+    "note": "Taniputera: digabung dengan Kendahe pada 1898; versi lain 1893."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 384 dan 396-397",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:lapian",
+     "citation": "Adrian B. Lapian, \"Laut Sulawesi: The Celebes Sea, from Center to Peripheries\", Moussons, 2003.",
+     "url": "https://oxis.org/articles-k-z/lapian-2003.pdf",
+     "locator": "PDF 4 dan 8",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:manganitu",
+   "level": 1,
+   "name": "Manganitu",
+   "names": [
+    {
+     "text": "Manganitu",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1600,
+    "latest": 1600,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: pendiri dan raja pertama, Tolosang, memerintah 1600-1645."
+   },
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q115568087"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 385-386",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:lapian",
+     "citation": "Adrian B. Lapian, \"Laut Sulawesi: The Celebes Sea, from Center to Peripheries\", Moussons, 2003.",
+     "url": "https://oxis.org/articles-k-z/lapian-2003.pdf",
+     "locator": "PDF 4",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "end"
+   ],
+   "notes": "Raja terakhir yang tercatat, Ambon Darondo, memerintah 1946-1949.",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:tabukan",
+   "level": 1,
+   "name": "Tabukan",
+   "names": [
+    {
+     "text": "Tabukan",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1530,
+    "latest": 1530,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: raja pertama, Makaampo, memerintah 1530-1575. Tokoh Gumansalangi sebelumnya adalah legenda."
+   },
+   "end": null,
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 392-394",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:lapian",
+     "citation": "Adrian B. Lapian, \"Laut Sulawesi: The Celebes Sea, from Center to Peripheries\", Moussons, 2003.",
+     "url": "https://oxis.org/articles-k-z/lapian-2003.pdf",
+     "locator": "PDF 4 dan 8",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "end"
+   ],
+   "notes": null,
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:atinggola",
+   "level": 1,
+   "name": "Atinggola",
+   "names": [
+    {
+     "text": "Atinggola",
+     "lang": "id",
+     "source": "src:umar"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1500,
+    "latest": 1557,
+    "precision": "range",
+    "source": "src:umar",
+    "note": "Umar: sekitar 1557. Taniputera: daftar raja dimulai Linugu (1500-1530)."
+   },
+   "end": null,
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:umar",
+     "citation": "Fatmah A.R. Umar, \"Cerminan Kehidupan Sosial Budaya Masyarakat Suwawa dalam Bingkai Tradisi dan Modernitas\", Jambura Journal of Linguistics and Literature 1(1), 2020.",
+     "url": "https://doi.org/10.37905/jjll.v1i1.6918",
+     "locator": "Hlm. 25",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 399-400",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:damis",
+     "citation": "Mahyudin Damis, \"Ikrar U Duluwo Limo lo Pahalaa: Bentuk Kesadaran Etnis Gorontalo Era Prakolonial\", Jurnal Holistik 9(17), 2016.",
+     "url": "https://ejournal.unsrat.ac.id/index.php/holistik/article/download/11017/10606",
+     "locator": "Hlm. 2",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "end"
+   ],
+   "notes": "Raja terakhir dalam daftar Taniputera memerintah 1856-1866.",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:boalemo",
+   "level": 1,
+   "name": "Boalemo",
+   "names": [
+    {
+     "text": "Boalemo",
+     "lang": "id",
+     "source": "src:umar"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1601,
+    "latest": 1790,
+    "precision": "range",
+    "source": "src:umar",
+    "note": "Umar: sekitar 1790. Taniputera: raja pertama, Hurudji, kurang lebih abad ke-17."
+   },
+   "end": {
+    "earliest": 1879,
+    "latest": 1879,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: raja terakhir wafat pada 1879; sesudahnya dijalankan empat marsaoleh tanpa raja."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:umar",
+     "citation": "Fatmah A.R. Umar, \"Cerminan Kehidupan Sosial Budaya Masyarakat Suwawa dalam Bingkai Tradisi dan Modernitas\", Jambura Journal of Linguistics and Literature 1(1), 2020.",
+     "url": "https://doi.org/10.37905/jjll.v1i1.6918",
+     "locator": "Hlm. 25",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 400-403",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Beberapa kali berada di bawah Limboto; diakui berdiri sendiri lagi pada 1828. Menurut Hasanuddin, menggantikan Bolango dalam Limo lo Pohalaa pada 1862.",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:banawa",
+   "level": 1,
+   "name": "Banawa (Donggala)",
+   "names": [
+    {
+     "text": "Banawa",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1485,
+    "latest": 1485,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: raja pertama, I Badantasa, memerintah 1485-1552; menurut legenda."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: raja terakhir, Laparandenge, memerintah 1947-1959. UU 29/1959 membubarkan semua swapraja di Sulawesi tanpa menyebut Banawa."
+   },
+   "external_ids": {
+    "wikidata": "Q25459950"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 421-430",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:nadjamuddin",
+     "citation": "Lukman Nadjamuddin dkk., \"Resisting Return to Dutch Colonial Rule: Political Upheaval after Japanese Surrender during the Independence Movement in Sulawesi, Indonesia\", Histories 2, 2022, hlm. 426-438.",
+     "url": "https://doi.org/10.3390/histories2040030",
+     "locator": "Hlm. 430",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:tawaeli",
+   "level": 1,
+   "name": "Tawaeli",
+   "names": [
+    {
+     "text": "Tawaili",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Tawaeli",
+     "lang": "en",
+     "source": "src:nadjamuddin"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q25466171"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 497-500",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:nadjamuddin",
+     "citation": "Lukman Nadjamuddin dkk., \"Resisting Return to Dutch Colonial Rule: Political Upheaval after Japanese Surrender during the Independence Movement in Sulawesi, Indonesia\", Histories 2, 2022, hlm. 426-438.",
+     "url": "https://doi.org/10.3390/histories2040030",
+     "locator": "Hlm. 430",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Raja Lamakampale (sejak 1931) masih memerintah menjelang kedatangan Jepang; swaprajanya masih disebut saat Negara Indonesia Timur dibentuk (Nadjamuddin dkk.).",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:sigi-dolo",
+   "level": 1,
+   "name": "Sigi (Sigi-Dolo)",
+   "names": [
+    {
+     "text": "Sigi",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Sigi Dolo",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 486 dan 492-497",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:nadjamuddin",
+     "citation": "Lukman Nadjamuddin dkk., \"Resisting Return to Dutch Colonial Rule: Political Upheaval after Japanese Surrender during the Independence Movement in Sulawesi, Indonesia\", Histories 2, 2022, hlm. 426-438.",
+     "url": "https://doi.org/10.3390/histories2040030",
+     "locator": "Hlm. 430 dan 434-435",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Taniputera membahas Sigi dan Dolo sebagai dua kerajaan; maklumat 6 Mei 1950 menyebut \"Sigi Dolo\" sebagai satu. Entri ini memuat Sigi dan gabungannya; Dolo diusulkan sebagai benih tersendiri.",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:kulawi",
+   "level": 1,
+   "name": "Kulawi",
+   "names": [
+    {
+     "text": "Kulawi",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 451-452",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:nadjamuddin",
+     "citation": "Lukman Nadjamuddin dkk., \"Resisting Return to Dutch Colonial Rule: Political Upheaval after Japanese Surrender during the Independence Movement in Sulawesi, Indonesia\", Histories 2, 2022, hlm. 426-438.",
+     "url": "https://doi.org/10.3390/histories2040030",
+     "locator": "Hlm. 430 dan 434-435",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Raja terakhir yang tercatat, W. Djiloi, memerintah sejak 1920 sampai 1950-an.",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:parigi",
+   "level": 1,
+   "name": "Parigi",
+   "names": [
+    {
+     "text": "Parigi",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1515,
+    "latest": 1515,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: raja pertama dalam daftar, Makagero (Magau Lomba), memerintah 1515-1533."
+   },
+   "end": {
+    "earliest": 1960,
+    "latest": 1960,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: Raja Tagunu memerintah 1927-1960."
+   },
+   "external_ids": {
+    "wikidata": "Q56389667"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 487-488",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:nadjamuddin",
+     "citation": "Lukman Nadjamuddin dkk., \"Resisting Return to Dutch Colonial Rule: Political Upheaval after Japanese Surrender during the Independence Movement in Sulawesi, Indonesia\", Histories 2, 2022, hlm. 426-438.",
+     "url": "https://doi.org/10.3390/histories2040030",
+     "locator": "Hlm. 430",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:buol",
+   "level": 1,
+   "name": "Buol",
+   "names": [
+    {
+     "text": "Buol",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1951,
+    "latest": 1959,
+    "precision": "range",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959. Taniputera: dewan pemerintahan Buol membubarkan diri pada 7 Desember 1951."
+   },
+   "external_ids": {
+    "wikidata": "Q25459964"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 444-450",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 5 (Pasal 1 angka 7); pembubaran: hlm. 4 (keputusan I.B.b) dan hlm. 24-25 (Pasal 17)",
+     "accessed": "2026-12-25",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Raja Pombang Lipu dikukuhkan sekitar 1590; ada raja sebelumnya.",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:tolitoli",
+   "level": 1,
+   "name": "Tolitoli",
+   "names": [
+    {
+     "text": "Toli-Toli",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 506-512",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:nadjamuddin",
+     "citation": "Lukman Nadjamuddin dkk., \"Resisting Return to Dutch Colonial Rule: Political Upheaval after Japanese Surrender during the Independence Movement in Sulawesi, Indonesia\", Histories 2, 2022, hlm. 426-438.",
+     "url": "https://doi.org/10.3390/histories2040030",
+     "locator": "Hlm. 430",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 5 (Pasal 1 angka 7); pembubaran: hlm. 4 (keputusan I.B.b) dan hlm. 24-25 (Pasal 17)",
+     "accessed": "2026-12-25",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Raja pertama yang bertahun adalah Daeng Bone (1737-1752); daftar raja sebelumnya tanpa tahun.",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:tojo",
+   "level": 1,
+   "name": "Tojo",
+   "names": [
+    {
+     "text": "Tojo",
+     "lang": "en",
+     "source": "src:henley-caldwell"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1751,
+    "latest": 1800,
+    "precision": "range",
+    "source": "src:henley-caldwell",
+    "note": "Henley dan Caldwell: dinastinya didirikan pendatang Bugis pada paruh kedua abad ke-18. Taniputera: raja pertama, Pilewiti dari Bone, memerintah 1770-1778."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959."
+   },
+   "external_ids": {
+    "wikidata": "Q89382740"
+   },
+   "sources": [
+    {
+     "id": "src:henley-caldwell",
+     "citation": "David Henley dan Ian Caldwell, \"Kings and Covenants: Stranger-Kings and Social Contract in Sulawesi\", 2008.",
+     "url": "https://oxis.org/downloads/henley--caldwell-2008.pdf",
+     "locator": "PDF 10",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 500-505",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 6 (Pasal 1 angka 9); pembubaran: hlm. 4 (keputusan I.B.b) dan hlm. 24-25 (Pasal 17)",
+     "accessed": "2026-12-25",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": null,
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:unauna",
+   "level": 1,
+   "name": "Una-Una",
+   "names": [
+    {
+     "text": "Una-Una",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1899,
+    "latest": 1916,
+    "precision": "range",
+    "source": "src:taniputera",
+    "note": "Taniputera: dipisahkan Belanda dari Tojo menjelang awal abad ke-20; raja pertamanya memerintah sejak 1899 menurut satu versi, sekitar 1916 menurut versi lain."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 511-514",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:nadjamuddin",
+     "citation": "Lukman Nadjamuddin dkk., \"Resisting Return to Dutch Colonial Rule: Political Upheaval after Japanese Surrender during the Independence Movement in Sulawesi, Indonesia\", Histories 2, 2022, hlm. 426-438.",
+     "url": "https://doi.org/10.3390/histories2040030",
+     "locator": "Hlm. 430",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 6 (Pasal 1 angka 9); pembubaran: hlm. 4 (keputusan I.B.b) dan hlm. 24-25 (Pasal 17)",
+     "accessed": "2026-12-25",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Satu versi menghubungkannya dengan Kerajaan Togean yang dibentuk pada 1762 (Taniputera, hlm. 513).",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:lore",
+   "level": 1,
+   "name": "Lore",
+   "names": [
+    {
+     "text": "Lore",
+     "lang": "en",
+     "source": "src:nadjamuddin"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959."
+   },
+   "external_ids": {
+    "wikidata": "Q135269755"
+   },
+   "sources": [
+    {
+     "id": "src:nadjamuddin",
+     "citation": "Lukman Nadjamuddin dkk., \"Resisting Return to Dutch Colonial Rule: Political Upheaval after Japanese Surrender during the Independence Movement in Sulawesi, Indonesia\", Histories 2, 2022, hlm. 426-438.",
+     "url": "https://doi.org/10.3390/histories2040030",
+     "locator": "Hlm. 430",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 6 (Pasal 1 angka 9); pembubaran: hlm. 4 (keputusan I.B.b) dan hlm. 24-25 (Pasal 17)",
+     "accessed": "2026-12-25",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "type",
+    "start"
+   ],
+   "notes": "Hanya terbukti sebagai swapraja; bentuk dan asal-usul pemerintahannya belum bersumber.",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:sawitto",
+   "level": 1,
+   "name": "Sawitto",
+   "names": [
+    {
+     "text": "Sawitto",
+     "lang": "en",
+     "source": "src:druce"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959."
+   },
+   "external_ids": {
+    "wikidata": "Q109440118"
+   },
+   "sources": [
+    {
+     "id": "src:druce",
+     "citation": "Stephen C. Druce, The Lands West of the Lakes: A History of the Ajattappareng Kingdoms of South Sulawesi 1200 to 1600 CE, KITLV Press, 2009 (akses terbuka).",
+     "url": "https://archive.org/details/oapen-20.500.12657-34651",
+     "locator": "Bab I, pengantar",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 692-701",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 8 (Pasal 1 angka 29); pembubaran: hlm. 4 (keputusan I.B.b) dan hlm. 24-25 (Pasal 17)",
+     "accessed": "2026-12-25",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Salah satu dari lima kerajaan Ajattappareng (Druce).",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:alitta",
+   "level": 1,
+   "name": "Alitta",
+   "names": [
+    {
+     "text": "Alitta",
+     "lang": "en",
+     "source": "src:druce"
+    },
+    {
+     "text": "Allita",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1908,
+    "latest": 1908,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: disatukan dengan Sawitto pada 1908 dan menjadi distrik."
+   },
+   "external_ids": {
+    "wikidata": "Q109442112"
+   },
+   "sources": [
+    {
+     "id": "src:druce",
+     "citation": "Stephen C. Druce, The Lands West of the Lakes: A History of the Ajattappareng Kingdoms of South Sulawesi 1200 to 1600 CE, KITLV Press, 2009 (akses terbuka).",
+     "url": "https://archive.org/details/oapen-20.500.12657-34651",
+     "locator": "Bab I, pengantar",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 524-527",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Salah satu dari lima kerajaan Ajattappareng (Druce).",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:letta",
+   "level": 1,
+   "name": "Letta",
+   "names": [
+    {
+     "text": "Letta",
+     "lang": "id",
+     "source": "src:hadrayani"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:hadrayani",
+     "citation": "Ira Hadrayani dan Abd. Karim, \"Masa Awal dan Terbentuknya Federasi Duri Abad XIV\", Pangadereng 5(2), 2019, hlm. 275-290.",
+     "url": "https://doi.org/10.36869/pjhpish.v5i2.34",
+     "locator": "Hlm. 275-276",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:druce",
+     "citation": "Stephen C. Druce, The Lands West of the Lakes: A History of the Ajattappareng Kingdoms of South Sulawesi 1200 to 1600 CE, KITLV Press, 2009 (akses terbuka).",
+     "url": "https://archive.org/details/oapen-20.500.12657-34651",
+     "locator": "Bab I, pembahasan Lima Massenrempulu",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 651-654",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Anggota Federasi Massenrempulu sampai dikeluarkan pada 1865 (Hadrayani dan Karim).",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:barru",
+   "level": 1,
+   "name": "Barru",
+   "names": [
+    {
+     "text": "Barru",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959."
+   },
+   "external_ids": {
+    "wikidata": "Q109439274"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 529-530",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 8 (Pasal 1 angka 27); pembubaran: hlm. 4 (keputusan I.B.b) dan hlm. 24-25 (Pasal 17)",
+     "accessed": "2026-12-25",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": null,
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:tanete",
+   "level": 1,
+   "name": "Tanete",
+   "names": [
+    {
+     "text": "Tanete",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1501,
+    "latest": 1600,
+    "precision": "century",
+    "source": "src:taniputera",
+    "note": "Taniputera: raja pertama Agganionjong, nama lamanya, Datu GollaE, memerintah 1552-1564 menurut satu sumber. Zainal Abidin, dikutip Hadrayani dan Karim: Tanete lahir pada abad ke-16."
+   },
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 722-730",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:hadrayani",
+     "citation": "Ira Hadrayani dan Abd. Karim, \"Masa Awal dan Terbentuknya Federasi Duri Abad XIV\", Pangadereng 5(2), 2019, hlm. 275-290.",
+     "url": "https://doi.org/10.36869/pjhpish.v5i2.34",
+     "locator": "Hlm. 278",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "start"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 8 (Pasal 1 angka 27); pembubaran: hlm. 4 (keputusan I.B.b) dan hlm. 24-25 (Pasal 17)",
+     "accessed": "2026-12-25",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Semula bernama Agganionjong.",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:soppengriaja",
+   "level": 1,
+   "name": "Soppengriaja",
+   "names": [
+    {
+     "text": "Soppeng Riaja",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 519 dan 522",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 8 (Pasal 1 angka 27); pembubaran: hlm. 4 (keputusan I.B.b) dan hlm. 24-25 (Pasal 17)",
+     "accessed": "2026-12-25",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Kerajaan di Onderafdeling Barru. Hubungannya dengan paruh Soppeng Riaja dari Kerajaan Soppeng belum diteliti.",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:malusetasi",
+   "level": 1,
+   "name": "Mallusetasi",
+   "names": [
+    {
+     "text": "Mallusetasi",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "federation",
+   "type_notes": "Persekutuan Nepo, Soreang, Bacukiki, dan Bojo.",
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1906,
+    "latest": 1906,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: penguasa pertama memerintah sejak 1906."
+   },
+   "end": {
+    "earliest": 1957,
+    "latest": 1959,
+    "precision": "range",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959. Taniputera: penguasa terakhir memerintah sampai 1957."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 676",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 8 (Pasal 1 angka 27); pembubaran: hlm. 4 (keputusan I.B.b) dan hlm. 24-25 (Pasal 17)",
+     "accessed": "2026-12-25",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Dibentuk pemerintah Hindia Belanda dari sebagian wilayah Suppa dan Sidenreng, tetapi dipimpin penguasa setempat (arung Nepo); diperlakukan seperti Belu Tasifeto (D-15).",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:cina-sulawesi-selatan",
+   "level": 1,
+   "name": "Cina (Sulawesi Selatan)",
+   "names": [
+    {
+     "text": "Cina",
+     "lang": "en",
+     "source": "src:caldwell-wellen"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1501,
+    "latest": 1600,
+    "precision": "century",
+    "source": "src:caldwell-wellen",
+    "note": "Caldwell dan Wellen: lenyap pada abad ke-16, terdesak kerajaan-kerajaan pertanian di sekitarnya."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:caldwell-wellen",
+     "citation": "Ian Caldwell dan Kathryn Wellen, \"Finding Cina: A New Paradigm for Early Bugis History\", Bijdragen tot de Taal-, Land- en Volkenkunde 173, 2017, hlm. 296-324, doi:10.1163/22134379-17302004.",
+     "url": "https://oxis.org/downloads/caldwell-and-wellen-2017.pdf",
+     "locator": "Hlm. 299 dan 302-303 (PDF 4, 7, dan 8)",
+     "accessed": "2026-12-25",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 538",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Caldwell dan Wellen: kekuatan politik besar pada abad ke-14 sampai ke-16, dengan beberapa pusat (Pammana, Baringeng, Amali). Bukan Tiongkok.",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:majene",
+   "level": 1,
+   "name": "Banggae (Majene)",
+   "names": [
+    {
+     "text": "Banggae",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Majene",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 760-761",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 8 (Pasal 1 angka 31); pembubaran: hlm. 4 (keputusan I.B.b) dan hlm. 24-25 (Pasal 17)",
+     "accessed": "2026-12-25",
+     "kind": "primary",
+     "supports": [
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Rajanya menghadiri Konferensi Tamajarra pada 1580, jadi kerajaannya sudah ada sebelumnya. Anggota persekutuan Pitu Ba'bana Binanga (Taniputera, hlm. 760).",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:balanipa",
+   "level": 1,
+   "name": "Balanipa",
+   "names": [
+    {
+     "text": "Balanipa",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959."
+   },
+   "external_ids": {
+    "wikidata": "Q65204408"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 761-762",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 9 (Pasal 1 angka 33); pembubaran: hlm. 4 (keputusan I.B.b) dan hlm. 24-25 (Pasal 17)",
+     "accessed": "2026-12-25",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Taniputera memperkirakan raja pertama, Todilaling, bertakhta akhir abad ke-16 atau awal abad ke-17, tetapi juga menulis bahwa raja kedua memimpin konferensi 1580. Karena tidak selaras, tahun mulai dikosongkan. Anggota persekutuan Pitu Ba'bana Binanga (Taniputera, hlm. 760).",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:binuang",
+   "level": 1,
+   "name": "Binuang",
+   "names": [
+    {
+     "text": "Binuang",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959."
+   },
+   "external_ids": {
+    "wikidata": "Q121535142"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 762",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 9 (Pasal 1 angka 33); pembubaran: hlm. 4 (keputusan I.B.b) dan hlm. 24-25 (Pasal 17)",
+     "accessed": "2026-12-25",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Rajanya menghadiri Konferensi Tamajarra pada 1580, jadi kerajaannya sudah ada sebelumnya. Anggota persekutuan Pitu Ba'bana Binanga (Taniputera, hlm. 760).",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:mamuju",
+   "level": 1,
+   "name": "Mamuju",
+   "names": [
+    {
+     "text": "Mamuju",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 762-764",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 8 (Pasal 1 angka 32); pembubaran: hlm. 4 (keputusan I.B.b) dan hlm. 24-25 (Pasal 17)",
+     "accessed": "2026-12-25",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Rajanya menghadiri Konferensi Tamajarra pada 1580, jadi kerajaannya sudah ada sebelumnya. Anggota persekutuan Pitu Ba'bana Binanga (Taniputera, hlm. 760).",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:pambauang",
+   "level": 1,
+   "name": "Pambauang",
+   "names": [
+    {
+     "text": "Pambuang",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Pambauang",
+     "lang": "id",
+     "source": "src:uu29"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 764",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 8 (Pasal 1 angka 31); pembubaran: hlm. 4 (keputusan I.B.b) dan hlm. 24-25 (Pasal 17)",
+     "accessed": "2026-12-25",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Rajanya menghadiri Konferensi Tamajarra pada 1580, jadi kerajaannya sudah ada sebelumnya. Anggota persekutuan Pitu Ba'bana Binanga (Taniputera, hlm. 760).",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:cenrana",
+   "level": 1,
+   "name": "Sendana (Cenrana)",
+   "names": [
+    {
+     "text": "Sendana",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Cenrana",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 764-765",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 8 (Pasal 1 angka 31); pembubaran: hlm. 4 (keputusan I.B.b) dan hlm. 24-25 (Pasal 17)",
+     "accessed": "2026-12-25",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Rajanya menghadiri Konferensi Tamajarra pada 1580, jadi kerajaannya sudah ada sebelumnya. Anggota persekutuan Pitu Ba'bana Binanga (Taniputera, hlm. 760).",
+   "audited": "2026-12-25"
+  },
+  {
+   "id": "pol:tappalang",
+   "level": 1,
+   "name": "Tappalang",
+   "names": [
+    {
+     "text": "Tappalang",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 765",
+     "accessed": "2026-12-25",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 8 (Pasal 1 angka 32); pembubaran: hlm. 4 (keputusan I.B.b) dan hlm. 24-25 (Pasal 17)",
+     "accessed": "2026-12-25",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Rajanya menghadiri Konferensi Tamajarra pada 1580, jadi kerajaannya sudah ada sebelumnya. Anggota persekutuan Pitu Ba'bana Binanga (Taniputera, hlm. 760).",
+   "audited": "2026-12-25"
   }
  ]
 }
