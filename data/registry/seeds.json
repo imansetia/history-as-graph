@@ -1,6 +1,6 @@
 {
  "meta": {
-  "origin": "Dokumen pemilik: Registri Lengkap Kerajaan dan Polity Nusantara, bagian 5 (22 Des 2026); 31 benih Bali–Nusa Tenggara dari docs/triage/bali-nusa-tenggara.md (D-14, D-15); 35 benih Sulawesi dan kelompok Talaud dari docs/triage/sulawesi.md (D-16)",
+  "origin": "Dokumen pemilik: Registri Lengkap Kerajaan dan Polity Nusantara, bagian 5 (22 Des 2026); 31 benih Bali–Nusa Tenggara dari docs/triage/bali-nusa-tenggara.md (D-14, D-15); 35 benih Sulawesi dan kelompok Talaud dari docs/triage/sulawesi.md (D-16); 20 benih Kalimantan dari docs/triage/kalimantan.md (D-18)",
   "note": "Benih audit, bukan daftar final dan bukan klaim terverifikasi"
  },
  "seeds": [
@@ -761,6 +761,151 @@
    "id": "seed:kotawaringin",
    "kind": "polity",
    "name": "Kotawaringin",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:sukadana-dinasti-raja-akil",
+   "kind": "polity",
+   "name": "Sukadana (dinasti Raja Akil)",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:belitang-kapuas",
+   "kind": "polity",
+   "name": "Belitang (Kapuas)",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:bunut",
+   "kind": "polity",
+   "name": "Bunut",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:jongkong",
+   "kind": "polity",
+   "name": "Jongkong",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:piasa-kapuas-hulu",
+   "kind": "polity",
+   "name": "Piasa (Kapuas Hulu)",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:selimbau",
+   "kind": "polity",
+   "name": "Selimbau",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:silat-kapuas-hulu",
+   "kind": "polity",
+   "name": "Silat (Kapuas Hulu)",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:suhaid",
+   "kind": "polity",
+   "name": "Suhaid",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:heshun",
+   "kind": "polity",
+   "name": "Heshun",
+   "variants": [
+    "Fosjoen",
+    "Thaikong"
+   ],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:santiaogou",
+   "kind": "polity",
+   "name": "Santiaogou",
+   "variants": [
+    "Samtiaokioe"
+   ],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:cantung",
+   "kind": "polity",
+   "name": "Cantung",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:batulicin",
+   "kind": "polity",
+   "name": "Batulicin",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:buntar-laut",
+   "kind": "polity",
+   "name": "Buntar Laut",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:cingal",
+   "kind": "polity",
+   "name": "Cingal",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:kusan",
+   "kind": "polity",
+   "name": "Kusan",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:manunggul",
+   "kind": "polity",
+   "name": "Manunggul",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:pulau-laut-tanah-bumbu",
+   "kind": "polity",
+   "name": "Pulau Laut (Tanah Bumbu)",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:sabamban",
+   "kind": "polity",
+   "name": "Sabamban",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:sampanahan",
+   "kind": "polity",
+   "name": "Sampanahan",
+   "variants": [],
+   "region": "kalimantan"
+  },
+  {
+   "id": "seed:sebuku-tidung",
+   "kind": "polity",
+   "name": "Sebuku (Tidung)",
    "variants": [],
    "region": "kalimantan"
   },

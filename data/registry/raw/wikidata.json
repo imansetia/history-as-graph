@@ -1,9 +1,8 @@
 {
  "meta": {
-  "fetched_at": "2026-12-24",
+  "fetched_at": "2026-12-25",
   "endpoints": [
    "https://qlever.cs.uni-freiburg.de/api/wikidata",
-   "https://query.wikidata.org/sparql",
    "https://www.wikidata.org/w/api.php"
   ],
   "query_version": 2,
@@ -16,9 +15,9 @@
   "license": "CC0",
   "counts": {
    "class": 207,
-   "name": 896,
-   "excluded": 43,
-   "items": 1053
+   "name": 967,
+   "excluded": 52,
+   "items": 1124
   }
  },
  "items": [
@@ -1506,6 +1505,40 @@
    ]
   },
   {
+   "qid": "Q13267",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sinhala",
+    "id": "Sinhala"
+   },
+   "aliases": {
+    "en": [
+     "Singhalese language",
+     "Helabasa",
+     "Sinhalese language",
+     "Sinhalese",
+     "Sinhala language"
+    ],
+    "id": [
+     "bahasa Sinhala"
+    ]
+   },
+   "p31": [
+    "Q1288568",
+    "Q33742"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    79.89277777777778,
+    6.934444444444445
+   ],
+   "found_by": [
+    "name:seed:cingal"
+   ]
+  },
+  {
    "qid": "Q13324",
    "redirected_from": [],
    "labels": {
@@ -2391,6 +2424,35 @@
    ]
   },
   {
+   "qid": "Q14944",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kusanagi",
+    "id": "kusanagi"
+   },
+   "aliases": {
+    "en": [
+     "Ame-no-Murakumo-no-Tsurugi",
+     "Kusanagi-no-Tsurugi",
+     "Grasscutter Sword",
+     "Grass-Cutting Sword",
+     "Heavenly Sword of Gathering Clouds",
+     "Kusanagi no Tsurugi"
+    ]
+   },
+   "p31": [
+    "Q11610935",
+    "Q1378080"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:kusan"
+   ]
+  },
+  {
    "qid": "Q15344",
    "redirected_from": [],
    "labels": {
@@ -3050,6 +3112,44 @@
    "coord": null,
    "found_by": [
     "name:seed:sorbian"
+   ]
+  },
+  {
+   "qid": "Q25979",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kushan Empire",
+    "id": "Kekaisaran Kushan"
+   },
+   "aliases": {
+    "en": [
+     "Guishuang",
+     "Kuṣāṇa Empire",
+     "Kushana Empire"
+    ],
+    "id": [
+     "Kushan"
+    ]
+   },
+   "p31": [
+    "Q3024240",
+    "Q48349"
+   ],
+   "is_polity_class": true,
+   "start": {
+    "time": "+0030-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "end": {
+    "time": "+0375-01-01T00:00:00Z",
+    "precision": 9
+   },
+   "coord": [
+    69.3,
+    34.98333333
+   ],
+   "found_by": [
+    "name:seed:kusan"
    ]
   },
   {
@@ -6163,6 +6263,34 @@
    ]
   },
   {
+   "qid": "Q932244",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sinhalese",
+    "id": "Suku Sinhala"
+   },
+   "aliases": {
+    "en": [
+     "Sinhala",
+     "Sinhalese people",
+     "Sinhala people",
+     "Cingalese",
+     "Singhalese",
+     "Cingolese"
+    ]
+   },
+   "p31": [
+    "Q41710"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:cingal"
+   ]
+  },
+  {
    "qid": "Q941881",
    "redirected_from": [],
    "labels": {
@@ -6518,6 +6646,30 @@
    ]
   },
   {
+   "qid": "Q1118784",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sinhala",
+    "id": "Sinhala"
+   },
+   "aliases": {
+    "en": [
+     "U+0D80-0DFF",
+     "Sinhalese"
+    ]
+   },
+   "p31": [
+    "Q3512806"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:cingal"
+   ]
+  },
+  {
    "qid": "Q1130350",
    "redirected_from": [],
    "labels": {
@@ -6686,6 +6838,27 @@
    "found_by": [
     "candidate",
     "class"
+   ]
+  },
+  {
+   "qid": "Q1197119",
+   "redirected_from": [],
+   "labels": {
+    "en": "Heshun County"
+   },
+   "aliases": {},
+   "p31": [
+    "Q1289426"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    113.56831,
+    37.32725
+   ],
+   "found_by": [
+    "name:seed:heshun"
    ]
   },
   {
@@ -7076,6 +7249,38 @@
    ],
    "found_by": [
     "candidate"
+   ]
+  },
+  {
+   "qid": "Q1574992",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sinhala script",
+    "id": "Aksara Sinhala"
+   },
+   "aliases": {
+    "en": [
+     "Sinhala alphabet",
+     "Sinhalese script",
+     "Sinhalese alphabet",
+     "Sinh",
+     "Sinhala abugida"
+    ]
+   },
+   "p31": [
+    "Q29517555",
+    "Q335806",
+    "Q4004706"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+0300-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:cingal"
    ]
   },
   {
@@ -8954,6 +9159,27 @@
    "coord": null,
    "found_by": [
     "name:seed:buol"
+   ]
+  },
+  {
+   "qid": "Q2936884",
+   "redirected_from": [],
+   "labels": {
+    "en": "Cantung Mine"
+   },
+   "aliases": {},
+   "p31": [
+    "Q820477"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    -128.203,
+    61.9569
+   ],
+   "found_by": [
+    "name:seed:cantung"
    ]
   },
   {
@@ -11230,6 +11456,134 @@
    ]
   },
   {
+   "qid": "Q4197656",
+   "redirected_from": [],
+   "labels": {
+    "en": "Batu Licin",
+    "id": "Batu Licin"
+   },
+   "aliases": {
+    "en": [
+     "Batulicin",
+     "Kecamatan Batulicin",
+     "Batu Licin District"
+    ],
+    "id": [
+     "BLN",
+     "Batulicin",
+     "Batu Licin, Tanah Bumbu",
+     "Kecamatan Batu Licin",
+     "Batulicin, Tanah Bumbu",
+     "Kecamatan Batulicin"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.97947222222223,
+    -3.4547222222222222
+   ],
+   "found_by": [
+    "name:seed:batulicin"
+   ]
+  },
+  {
+   "qid": "Q4197670",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sampanahan",
+    "id": "Sampanahan"
+   },
+   "aliases": {
+    "en": [
+     "Sampanahan District"
+    ],
+    "id": [
+     "Sampanahan, Kotabaru",
+     "Kecamatan Sampanahan",
+     "Sampanahan, Kota Baru"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    116.2944042435391,
+    -2.6233236713907466
+   ],
+   "found_by": [
+    "name:seed:sampanahan"
+   ]
+  },
+  {
+   "qid": "Q4197733",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kusan Hulu",
+    "id": "Kusan Hulu"
+   },
+   "aliases": {
+    "en": [
+     "Kusan Hulu District"
+    ],
+    "id": [
+     "Kusan Hulu, Tanah Bumbu",
+     "Kecamatan Kusan Hulu"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.65361111111,
+    -3.4308333333333
+   ],
+   "found_by": [
+    "name:seed:kusan"
+   ]
+  },
+  {
+   "qid": "Q4197770",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kusan Hilir",
+    "id": "Kusan Hilir"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Kusan Hilir",
+     "Kusan Hilir District"
+    ],
+    "id": [
+     "Kusan Hilir, Tanah Bumbu",
+     "Kecamatan Kusan Hilir"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.84138888889,
+    -3.5966666666667
+   ],
+   "found_by": [
+    "name:seed:kusan"
+   ]
+  },
+  {
    "qid": "Q4198288",
    "redirected_from": [],
    "labels": {
@@ -11569,6 +11923,98 @@
    ]
   },
   {
+   "qid": "Q4209651",
+   "redirected_from": [],
+   "labels": {
+    "en": "Manunggul Baru",
+    "id": "Manunggul Baru"
+   },
+   "aliases": {
+    "id": [
+     "Manunggul Baru, Sungai Durian, Kotabaru",
+     "Desa Manunggul Baru",
+     "Manunggal baru, sungai durian",
+     "Desa Manunggal Baru",
+     "Manunggal Baru, Sungai Durian, Kotabaru",
+     "Manunggul Baru, Sungai Durian, Kota Baru"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    116.19972450228416,
+    -2.555048815909659
+   ],
+   "found_by": [
+    "name:seed:manunggul"
+   ]
+  },
+  {
+   "qid": "Q4209661",
+   "redirected_from": [],
+   "labels": {
+    "en": "Manunggul Lama",
+    "id": "Manunggul Lama"
+   },
+   "aliases": {
+    "id": [
+     "Manunggul Lama, Sungai Durian, Kotabaru",
+     "Desa Manunggul Lama",
+     "Manunggal Lama, Sungai Durian, Kotabaru",
+     "Desa Manunggal Lama",
+     "Manunggul Lama, Sungai Durian, Kota Baru",
+     "Manunggal Lama, Sungai Durian"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    116.2066596875565,
+    -2.50749952645589
+   ],
+   "found_by": [
+    "name:seed:manunggul"
+   ]
+  },
+  {
+   "qid": "Q4211425",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sebamban",
+    "id": "Sabamban"
+   },
+   "aliases": {
+    "id": [
+     "Sebamban, Mentaya Hilir Selatan, Kotawaringin Timur",
+     "Desa Sabamban",
+     "Sebamban",
+     "Desa Sebamban",
+     "Sabamban, Mentaya Hilir Selatan, Kotawaringin Timur"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    112.92473955041773,
+    -2.920935519353499
+   ],
+   "found_by": [
+    "name:seed:sabamban"
+   ]
+  },
+  {
    "qid": "Q4212540",
    "redirected_from": [],
    "labels": {
@@ -11593,6 +12039,180 @@
    ],
    "found_by": [
     "name:seed:tabukan"
+   ]
+  },
+  {
+   "qid": "Q4212575",
+   "redirected_from": [],
+   "labels": {
+    "en": "Cantung Kiri Hilir",
+    "id": "Cantung Kiri Hilir"
+   },
+   "aliases": {
+    "id": [
+     "Cantung Kiri Hilir, Kelumpang Hulu, Kota Baru",
+     "Cantung Kiri Hilir, Kelumpang Hulu, Kotabaru",
+     "Desa Cantung Kiri Hilir"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.9011957381685,
+    -3.102962231912012
+   ],
+   "found_by": [
+    "name:seed:cantung"
+   ]
+  },
+  {
+   "qid": "Q4212781",
+   "redirected_from": [],
+   "labels": {
+    "en": "Cantung Kiri Hulu",
+    "id": "Cantung Kiri Hulu"
+   },
+   "aliases": {
+    "id": [
+     "Desa Cantung Kiri Hulu",
+     "Cantung Kiri Hulu, Hampang, Kotabaru",
+     "Cantung Kiri Hulu, Hampang, Kota Baru"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.74176676885578,
+    -3.051547770093221
+   ],
+   "found_by": [
+    "name:seed:cantung"
+   ]
+  },
+  {
+   "qid": "Q4213227",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sampanahan",
+    "id": "Sampanahan"
+   },
+   "aliases": {
+    "id": [
+     "Sampanahan, Sampanahan, Kotabaru",
+     "Sampanahan Hulu",
+     "Desa Sampanahan",
+     "Sampanahan, Sampanahan, Kota Baru"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    116.19879791823266,
+    -2.606500604010439
+   ],
+   "found_by": [
+    "name:seed:sampanahan"
+   ]
+  },
+  {
+   "qid": "Q4213267",
+   "redirected_from": [],
+   "labels": {
+    "en": "Cantung Kanan",
+    "id": "Cantung Kanan"
+   },
+   "aliases": {
+    "id": [
+     "Cantung Kanan, Hampang, Kota Baru",
+     "Cantung Kanan, Hampang, Kotabaru",
+     "Desa Cantung Kanan"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.73542369857309,
+    -2.925829769753493
+   ],
+   "found_by": [
+    "name:seed:cantung"
+   ]
+  },
+  {
+   "qid": "Q4213441",
+   "redirected_from": [],
+   "labels": {
+    "en": "Batu Licin Irigasi",
+    "id": "Batu Licin Irigasi"
+   },
+   "aliases": {
+    "en": [
+     "Batulicin Irigasi"
+    ],
+    "id": [
+     "Batu Licin Irigasi, Karang Bintang, Tanah Bumbu",
+     "Desa Batu Licin Irigasi",
+     "Desa Batulicin Irigasi",
+     "Batulicin Irigasi",
+     "Batulicin Irigasi, Karang Bintang, Tanah Bumbu"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.90584704194777,
+    -3.340037201996634
+   ],
+   "found_by": [
+    "name:seed:batulicin"
+   ]
+  },
+  {
+   "qid": "Q4214133",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sampanahan Hilir",
+    "id": "Sampanahan Hilir"
+   },
+   "aliases": {
+    "id": [
+     "Sampanahan Hilir, Sampanahan, Kota Baru",
+     "Sampanahan Hilir, Sampanahan, Kotabaru",
+     "Desa Sampanahan Hilir"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    116.22602489120437,
+    -2.649252177904699
+   ],
+   "found_by": [
+    "name:seed:sampanahan"
    ]
   },
   {
@@ -12377,6 +12997,24 @@
    ]
   },
   {
+   "qid": "Q5120908",
+   "redirected_from": [],
+   "labels": {
+    "en": "Cingalesa"
+   },
+   "aliases": {},
+   "p31": [
+    "Q16521"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:cingal"
+   ]
+  },
+  {
    "qid": "Q5263486",
    "redirected_from": [],
    "labels": {
@@ -12540,6 +13178,27 @@
    ]
   },
   {
+   "qid": "Q5788359",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kusan"
+   },
+   "aliases": {},
+   "p31": [
+    "Q532"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    59.251388888889,
+    36.601666666667
+   ],
+   "found_by": [
+    "name:seed:kusan"
+   ]
+  },
+  {
    "qid": "Q6268906",
    "redirected_from": [],
    "labels": {
@@ -12656,6 +13315,24 @@
    ]
   },
   {
+   "qid": "Q6453852",
+   "redirected_from": [],
+   "labels": {
+    "en": "Cingalobolus bugnioni"
+   },
+   "aliases": {},
+   "p31": [
+    "Q16521"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:cingal"
+   ]
+  },
+  {
    "qid": "Q6542267",
    "redirected_from": [],
    "labels": {
@@ -12713,6 +13390,37 @@
    ],
    "found_by": [
     "name:seed:kampar"
+   ]
+  },
+  {
+   "qid": "Q6542504",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bunut",
+    "id": "Bunut"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Bunut",
+     "Bunut District"
+    ],
+    "id": [
+     "Bunut, Pelalawan",
+     "Kecamatan Bunut"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    102.14333333333,
+    0.38111111111111
+   ],
+   "found_by": [
+    "name:seed:bunut"
    ]
   },
   {
@@ -12823,6 +13531,28 @@
    "coord": null,
    "found_by": [
     "name:seed:mamuju"
+   ]
+  },
+  {
+   "qid": "Q6753165",
+   "redirected_from": [],
+   "labels": {
+    "en": "Manunggul Jar"
+   },
+   "aliases": {},
+   "p31": [
+    "Q766983",
+    "Q860861"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "-0890-01-01T00:00:00Z",
+    "precision": 8
+   },
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:manunggul"
    ]
   },
   {
@@ -13065,6 +13795,30 @@
    "coord": null,
    "found_by": [
     "name:seed:patani"
+   ]
+  },
+  {
+   "qid": "Q7367969",
+   "redirected_from": [],
+   "labels": {
+    "en": "lompat tikam",
+    "id": "Kue jongkong"
+   },
+   "aliases": {
+    "id": [
+     "Jongkong",
+     "Kue lapis Jongkong"
+    ]
+   },
+   "p31": [
+    "Q2095"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:jongkong"
    ]
   },
   {
@@ -13482,6 +14236,24 @@
    "coord": null,
    "found_by": [
     "name:seed:muna"
+   ]
+  },
+  {
+   "qid": "Q10453219",
+   "redirected_from": [],
+   "labels": {
+    "en": "Cingalotettix"
+   },
+   "aliases": {},
+   "p31": [
+    "Q16521"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:cingal"
    ]
   },
   {
@@ -14819,6 +15591,35 @@
    ]
   },
   {
+   "qid": "Q12477983",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bunut",
+    "id": "Bunut"
+   },
+   "aliases": {
+    "id": [
+     "Bunut, Kota Kisaran Barat, Asahan",
+     "Kelurahan Bunut",
+     "Bunut",
+     "Bunut, Kisaran Barat, Asahan"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    99.603,
+    3.009
+   ],
+   "found_by": [
+    "name:seed:bunut"
+   ]
+  },
+  {
    "qid": "Q12478065",
    "redirected_from": [],
    "labels": {
@@ -15417,6 +16218,26 @@
    ]
   },
   {
+   "qid": "Q12491029",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Batulicin"
+   },
+   "aliases": {
+    "id": [
+     "Batoe Litjin"
+    ]
+   },
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:batulicin"
+   ]
+  },
+  {
    "qid": "Q12491030",
    "redirected_from": [],
    "labels": {
@@ -15465,6 +16286,30 @@
    "found_by": [
     "candidate",
     "class"
+   ]
+  },
+  {
+   "qid": "Q12491032",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Cantung"
+   },
+   "aliases": {
+    "id": [
+     "Tjangtoeng",
+     "Kerajaan Batoe Litjin dan Tjangtoeng",
+     "Kerajaan Tjangtoeng dan Batoe Litjin",
+     "Kerajaan Batoe Litjin",
+     "Kerajaan tjangtoeng dan batoe litjin"
+    ]
+   },
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:cantung"
    ]
   },
   {
@@ -16325,6 +17170,26 @@
    ]
   },
   {
+   "qid": "Q12496829",
+   "redirected_from": [],
+   "labels": {
+    "id": "Manunggul"
+   },
+   "aliases": {
+    "id": [
+     "Manoenggoel"
+    ]
+   },
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:manunggul"
+   ]
+  },
+  {
    "qid": "Q12497929",
    "redirected_from": [],
    "labels": {
@@ -16985,6 +17850,22 @@
    ]
   },
   {
+   "qid": "Q12511383",
+   "redirected_from": [],
+   "labels": {
+    "id": "Sabamban"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sabamban"
+   ]
+  },
+  {
    "qid": "Q12512006",
    "redirected_from": [],
    "labels": {
@@ -17150,6 +18031,36 @@
    ],
    "found_by": [
     "name:seed:sekadau"
+   ]
+  },
+  {
+   "qid": "Q12513278",
+   "redirected_from": [],
+   "labels": {
+    "en": "Selimbau",
+    "id": "Selimbau"
+   },
+   "aliases": {
+    "en": [
+     "Selimbau District"
+    ],
+    "id": [
+     "Selimbau, Kapuas Hulu",
+     "Kecamatan Selimbau"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    112.1223725447182,
+    0.5965951312114768
+   ],
+   "found_by": [
+    "name:seed:selimbau"
    ]
   },
   {
@@ -17801,6 +18712,34 @@
    ]
   },
   {
+   "qid": "Q12683637",
+   "redirected_from": [],
+   "labels": {
+    "en": "Batulicin",
+    "id": "Batulicin"
+   },
+   "aliases": {
+    "id": [
+     "Kelurahan Batulicin",
+     "Batulicin, Batu Licin, Tanah Bumbu",
+     "Batu Licin",
+     "Batu Licin, Batu Licin, Tanah Bumbu",
+     "Batulicin, batulicin, tanah bumbu",
+     "Kelurahan Batu Licin"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:batulicin"
+   ]
+  },
+  {
    "qid": "Q12684157",
    "redirected_from": [],
    "labels": {
@@ -18013,6 +18952,36 @@
    ],
    "found_by": [
     "name:seed:serdang"
+   ]
+  },
+  {
+   "qid": "Q12709745",
+   "redirected_from": [],
+   "labels": {
+    "en": "Suhaid",
+    "id": "Suhaid"
+   },
+   "aliases": {
+    "en": [
+     "Suhaid District"
+    ],
+    "id": [
+     "Suhaid, Kapuas Hulu",
+     "Kecamatan Suhaid"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    112.00546188704429,
+    0.6119865947995141
+   ],
+   "found_by": [
+    "name:seed:suhaid"
    ]
   },
   {
@@ -18556,6 +19525,60 @@
    ]
   },
   {
+   "qid": "Q13519481",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bunut",
+    "id": "Bunut"
+   },
+   "aliases": {
+    "id": [
+     "Bunut, Dolok, Padang Lawas Utara",
+     "Desa Bunut"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    99.656,
+    1.829
+   ],
+   "found_by": [
+    "name:seed:bunut"
+   ]
+  },
+  {
+   "qid": "Q13542153",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bunut",
+    "id": "Bunut"
+   },
+   "aliases": {
+    "id": [
+     "Bunut, Widang, Tuban",
+     "Desa Bunut"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    112.15821695937719,
+    -7.081740308880484
+   ],
+   "found_by": [
+    "name:seed:bunut"
+   ]
+  },
+  {
    "qid": "Q13545129",
    "redirected_from": [],
    "labels": {
@@ -18672,6 +19695,60 @@
    ]
   },
   {
+   "qid": "Q13911501",
+   "redirected_from": [],
+   "labels": {
+    "en": "Heshun"
+   },
+   "aliases": {},
+   "p31": [
+    "Q13100073"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:heshun"
+   ]
+  },
+  {
+   "qid": "Q13940737",
+   "redirected_from": [],
+   "labels": {
+    "en": "Santiaogou"
+   },
+   "aliases": {},
+   "p31": [
+    "Q13100073"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:santiaogou"
+   ]
+  },
+  {
+   "qid": "Q13958492",
+   "redirected_from": [],
+   "labels": {
+    "en": "Heshun"
+   },
+   "aliases": {},
+   "p31": [
+    "Q985488"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:heshun"
+   ]
+  },
+  {
    "qid": "Q14076240",
    "redirected_from": [],
    "labels": {
@@ -18728,6 +19805,24 @@
    ],
    "found_by": [
     "name:seed:bangli"
+   ]
+  },
+  {
+   "qid": "Q14625798",
+   "redirected_from": [],
+   "labels": {
+    "en": "Cingalia"
+   },
+   "aliases": {},
+   "p31": [
+    "Q16521"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:cingal"
    ]
   },
   {
@@ -19325,6 +20420,38 @@
    ]
   },
   {
+   "qid": "Q14919631",
+   "redirected_from": [],
+   "labels": {
+    "en": "Jongkong",
+    "id": "Jongkong"
+   },
+   "aliases": {
+    "en": [
+     "Embau",
+     "Jongkong District"
+    ],
+    "id": [
+     "Jongkong, Kapuas Hulu",
+     "Kecamatan Jongkong",
+     "Embau"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    112.27999517103339,
+    0.662230755298443
+   ],
+   "found_by": [
+    "name:seed:jongkong"
+   ]
+  },
+  {
    "qid": "Q14919693",
    "redirected_from": [],
    "labels": {
@@ -19604,6 +20731,28 @@
    ]
   },
   {
+   "qid": "Q16124405",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kusan"
+   },
+   "aliases": {},
+   "p31": [
+    "Q16127605",
+    "Q532"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    36.71675,
+    36.81051
+   ],
+   "found_by": [
+    "name:seed:kusan"
+   ]
+  },
+  {
    "qid": "Q16157895",
    "redirected_from": [],
    "labels": {
@@ -19703,6 +20852,22 @@
     "candidate",
     "class",
     "name:seed:muna"
+   ]
+  },
+  {
+   "qid": "Q16187997",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Kusan"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:kusan"
    ]
   },
   {
@@ -20591,6 +21756,22 @@
    ]
   },
   {
+   "qid": "Q19746031",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Selimbau"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:selimbau"
+   ]
+  },
+  {
    "qid": "Q19746032",
    "redirected_from": [],
    "labels": {
@@ -20788,6 +21969,22 @@
    ],
    "found_by": [
     "name:seed:misool"
+   ]
+  },
+  {
+   "qid": "Q19944180",
+   "redirected_from": [],
+   "labels": {
+    "id": "Sampanahan"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sampanahan"
    ]
   },
   {
@@ -22010,6 +23207,32 @@
    ]
   },
   {
+   "qid": "Q24843670",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sampanahan River",
+    "id": "Sungai Sampanahan"
+   },
+   "aliases": {
+    "id": [
+     "Soengai Sampanahang"
+    ]
+   },
+   "p31": [
+    "Q4022"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    116.32444444444,
+    -2.5797222222222
+   ],
+   "found_by": [
+    "name:seed:sampanahan"
+   ]
+  },
+  {
    "qid": "Q24847536",
    "redirected_from": [],
    "labels": {
@@ -22078,6 +23301,36 @@
    ]
   },
   {
+   "qid": "Q24878376",
+   "redirected_from": [],
+   "labels": {
+    "en": "Manunggul River",
+    "id": "Sungai Manunggul"
+   },
+   "aliases": {
+    "id": [
+     "Sungai Menungul",
+     "Soengai Menoenggoel",
+     "Sungai Manunggal",
+     "Sungai Menunggul",
+     "Soengai Menoengoel"
+    ]
+   },
+   "p31": [
+    "Q4022"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    116.29861111111,
+    -2.5272222222222
+   ],
+   "found_by": [
+    "name:seed:manunggul"
+   ]
+  },
+  {
    "qid": "Q24881106",
    "redirected_from": [],
    "labels": {
@@ -22109,6 +23362,33 @@
    ],
    "found_by": [
     "name:seed:mamuju"
+   ]
+  },
+  {
+   "qid": "Q24989516",
+   "redirected_from": [],
+   "labels": {
+    "en": "Cantung River",
+    "id": "Sungai Cantung"
+   },
+   "aliases": {
+    "id": [
+     "Sungai Tjantung",
+     "Soengai Tjantoeng"
+    ]
+   },
+   "p31": [
+    "Q4022"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    116.0831,
+    -2.9926
+   ],
+   "found_by": [
+    "name:seed:cantung"
    ]
   },
   {
@@ -22363,6 +23643,37 @@
    ],
    "found_by": [
     "name:seed:tallo"
+   ]
+  },
+  {
+   "qid": "Q25259708",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bunut",
+    "id": "Bunut"
+   },
+   "aliases": {
+    "en": [
+     "Bunut Village"
+    ],
+    "id": [
+     "Bunut, Way Ratai, Pesawaran",
+     "Desa Bunut",
+     "Bunut"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    105.0944875,
+    -5.6074694
+   ],
+   "found_by": [
+    "name:seed:bunut"
    ]
   },
   {
@@ -22624,6 +23935,22 @@
    ]
   },
   {
+   "qid": "Q25459946",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Jongkong"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:jongkong"
+   ]
+  },
+  {
    "qid": "Q25459950",
    "redirected_from": [],
    "labels": {
@@ -22636,6 +23963,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:banawa"
    ]
   },
@@ -22699,6 +24027,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:buol"
    ]
   },
@@ -22854,6 +24183,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:tawaeli"
    ]
   },
@@ -23312,6 +24642,87 @@
    ]
   },
   {
+   "qid": "Q26213790",
+   "redirected_from": [],
+   "labels": {
+    "en": "Jongkong Kiri Hilir",
+    "id": "Jongkong Kiri Hilir"
+   },
+   "aliases": {
+    "id": [
+     "Desa Jongkong Kiri Hilir",
+     "Jongkong Kiri Hilir, Jongkong, Kapuas Hulu"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    112.27833302706784,
+    0.755665830860379
+   ],
+   "found_by": [
+    "name:seed:jongkong"
+   ]
+  },
+  {
+   "qid": "Q26213791",
+   "redirected_from": [],
+   "labels": {
+    "en": "Jongkong Kanan",
+    "id": "Jongkong Kanan"
+   },
+   "aliases": {
+    "id": [
+     "Jongkong Kanan, Jongkong, Kapuas Hulu",
+     "Desa Jongkong Kanan"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    112.28543141543045,
+    0.629376411332978
+   ],
+   "found_by": [
+    "name:seed:jongkong"
+   ]
+  },
+  {
+   "qid": "Q26213808",
+   "redirected_from": [],
+   "labels": {
+    "en": "Jongkong Kiri Tengah",
+    "id": "Jongkong Kiri Tengah"
+   },
+   "aliases": {
+    "id": [
+     "Jongkong Kiri Tengah, Jongkong, Kapuas Hulu",
+     "Desa Jongkong Kiri Tengah"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    112.28149705221222,
+    0.704427530483167
+   ],
+   "found_by": [
+    "name:seed:jongkong"
+   ]
+  },
+  {
    "qid": "Q26213925",
    "redirected_from": [],
    "labels": {
@@ -23369,6 +24780,33 @@
    ],
    "found_by": [
     "name:seed:konawe"
+   ]
+  },
+  {
+   "qid": "Q26214638",
+   "redirected_from": [],
+   "labels": {
+    "en": "Jongkong Hulu",
+    "id": "Jongkong Hulu"
+   },
+   "aliases": {
+    "id": [
+     "Jongkong Hulu, Suhaid, Kapuas Hulu",
+     "Desa Jongkong Hulu"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    112.12845556873465,
+    0.472641288415842
+   ],
+   "found_by": [
+    "name:seed:jongkong"
    ]
   },
   {
@@ -24164,6 +25602,27 @@
    ]
   },
   {
+   "qid": "Q28826656",
+   "redirected_from": [],
+   "labels": {
+    "en": "Santiaogou Reservoir"
+   },
+   "aliases": {},
+   "p31": [
+    "Q131681"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    107.16088,
+    30.13143
+   ],
+   "found_by": [
+    "name:seed:santiaogou"
+   ]
+  },
+  {
    "qid": "Q29428495",
    "redirected_from": [],
    "labels": {
@@ -24683,6 +26142,24 @@
    "coord": null,
    "found_by": [
     "name:seed:sunda"
+   ]
+  },
+  {
+   "qid": "Q45320983",
+   "redirected_from": [],
+   "labels": {
+    "en": "Cingalobolus"
+   },
+   "aliases": {},
+   "p31": [
+    "Q16521"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:cingal"
    ]
   },
   {
@@ -25741,6 +27218,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:parigi"
    ]
   },
@@ -26013,6 +27491,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:balanipa"
    ]
   },
@@ -26213,6 +27692,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:banawa"
    ]
   },
@@ -26301,6 +27781,23 @@
    "coord": null,
    "found_by": [
     "name:seed:silawan"
+   ]
+  },
+  {
+   "qid": "Q75012728",
+   "redirected_from": [],
+   "labels": {
+    "en": "Jongkong",
+    "id": "Jongkong"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:jongkong"
    ]
   },
   {
@@ -26434,7 +27931,32 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:tojo"
+   ]
+  },
+  {
+   "qid": "Q96100058",
+   "redirected_from": [],
+   "labels": {
+    "en": "Batulicin Nusantara Maritim",
+    "id": "PT Batulicin Nusantara Maritim Tbk."
+   },
+   "aliases": {
+    "en": [
+     "BESS",
+     "PT Batulicin Nusantara Maritim Tbk."
+    ]
+   },
+   "p31": [
+    "Q891723"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:batulicin"
    ]
   },
   {
@@ -27094,6 +28616,25 @@
    ]
   },
   {
+   "qid": "Q107068591",
+   "redirected_from": [],
+   "labels": {
+    "en": "Santiaogou Republic",
+    "id": "Republik Santiaogou"
+   },
+   "aliases": {},
+   "p31": [
+    "Q19840305"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:santiaogou"
+   ]
+  },
+  {
    "qid": "Q107217714",
    "redirected_from": [],
    "labels": {
@@ -27272,6 +28813,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:barru"
    ]
   },
@@ -27288,6 +28830,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:sawitto"
    ]
   },
@@ -27340,6 +28883,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:alitta"
    ]
   },
@@ -27436,6 +28980,30 @@
    ]
   },
   {
+   "qid": "Q109572183",
+   "redirected_from": [],
+   "labels": {
+    "en": "Cingal"
+   },
+   "aliases": {},
+   "p31": [
+    "Q484170"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": {
+    "time": "+1833-01-01T00:00:00Z",
+    "precision": 9
+   },
+   "coord": [
+    -0.35589,
+    48.99883
+   ],
+   "found_by": [
+    "name:seed:cingal"
+   ]
+  },
+  {
    "qid": "Q109697102",
    "redirected_from": [],
    "labels": {
@@ -27452,6 +29020,25 @@
    "coord": null,
    "found_by": [
     "name:seed:malaka"
+   ]
+  },
+  {
+   "qid": "Q110931736",
+   "redirected_from": [],
+   "labels": {
+    "en": "Batulicin Putra 69 F.C.",
+    "id": "Batulicin Putra 69"
+   },
+   "aliases": {},
+   "p31": [
+    "Q476028"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:batulicin"
    ]
   },
   {
@@ -27580,6 +29167,46 @@
    ]
   },
   {
+   "qid": "Q113491060",
+   "redirected_from": [],
+   "labels": {
+    "en": "Heshun County"
+   },
+   "aliases": {
+    "en": [
+     "Heshun"
+    ]
+   },
+   "p31": [
+    "Q28739697"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:heshun"
+   ]
+  },
+  {
+   "qid": "Q113511002",
+   "redirected_from": [],
+   "labels": {
+    "en": "Heshun"
+   },
+   "aliases": {},
+   "p31": [
+    "Q28739697"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:heshun"
+   ]
+  },
+  {
    "qid": "Q113587457",
    "redirected_from": [],
    "labels": {
@@ -27608,6 +29235,43 @@
    ],
    "found_by": [
     "name:seed:siak"
+   ]
+  },
+  {
+   "qid": "Q113651669",
+   "redirected_from": [],
+   "labels": {
+    "en": "Heshun"
+   },
+   "aliases": {},
+   "p31": [
+    "Q28739697"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:heshun"
+   ]
+  },
+  {
+   "qid": "Q115025039",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kušan",
+    "id": "Kušan"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:kusan"
    ]
   },
   {
@@ -27758,6 +29422,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:manganitu"
    ]
   },
@@ -27992,6 +29657,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:binuang"
    ]
   },
@@ -28009,6 +29675,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:binuang"
    ]
   },
@@ -28051,6 +29718,28 @@
    "found_by": [
     "candidate",
     "name:seed:mengwi"
+   ]
+  },
+  {
+   "qid": "Q122710020",
+   "redirected_from": [],
+   "labels": {
+    "en": "Jongkong"
+   },
+   "aliases": {
+    "en": [
+     "IMO 7353597"
+    ]
+   },
+   "p31": [
+    "Q11446"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:jongkong"
    ]
   },
   {
@@ -28685,6 +30374,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:lore"
    ]
   },
@@ -28792,6 +30482,29 @@
    "found_by": [
     "candidate",
     "class"
+   ]
+  },
+  {
+   "qid": "Q137525542",
+   "redirected_from": [],
+   "labels": {
+    "en": "Port of Sabamban",
+    "id": "Pelabuhan Sabamban"
+   },
+   "aliases": {
+    "en": [
+     "Sabamban Port"
+    ]
+   },
+   "p31": [
+    "Q44782"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sabamban"
    ]
   },
   {
@@ -28911,6 +30624,25 @@
    "coord": null,
    "found_by": [
     "name:seed:aru-haru"
+   ]
+  },
+  {
+   "qid": "Q138791047",
+   "redirected_from": [],
+   "labels": {
+    "en": "Batulicin",
+    "id": "Batulicin"
+   },
+   "aliases": {},
+   "p31": [
+    "Q3147563"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:batulicin"
    ]
   },
   {
@@ -29048,6 +30780,22 @@
    "found_by": [
     "candidate",
     "class"
+   ]
+  },
+  {
+   "qid": "Q142450184",
+   "redirected_from": [],
+   "labels": {
+    "yue": "大港公司"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:heshun"
    ]
   },
   {

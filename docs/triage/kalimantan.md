@@ -60,8 +60,8 @@ Tanggal: 2026-12-24. Kandidat diperiksa: 36, termasuk 4 yang sudah diputuskan di
 | Pamukan (`wd:Q12502383`) | Effendi menyebut Pamukan sebagai kota dan wilayah orang Dayak Samihim yang hancur sebelum Tanah Bumbu berdiri; belum jelas apakah polity tersendiri |
 | Nan Sarunai (`wd:Q19746546`) | Sahriansyah (hlm. 2) hanya menyebutnya dalam mitologi Maanyan; tarikh abad ke-3 SM berasal dari sampel situs, bukan bukti kerajaan. Perlu sumber arkeologi atau sejarah |
 
-## Usulan benih baru
-Disebut sumber yang dibaca, tetapi belum ada di registri. **Belum ditambahkan; menunggu pemilik (Q-18).**
+## Benih baru
+Disebut sumber yang dibaca, tetapi belum ada di registri. **Ditambahkan ke antrean atas persetujuan pemilik (D-18); belum ditriase.**
 
 | Wilayah | Usulan | Sumber |
 |---|---|---|

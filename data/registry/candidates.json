@@ -101,6 +101,31 @@
    "reviewed": null
   },
   {
+   "id": "seed:belitang-kapuas",
+   "names": [
+    {
+     "text": "Belitang (Kapuas)",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:belitang-kapuas"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:belu-tasifeto",
    "names": [
     {
@@ -251,6 +276,56 @@
    "reviewed": null
   },
   {
+   "id": "seed:buntar-laut",
+   "names": [
+    {
+     "text": "Buntar Laut",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:buntar-laut"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:bunut",
+   "names": [
+    {
+     "text": "Bunut",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:bunut"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:cenrana",
    "names": [
     {
@@ -292,6 +367,31 @@
     "seed:cina-sulawesi-selatan"
    ],
    "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:cingal",
+   "names": [
+    {
+     "text": "Cingal",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:cingal"
+   ],
+   "region_guess": "kalimantan",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
@@ -392,6 +492,39 @@
     "seed:harneno"
    ],
    "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:heshun",
+   "names": [
+    {
+     "text": "Heshun",
+     "lang": "id"
+    },
+    {
+     "text": "Fosjoen",
+     "lang": "id"
+    },
+    {
+     "text": "Thaikong",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:heshun"
+   ],
+   "region_guess": "kalimantan",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
@@ -1080,6 +1213,56 @@
    "reviewed": null
   },
   {
+   "id": "seed:piasa-kapuas-hulu",
+   "names": [
+    {
+     "text": "Piasa (Kapuas Hulu)",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:piasa-kapuas-hulu"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:pulau-laut-tanah-bumbu",
+   "names": [
+    {
+     "text": "Pulau Laut (Tanah Bumbu)",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:pulau-laut-tanah-bumbu"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:raja-ampat",
    "names": [
     {
@@ -1126,6 +1309,60 @@
    "status_ref": null,
    "status_reason": "bukan satu kerajaan: Lapian mencatat beberapa kerajaan di Sangir; benihnya diganti Tabukan, Manganitu, Kendahe, dan Tahuna (D-16)",
    "reviewed": "2026-12-24"
+  },
+  {
+   "id": "seed:santiaogou",
+   "names": [
+    {
+     "text": "Santiaogou",
+     "lang": "id"
+    },
+    {
+     "text": "Samtiaokioe",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:santiaogou"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:sebuku-tidung",
+   "names": [
+    {
+     "text": "Sebuku (Tidung)",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:sebuku-tidung"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "seed:sengkongo",
@@ -1194,6 +1431,31 @@
     "seed:sigi-dolo"
    ],
    "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:silat-kapuas-hulu",
+   "names": [
+    {
+     "text": "Silat (Kapuas Hulu)",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:silat-kapuas-hulu"
+   ],
+   "region_guess": "kalimantan",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
@@ -1276,6 +1538,56 @@
    "status_ref": null,
    "status_reason": "Hägerdal memakai Sorbian terutama sebagai nama kawasan di utara Timor Barat yang kemudian disebut Amfoan (hlm. 76-77 dan 102-103); belum jelas apakah polity",
    "reviewed": "2026-12-24"
+  },
+  {
+   "id": "seed:suhaid",
+   "names": [
+    {
+     "text": "Suhaid",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:suhaid"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:sukadana-dinasti-raja-akil",
+   "names": [
+    {
+     "text": "Sukadana (dinasti Raja Akil)",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:sukadana-dinasti-raja-akil"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "seed:tabanan",
@@ -1956,6 +2268,60 @@
    "status_ref": null,
    "status_reason": "bukan polity: konsep umum (transportasi)",
    "reviewed": "2026-12-24"
+  },
+  {
+   "id": "wd:Q25979",
+   "names": [
+    {
+     "text": "Kushan Empire",
+     "lang": "en"
+    },
+    {
+     "text": "Kekaisaran Kushan",
+     "lang": "id"
+    },
+    {
+     "text": "Guishuang",
+     "lang": "en"
+    },
+    {
+     "text": "Kuṣāṇa Empire",
+     "lang": "en"
+    },
+    {
+     "text": "Kushana Empire",
+     "lang": "en"
+    },
+    {
+     "text": "Kushan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q25979",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": {
+    "earliest": 30,
+    "latest": 30,
+    "via": "wikidata"
+   },
+   "end_raw": {
+    "earliest": 375,
+    "latest": 375,
+    "via": "wikidata"
+   },
+   "coord": [
+    69.3,
+    34.98333333
+   ],
+   "status": "rejected",
+   "status_ref": null,
+   "status_reason": "di luar Nusantara: kekaisaran di Asia Tengah dan Selatan; terjaring karena namanya mirip benih Kusan",
+   "reviewed": "2026-12-25"
   },
   {
    "id": "wd:Q27842",
@@ -7139,6 +7505,36 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "wd:Q12491029",
+   "names": [
+    {
+     "text": "Kerajaan Batulicin",
+     "lang": "id"
+    },
+    {
+     "text": "Batoe Litjin",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491029",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:batulicin"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "wd:Q12491030",
    "names": [
     {
@@ -7196,6 +7592,52 @@
    ],
    "seed_refs": [],
    "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491032",
+   "names": [
+    {
+     "text": "Kerajaan Cantung",
+     "lang": "id"
+    },
+    {
+     "text": "Tjangtoeng",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Batoe Litjin dan Tjangtoeng",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Tjangtoeng dan Batoe Litjin",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Batoe Litjin",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan tjangtoeng dan batoe litjin",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491032",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:cantung"
+   ],
+   "region_guess": "kalimantan",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
@@ -7871,6 +8313,36 @@
    "reviewed": null
   },
   {
+   "id": "wd:Q12496829",
+   "names": [
+    {
+     "text": "Manunggul",
+     "lang": "id"
+    },
+    {
+     "text": "Manoenggoel",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12496829",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:manunggul"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "wd:Q12502383",
    "names": [
     {
@@ -7961,6 +8433,32 @@
    "status_ref": null,
    "status_reason": "bukan polity: bangunan istana; kadipatennya adalah wd:Q3177663",
    "reviewed": "2026-12-24"
+  },
+  {
+   "id": "wd:Q12511383",
+   "names": [
+    {
+     "text": "Sabamban",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12511383",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:sabamban"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "wd:Q12512006",
@@ -8338,6 +8836,32 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "wd:Q16187997",
+   "names": [
+    {
+     "text": "Kerajaan Kusan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q16187997",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:kusan"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "wd:Q16188096",
    "names": [
     {
@@ -8708,6 +9232,32 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "wd:Q19746031",
+   "names": [
+    {
+     "text": "Kerajaan Selimbau",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q19746031",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:selimbau"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "wd:Q19746032",
    "names": [
     {
@@ -8843,6 +9393,32 @@
    "status_ref": null,
    "status_reason": "bukan polity: teknik memasak Kanton",
    "reviewed": "2026-12-24"
+  },
+  {
+   "id": "wd:Q19944180",
+   "names": [
+    {
+     "text": "Sampanahan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q19944180",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:sampanahan"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "wd:Q20426555",
@@ -9116,6 +9692,32 @@
    "status_ref": "wd:Q1408641",
    "status_reason": "Kerajaan dan Kesultanan Gowa dicatat sebagai satu polity (lihat pol:gowa); item ini tanpa data lain",
    "reviewed": "2026-12-24"
+  },
+  {
+   "id": "wd:Q25459946",
+   "names": [
+    {
+     "text": "Kerajaan Jongkong",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q25459946",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:jongkong"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "wd:Q25459950",
@@ -11022,6 +11624,32 @@
    "reviewed": null
   },
   {
+   "id": "wd:Q75012728",
+   "names": [
+    {
+     "text": "Jongkong",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q75012728",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:jongkong"
+   ],
+   "region_guess": "kalimantan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "wd:Q85992093",
    "names": [
     {
@@ -12503,6 +13131,29 @@
    "status_ref": "pol:manggarai",
    "status_reason": null,
    "reviewed": "2026-12-24"
+  },
+  {
+   "id": "wd:Q142450184",
+   "names": [
+    {
+     "text": "大港公司",
+     "lang": "yue"
+    }
+   ],
+   "qid": "Q142450184",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   }
  ]
 }
