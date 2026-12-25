@@ -30,12 +30,12 @@ Tanggal: 2026-12-24. Kandidat diperiksa: 36, termasuk 4 yang sudah diputuskan di
 | Meliau (`pol:meliau`) | `kingdom` | – | 1889–1890 | `limited` | taniputera, uu27 |
 | Sanggau (`pol:sanggau`) | `kingdom` | – | 1959–1960 | `confirmed` | sanggau, taniputera, heidhues98, uu27 |
 | Sekadau (`pol:sekadau`) | `kingdom` | – | 1952 | `limited` | taniputera, uu27 |
-| Sintang (`pol:sintang`) | `kingdom` | 1201–1300 | 1959 | `confirmed` | taniputera, firmansyah, uu27 |
+| Sintang (`pol:sintang`) | `kingdom` | – | 1959 | `confirmed` | taniputera, firmansyah, uu27 |
 | Kotawaringin (`pol:kotawaringin`) | `kingdom` | 1603–1679 | 1959 | `confirmed` | anwar, taniputera, hikayat-banjar, uu27 |
 | Paser (`pol:paser`) | `kingdom` | 1575 | 1906–1908 | `confirmed` | studi-paser, taniputera |
 | Berau (`pol:berau`) | `kingdom` | 1301–1400 | 1800–1834 | `confirmed` | taniputera, risfiana |
-| Gunung Tabur (`pol:gunung-tabur`) | `sultanate` | 1830–1834 | 1959–1960 | `confirmed` | taniputera, risfiana, uu27 |
-| Sambaliung (`pol:sambaliung`) | `sultanate` | 1810–1830 | 1959–1960 | `confirmed` | risfiana, taniputera, uu27 |
+| Gunung Tabur (`pol:gunung-tabur`) | `sultanate` | 1800–1834 | 1959–1960 | `confirmed` | taniputera, risfiana, uu27 |
+| Sambaliung (`pol:sambaliung`) | `sultanate` | 1800–1830 | 1959–1960 | `confirmed` | risfiana, taniputera, uu27 |
 | Kesultanan Bulungan (`pol:bulungan`) | `sultanate` | 1555–1731 | 1958–1959 | `confirmed` | taniputera, uu27 |
 | Tidung (Tarakan) (`pol:tidung`) | `kingdom` | 1076–1557 | 1916 | `limited` | taniputera |
 | Tanah Bumbu (Bangkalaan) (`pol:tanah-bumbu`) | `kingdom` | 1660 | 1905 | `confirmed` | taniputera, effendi |

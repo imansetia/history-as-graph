@@ -208,6 +208,10 @@ Wikidata ber-QID sama; benih cocok dengan kandidat lama; dua polity bernama sama
   - Wikidata dan Cliopatria (`dataset`) adalah sumber **penemuan**; keduanya saja tidak cukup untuk Tingkat 1.
   - `confirmed` wajib ditopang `primary`, `academic`, atau `reference` untuk `name` dan minimal satu kolom lain. Jika
     penopangnya hanya `wiki`, maksimal `limited`. `other` hanya pelengkap; sendirian tidak cukup untuk Tingkat 1.
+  - `evidence_status` menilai keberadaan polity, namanya, dan satu kolom lain, **bukan** ketepatan tahunnya. Keraguan atas tahun ditulis di
+    `note`. Pakai `limited` bila satu-satunya sumber adalah satu ensiklopedia, atau bila keberadaannya sebagai polity tersendiri masih lemah.
+  - Periksa catatan kaki ensiklopedia. Klaim yang di sana bersumber dari wiki, blog, atau media sosial diperlakukan setara `wiki`/`other`:
+    tidak dipakai sendirian untuk `start`/`end`, dan asalnya disebut di `notes`.
   - Tulis hanya sumber yang benar-benar dibuka. `accessed` = tanggal dibaca.
   - `url` sebaiknya bisa dibuka tanpa akun (repositori kampus, DOI, salinan terbuka). Bila tidak ada, `locator` menyebut bagian yang
     terbuka. Tanggal tidak boleh bergantung hanya pada sumber yang isinya tertutup bagi pembaca umum, kecuali tertulis di `note`.

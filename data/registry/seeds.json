@@ -1,6 +1,6 @@
 {
  "meta": {
-  "origin": "Dokumen pemilik: Registri Lengkap Kerajaan dan Polity Nusantara, bagian 5 (22 Des 2026); 31 benih Bali–Nusa Tenggara dari docs/triage/bali-nusa-tenggara.md (D-14, D-15); 35 benih Sulawesi dan kelompok Talaud dari docs/triage/sulawesi.md (D-16); 20 benih Kalimantan dari docs/triage/kalimantan.md (D-18)",
+  "origin": "Dokumen pemilik: Registri Lengkap Kerajaan dan Polity Nusantara, bagian 5 (22 Des 2026); 31 benih Bali–Nusa Tenggara dari docs/triage/bali-nusa-tenggara.md (D-14, D-15); 35 benih Sulawesi dan kelompok Talaud dari docs/triage/sulawesi.md (D-16); 20 benih Kalimantan dari docs/triage/kalimantan.md (D-18); 17 benih Sulawesi dari docs/triage/sulawesi-2.md (D-19)",
   "note": "Benih audit, bukan daftar final dan bukan klaim terverifikasi"
  },
  "seeds": [
@@ -1242,6 +1242,125 @@
    "id": "seed:tahuna",
    "kind": "polity",
    "name": "Tahuna",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:kaidipang-besar",
+   "kind": "polity",
+   "name": "Kaidipang Besar",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:kendahe-tahuna",
+   "kind": "polity",
+   "name": "Kendahe-Tahuna",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:kolongan-sangihe",
+   "kind": "polity",
+   "name": "Kolongan (Sangihe)",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:limau-sangihe",
+   "kind": "polity",
+   "name": "Limau (Sangihe)",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:sawang-sangihe",
+   "kind": "polity",
+   "name": "Sawang (Sangihe)",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:bangga-sulawesi-tengah",
+   "kind": "polity",
+   "name": "Bangga (Sulawesi Tengah)",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:dolo-sulawesi-tengah",
+   "kind": "polity",
+   "name": "Dolo (Sulawesi Tengah)",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:togean",
+   "kind": "polity",
+   "name": "Togean",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:bangkala",
+   "kind": "polity",
+   "name": "Bangkala",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:bantaeng",
+   "kind": "polity",
+   "name": "Bantaeng",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:binamu",
+   "kind": "polity",
+   "name": "Binamu",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:laikang",
+   "kind": "polity",
+   "name": "Laikang",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:nepo-barru",
+   "kind": "polity",
+   "name": "Nepo (Barru)",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:sanrobone",
+   "kind": "polity",
+   "name": "Sanrobone",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:tellu-limpoe-sinjai",
+   "kind": "polity",
+   "name": "Tellu Limpoe (Sinjai)",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:mekongga",
+   "kind": "polity",
+   "name": "Mekongga",
+   "variants": [],
+   "region": "sulawesi"
+  },
+  {
+   "id": "seed:moronene",
+   "kind": "polity",
+   "name": "Moronene",
    "variants": [],
    "region": "sulawesi"
   },

@@ -34,8 +34,8 @@ Tanggal: 2026-12-24. Kandidat diperiksa: 39. Gowa sudah diproses di R1-05; tahun
 | Gorontalo (`pol:gorontalo`) | `kingdom` | 1385 | 1889 | `confirmed` | damis, sejarah-sulut |
 | Limboto (`pol:limboto`) | `kingdom` | 1330 | 1889 | `confirmed` | damis, sejarah-sulut |
 | Suwawa (`pol:suwawa`) | `kingdom` | 1301–1400 | 1889 | `confirmed` | umar, damis, sejarah-sulut |
-| Bolango (`pol:bolango`) | `kingdom` | 1557 | – | `confirmed` | umar, hasanuddin-bolango, taniputera |
-| Bolaang Mongondow (`pol:bolaang-mongondow`) | `kingdom` | – | 1950 | `confirmed` | podomi, dunnebier, henley93 |
+| Bolango (`pol:bolango`) | `kingdom` | 1557–1673 | 1959 | `confirmed` | umar, hasanuddin-bolango, taniputera, uu29, pn-kotamobagu |
+| Bolaang Mongondow (`pol:bolaang-mongondow`) | `kingdom` | – | 1950–1959 | `confirmed` | podomi, dunnebier, henley93, pn-kotamobagu, uu29 |
 | Siau (`pol:siau`) | `kingdom` | 1510 | – | `confirmed` | henley93, pareda |
 | Tagulandang (`pol:tagulandang`) | `kingdom` | 1570 | – | `confirmed` | lapian, pareda |
 | Banggai (`pol:banggai`) | `kingdom` | – | 1950–1959 | `confirmed` | dormeier, uu29, velthoen |
@@ -83,6 +83,6 @@ Pada putaran pertama, sebagian besar sumber hanya dibaca lewat kutipan hasil pen
 - **Dibuka eksekutor, dan bagian yang dikutip dicocokkan:** UU 29/1959, Zainal Abidin, Druce (teks OCR), Rahmada dan Patahuddin, artikel Buton UNJ, Nadjamuddin dkk., Caldwell dan Wellen, Velthoen, Henley 1993, Lapian, Henley dan Caldwell, Sejarah Enrekang, Rosdin, Sema dkk., Asliah Zainal, Suciati dkk., Damis, Podomi (Bab I), Pareda, Nourse, Hadrayani dan Karim, Umar, Hasanuddin, Dormeier, Sejarah Kebangkitan Nasional (halaman 31 penampil), laman Pemerintah Kota Palu.
 - **Hanya abstrak:** Bulbeck dan Fatma. Untuk Fatma, auditor membaca naskah lengkapnya (hlm. 71).
 - **Isi yang dikutip hanya diverifikasi auditor:** Poelinggomang (hlm. 12, 47, 186, dan 211). Eksekutor hanya bisa membuka pengantarnya.
-- **Dibuka kemudian (25 Des 2026):** Dunnebier. Salinan sebelumnya terpotong; setelah utuh, kutipannya dicocokkan dan catatannya diperhalus.
+- **Dibuka kemudian (25 Des 2026):** Dunnebier. Kutipannya dicocokkan dan catatannya diperhalus. Berkasnya ternyata masih terpotong di ujung: 55 halaman (sampai hlm. 273 yang dikutip) terbaca, tetapi penanda akhir PDF tidak ada dan unduhan lanjutannya gagal (404).
 - Tahun mulai sebelum abad ke-17 umumnya berasal dari tradisi atau hitungan mundur, bukan dokumen sezaman.
 - Tahun akhir 1959 adalah akhir swapraja menurut hukum, bukan akhir kemerdekaan atau akhir dinasti.

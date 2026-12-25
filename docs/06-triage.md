@@ -46,18 +46,25 @@ Agen menjalankan alat, lalu hanya membaca teks hasilnya. Agen tidak membuka PDF 
 
 1. **Tempat.** PDF dan teks hasil uraian disimpan di `../sumber/`, di luar repo, karena repo ini publik dan banyak sumber berhak cipta.
    Yang masuk repo hanya sitasi, locator, dan catatan.
-2. **Berkas lokal dulu.** Periksa keberadaan, ukuran, dan keutuhannya (PDF terbuka dan punya halaman). Berkas utuh tidak diunduh ulang;
-   berkas terpotong dilanjutkan unduhannya.
+2. **Berkas lokal dulu.** Periksa keberadaan, ukuran, dan keutuhannya. Utuh berarti: penanda akhir PDF (`%%EOF`) ada, struktur tidak perlu
+   diperbaiki saat dibuka, dan ukurannya sama dengan di server bila server menyebutnya. Bisa dibuka saja belum cukup. Berkas utuh tidak
+   diunduh ulang; berkas terpotong dilanjutkan unduhannya.
 3. **Urai seperlunya.** Hanya halaman yang relevan, paling banyak 50 halaman per panggilan, disimpan satu berkas markdown per halaman. Halaman
-   yang sudah terurai tidak diulang.
+   yang sudah terurai tidak diulang, kecuali berkasnya berubah: hasil lama, termasuk status "kosong", dibuang dan diurai lagi. Di berkas
+   yang tidak utuh, halaman tanpa teks dicatat gagal, bukan kosong.
 4. **Urutan alat.** PyMuPDF untuk PDF digital. Halaman yang kosong atau rusak karena pindaian memakai Firecrawl dengan batas halaman; perkirakan
    kreditnya sebelum dijalankan dan laporkan pemakaiannya. Exa hanya untuk menemukan dan membaca cepat, bukan bukti sitasi.
    Docling baru dipasang bila ada sumber yang tidak terbaca dengan keduanya.
 5. **Batas.** Penguraian 60 detik per panggilan; unduhan 120 detik dan 150 MB. Bila terlewati: hentikan, simpan yang sudah jadi, lanjutkan dari sana.
 6. **Lapor.** Laporan wilayah menyebut sumber yang gagal dibuka atau hanya terbaca sebagian: jumlah halaman, halaman yang gagal, dan sebabnya.
-   Klaim yang bergantung padanya masuk `gaps` atau ditulis di `note`. `docs/audit/` tetap hanya untuk auditor.
+   Klaim yang bergantung padanya tidak diisikan (kolomnya `null` dan masuk `gaps`), atau diisi dengan keterangan di `note`.
+   `docs/audit/` tetap hanya untuk auditor.
+7. **Arti "dibuka".** Bagian yang dikutip dibaca di dokumennya sendiri: PDF, laman web resminya, atau OCR pihak ketiga dari dokumen yang sama.
+   Untuk OCR dan laman web, tulis di laporan; nomor halaman dari OCR belum pasti sampai dicocokkan. Cuplikan hasil pencarian bukan "dibuka".
+   Bila klaim tidak ditemukan di teks hasil uraian, lihat gambar halamannya dulu karena lapisan teks bisa hilang sebagian.
 
-Perintahnya: `python urai.py unduh|urai|cari|status` di folder `../sumber/`, memakai venv folder itu. Alat ini bukan dependensi proyek.
+Perintahnya: `python urai.py unduh|urai|cari|status` di folder `../sumber/`, memakai venv folder itu. Alat ini bukan dependensi proyek dan
+tidak ada di repo; klon baru boleh memakai alat lain selama aturan di atas dipenuhi.
 
 ## Laporan per wilayah
 `docs/triage/<wilayah>.md`: jumlah per keputusan, tabel kandidat (id, nama, keputusan, alasan, sumber), kandidat yang belum bisa

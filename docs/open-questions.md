@@ -38,5 +38,4 @@
 - ~~Q-16 Benih baru Sulawesi, Sangir, dan Talaud.~~ **Terjawab (pemilik, 24 Des 2026): D-16.**
 - ~~Q-17 Nama model auditor di header audit lama.~~ **Terjawab (pemilik, 24 Des 2026): D-16, butir 4.**
 - ~~Q-18 Benih baru Kalimantan.~~ **Terjawab (pemilik, 25 Des 2026): D-18.**
-- Q-19 (R2-05) 17 usulan benih baru di `docs/triage/sulawesi-2.md`: Sulawesi Utara 5, Tengah 3, Selatan 7, Tenggara 2. Usul eksekutor: setuju.
-  Belum ditambahkan; tidak menghambat audit.
+- ~~Q-19 Benih baru Sulawesi putaran ketiga.~~ **Terjawab (pemilik, 26 Des 2026): D-19.**

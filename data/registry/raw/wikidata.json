@@ -15,9 +15,9 @@
   "license": "CC0",
   "counts": {
    "class": 207,
-   "name": 967,
-   "excluded": 52,
-   "items": 1124
+   "name": 1004,
+   "excluded": 53,
+   "items": 1160
   }
  },
  "items": [
@@ -1197,6 +1197,36 @@
    ]
   },
   {
+   "qid": "Q11066",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bangkalan",
+    "id": "Bangkalan"
+   },
+   "aliases": {
+    "en": [
+     "Bangkalan Regency"
+    ],
+    "id": [
+     "Kab. Bangkalan",
+     "Kabupaten Bangkalan"
+    ]
+   },
+   "p31": [
+    "Q3191695"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    112.74613156886613,
+    -7.029193591228091
+   ],
+   "found_by": [
+    "name:seed:bangkala"
+   ]
+  },
+  {
    "qid": "Q11084",
    "redirected_from": [],
    "labels": {
@@ -2220,6 +2250,41 @@
    ]
   },
   {
+   "qid": "Q14590",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bantaeng",
+    "id": "Bantaeng"
+   },
+   "aliases": {
+    "en": [
+     "Kabupaten Bantaeng",
+     "Bonthein",
+     "Bantaeng Regency"
+    ],
+    "id": [
+     "Kab. Bantaeng",
+     "Bantaeng, Sulawesi Selatan",
+     "Kabupaten Bantaeng",
+     "Daerah Tingkat II Bantaeng"
+    ]
+   },
+   "p31": [
+    "Q12479774",
+    "Q3191695"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.933,
+    -5.53333
+   ],
+   "found_by": [
+    "name:seed:bantaeng"
+   ]
+  },
+  {
    "qid": "Q14593",
    "redirected_from": [],
    "labels": {
@@ -3149,6 +3214,7 @@
     34.98333333
    ],
    "found_by": [
+    "candidate",
     "name:seed:kusan"
    ]
   },
@@ -5530,6 +5596,29 @@
    ]
   },
   {
+   "qid": "Q642581",
+   "redirected_from": [],
+   "labels": {
+    "en": "Moronene",
+    "id": "Bahasa Moronene"
+   },
+   "aliases": {
+    "en": [
+     "Moronene language"
+    ]
+   },
+   "p31": [
+    "Q1288568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:moronene"
+   ]
+  },
+  {
    "qid": "Q643129",
    "redirected_from": [],
    "labels": {
@@ -7252,6 +7341,43 @@
    ]
   },
   {
+   "qid": "Q1499683",
+   "redirected_from": [],
+   "labels": {
+    "en": "Togian Islands",
+    "id": "Kepulauan Togean"
+   },
+   "aliases": {
+    "en": [
+     "Togian Archipelago",
+     "Togean Archipelago",
+     "Togean Islands",
+     "Kepulauan Togian",
+     "Schildpad-eilanden",
+     "Tegion Islands",
+     "Togian-eilanden"
+    ],
+    "id": [
+     "Kepulauan Togian",
+     "Pulau Pulau Togian",
+     "Pulau-pulau Penju"
+    ]
+   },
+   "p31": [
+    "Q33837"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    122,
+    -0.33333333333333
+   ],
+   "found_by": [
+    "name:seed:togean"
+   ]
+  },
+  {
    "qid": "Q1574992",
    "redirected_from": [],
    "labels": {
@@ -8188,6 +8314,32 @@
    ],
    "found_by": [
     "name:seed:salawati"
+   ]
+  },
+  {
+   "qid": "Q2300117",
+   "redirected_from": [],
+   "labels": {
+    "en": "Togian babirusa",
+    "id": "Babirusa Togian"
+   },
+   "aliases": {
+    "en": [
+     "Babyrousa togeanensis"
+    ],
+    "id": [
+     "Babyrousa togeanensis"
+    ]
+   },
+   "p31": [
+    "Q16521"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:togean"
    ]
   },
   {
@@ -9739,6 +9891,32 @@
    ]
   },
   {
+   "qid": "Q3304827",
+   "redirected_from": [],
+   "labels": {
+    "en": "Mekongga people",
+    "id": "Mekongga"
+   },
+   "aliases": {
+    "id": [
+     "Tolaki",
+     "Wiwirano",
+     "Suku Mekongga"
+    ]
+   },
+   "p31": [
+    "Q1945590",
+    "Q83828"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:mekongga"
+   ]
+  },
+  {
    "qid": "Q3305537",
    "redirected_from": [],
    "labels": {
@@ -10750,6 +10928,36 @@
    ]
   },
   {
+   "qid": "Q4193853",
+   "redirected_from": [],
+   "labels": {
+    "en": "Binamu",
+    "id": "Binamu"
+   },
+   "aliases": {
+    "en": [
+     "Binamu District"
+    ],
+    "id": [
+     "Binamu, Jeneponto",
+     "Kecamatan Binamu"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.74722222222,
+    -5.6391666666667
+   ],
+   "found_by": [
+    "name:seed:binamu"
+   ]
+  },
+  {
    "qid": "Q4194093",
    "redirected_from": [],
    "labels": {
@@ -10779,6 +10987,36 @@
    ],
    "found_by": [
     "name:seed:dompu"
+   ]
+  },
+  {
+   "qid": "Q4194179",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bangkala",
+    "id": "Bangkala"
+   },
+   "aliases": {
+    "en": [
+     "Bangkala District"
+    ],
+    "id": [
+     "Bangkala, Jeneponto",
+     "Kecamatan Bangkala"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.57638888889,
+    -5.5166666666667
+   ],
+   "found_by": [
+    "name:seed:bangkala"
    ]
   },
   {
@@ -11706,6 +11944,41 @@
    ]
   },
   {
+   "qid": "Q4199226",
+   "redirected_from": [],
+   "labels": {
+    "en": "Togean",
+    "id": "Togean"
+   },
+   "aliases": {
+    "en": [
+     "Togian",
+     "Togean District"
+    ],
+    "id": [
+     "Togean, Tojo Una Una",
+     "Kecamatan Togean",
+     "Togian",
+     "Togian, Tojo Una-una",
+     "Togian, Poso",
+     "Togean, Tojo Una-Una"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    121.97573797103571,
+    -0.4019066136695538
+   ],
+   "found_by": [
+    "name:seed:togean"
+   ]
+  },
+  {
    "qid": "Q4199314",
    "redirected_from": [],
    "labels": {
@@ -12245,6 +12518,37 @@
    ],
    "found_by": [
     "name:seed:kubu"
+   ]
+  },
+  {
+   "qid": "Q4250341",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bantaeng",
+    "id": "Bantaeng"
+   },
+   "aliases": {
+    "en": [
+     "Bantaeng District"
+    ],
+    "id": [
+     "Bantaeng, Bantaeng",
+     "Kecamatan Bantaeng"
+    ]
+   },
+   "p31": [
+    "Q3147563",
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.932609,
+    -5.5428215
+   ],
+   "found_by": [
+    "name:seed:bantaeng"
    ]
   },
   {
@@ -13772,6 +14076,37 @@
    ]
   },
   {
+   "qid": "Q7107313",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bangkalan",
+    "id": "Bangkalan"
+   },
+   "aliases": {
+    "en": [
+     "Bangkalan District"
+    ],
+    "id": [
+     "Bangkalan, Bangkalan",
+     "Kecamatan Bangkalan"
+    ]
+   },
+   "p31": [
+    "Q3147563",
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    112.75193,
+    -7.025313
+   ],
+   "found_by": [
+    "name:seed:bangkala"
+   ]
+  },
+  {
    "qid": "Q7144242",
    "redirected_from": [],
    "labels": {
@@ -15293,6 +15628,61 @@
    ]
   },
   {
+   "qid": "Q12474205",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bangkala",
+    "id": "Bangkala"
+   },
+   "aliases": {
+    "id": [
+     "Kelurahan Bangkala",
+     "Bangkala, Maiwa, Enrekang"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.86015033955525,
+    -3.745623960700792
+   ],
+   "found_by": [
+    "name:seed:bangkala"
+   ]
+  },
+  {
+   "qid": "Q12474208",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bangkala",
+    "id": "Bangkala"
+   },
+   "aliases": {
+    "id": [
+     "Bangkala, Manggala, Makassar",
+     "Kelurahan Bangkala",
+     "Bangkala"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.47452492448987,
+    -5.170964245825174
+   ],
+   "found_by": [
+    "name:seed:bangkala"
+   ]
+  },
+  {
    "qid": "Q12474557",
    "redirected_from": [],
    "labels": {
@@ -16214,7 +16604,8 @@
    "coord": null,
    "found_by": [
     "candidate",
-    "class"
+    "class",
+    "name:seed:bangkala"
    ]
   },
   {
@@ -16234,6 +16625,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:batulicin"
    ]
   },
@@ -16309,6 +16701,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:cantung"
    ]
   },
@@ -17054,6 +17447,32 @@
    ]
   },
   {
+   "qid": "Q12493497",
+   "redirected_from": [],
+   "labels": {
+    "en": "Laikang",
+    "id": "Laikang"
+   },
+   "aliases": {
+    "id": [
+     "Laikang, Laikang, Takalar",
+     "Desa Laikang",
+     "Laikang, Mangarabombang, Takalar",
+     "Laikang, Mangara Bombang, Takalar"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:laikang"
+   ]
+  },
+  {
    "qid": "Q12493905",
    "redirected_from": [],
    "labels": {
@@ -17186,6 +17605,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:manunggul"
    ]
   },
@@ -17862,6 +18282,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:sabamban"
    ]
   },
@@ -20830,6 +21251,22 @@
    ]
   },
   {
+   "qid": "Q16187696",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Mekongga"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:mekongga"
+   ]
+  },
+  {
    "qid": "Q16187700",
    "redirected_from": [],
    "labels": {
@@ -20867,6 +21304,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:kusan"
    ]
   },
@@ -20989,6 +21427,30 @@
    "coord": null,
    "found_by": [
     "name:seed:johor"
+   ]
+  },
+  {
+   "qid": "Q16674428",
+   "redirected_from": [],
+   "labels": {
+    "id": "Suku Moronene"
+   },
+   "aliases": {
+    "id": [
+     "Moronene"
+    ]
+   },
+   "p31": [
+    "Q1945590",
+    "Q41710",
+    "Q83828"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:moronene"
    ]
   },
   {
@@ -21280,6 +21742,28 @@
    ]
   },
   {
+   "qid": "Q19646273",
+   "redirected_from": [],
+   "labels": {
+    "en": "Mekongga Mountains",
+    "id": "Pegunungan Mekongga"
+   },
+   "aliases": {},
+   "p31": [
+    "Q46831"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    121.298,
+    -3.69083
+   ],
+   "found_by": [
+    "name:seed:mekongga"
+   ]
+  },
+  {
    "qid": "Q19724172",
    "redirected_from": [],
    "labels": {
@@ -21455,6 +21939,33 @@
    "found_by": [
     "candidate",
     "class"
+   ]
+  },
+  {
+   "qid": "Q19728211",
+   "redirected_from": [],
+   "labels": {
+    "en": "Laikang",
+    "id": "Laikang"
+   },
+   "aliases": {
+    "id": [
+     "Laikang, Kajang, Bulukumba",
+     "Kelurahan Laikang"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    120.38756572672175,
+    -5.349638163220745
+   ],
+   "found_by": [
+    "name:seed:laikang"
    ]
   },
   {
@@ -21768,6 +22279,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:selimbau"
    ]
   },
@@ -21984,6 +22496,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:sampanahan"
    ]
   },
@@ -22424,6 +22937,30 @@
    "coord": null,
    "found_by": [
     "name:seed:amabi"
+   ]
+  },
+  {
+   "qid": "Q23009870",
+   "redirected_from": [],
+   "labels": {
+    "en": "cousin",
+    "id": "sepupu"
+   },
+   "aliases": {
+    "en": [
+     "cuz",
+     "cuzzy"
+    ]
+   },
+   "p31": [
+    "Q171318"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:binamu"
    ]
   },
   {
@@ -23117,6 +23654,37 @@
    ],
    "found_by": [
     "name:seed:salawati"
+   ]
+  },
+  {
+   "qid": "Q24827958",
+   "redirected_from": [],
+   "labels": {
+    "en": "Togean Island",
+    "id": "Pulau Togean"
+   },
+   "aliases": {
+    "en": [
+     "Togean"
+    ],
+    "id": [
+     "Pulau Togian",
+     "Togean",
+     "Pulau Togean"
+    ]
+   },
+   "p31": [
+    "Q23442"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    121.9625,
+    -0.388611
+   ],
+   "found_by": [
+    "name:seed:togean"
    ]
   },
   {
@@ -23947,6 +24515,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:jongkong"
    ]
   },
@@ -24359,6 +24928,28 @@
    ],
    "found_by": [
     "name:seed:pajang"
+   ]
+  },
+  {
+   "qid": "Q25819528",
+   "redirected_from": [],
+   "labels": {
+    "id": "Mekongga"
+   },
+   "aliases": {
+    "id": [
+     "bahasa Mekongga"
+    ]
+   },
+   "p31": [
+    "Q34770"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:mekongga"
    ]
   },
   {
@@ -25230,6 +25821,68 @@
    "coord": null,
    "found_by": [
     "name:seed:langkat"
+   ]
+  },
+  {
+   "qid": "Q26272117",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sanrobone",
+    "id": "Sanrobone"
+   },
+   "aliases": {
+    "en": [
+     "Sanrobone District"
+    ],
+    "id": [
+     "Sanrobone, Takalar",
+     "Kecamatan Sanrobone"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.39078371060621,
+    -5.429386361339933
+   ],
+   "found_by": [
+    "name:seed:sanrobone"
+   ]
+  },
+  {
+   "qid": "Q26272140",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sanrobone",
+    "id": "Sanrobone"
+   },
+   "aliases": {
+    "en": [
+     "Sanro Bone"
+    ],
+    "id": [
+     "Sanrobone, Sanrobone, Takalar",
+     "Sanro Bone, Sanrobone, Takalar",
+     "Desa Sanro Bone",
+     "Desa Sanrobone"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.39172344492123,
+    -5.431413838645623
+   ],
+   "found_by": [
+    "name:seed:sanrobone"
    ]
   },
   {
@@ -26204,31 +26857,6 @@
    "coord": null,
    "found_by": [
     "name:seed:amabi"
-   ]
-  },
-  {
-   "qid": "Q55474743",
-   "redirected_from": [],
-   "labels": {
-    "en": "Līdaku Street"
-   },
-   "aliases": {
-    "en": [
-     "Līdaku iela"
-    ]
-   },
-   "p31": [
-    "Q79007"
-   ],
-   "is_polity_class": false,
-   "start": null,
-   "end": null,
-   "coord": [
-    23.62056053265,
-    56.960991214057
-   ],
-   "found_by": [
-    "name:seed:lidak"
    ]
   },
   {
@@ -27579,6 +28207,39 @@
    ]
   },
   {
+   "qid": "Q65213986",
+   "redirected_from": [],
+   "labels": {
+    "en": "Regional House of Representatives of Bantaeng Regency",
+    "id": "Dewan Perwakilan Rakyat Daerah Kabupaten Bantaeng"
+   },
+   "aliases": {
+    "en": [
+     "Bantaeng Regency Regional House of Representatives",
+     "Bantaeng Regional House of Representatives",
+     "Regional House of Representatives of Bantaeng",
+     "House of Representatives of Bantaeng Regency",
+     "Bantaeng Regency Council",
+     "Bantaeng Regency Regional People's Representative Council",
+     "Bantaeng Regency Regional Legislative Council"
+    ],
+    "id": [
+     "DPRD Kabupaten Bantaeng",
+     "DPRD Bantaeng"
+    ]
+   },
+   "p31": [
+    "Q19751615"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:bantaeng"
+   ]
+  },
+  {
    "qid": "Q65213988",
    "redirected_from": [],
    "labels": {
@@ -27797,6 +28458,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:jongkong"
    ]
   },
@@ -27974,6 +28636,25 @@
    "found_by": [
     "candidate",
     "name:seed:sanggau"
+   ]
+  },
+  {
+   "qid": "Q96695923",
+   "redirected_from": [],
+   "labels": {
+    "en": "Binamulia Hukum",
+    "id": "Binamulia Hukum"
+   },
+   "aliases": {},
+   "p31": [
+    "Q5633421"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:binamu"
    ]
   },
   {
@@ -28207,6 +28888,35 @@
    "found_by": [
     "candidate",
     "class"
+   ]
+  },
+  {
+   "qid": "Q97238275",
+   "redirected_from": [],
+   "labels": {
+    "en": "Laikang",
+    "id": "Laikang"
+   },
+   "aliases": {
+    "id": [
+     "Kelurahan Laikang",
+     "Laikang, Biringkanaya, Makassar",
+     "Laikang, Biring Kanaya, Makassar",
+     "Laikang"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.53153942090208,
+    -5.101200364296482
+   ],
+   "found_by": [
+    "name:seed:laikang"
    ]
   },
   {
@@ -28598,6 +29308,31 @@
    ]
   },
   {
+   "qid": "Q106676637",
+   "redirected_from": [],
+   "labels": {
+    "en": "Līdaku Street"
+   },
+   "aliases": {
+    "en": [
+     "Līdaku iela"
+    ]
+   },
+   "p31": [
+    "Q79007"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    24.06372,
+    56.92591
+   ],
+   "found_by": [
+    "name:seed:lidak"
+   ]
+  },
+  {
    "qid": "Q106840639",
    "redirected_from": [],
    "labels": {
@@ -28669,6 +29404,24 @@
    "coord": null,
    "found_by": [
     "name:seed:berau"
+   ]
+  },
+  {
+   "qid": "Q107668121",
+   "redirected_from": [],
+   "labels": {
+    "en": "Laikangbam"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:laikang"
    ]
   },
   {
@@ -28871,6 +29624,38 @@
    ]
   },
   {
+   "qid": "Q109440981",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Binamu"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:binamu"
+   ]
+  },
+  {
+   "qid": "Q109440983",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Bangkala"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:bangkala"
+   ]
+  },
+  {
    "qid": "Q109442112",
    "redirected_from": [],
    "labels": {
@@ -28977,6 +29762,22 @@
    "coord": null,
    "found_by": [
     "name:seed:gorontalo"
+   ]
+  },
+  {
+   "qid": "Q109563695",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Bantaeng"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:bantaeng"
    ]
   },
   {
@@ -29301,6 +30102,32 @@
    ]
   },
   {
+   "qid": "Q115372964",
+   "redirected_from": [],
+   "labels": {
+    "en": "Pontianak Island",
+    "id": "Pulau Pontianak"
+   },
+   "aliases": {
+    "id": [
+     "Pontianak"
+    ]
+   },
+   "p31": [
+    "Q207524"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    104.0915417,
+    0.963425
+   ],
+   "found_by": [
+    "name:seed:pontianak"
+   ]
+  },
+  {
    "qid": "Q115373760",
    "redirected_from": [],
    "labels": {
@@ -29324,32 +30151,6 @@
    ],
    "found_by": [
     "name:seed:sanggar"
-   ]
-  },
-  {
-   "qid": "Q115404454",
-   "redirected_from": [],
-   "labels": {
-    "en": "Pontianak Island",
-    "id": "Pulau Pontianak"
-   },
-   "aliases": {
-    "id": [
-     "Pontianak"
-    ]
-   },
-   "p31": [
-    "Q207524"
-   ],
-   "is_polity_class": false,
-   "start": null,
-   "end": null,
-   "coord": [
-    121.9236111,
-    -0.4905556
-   ],
-   "found_by": [
-    "name:seed:pontianak"
    ]
   },
   {
@@ -29644,6 +30445,33 @@
    ]
   },
   {
+   "qid": "Q121079639",
+   "redirected_from": [],
+   "labels": {
+    "en": "Laikang",
+    "id": "Laikang"
+   },
+   "aliases": {
+    "en": [
+     "Laikang District"
+    ],
+    "id": [
+     "Laikang, Takalar",
+     "Kecamatan Laikang"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:laikang"
+   ]
+  },
+  {
    "qid": "Q121535142",
    "redirected_from": [],
    "labels": {
@@ -29857,6 +30685,33 @@
    ]
   },
   {
+   "qid": "Q125233381",
+   "redirected_from": [],
+   "labels": {
+    "en": "MTs Laikang",
+    "id": "MTs Laikang"
+   },
+   "aliases": {
+    "id": [
+     "Laikang"
+    ]
+   },
+   "p31": [
+    "Q12496021",
+    "Q423208"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.4494,
+    -5.5023
+   ],
+   "found_by": [
+    "name:seed:laikang"
+   ]
+  },
+  {
    "qid": "Q125659289",
    "redirected_from": [],
    "labels": {
@@ -29921,6 +30776,22 @@
    ]
   },
   {
+   "qid": "Q126453586",
+   "redirected_from": [],
+   "labels": {
+    "id": "Bangkala"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:bangkala"
+   ]
+  },
+  {
    "qid": "Q126540340",
    "redirected_from": [],
    "labels": {
@@ -29940,6 +30811,28 @@
    ],
    "found_by": [
     "name:seed:barru"
+   ]
+  },
+  {
+   "qid": "Q126595914",
+   "redirected_from": [],
+   "labels": {
+    "de": "Binamühl"
+   },
+   "aliases": {},
+   "p31": [
+    "Q1138414",
+    "Q253019"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    12.57287,
+    48.43125
+   ],
+   "found_by": [
+    "name:seed:binamu"
    ]
   },
   {
@@ -30102,6 +30995,30 @@
    "coord": null,
    "found_by": [
     "name:seed:tidore"
+   ]
+  },
+  {
+   "qid": "Q130464720",
+   "redirected_from": [],
+   "labels": {
+    "en": "Bantaeng Primary Tax Office",
+    "id": "Kantor Pelayanan Pajak Pratama Bantaeng"
+   },
+   "aliases": {
+    "id": [
+     "KPP Pratama Bantaeng",
+     "Kantor Pelayanan Pajak Pratama Bantaeng"
+    ]
+   },
+   "p31": [
+    "Q138611610"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:bantaeng"
    ]
   },
   {
@@ -30485,6 +31402,29 @@
    ]
   },
   {
+   "qid": "Q137508528",
+   "redirected_from": [],
+   "labels": {
+    "en": "Port of Bantaeng",
+    "id": "Pelabuhan Bantaeng"
+   },
+   "aliases": {
+    "en": [
+     "Bantaeng Port"
+    ]
+   },
+   "p31": [
+    "Q44782"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:bantaeng"
+   ]
+  },
+  {
    "qid": "Q137525542",
    "redirected_from": [],
    "labels": {
@@ -30795,6 +31735,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:heshun"
    ]
   },

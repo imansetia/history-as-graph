@@ -372,7 +372,7 @@
    ],
    "gaps": [],
    "notes": "Berbeda dari Kutai Martadipura (kerajaan Mulawarman, sejak abad ke-4, pusat di Muara Kaman), yang ditaklukkan Kutai Kertanegara pada abad ke-17. Edisi Salasila Kutai di repositori Kemendikdasmen (repositori.kemendikdasmen.go.id/24531) belum terbaca; periksa untuk tahun berdiri di Tingkat 2. Angka masa pemerintahan di Murjani tidak konsisten (Aji Muhammad Idris 1732-1739 di hlm. 17, 1735-1778 di hlm. 26).",
-   "audited": "2026-12-24"
+   "audited": "2026-12-25"
   },
   {
    "id": "pol:gowa",
@@ -3043,7 +3043,7 @@
      "id": "src:druce",
      "citation": "Stephen C. Druce, The Lands West of the Lakes: A History of the Ajattappareng Kingdoms of South Sulawesi 1200 to 1600 CE, KITLV Press, 2009 (akses terbuka).",
      "url": "https://archive.org/details/oapen-20.500.12657-34651",
-     "locator": "Bab I, pengantar",
+     "locator": "Hlm. 1 dan 23-24 (PDF 20 dan 42-43)",
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
@@ -3070,7 +3070,7 @@
     "start"
    ],
    "notes": "Druce: salah satu dari lima kerajaan Ajattappareng; kerajaan dataran rendah Sulawesi Selatan secara umum muncul sekitar 1300, tetapi tahun untuk polity ini tidak disebut.",
-   "audited": "2026-12-24"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:rappang",
@@ -3110,7 +3110,7 @@
      "id": "src:druce",
      "citation": "Stephen C. Druce, The Lands West of the Lakes: A History of the Ajattappareng Kingdoms of South Sulawesi 1200 to 1600 CE, KITLV Press, 2009 (akses terbuka).",
      "url": "https://archive.org/details/oapen-20.500.12657-34651",
-     "locator": "Bab I, pengantar",
+     "locator": "Hlm. 1 dan 23-24 (PDF 20 dan 42-43)",
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
@@ -3137,7 +3137,7 @@
     "start"
    ],
    "notes": "Druce: salah satu dari lima kerajaan Ajattappareng; kerajaan dataran rendah Sulawesi Selatan secara umum muncul sekitar 1300, tetapi tahun untuk polity ini tidak disebut.",
-   "audited": "2026-12-24"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:suppa",
@@ -3177,7 +3177,7 @@
      "id": "src:druce",
      "citation": "Stephen C. Druce, The Lands West of the Lakes: A History of the Ajattappareng Kingdoms of South Sulawesi 1200 to 1600 CE, KITLV Press, 2009 (akses terbuka).",
      "url": "https://archive.org/details/oapen-20.500.12657-34651",
-     "locator": "Bab I, pengantar",
+     "locator": "Hlm. 1 dan 23-24 (PDF 20 dan 42-43)",
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
@@ -3204,7 +3204,7 @@
     "start"
    ],
    "notes": "Druce: salah satu dari lima kerajaan Ajattappareng; kerajaan dataran rendah Sulawesi Selatan secara umum muncul sekitar 1300, tetapi tahun untuk polity ini tidak disebut.",
-   "audited": "2026-12-24"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:enrekang",
@@ -3527,7 +3527,7 @@
      "id": "src:druce",
      "citation": "Stephen C. Druce, The Lands West of the Lakes: A History of the Ajattappareng Kingdoms of South Sulawesi 1200 to 1600 CE, KITLV Press, 2009 (akses terbuka).",
      "url": "https://archive.org/details/oapen-20.500.12657-34651",
-     "locator": "Bab I, pembahasan Lima Massenrempulu",
+     "locator": "Hlm. 24 (PDF 43)",
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
@@ -3540,7 +3540,7 @@
     "start"
    ],
    "notes": "Sejarah Enrekang menyebut akhir abad ke-18, tetapi Druce menyebut Kassaq sebagai anggota konfederasi Massenrempulu dalam pembahasan tentang masa sebelum 1600. Karena bertentangan, tahun mulai dikosongkan.",
-   "audited": "2026-12-24"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:duri",
@@ -4082,7 +4082,7 @@
      "id": "src:umar",
      "citation": "Fatmah A.R. Umar, \"Cerminan Kehidupan Sosial Budaya Masyarakat Suwawa dalam Bingkai Tradisi dan Modernitas\", Jambura Journal of Linguistics and Literature 1(1), 2020.",
      "url": "https://doi.org/10.37905/jjll.v1i1.6918",
-     "locator": "Bagian sejarah Suwawa",
+     "locator": "Hlm. 26 (PDF 4)",
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
@@ -4122,7 +4122,7 @@
    ],
    "gaps": [],
    "notes": null,
-   "audited": "2026-12-24"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:bolango",
@@ -4148,12 +4148,18 @@
    "evidence_status": "confirmed",
    "start": {
     "earliest": 1557,
-    "latest": 1557,
-    "precision": "year",
+    "latest": 1673,
+    "precision": "range",
     "source": "src:umar",
-    "note": "Umar: sekitar 1557."
+    "note": "Umar: sekitar 1557. Hasanuddin: kelompok Bolango diberi wilayah di Tapa pada 1670 (PDF 3) atau 1673 (PDF 6), lalu berkembang menjadi kerajaan."
    },
-   "end": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959 membubarkan semua swapraja di Provinsi Sulawesi secara hukum pada 4 Juli 1959. Undang-undang itu tidak menyebut Bolaang Uki; Pengadilan Negeri Kotamobagu menyebut swapraja ini di antara yang hapus pada tanggal itu."
+   },
    "external_ids": {
     "wikidata": "Q125659289"
    },
@@ -4162,8 +4168,8 @@
      "id": "src:umar",
      "citation": "Fatmah A.R. Umar, \"Cerminan Kehidupan Sosial Budaya Masyarakat Suwawa dalam Bingkai Tradisi dan Modernitas\", Jambura Journal of Linguistics and Literature 1(1), 2020.",
      "url": "https://doi.org/10.37905/jjll.v1i1.6918",
-     "locator": "Bagian sejarah Suwawa",
-     "accessed": "2026-12-24",
+     "locator": "Hlm. 26 (PDF 4)",
+     "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
       "name",
@@ -4176,13 +4182,14 @@
      "id": "src:hasanuddin-bolango",
      "citation": "Hasanuddin, \"Bolango: Kerajaan Tradisional di Gorontalo\", Walasuji 7(1).",
      "url": "https://doi.org/10.36869/wjsb.v7i1.89",
-     "locator": "Abstrak",
-     "accessed": "2026-12-24",
+     "locator": "PDF 2, 3, 6, dan 14",
+     "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
       "name",
       "region",
-      "type"
+      "type",
+      "start"
      ]
     },
     {
@@ -4197,13 +4204,36 @@
       "region",
       "type"
      ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 4 (keputusan I.B.b); hlm. 24-25 (Pasal 17, diundangkan 4 Juli 1959)",
+     "accessed": "2026-12-26",
+     "kind": "primary",
+     "supports": [
+      "region",
+      "end"
+     ]
+    },
+    {
+     "id": "src:pn-kotamobagu",
+     "citation": "Pengadilan Negeri Kotamobagu, \"Sejarah Pengadilan\", laman resmi.",
+     "url": "https://pn-kotamobagu.go.id/sejarah-pengadilan/",
+     "locator": "Bagian Pengadilan Masa Pemerintahan Republik Indonesia",
+     "accessed": "2026-12-26",
+     "kind": "other",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
     }
    ],
-   "gaps": [
-    "end"
-   ],
-   "notes": "Hasanuddin: raja dan pembesarnya pindah dari Tapa ke Bolaang Uki pada 1862, sehingga Bolango keluar dari Limo lo Pohalaa. Taniputera mencatat garis raja Bolaang Uki yang juga pernah berpusat di Tapa dan berlanjut sampai masa Jepang. Karena itu keduanya dicatat sebagai satu polity.",
-   "audited": "2026-12-24"
+   "gaps": [],
+   "notes": "Bolango dan Bolaang Uki dicatat sebagai satu polity, tetapi buktinya terbelah. Mendukung: Hasanuddin menulis Bolaang Uki menjadi pusat politik utama Kerajaan Bolango (PDF 2, catatan 2), dan Taniputera mencatat garis raja Bolaang Uki yang juga pernah berpusat di Tapa (hlm. 380). Menentang: Hasanuddin juga menulis bahwa raja dan pembesar yang pindah dari Tapa pada 1862 membentuk kerajaan baru di Molibagu atau Bolaang Uki (PDF 2) dan bergabung dengan kerabat yang sudah ada di sana (PDF 14).",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:bolaang-mongondow",
@@ -4230,10 +4260,10 @@
    "start": null,
    "end": {
     "earliest": 1950,
-    "latest": 1950,
-    "precision": "year",
+    "latest": 1959,
+    "precision": "range",
     "source": "src:podomi",
-    "note": "Podomi: 1670-1950. UU 29/1959 hanya menyebut Daerah Bolaang Mongondow, bukan swaprajanya."
+    "note": "Podomi: 1670-1950. UU 29/1959 membubarkan semua swapraja di Provinsi Sulawesi secara hukum pada 4 Juli 1959; yang disebut namanya Daerah Bolaang Mongondow, bukan swaprajanya. Pengadilan Negeri Kotamobagu menyebut swapraja ini di antara yang hapus pada tanggal itu."
    },
    "external_ids": {
     "wikidata": "Q25459978"
@@ -4278,13 +4308,38 @@
       "region",
       "type"
      ]
+    },
+    {
+     "id": "src:pn-kotamobagu",
+     "citation": "Pengadilan Negeri Kotamobagu, \"Sejarah Pengadilan\", laman resmi.",
+     "url": "https://pn-kotamobagu.go.id/sejarah-pengadilan/",
+     "locator": "Bagian Pengadilan Masa Pemerintahan Republik Indonesia",
+     "accessed": "2026-12-26",
+     "kind": "other",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 4 (keputusan I.B.b); hlm. 24-25 (Pasal 17, diundangkan 4 Juli 1959)",
+     "accessed": "2026-12-26",
+     "kind": "primary",
+     "supports": [
+      "region",
+      "end"
+     ]
     }
    ],
    "gaps": [
     "start"
    ],
    "notes": "Tahun berdiri tidak diketahui: raja Manado sudah ada pada 1614 (Henley), Loloda Mokoagow mungkin sudah berkuasa pada 1653 atau 1655 (Dunnebier), dan Podomi memakai 1670. Semuanya penyebutan atau awal pemerintahan, bukan pendirian. Manado dan Bolaang Mongondow dicatat sebagai satu polity: Henley menyebut raja-raja Bolaang Mongondow sebagai penerus raja Manado, dan Dunnebier menganggap Loloda Mokoagow mungkin sudah tampil sebagai penguasa Manado.",
-   "audited": "2026-12-24"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:siau",
@@ -4932,7 +4987,7 @@
    ],
    "gaps": [],
    "notes": "Prasasti yupa tidak menyebut nama kerajaannya. Berbeda dari Kutai Kertanegara (pol:kutai-kertanegara), yang menaklukkannya. Sarip: Salasilah Kutai memakai nama Martapura; bentuk \"Martadipura\" baru muncul pada 1980-an.",
-   "audited": "2026-12-24"
+   "audited": "2026-12-25"
   },
   {
    "id": "pol:negara-dipa",
@@ -6042,13 +6097,7 @@
    "type": "kingdom",
    "type_notes": "Penguasanya memakai gelar sultan sejak Sultan Nata.",
    "evidence_status": "confirmed",
-   "start": {
-    "earliest": 1201,
-    "latest": 1300,
-    "precision": "century",
-    "source": "src:taniputera",
-    "note": "Taniputera dan Firmansyah: Demang Irawan memindahkan pusat kerajaan ke Sintang pada abad ke-13, menurut tradisi. Sebelumnya berpusat di Sepauk."
-   },
+   "start": null,
    "end": {
     "earliest": 1959,
     "latest": 1959,
@@ -6070,8 +6119,7 @@
      "supports": [
       "name",
       "region",
-      "type",
-      "start"
+      "type"
      ]
     },
     {
@@ -6084,8 +6132,7 @@
      "supports": [
       "name",
       "region",
-      "type",
-      "start"
+      "type"
      ]
     },
     {
@@ -6102,9 +6149,11 @@
      ]
     }
    ],
-   "gaps": [],
-   "notes": null,
-   "audited": "2026-12-24"
+   "gaps": [
+    "start"
+   ],
+   "notes": "Tahun berdiri tidak diketahui: Taniputera menduga ada kerajaan Hindu di Sepauk yang tidak diketahui kapan berdirinya (hlm. 222). Sekitar abad ke-13, menurut tradisi, Demang Irawan memindahkan pusatnya ke Senatang, yang kemudian disebut Sintang (hlm. 226; Firmansyah).",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:kotawaringin",
@@ -6202,7 +6251,7 @@
    ],
    "gaps": [],
    "notes": "Cabang Kesultanan Banjar. Hikayat Banjar menyebut Pangeran Dipati Antakusuma, putra raja Banjar, sebagai pendirinya, tanpa angka tahun.",
-   "audited": "2026-12-24"
+   "audited": "2026-12-25"
   },
   {
    "id": "pol:paser",
@@ -6369,11 +6418,11 @@
    "type_notes": null,
    "evidence_status": "confirmed",
    "start": {
-    "earliest": 1830,
+    "earliest": 1800,
     "latest": 1834,
     "precision": "range",
-    "source": "src:taniputera",
-    "note": "Taniputera: sekitar 1830, dari pecahan Berau. Risfiana dkk.: sultan pertama sejak 1834. Abstrak Risfiana dkk. menyebut perpecahan Berau pada 1800, sebelum penguasa pertamanya tercatat."
+    "source": "src:risfiana",
+    "note": "Taniputera: sekitar 1830, dari pecahan Berau. Risfiana dkk.: sultan pertama sejak 1834. Abstrak Risfiana dkk.: Berau terpecah menjadi dua kesultanan pada 1800."
    },
    "end": {
     "earliest": 1959,
@@ -6405,7 +6454,7 @@
      "id": "src:risfiana",
      "citation": "Ira Risfiana, Patahuddin, dan Bahri, \"Berau Masa Kolonialisme Belanda Abad XVIII-XX\", Attoriolong 19(2), 2021, hlm. 25-36.",
      "url": "https://ojs.unm.ac.id/Attoriolong/article/download/23688/Ira%20Risfiana",
-     "locator": "Bagian D.2.b",
+     "locator": "Abstrak; bagian D.2.b",
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
@@ -6431,7 +6480,7 @@
    ],
    "gaps": [],
    "notes": null,
-   "audited": "2026-12-24"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:sambaliung",
@@ -6451,11 +6500,11 @@
    "type_notes": null,
    "evidence_status": "confirmed",
    "start": {
-    "earliest": 1810,
+    "earliest": 1800,
     "latest": 1830,
     "precision": "range",
     "source": "src:risfiana",
-    "note": "Risfiana dkk.: Raja Alam memerintah sejak 1810. Taniputera: sejak 1830. Abstrak Risfiana dkk. menyebut perpecahan Berau pada 1800, sebelum penguasa pertamanya tercatat."
+    "note": "Risfiana dkk.: Raja Alam memerintah sejak 1810. Taniputera: sejak 1830. Abstrak Risfiana dkk.: Berau terpecah menjadi dua kesultanan pada 1800."
    },
    "end": {
     "earliest": 1959,
@@ -6472,7 +6521,7 @@
      "id": "src:risfiana",
      "citation": "Ira Risfiana, Patahuddin, dan Bahri, \"Berau Masa Kolonialisme Belanda Abad XVIII-XX\", Attoriolong 19(2), 2021, hlm. 25-36.",
      "url": "https://ojs.unm.ac.id/Attoriolong/article/download/23688/Ira%20Risfiana",
-     "locator": "Bagian D.2.b dan D.3.a",
+     "locator": "Abstrak; bagian D.2.b dan D.3.b",
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
@@ -6514,7 +6563,7 @@
    ],
    "gaps": [],
    "notes": "Semula bernama Tanjung, lalu Batu Putih; nama Sambaliung dipakai sejak 1849 (Taniputera).",
-   "audited": "2026-12-24"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:bulungan",
@@ -6641,8 +6690,8 @@
     }
    ],
    "gaps": [],
-   "notes": "Hanya satu sumber. Sumber lain menyebut beberapa polity Tidung (Sesayap, Sembakung, Sebuku); pemisahannya belum diteliti.",
-   "audited": "2026-12-24"
+   "notes": "Hanya satu sumber. Sumber lain menyebut beberapa polity Tidung (Sesayap, Sembakung, Sebuku); pemisahannya belum diteliti. Sebagian silsilah tanpa tahun di Taniputera berasal dari blog (hlm. 349-350).",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:tanah-bumbu",
@@ -6868,7 +6917,7 @@
    ],
    "gaps": [],
    "notes": "Berpusat di Mandor. Dicatat karena memerintah wilayah, bukan sekadar perusahaan tambang.",
-   "audited": "2026-12-24"
+   "audited": "2026-12-25"
   },
   {
    "id": "pol:bintauna",
@@ -6886,9 +6935,15 @@
    "scope": "core",
    "type": "kingdom",
    "type_notes": null,
-   "evidence_status": "limited",
+   "evidence_status": "confirmed",
    "start": null,
-   "end": null,
+   "end": {
+    "earliest": 1959,
+    "latest": 1959,
+    "precision": "year",
+    "source": "src:uu29",
+    "note": "UU 29/1959 membubarkan semua swapraja di Provinsi Sulawesi secara hukum pada 4 Juli 1959. Undang-undang itu tidak menyebut Bintauna; Pengadilan Negeri Kotamobagu menyebut swapraja ini di antara yang hapus pada tanggal itu."
+   },
    "external_ids": {},
    "sources": [
     {
@@ -6903,14 +6958,50 @@
       "region",
       "type"
      ]
+    },
+    {
+     "id": "src:pn-kotamobagu",
+     "citation": "Pengadilan Negeri Kotamobagu, \"Sejarah Pengadilan\", laman resmi.",
+     "url": "https://pn-kotamobagu.go.id/sejarah-pengadilan/",
+     "locator": "Bagian Pengadilan Masa Pemerintahan Republik Indonesia",
+     "accessed": "2026-12-26",
+     "kind": "other",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 4 (keputusan I.B.b); hlm. 24-25 (Pasal 17, diundangkan 4 Juli 1959)",
+     "accessed": "2026-12-26",
+     "kind": "primary",
+     "supports": [
+      "region",
+      "end"
+     ]
+    },
+    {
+     "id": "src:umar",
+     "citation": "Fatmah A.R. Umar, \"Cerminan Kehidupan Sosial Budaya Masyarakat Suwawa dalam Bingkai Tradisi dan Modernitas\", Jambura Journal of Linguistics and Literature 1(1), 2020.",
+     "url": "https://doi.org/10.37905/jjll.v1i1.6918",
+     "locator": "Hlm. 28 (PDF 6)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
     }
    ],
    "gaps": [
-    "start",
-    "end"
+    "start"
    ],
-   "notes": "Raja Pattilima dinobatkan di Ternate pada 1783; Muhamad Turadju Datunsolang memerintah 1895-1948. Hanya satu sumber.",
-   "audited": "2026-12-25"
+   "notes": "Raja Pattilima dinobatkan di Ternate pada 1783; Muhamad Turadju Datunsolang memerintah 1895-1948.",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:bolaang-itang",
@@ -6976,14 +7067,8 @@
    "scope": "core",
    "type": "kingdom",
    "type_notes": null,
-   "evidence_status": "limited",
-   "start": {
-    "earliest": 1677,
-    "latest": 1677,
-    "precision": "year",
-    "source": "src:taniputera",
-    "note": "Taniputera: raja pertama, Mauritz (Datu Binangkol Korompot), sekitar 1677."
-   },
+   "evidence_status": "confirmed",
+   "start": null,
    "end": {
     "earliest": 1911,
     "latest": 1911,
@@ -6997,21 +7082,35 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 381-382",
+     "locator": "Hlm. 381-382 dan 448",
      "accessed": "2026-12-25",
      "kind": "reference",
      "supports": [
       "name",
       "region",
       "type",
-      "start",
       "end"
+     ]
+    },
+    {
+     "id": "src:henley93",
+     "citation": "David Henley, \"A Superabundance of Centers: Ternate and the Contest for North Sulawesi\", Cakalele 4, 1993, hlm. 39-60.",
+     "url": "https://oxis.org/articles-c-j/henley-1993.pdf",
+     "locator": "PDF 11",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
      ]
     }
    ],
-   "gaps": [],
-   "notes": "Hanya satu sumber.",
-   "audited": "2026-12-25"
+   "gaps": [
+    "start"
+   ],
+   "notes": "Tahun berdiri tidak diketahui. Penguasanya sudah menyurati gubernur Spanyol di Maluku pada 1616 (Henley). Taniputera menyebut Raja Kaidipang pada 1625 (hlm. 448), padahal raja pertama dalam daftarnya baru berkuasa sekitar 1677 (hlm. 381); jadi 1677 bukan tahun awal.",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:kendahe",
@@ -7041,7 +7140,7 @@
     "latest": 1898,
     "precision": "range",
     "source": "src:taniputera",
-    "note": "Taniputera: digabung dengan Tahuna pada 1898; versi lain yang dicatatnya menyebut 1893."
+    "note": "Taniputera: digabung dengan Tahuna pada 1898 menurut satu sumber, tetapi ia menganggap angka itu salah cetak dan memilih 1893 (hlm. 383, catatan 340)."
    },
    "external_ids": {},
    "sources": [
@@ -7077,7 +7176,7 @@
     "start"
    ],
    "notes": "Sudah ada pada abad ke-17: perjanjian VOC 1677 (Lapian) dan hadiah VOC kepada Raja Boeisang pada 1688 (Taniputera). Lapian menulis \"Kandahar\".",
-   "audited": "2026-12-25"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:tahuna",
@@ -7113,7 +7212,7 @@
     "latest": 1898,
     "precision": "range",
     "source": "src:taniputera",
-    "note": "Taniputera: digabung dengan Kendahe pada 1898; versi lain 1893."
+    "note": "Taniputera: digabung dengan Kendahe pada 1898 menurut satu sumber, tetapi ia menganggap angka itu salah cetak dan memilih 1893 (hlm. 383, catatan 340)."
    },
    "external_ids": {},
    "sources": [
@@ -7121,7 +7220,7 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 384 dan 396-397",
+     "locator": "Hlm. 383-384 dan 396-397",
      "accessed": "2026-12-25",
      "kind": "reference",
      "supports": [
@@ -7147,8 +7246,8 @@
     }
    ],
    "gaps": [],
-   "notes": null,
-   "audited": "2026-12-25"
+   "notes": "Gelar Raja Tahuna masih dipakai sesudah penggabungan, antara lain oleh Adriaan (1945-1949).",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:manganitu",
@@ -7172,7 +7271,7 @@
     "latest": 1600,
     "precision": "year",
     "source": "src:taniputera",
-    "note": "Taniputera: pendiri dan raja pertama, Tolosang, memerintah 1600-1645."
+    "note": "Taniputera: pendiri dan raja pertama, Tolosang, memerintah 1600-1645 menurut daftar raja. Tahun dua raja berikutnya bertumpang tindih."
    },
    "end": null,
    "external_ids": {
@@ -7211,7 +7310,7 @@
     "end"
    ],
    "notes": "Raja terakhir yang tercatat, Ambon Darondo, memerintah 1946-1949.",
-   "audited": "2026-12-25"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:tabukan",
@@ -7235,7 +7334,7 @@
     "latest": 1530,
     "precision": "year",
     "source": "src:taniputera",
-    "note": "Taniputera: raja pertama, Makaampo, memerintah 1530-1575. Tokoh Gumansalangi sebelumnya adalah legenda."
+    "note": "Taniputera: Makaampo, raja pertama (1530-1575), menyatukan dua kedatuan dan sejak itu Tabukan menjadi kerajaan. Bentuk kedatuan sebelumnya disebut sejak Gumansalangi, dengan datu kedua pada 1350-1400; bagian ini legenda."
    },
    "end": null,
    "external_ids": {},
@@ -7272,7 +7371,7 @@
     "end"
    ],
    "notes": null,
-   "audited": "2026-12-25"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:atinggola",
@@ -7292,11 +7391,11 @@
    "type_notes": null,
    "evidence_status": "confirmed",
    "start": {
-    "earliest": 1500,
+    "earliest": 1557,
     "latest": 1557,
-    "precision": "range",
+    "precision": "year",
     "source": "src:umar",
-    "note": "Umar: sekitar 1557. Taniputera: daftar raja dimulai Linugu (1500-1530)."
+    "note": "Umar: terbentuk sekitar 1557."
    },
    "end": null,
    "external_ids": {},
@@ -7305,7 +7404,7 @@
      "id": "src:umar",
      "citation": "Fatmah A.R. Umar, \"Cerminan Kehidupan Sosial Budaya Masyarakat Suwawa dalam Bingkai Tradisi dan Modernitas\", Jambura Journal of Linguistics and Literature 1(1), 2020.",
      "url": "https://doi.org/10.37905/jjll.v1i1.6918",
-     "locator": "Hlm. 25",
+     "locator": "Hlm. 26-27 (PDF 4-5)",
      "accessed": "2026-12-25",
      "kind": "academic",
      "supports": [
@@ -7325,8 +7424,7 @@
      "supports": [
       "name",
       "region",
-      "type",
-      "start"
+      "type"
      ]
     },
     {
@@ -7345,8 +7443,8 @@
    "gaps": [
     "end"
    ],
-   "notes": "Raja terakhir dalam daftar Taniputera memerintah 1856-1866.",
-   "audited": "2026-12-25"
+   "notes": "Daftar raja di Taniputera, dari Linugu (1500-1530) sampai raja terakhir (1856-1866), menurut catatan kakinya disalin dari Wikipedia bahasa Polandia, jadi tahun-tahunnya tidak dipakai.",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:boalemo",
@@ -7385,7 +7483,7 @@
      "id": "src:umar",
      "citation": "Fatmah A.R. Umar, \"Cerminan Kehidupan Sosial Budaya Masyarakat Suwawa dalam Bingkai Tradisi dan Modernitas\", Jambura Journal of Linguistics and Literature 1(1), 2020.",
      "url": "https://doi.org/10.37905/jjll.v1i1.6918",
-     "locator": "Hlm. 25",
+     "locator": "Hlm. 26 (PDF 4)",
      "accessed": "2026-12-25",
      "kind": "academic",
      "supports": [
@@ -7413,7 +7511,7 @@
    ],
    "gaps": [],
    "notes": "Beberapa kali berada di bawah Limboto; diakui berdiri sendiri lagi pada 1828. Menurut Hasanuddin, menggantikan Bolango dalam Limo lo Pohalaa pada 1862.",
-   "audited": "2026-12-25"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:banawa",
@@ -7432,19 +7530,13 @@
    "type": "kingdom",
    "type_notes": null,
    "evidence_status": "confirmed",
-   "start": {
-    "earliest": 1485,
-    "latest": 1485,
-    "precision": "year",
-    "source": "src:taniputera",
-    "note": "Taniputera: raja pertama, I Badantasa, memerintah 1485-1552; menurut legenda."
-   },
+   "start": null,
    "end": {
     "earliest": 1959,
     "latest": 1959,
     "precision": "year",
     "source": "src:taniputera",
-    "note": "Taniputera: raja terakhir, Laparandenge, memerintah 1947-1959. UU 29/1959 membubarkan semua swapraja di Sulawesi tanpa menyebut Banawa."
+    "note": "Taniputera: raja terakhir, Laparandenge, memerintah 1947-1959. UU 29/1959 membubarkan semua swapraja di Provinsi Sulawesi secara hukum pada 4 Juli 1959, tanpa menyebut Banawa."
    },
    "external_ids": {
     "wikidata": "Q25459950"
@@ -7461,7 +7553,6 @@
       "name",
       "region",
       "type",
-      "start",
       "end"
      ]
     },
@@ -7476,11 +7567,25 @@
       "name",
       "region"
      ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 4 (keputusan I.B.b); hlm. 24-25 (Pasal 17, diundangkan 4 Juli 1959)",
+     "accessed": "2026-12-26",
+     "kind": "primary",
+     "supports": [
+      "region",
+      "end"
+     ]
     }
    ],
-   "gaps": [],
-   "notes": null,
-   "audited": "2026-12-25"
+   "gaps": [
+    "start"
+   ],
+   "notes": "Menurut legenda, raja pertama, I Badantasa, memerintah 1485-1552. Taniputera sendiri menyatakan asal-usul historisnya tidak diketahui pasti dan kerajaan ini baru dikenal sejak pertengahan abad ke-17; ada perjanjian dengan VOC pada 1667 (hlm. 421-422).",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:tawaeli",
@@ -7675,19 +7780,13 @@
    "type": "kingdom",
    "type_notes": null,
    "evidence_status": "confirmed",
-   "start": {
-    "earliest": 1515,
-    "latest": 1515,
-    "precision": "year",
-    "source": "src:taniputera",
-    "note": "Taniputera: raja pertama dalam daftar, Makagero (Magau Lomba), memerintah 1515-1533."
-   },
+   "start": null,
    "end": {
-    "earliest": 1960,
+    "earliest": 1959,
     "latest": 1960,
-    "precision": "year",
-    "source": "src:taniputera",
-    "note": "Taniputera: Raja Tagunu memerintah 1927-1960."
+    "precision": "range",
+    "source": "src:uu29",
+    "note": "UU 29/1959 membubarkan semua swapraja di Provinsi Sulawesi secara hukum pada 4 Juli 1959, tanpa menyebut Parigi. Taniputera: Raja Tagunu memerintah 1927-1960."
    },
    "external_ids": {
     "wikidata": "Q56389667"
@@ -7697,14 +7796,13 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 487-488",
+     "locator": "Hlm. 487-488 dan 951",
      "accessed": "2026-12-25",
      "kind": "reference",
      "supports": [
       "name",
       "region",
       "type",
-      "start",
       "end"
      ]
     },
@@ -7719,11 +7817,25 @@
       "name",
       "region"
      ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 4 (keputusan I.B.b); hlm. 24-25 (Pasal 17, diundangkan 4 Juli 1959)",
+     "accessed": "2026-12-26",
+     "kind": "primary",
+     "supports": [
+      "region",
+      "end"
+     ]
     }
    ],
-   "gaps": [],
-   "notes": null,
-   "audited": "2026-12-25"
+   "gaps": [
+    "start"
+   ],
+   "notes": "Daftar raja di Taniputera dimulai dengan Makagero (Magau Lomba), 1515-1533, tetapi menurut catatan kakinya berasal dari unggahan Facebook perorangan. Karena itu 1515 tidak dipakai sebagai tahun mulai.",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:buol",
@@ -7978,7 +8090,7 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 511-514",
+     "locator": "Hlm. 512-516",
      "accessed": "2026-12-25",
      "kind": "reference",
      "supports": [
@@ -8016,7 +8128,7 @@
    ],
    "gaps": [],
    "notes": "Satu versi menghubungkannya dengan Kerajaan Togean yang dibentuk pada 1762 (Taniputera, hlm. 513).",
-   "audited": "2026-12-25"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:lore",
@@ -8100,10 +8212,10 @@
    "start": null,
    "end": {
     "earliest": 1959,
-    "latest": 1959,
-    "precision": "year",
+    "latest": 1960,
+    "precision": "range",
     "source": "src:uu29",
-    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959."
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959. Taniputera: We Rukiya memerintah 1942-1960."
    },
    "external_ids": {
     "wikidata": "Q109440118"
@@ -8113,7 +8225,7 @@
      "id": "src:druce",
      "citation": "Stephen C. Druce, The Lands West of the Lakes: A History of the Ajattappareng Kingdoms of South Sulawesi 1200 to 1600 CE, KITLV Press, 2009 (akses terbuka).",
      "url": "https://archive.org/details/oapen-20.500.12657-34651",
-     "locator": "Bab I, pengantar",
+     "locator": "Hlm. 1, 23-24, dan 172 (PDF 20, 42-43, dan 191)",
      "accessed": "2026-12-25",
      "kind": "academic",
      "supports": [
@@ -8126,13 +8238,14 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 692-701",
+     "locator": "Hlm. 692-701 dan 968-969",
      "accessed": "2026-12-25",
      "kind": "reference",
      "supports": [
       "name",
       "region",
-      "type"
+      "type",
+      "end"
      ]
     },
     {
@@ -8152,8 +8265,8 @@
    "gaps": [
     "start"
    ],
-   "notes": "Salah satu dari lima kerajaan Ajattappareng (Druce).",
-   "audited": "2026-12-25"
+   "notes": "Salah satu dari lima kerajaan Ajattappareng (Druce). Druce: baru menjadi polity dominan di wilayahnya sekitar akhir abad ke-15 atau awal abad ke-16. Satu versi daftar raja Taniputera dimulai La Bangenge, 1441-1466 (hlm. 968). Keduanya bukan tahun berdiri.",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:alitta",
@@ -8183,7 +8296,7 @@
     "latest": 1908,
     "precision": "year",
     "source": "src:taniputera",
-    "note": "Taniputera: disatukan dengan Sawitto pada 1908 dan menjadi distrik."
+    "note": "Taniputera: disatukan dengan Sawitto pada 1908 dan menjadi distrik. Daftar raja versi lain mencatat La Bode sampai 1920 (hlm. 954), dan gelar arung masih dipakai sesudahnya; 1908 dipakai sebagai akhir kemandirian."
    },
    "external_ids": {
     "wikidata": "Q109442112"
@@ -8193,7 +8306,7 @@
      "id": "src:druce",
      "citation": "Stephen C. Druce, The Lands West of the Lakes: A History of the Ajattappareng Kingdoms of South Sulawesi 1200 to 1600 CE, KITLV Press, 2009 (akses terbuka).",
      "url": "https://archive.org/details/oapen-20.500.12657-34651",
-     "locator": "Bab I, pengantar",
+     "locator": "Hlm. 1 dan 23-24 (PDF 20 dan 42-43)",
      "accessed": "2026-12-25",
      "kind": "academic",
      "supports": [
@@ -8206,7 +8319,7 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 524-527",
+     "locator": "Hlm. 524-527 dan 954",
      "accessed": "2026-12-25",
      "kind": "reference",
      "supports": [
@@ -8220,8 +8333,8 @@
    "gaps": [
     "start"
    ],
-   "notes": "Salah satu dari lima kerajaan Ajattappareng (Druce).",
-   "audited": "2026-12-25"
+   "notes": "Salah satu dari lima kerajaan Ajattappareng (Druce). Satu versi daftar raja dimulai We Cella, 1581-1603 (Taniputera, hlm. 954); ini bukan tahun berdiri.",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:letta",
@@ -8261,7 +8374,7 @@
      "id": "src:druce",
      "citation": "Stephen C. Druce, The Lands West of the Lakes: A History of the Ajattappareng Kingdoms of South Sulawesi 1200 to 1600 CE, KITLV Press, 2009 (akses terbuka).",
      "url": "https://archive.org/details/oapen-20.500.12657-34651",
-     "locator": "Bab I, pembahasan Lima Massenrempulu",
+     "locator": "Hlm. 24 (PDF 43)",
      "accessed": "2026-12-25",
      "kind": "academic",
      "supports": [
@@ -8273,7 +8386,7 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 651-654",
+     "locator": "Hlm. 651-654 dan 675",
      "accessed": "2026-12-25",
      "kind": "reference",
      "supports": [
@@ -8287,8 +8400,8 @@
     "start",
     "end"
    ],
-   "notes": "Anggota Federasi Massenrempulu sampai dikeluarkan pada 1865 (Hadrayani dan Karim).",
-   "audited": "2026-12-25"
+   "notes": "Diserang Bone pada 1685 karena membunuh utusannya (Taniputera, hlm. 675; Druce, hlm. 24), lalu masuk yurisdiksi Sawitto (Druce). Hadrayani dan Karim menulis Letta dikeluarkan dari Federasi Massenrempulu pada 1865; angka ini diragukan karena kedua sumber lain menempatkan peristiwanya pada 1685.",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:barru",
@@ -8310,10 +8423,10 @@
    "start": null,
    "end": {
     "earliest": 1959,
-    "latest": 1959,
-    "precision": "year",
+    "latest": 1960,
+    "precision": "range",
     "source": "src:uu29",
-    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959."
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959. Taniputera: Sumange Ruka memerintah 1951-1960."
    },
    "external_ids": {
     "wikidata": "Q109439274"
@@ -8329,7 +8442,8 @@
      "supports": [
       "name",
       "region",
-      "type"
+      "type",
+      "end"
      ]
     },
     {
@@ -8350,7 +8464,7 @@
     "start"
    ],
    "notes": null,
-   "audited": "2026-12-25"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:tanete",
@@ -8359,6 +8473,11 @@
    "names": [
     {
      "text": "Tanete",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Agganionjong",
      "lang": "id",
      "source": "src:taniputera"
     }
@@ -8374,14 +8493,14 @@
     "latest": 1600,
     "precision": "century",
     "source": "src:taniputera",
-    "note": "Taniputera: raja pertama Agganionjong, nama lamanya, Datu GollaE, memerintah 1552-1564 menurut satu sumber. Zainal Abidin, dikutip Hadrayani dan Karim: Tanete lahir pada abad ke-16."
+    "note": "Taniputera: Datu GollaE, raja pertama Agganionjong, memerintah 1552-1564 menurut satu sumber (hlm. 724); nama Tanete dipakai beberapa raja kemudian, yang disebutnya awal Kerajaan Tanete (hlm. 726). Zainal Abidin, dikutip Hadrayani dan Karim: Tanete lahir pada abad ke-16."
    },
    "end": {
     "earliest": 1959,
-    "latest": 1959,
-    "precision": "year",
+    "latest": 1960,
+    "precision": "range",
     "source": "src:uu29",
-    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959."
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959. Taniputera: Andi Iskandar memerintah 1950-1960."
    },
    "external_ids": {},
    "sources": [
@@ -8396,7 +8515,8 @@
       "name",
       "region",
       "type",
-      "start"
+      "start",
+      "end"
      ]
     },
     {
@@ -8428,7 +8548,7 @@
    ],
    "gaps": [],
    "notes": "Semula bernama Agganionjong.",
-   "audited": "2026-12-25"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:soppengriaja",
@@ -8446,8 +8566,14 @@
    "scope": "core",
    "type": "kingdom",
    "type_notes": null,
-   "evidence_status": "limited",
-   "start": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1905,
+    "latest": 1905,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: dijadikan swapraja pemerintah kolonial pada 1905."
+   },
    "end": {
     "earliest": 1959,
     "latest": 1959,
@@ -8461,13 +8587,14 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 519 dan 522",
+     "locator": "Hlm. 519, 522, dan 706-707",
      "accessed": "2026-12-25",
      "kind": "reference",
      "supports": [
       "name",
       "region",
-      "type"
+      "type",
+      "start"
      ]
     },
     {
@@ -8484,11 +8611,9 @@
      ]
     }
    ],
-   "gaps": [
-    "start"
-   ],
-   "notes": "Kerajaan di Onderafdeling Barru. Hubungannya dengan paruh Soppeng Riaja dari Kerajaan Soppeng belum diteliti.",
-   "audited": "2026-12-25"
+   "gaps": [],
+   "notes": "Wilayahnya (Balusu, Ajakkang, Kiru-Kiru, dan Siddo) direbut Soppeng dari Gowa pada abad ke-17 lalu disebut Soppeng Riaja, artinya Soppeng bagian barat (Taniputera, hlm. 707). Bukan paruh lama Kerajaan Soppeng yang juga bernama Soppeng Riaja (hlm. 706). Tahun mulai yang dipakai adalah saat menjadi swapraja, seperti Mallusetasi (D-15).",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:malusetasi",
@@ -8499,6 +8624,11 @@
      "text": "Mallusetasi",
      "lang": "id",
      "source": "src:taniputera"
+    },
+    {
+     "text": "Malusetasi",
+     "lang": "id",
+     "source": "src:uu29"
     }
    ],
    "region": "sulawesi",
@@ -8512,7 +8642,7 @@
     "latest": 1906,
     "precision": "year",
     "source": "src:taniputera",
-    "note": "Taniputera: penguasa pertama memerintah sejak 1906."
+    "note": "Taniputera: Belanda membentuk Swapraja Mallusetasi pada 1906 (hlm. 680)."
    },
    "end": {
     "earliest": 1957,
@@ -8527,7 +8657,7 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 676",
+     "locator": "Hlm. 676, 678, dan 680",
      "accessed": "2026-12-25",
      "kind": "reference",
      "supports": [
@@ -8553,8 +8683,8 @@
     }
    ],
    "gaps": [],
-   "notes": "Dibentuk pemerintah Hindia Belanda dari sebagian wilayah Suppa dan Sidenreng, tetapi dipimpin penguasa setempat (arung Nepo); diperlakukan seperti Belu Tasifeto (D-15).",
-   "audited": "2026-12-25"
+   "notes": "Dibentuk pemerintah Hindia Belanda dari sebagian wilayah Suppa dan Sidenreng, tetapi dipimpin penguasa setempat (arung Nepo); diperlakukan seperti Belu Tasifeto (D-15). Sebelumnya Nepo, Bojo, Bacukiki, dan Soreang adalah kerajaan yang masing-masing berdaulat, dengan Nepo sebagai pemuka (hlm. 678).",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:cina-sulawesi-selatan",
@@ -8576,10 +8706,10 @@
    "start": null,
    "end": {
     "earliest": 1501,
-    "latest": 1600,
-    "precision": "century",
+    "latest": 1625,
+    "precision": "range",
     "source": "src:caldwell-wellen",
-    "note": "Caldwell dan Wellen: lenyap pada abad ke-16, terdesak kerajaan-kerajaan pertanian di sekitarnya."
+    "note": "Caldwell dan Wellen: lenyap pada abad ke-16, terdesak kerajaan-kerajaan pertanian di sekitarnya (hlm. 299); di hlm. 298 mereka menulis tampaknya sudah lenyap pada awal abad ke-17. Batas 1625 adalah tafsiran registri untuk \"awal abad ke-17\"."
    },
    "external_ids": {},
    "sources": [
@@ -8587,7 +8717,7 @@
      "id": "src:caldwell-wellen",
      "citation": "Ian Caldwell dan Kathryn Wellen, \"Finding Cina: A New Paradigm for Early Bugis History\", Bijdragen tot de Taal-, Land- en Volkenkunde 173, 2017, hlm. 296-324, doi:10.1163/22134379-17302004.",
      "url": "https://oxis.org/downloads/caldwell-and-wellen-2017.pdf",
-     "locator": "Hlm. 299 dan 302-303 (PDF 4, 7, dan 8)",
+     "locator": "Hlm. 298-299 dan 302-303 (PDF 3, 4, 7, dan 8)",
      "accessed": "2026-12-25",
      "kind": "academic",
      "supports": [
@@ -8614,8 +8744,8 @@
    "gaps": [
     "start"
    ],
-   "notes": "Caldwell dan Wellen: kekuatan politik besar pada abad ke-14 sampai ke-16, dengan beberapa pusat (Pammana, Baringeng, Amali). Bukan Tiongkok.",
-   "audited": "2026-12-25"
+   "notes": "Caldwell dan Wellen: kekuatan politik besar pada abad ke-14 sampai ke-16, dengan beberapa pusat (Pammana, Baringeng, Amali, Taq). Bukan Tiongkok.",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:majene",
@@ -8704,7 +8834,7 @@
     "latest": 1959,
     "precision": "year",
     "source": "src:uu29",
-    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959."
+    "note": "UU 29/1959: swapraja di Sulawesi dibubarkan secara hukum pada 4 Juli 1959. Daftar raja Taniputera masih mencatat Syaribulan (1959-1963), sesudah pembubaran itu."
    },
    "external_ids": {
     "wikidata": "Q65204408"
@@ -8714,7 +8844,7 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 761-762",
+     "locator": "Hlm. 760-762 dan 955-956",
      "accessed": "2026-12-25",
      "kind": "reference",
      "supports": [
@@ -8740,8 +8870,8 @@
    "gaps": [
     "start"
    ],
-   "notes": "Taniputera memperkirakan raja pertama, Todilaling, bertakhta akhir abad ke-16 atau awal abad ke-17, tetapi juga menulis bahwa raja kedua memimpin konferensi 1580. Karena tidak selaras, tahun mulai dikosongkan. Anggota persekutuan Pitu Ba'bana Binanga (Taniputera, hlm. 760).",
-   "audited": "2026-12-25"
+   "notes": "Taniputera memperkirakan raja pertama, Todilaling, bertakhta akhir abad ke-16 atau awal abad ke-17, tetapi juga menulis bahwa raja kedua memimpin konferensi 1580. Karena tidak selaras, tahun mulai dikosongkan. Anggota persekutuan Pitu Ba'bana Binanga (Taniputera, hlm. 760). Daftar raja di lampiran buku yang sama memberi Todilaling sekitar 1550-1565 dan Tomepayung sekitar 1565-1580 (hlm. 955), yang selaras dengan konferensi 1580.",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:binuang",
