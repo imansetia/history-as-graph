@@ -59,7 +59,7 @@ Tanggal: 2026-12-25. Lingkup: 35 benih yang ditambahkan lewat D-16, yang menghas
 | Binuang Kingdom (`wd:Q121535896`) | belum cukup sumber | Item tanpa deskripsi, hanya terhubung ke Wikibooks; belum jelas apakah Binuang di Sulawesi Barat (wd:Q121535142) atau tempat lain bernama sama |
 
 ## Benih baru
-Disebut Taniputera (jilid 2), tetapi belum ada di registri. **Ditambahkan ke antrean atas persetujuan pemilik (D-19); belum ditriase.**
+Disebut Taniputera (jilid 2), tetapi belum ada di registri. **Ditambahkan ke antrean atas persetujuan pemilik (D-19); ditriase di `docs/triage/sulawesi-3.md`.**
 
 | Wilayah | Usulan | Halaman |
 |---|---|---|

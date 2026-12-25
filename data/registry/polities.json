@@ -7041,7 +7041,7 @@
     "latest": 1911,
     "precision": "year",
     "source": "src:taniputera",
-    "note": "Taniputera: digabung menjadi Kerajaan Kaidipang Besar pada 1911. Kerajaan gabungan itu berlangsung sampai 1950 menurut Taniputera, atau sampai 4 Juli 1959 menurut laman Pengadilan Negeri Kotamobagu; benihnya sudah ada di antrean (D-19)."
+    "note": "Taniputera: digabung menjadi Kerajaan Kaidipang Besar pada 1911. Kerajaan gabungan itu berlangsung sampai 1950 menurut Taniputera, atau sampai 4 Juli 1959 menurut laman Pengadilan Negeri Kotamobagu; lihat pol:kaidipang-besar."
    },
    "external_ids": {},
    "sources": [
@@ -7089,7 +7089,7 @@
     "latest": 1911,
     "precision": "year",
     "source": "src:taniputera",
-    "note": "Taniputera: digabung menjadi Kerajaan Kaidipang Besar pada 1911. Kerajaan gabungan itu berlangsung sampai 1950 menurut Taniputera, atau sampai 4 Juli 1959 menurut laman Pengadilan Negeri Kotamobagu; benihnya sudah ada di antrean (D-19)."
+    "note": "Taniputera: digabung menjadi Kerajaan Kaidipang Besar pada 1911. Kerajaan gabungan itu berlangsung sampai 1950 menurut Taniputera, atau sampai 4 Juli 1959 menurut laman Pengadilan Negeri Kotamobagu; lihat pol:kaidipang-besar."
    },
    "external_ids": {},
    "sources": [
@@ -7720,7 +7720,7 @@
     "start",
     "end"
    ],
-   "notes": "Taniputera membahas Sigi dan Dolo sebagai dua kerajaan; maklumat 6 Mei 1950 menyebut \"Sigi Dolo\" sebagai satu. Entri ini memuat Sigi dan gabungannya; Dolo punya benih tersendiri di antrean (D-19).",
+   "notes": "Taniputera membahas Sigi dan Dolo sebagai dua kerajaan; maklumat 6 Mei 1950 menyebut \"Sigi Dolo\" sebagai satu. Entri ini memuat Sigi dan gabungannya; Dolo punya entri tersendiri: pol:dolo-sulawesi-tengah.",
    "audited": "2026-12-26"
   },
   {
@@ -10714,6 +10714,1173 @@
     "end"
    ],
    "notes": "Penduduknya tercerai-berai karena serangan pada masa Sultan Bulungan Muhammad Kaharuddin I (1817-1861). Pangeran Anum (wafat 1918) memimpin mereka kembali pada 1265 H, 1848-1849 (Okushima), lalu membangun lagi Negeri Sebuku dengan izin Bulungan. Sebelumnya sudah ada polity Sebuku yang mandiri, jadi tahun itu bukan tahun berdiri. Status `limited` karena kedua sumber bersandar pada satu naskah, Dokumen Sebuku.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:kaidipang-besar",
+   "level": 1,
+   "name": "Kaidipang Besar",
+   "names": [
+    {
+     "text": "Kaidipang Besar",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1911,
+    "latest": 1912,
+    "precision": "range",
+    "source": "src:taniputera",
+    "note": "Taniputera: Kaidipang dan Bolaang Itang digabung pada 1911 dalam sidang yang dipimpin residen Manado. Sulutnews: 1912."
+   },
+   "end": {
+    "earliest": 1950,
+    "latest": 1959,
+    "precision": "range",
+    "source": "src:uu29",
+    "note": "Taniputera: raja pertama dan terakhirnya, Ram Suit Pontoh, mangkat pada 1950 saat swapraja dihapus. UU 29/1959 membubarkan semua swapraja di Provinsi Sulawesi secara hukum pada 4 Juli 1959, tanpa menyebut namanya; Pengadilan Negeri Kotamobagu menyebut Kaidipang Besar di antara yang hapus pada tanggal itu."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 368 dan 382",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:pendidikan-sulut",
+     "citation": "M. Soenyata Kartadarmadja dan Sutrisno Kutoyo (ed.), Sejarah Pendidikan Daerah Sulawesi Utara, Departemen Pendidikan dan Kebudayaan, 1980/1981.",
+     "url": "https://repositori.kemendikdasmen.go.id/27638/2/Sejarah%20Pendidikan%20Daerah%20Sulawesi%20Utara.pdf",
+     "locator": "PDF 78 dan 99",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 4 (keputusan I.B.b); hlm. 24-25 (Pasal 17, diundangkan 4 Juli 1959)",
+     "accessed": "2026-12-26",
+     "kind": "primary",
+     "supports": [
+      "region",
+      "end"
+     ]
+    },
+    {
+     "id": "src:pn-kotamobagu",
+     "citation": "Pengadilan Negeri Kotamobagu, \"Sejarah Pengadilan\", laman resmi.",
+     "url": "https://pn-kotamobagu.go.id/sejarah-pengadilan/",
+     "locator": "Bagian Pengadilan Masa Pemerintahan Republik Indonesia",
+     "accessed": "2026-12-26",
+     "kind": "other",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    },
+    {
+     "id": "src:sulutnews",
+     "citation": "\"Lintasan Sejarah Kerajaan Kaidipang Besar\", Sulutnews.com, 11 November 2023.",
+     "url": "https://sulutnews.com/lintasan-sejarah-kerajaan-kaidipang-besar/",
+     "locator": "Seluruh artikel",
+     "accessed": "2026-12-26",
+     "kind": "other",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Gabungan pol:kaidipang dan pol:bolaang-itang, difasilitasi pemerintah kolonial tetapi dipimpin raja setempat (D-15).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:kendahe-tahuna",
+   "level": 1,
+   "name": "Kendahe-Tahuna",
+   "names": [
+    {
+     "text": "Kendahe-Tahuna",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Kendhar-Tahuna",
+     "lang": "id",
+     "source": "src:sejarah-sulut"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1893,
+    "latest": 1898,
+    "precision": "range",
+    "source": "src:sejarah-sulut",
+    "note": "Sejarah Kebangkitan Nasional: disatukan pada 1893 di bawah Raja Salmon Dumalang, setelah letusan Gunung Awu. Taniputera mencatat 1898 dan 1893, dan memilih 1893."
+   },
+   "end": {
+    "earliest": 1955,
+    "latest": 1959,
+    "precision": "range",
+    "source": "src:uu29",
+    "note": "Taniputera: pemerintahannya dipegang wakil raja sampai 1955. UU 29/1959 membubarkan semua swapraja di Provinsi Sulawesi secara hukum pada 4 Juli 1959, tanpa menyebut Kendahe-Tahuna."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:sejarah-sulut",
+     "citation": "Sejarah Kebangkitan Nasional Daerah Sulawesi Utara, Departemen Pendidikan dan Kebudayaan.",
+     "url": "https://online.flipbuilder.com/mbhd/lzmm/files/basic-html/page29.html",
+     "locator": "Hlm. 20 (halaman 29 di penampil)",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 383-384 dan 397",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:uu29",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah Tingkat II di Sulawesi, 4 Juli 1959, Lembaran Negara 1959 No. 74.",
+     "url": "https://peraturan.bpk.go.id/Download/40808/UU%20Nomor%2029%20Tahun%201959.pdf",
+     "locator": "Hlm. 4 (keputusan I.B.b); hlm. 24-25 (Pasal 17, diundangkan 4 Juli 1959)",
+     "accessed": "2026-12-26",
+     "kind": "primary",
+     "supports": [
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Gabungan pol:kendahe dan pol:tahuna; rajanya dipilih bergantian dari kedua keluarga. Penguasa akhirnya sering disebut Raja Tahuna saja.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:kolongan-sangihe",
+   "level": 1,
+   "name": "Kolongan (Sangihe)",
+   "names": [
+    {
+     "text": "Kolongan",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 384",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:pareda",
+     "citation": "Herol H. Pareda dan Emelia J.C. Panambunan, \"Naming of Islands and Mountains in the Sangihe Talaud Islands Region\", JCELL 5(1), 2025, hlm. 337-355.",
+     "url": "https://doi.org/10.54012/jcell.v5i001.583",
+     "locator": "PDF 3",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:lapian",
+     "citation": "Adrian B. Lapian, \"Laut Sulawesi: The Celebes Sea, from Center to Peripheries\", Moussons, 2003.",
+     "url": "https://oxis.org/articles-k-z/lapian-2003.pdf",
+     "locator": "PDF 6",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Sudah ada pada 1568-1569, saat raja dan rakyatnya dibaptis misionaris Portugis (Taniputera; Lapian). Tahun akhirnya tidak selaras: Taniputera menyebut letusan Gunung Awu pada 1677 di antara sebab kehancurannya, tetapi juga menulis pengungsinya mendirikan Tahuna sekitar 1600.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:limau-sangihe",
+   "level": 1,
+   "name": "Limau (Sangihe)",
+   "names": [
+    {
+     "text": "Limau",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": {
+    "earliest": 1679,
+    "latest": 1679,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: dimusnahkan VOC di bawah Padtbrugge setelah perlawanan pada 1679."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 384",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Bawahan Ternate. Status `limited` karena satu-satunya sumber adalah Taniputera.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:sawang-sangihe",
+   "level": 1,
+   "name": "Sawang (Sangihe)",
+   "names": [
+    {
+     "text": "Sawang",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": {
+    "earliest": 1679,
+    "latest": 1679,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: digabungkan dengan Tahuna setelah perlawanan pada 1679 ditumpas; tahun penggabungannya sendiri tidak disebut."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 386",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Semula berdiri sendiri. Status `limited` karena satu-satunya sumber adalah Taniputera.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:bangga-sulawesi-tengah",
+   "level": 1,
+   "name": "Bangga (Sulawesi Tengah)",
+   "names": [
+    {
+     "text": "Bangga",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 432",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:sulteng",
+     "citation": "Pemerintah Provinsi Sulawesi Tengah, \"Sejarah Provinsi Sulawesi Tengah\", dokumen resmi.",
+     "url": "https://sultengprov.go.id/wp-content/uploads/2021/07/SEJARAH-SULTENG.pdf",
+     "locator": "PDF 1",
+     "accessed": "2026-12-26",
+     "kind": "other",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Riwayatnya di Taniputera berupa cerita rakyat tanpa tahun. Dokumen Pemerintah Provinsi Sulawesi Tengah menulis kerajaan ini sudah berdiri pada abad ke-13, tanpa rujukan. Status `limited` karena belum ada sumber akademik yang dibuka.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:dolo-sulawesi-tengah",
+   "level": 1,
+   "name": "Dolo (Sulawesi Tengah)",
+   "names": [
+    {
+     "text": "Dolo",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 450-451",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:nadjamuddin",
+     "citation": "Lukman Nadjamuddin dkk., \"Resisting Return to Dutch Colonial Rule: Political Upheaval after Japanese Surrender during the Independence Movement in Sulawesi, Indonesia\", Histories 2, 2022, hlm. 426-438.",
+     "url": "https://doi.org/10.3390/histories2040030",
+     "locator": "Hlm. 430 dan 434 (PDF 5 dan 9)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Raja Dolo dipaksa mengakui kekuasaan Belanda pada 14 Agustus 1891 (Taniputera). Kemudian juga disebut bersama Sigi sebagai Swapraja Sigi-Dolo (lihat pol:sigi-dolo), tetapi maklumat 6 Mei 1950 menurut Nadjamuddin dkk. menyebut Sigi, Dolo, dan Kulawi sebagai tiga kerajaan. Tahun penggabungannya belum bersumber.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:togean",
+   "level": 1,
+   "name": "Togean",
+   "names": [
+    {
+     "text": "Togean",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Togian",
+     "lang": "en",
+     "source": "src:velthoen"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1762,
+    "latest": 1762,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: tiga pemuka adat sepakat membentuk kerajaan pada 1762 dan mengangkat Sari Buah sebagai raja pertama; menurut Sejarah Tojo Una-Una."
+   },
+   "end": {
+    "earliest": 1899,
+    "latest": 1899,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: Raja Zakariah mengundurkan diri pada 1899 dan Belanda memindahkan pusatnya ke Una-Una."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 513-516",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:velthoen",
+     "citation": "Esther Velthoen, Contested Coastlines: Diasporas, Trade and Colonial Expansion in Eastern Sulawesi 1680-1905, disertasi PhD, Murdoch University, 2002.",
+     "url": "https://oxis.org/theses/velthoen-2002.pdf",
+     "locator": "PDF 195-198",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Dilanjutkan pol:unauna. Velthoen mencatat tradisi orang Bugis Togian yang berbeda: Saribua adalah penguasa perempuan Togian yang menikah dengan Lamalongi dari Bone. Ia juga mencatat Togian dahulu membayar upeti kepada Limboto, dan pada 1803 dikuasai orang Bugis.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:bangkala",
+   "level": 1,
+   "name": "Bangkala",
+   "names": [
+    {
+     "text": "Bangkala",
+     "lang": "id",
+     "source": "src:caldwell-bougas"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1401,
+    "latest": 1500,
+    "precision": "century",
+    "source": "src:caldwell-bougas",
+    "note": "Caldwell dan Bougas: terbentuk dari penyatuan dua polity lembah sungai menjelang atau pada abad ke-15."
+   },
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q109440983"
+   },
+   "sources": [
+    {
+     "id": "src:caldwell-bougas",
+     "citation": "Ian Caldwell dan Wayne A. Bougas, \"The Early History of Binamu and Bangkala, South Sulawesi\", Bijdragen tot de Taal-, Land- en Volkenkunde 160(4), 2004.",
+     "url": "https://pdfs.semanticscholar.org/c11f/d8f15feaf66039dbf9428f923e490baca1c8.pdf",
+     "locator": "Hlm. 456-457 dan 485 (PDF 2-3 dan 31)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 527-528",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:andaya",
+     "citation": "Leonard Y. Andaya, The Heritage of Arung Palakka: A History of South Sulawesi (Celebes) in the Seventeenth Century, VKI 91, Martinus Nijhoff, 1981.",
+     "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/77/96/2019667796/2019667796.pdf",
+     "locator": "Lampiran B, pasal 19 (PDF 318)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "end"
+   ],
+   "notes": "Penguasanya berpihak pada VOC dalam Perang Makassar, dan Perjanjian Bungaya 1667 mengakui Bangkala lepas dari Gowa (Andaya). Pada 1940 tercatat sebagai persekutuan adat (Taniputera, hlm. 521).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:binamu",
+   "level": 1,
+   "name": "Binamu",
+   "names": [
+    {
+     "text": "Binamu",
+     "lang": "id",
+     "source": "src:caldwell-bougas"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1301,
+    "latest": 1500,
+    "precision": "range",
+    "source": "src:caldwell-bougas",
+    "note": "Caldwell dan Bougas: terbentuk dari penyatuan dua polity lembah sungai menjelang atau pada abad ke-15. Taniputera: ratu pertamanya sekitar abad ke-14, menurut legenda."
+   },
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q109440981"
+   },
+   "sources": [
+    {
+     "id": "src:caldwell-bougas",
+     "citation": "Ian Caldwell dan Wayne A. Bougas, \"The Early History of Binamu and Bangkala, South Sulawesi\", Bijdragen tot de Taal-, Land- en Volkenkunde 160(4), 2004.",
+     "url": "https://pdfs.semanticscholar.org/c11f/d8f15feaf66039dbf9428f923e490baca1c8.pdf",
+     "locator": "Hlm. 456-457 dan 476 (PDF 2-3 dan 22)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 532-534",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    }
+   ],
+   "gaps": [
+    "end"
+   ],
+   "notes": "Penguasa terakhir dalam daftar Taniputera, Mattewakang Daeng Raja, memerintah 1929-1954, tetapi pada 1940 Binamu tercatat sebagai persekutuan adat, bukan swapraja (hlm. 521).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:bantaeng",
+   "level": 1,
+   "name": "Bantaeng",
+   "names": [
+    {
+     "text": "Bantaeng",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Bantayan",
+     "lang": "en",
+     "source": "src:bougas"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1945,
+    "latest": 1945,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: raja terakhir, Karaeng Mallapiang, memerintah 1942-1945."
+   },
+   "external_ids": {
+    "wikidata": "Q109563695"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 528-529",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:bougas",
+     "citation": "Wayne A. Bougas, \"Bantayan: An Early Makassarese Kingdom, 1200-1600 A.D.\", Archipel 55, 1998, doi:10.3406/arch.1998.3444.",
+     "url": "https://www.persee.fr/doc/arch_0044-8613_1998_num_55_1_3444",
+     "locator": "Abstrak",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:andaya",
+     "citation": "Leonard Y. Andaya, The Heritage of Arung Palakka: A History of South Sulawesi (Celebes) in the Seventeenth Century, VKI 91, Martinus Nijhoff, 1981.",
+     "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/77/96/2019667796/2019667796.pdf",
+     "locator": "PDF 87-88",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Disebut sebagai Bantayan dalam Nagarakretagama (1365); ini penyebutan tertua, bukan tahun berdiri. Bougas menempatkan perkembangannya antara abad ke-13 dan ke-16. Kemudian di bawah Gowa, lalu Belanda; pada 1940 tercatat sebagai persekutuan adat (Taniputera, hlm. 521).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:laikang",
+   "level": 1,
+   "name": "Laikang",
+   "names": [
+    {
+     "text": "Laikang",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1501,
+    "latest": 1700,
+    "precision": "range",
+    "source": "src:taniputera",
+    "note": "Taniputera: berkembang menjadi kerajaan kecil kurang lebih pada abad ke-16 dan ke-17. Sila, mengutip Hisyam: tahun-tahun terakhir abad ke-16. Raja pertamanya Makkasaung ri Langi', dari Bone."
+   },
+   "end": {
+    "earliest": 1905,
+    "latest": 1905,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: dijadikan distrik pada 1905. Sila: bertahan sampai awal abad ke-20."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 758-760",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:sila",
+     "citation": "Muhammad Adlin Sila, Maudu': A Way of Union with God, ANU Press, 2015.",
+     "url": "https://press-files.anu.edu.au/downloads/press/p328281/pdf/book.pdf",
+     "locator": "Hlm. 19 (PDF 37)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:caldwell-bougas",
+     "citation": "Ian Caldwell dan Wayne A. Bougas, \"The Early History of Binamu and Bangkala, South Sulawesi\", Bijdragen tot de Taal-, Land- en Volkenkunde 160(4), 2004.",
+     "url": "https://pdfs.semanticscholar.org/c11f/d8f15feaf66039dbf9428f923e490baca1c8.pdf",
+     "locator": "PDF 31 dan 42",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Caldwell dan Bougas mencatatnya sebagai bawahan Bangkala, setengah mandiri menurut Tideman (1906).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:nepo-barru",
+   "level": 1,
+   "name": "Nepo (Barru)",
+   "names": [
+    {
+     "text": "Nepo",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1906,
+    "latest": 1906,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: menjadi salah satu distrik Swapraja Mallusetasi yang dibentuk Belanda pada 1906. Gelar arung Nepo masih dipakai sesudahnya."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 678-680",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:andaya",
+     "citation": "Leonard Y. Andaya, The Heritage of Arung Palakka: A History of South Sulawesi (Celebes) in the Seventeenth Century, VKI 91, Martinus Nijhoff, 1981.",
+     "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/77/96/2019667796/2019667796.pdf",
+     "locator": "PDF 104 dan 251",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    },
+    {
+     "id": "src:ibrahim-nepo",
+     "citation": "Awuliya Rachma Ibrahim, Ragam Hias pada Kompleks Makam Arung Nepo, Kabupaten Barru, Sulawesi Selatan, skripsi, Universitas Hasanuddin, 2022.",
+     "url": "http://repository.unhas.ac.id/id/eprint/13789/2/F61116304_skripsi_22-02-2022%20bab%201-2.pdf",
+     "locator": "Hlm. 18-24 (PDF 36-42)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Semula diperintah empat puluh arung. Raja tunggal pertamanya, La Bongo, diminta dari Datu Suppa La Teddung Loppo, yang menurut Taniputera memerintah 1510-1530; tahun pengangkatannya sendiri tidak disebut.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:sanrobone",
+   "level": 1,
+   "name": "Sanrobone",
+   "names": [
+    {
+     "text": "Sanrobone",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Sanrabone",
+     "lang": "en",
+     "source": "src:andaya"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": "Dibentuk sebagai persekutuan empat kare.",
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1867,
+    "latest": 1867,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: dijadikan bagian Hindia Belanda dengan ketetapan 28 September 1867 No. 5. Daftar karaengnya berlanjut sampai menjelang kemerdekaan."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 690-692",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:andaya",
+     "citation": "Leonard Y. Andaya, The Heritage of Arung Palakka: A History of South Sulawesi (Celebes) in the Seventeenth Century, VKI 91, Martinus Nijhoff, 1981.",
+     "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/77/96/2019667796/2019667796.pdf",
+     "locator": "PDF 149 dan 192-198",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    },
+    {
+     "id": "src:noorduyn",
+     "citation": "J. Noorduyn, \"Makasar and the Islamization of Bima\", Bijdragen tot de Taal-, Land- en Volkenkunde 143, 1987.",
+     "url": "https://web.archive.org/web/20200214201415id_/https://brill.com/downloadpdf/journals/bki/143/2-3/article-p312_6.pdf",
+     "locator": "PDF 8 dan 13",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Dibentuk pada masa Raja Gowa ke-9, Tumapa'risi' Kallona (Taniputera), tanpa tahun. Vasal Gowa; rajanya sering dari keluarga raja Gowa.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:tellu-limpoe-sinjai",
+   "level": 1,
+   "name": "Tellu Limpoe (Sinjai)",
+   "names": [
+    {
+     "text": "Tellu Limpoe",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "federation",
+   "type_notes": "Persekutuan Bulo-Bulo, Lamatti, dan Tondong.",
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 730-731",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:amri",
+     "citation": "Khaerul Amri, \"Kolonialisme Mencengkram Tellu Limpoe: Perubahan Politik dan Tatanan Birokrasi Pemerintahan di Sinjai, Sulawesi Selatan, 1861-1942\", Jurnal Penelitian Sejarah dan Budaya 7(2), 2021, doi:10.36424/jpsb.v7i2.240.",
+     "url": "https://www.neliti.com/publications/479484/",
+     "locator": "Judul dan abstrak",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Taniputera: dibentuk untuk membendung Gowa pada masa Tumapa'risi' Kallona, lalu ketiga rajanya mengikat Perjanjian Topekkong pada 1562. Ditaklukkan Gowa pada 1564, tetapi masih berperang bersama melawan Belanda sampai pemimpinnya kalah pada 1859. Andaya (PDF 21, 37, dan 41) menyebut Bulo-Bulo, Lamatti, dan Raja, bukan Tondong.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:mekongga",
+   "level": 1,
+   "name": "Mekongga",
+   "names": [
+    {
+     "text": "Mekongga",
+     "lang": "id",
+     "source": "src:sejarah-sultra"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1451,
+    "latest": 1500,
+    "precision": "range",
+    "source": "src:sejarah-sultra",
+    "note": "Sejarah Kebangkitan Nasional: sekitar akhir abad ke-15, menurut tradisi; dibaca sebagai paruh kedua abad itu."
+   },
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q16187696"
+   },
+   "sources": [
+    {
+     "id": "src:sejarah-sultra",
+     "citation": "Sejarah Kebangkitan Nasional Daerah Sulawesi Tenggara, Departemen Pendidikan dan Kebudayaan, 1978/1979.",
+     "url": "https://repositori.kemendikdasmen.go.id/7438/1/SEJARAH%20KEBANGKITAN%20NASIONAL%20DAERAH%20SULAWESI%20TENGGARA.pdf",
+     "locator": "Hlm. 5, 36-39, dan 46 (PDF 12, 43-46, dan 53)",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 803-807",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:velthoen",
+     "citation": "Esther Velthoen, Contested Coastlines: Diasporas, Trade and Colonial Expansion in Eastern Sulawesi 1680-1905, disertasi PhD, Murdoch University, 2002.",
+     "url": "https://oxis.org/theses/velthoen-2002.pdf",
+     "locator": "PDF 249, 308, dan 322",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "end"
+   ],
+   "notes": "Berada di bawah pengaruh Luwu; Belanda tidak mengakuinya sebagai kerajaan terpisah. Raja terakhir dalam daftar Taniputera, Puwatu, memerintah setelah 1945 tanpa tahun akhir.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:moronene",
+   "level": 1,
+   "name": "Moronene",
+   "names": [
+    {
+     "text": "Moronene",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "sulawesi",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": "Kemudian terbagi menjadi Poleang, Rumbia, dan Kabaena, masing-masing dengan mokole sendiri.",
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 807-809",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:sejarah-sultra",
+     "citation": "Sejarah Kebangkitan Nasional Daerah Sulawesi Tenggara, Departemen Pendidikan dan Kebudayaan, 1978/1979.",
+     "url": "https://repositori.kemendikdasmen.go.id/7438/1/SEJARAH%20KEBANGKITAN%20NASIONAL%20DAERAH%20SULAWESI%20TENGGARA.pdf",
+     "locator": "Hlm. 5, 6, dan 17-18 (PDF 12, 13, dan 24-25)",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Kemudian menjadi wilayah bawahan Buton. Tahun-tahun raja di Taniputera (1700-1962) berasal dari sebuah blog (catatan kaki 777), jadi tidak dipakai.",
    "audited": "2026-12-26"
   }
  ]

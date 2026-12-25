@@ -40,3 +40,5 @@
 - ~~Q-18 Benih baru Kalimantan.~~ **Terjawab (pemilik, 25 Des 2026): D-18.**
 - ~~Q-19 Benih baru Sulawesi putaran ketiga.~~ **Terjawab (pemilik, 26 Des 2026): D-19.**
 - ~~Q-20 Benih baru Kalimantan putaran ketiga.~~ **Terjawab (pemilik, 26 Des 2026): D-20.**
+- Q-21 (R2-07) 7 usulan benih baru di `docs/triage/sulawesi-3.md`: Siang, Bulo-Bulo, Lamatti, Tondong, Poleang, Rumbia, dan Kabaena.
+  Usul eksekutor: setuju. Belum ditambahkan; tidak menghambat audit.
