@@ -1843,8 +1843,14 @@
    "scope": "core",
    "type": "principality",
    "type_notes": null,
-   "evidence_status": "limited",
-   "start": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1776,
+    "latest": 1776,
+    "precision": "year",
+    "source": "src:taniputera",
+    "note": "Taniputera: didirikan Cokorda Made Sukawati pada 1776."
+   },
    "end": {
     "earliest": 1843,
     "latest": 1843,
@@ -1868,14 +1874,26 @@
       "region",
       "end"
      ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 101-103",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
     }
    ],
-   "gaps": [
-    "type",
-    "start"
-   ],
+   "gaps": [],
    "notes": "Hägerdal: riwayatnya sedikit diketahui; pernah diperintah keluarga Pacung. Babad juga mencatat kekalahan pada 1670.",
-   "audited": "2026-12-24"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:pagesangan",
@@ -1894,7 +1912,13 @@
    "type": "principality",
    "type_notes": "Hägerdal: \"petty kingdom\" di Lombok Barat.",
    "evidence_status": "confirmed",
-   "start": null,
+   "start": {
+    "earliest": 1691,
+    "latest": 1705,
+    "precision": "range",
+    "source": "src:taniputera",
+    "note": "Taniputera: Karangasem menaklukkan Lombok pada 1691 lalu mendirikan Pagesangan dan Pagutan, pada masa tiga raja yang memerintah bersama 1680-1705."
+   },
    "end": {
     "earliest": 1836,
     "latest": 1836,
@@ -1919,13 +1943,25 @@
       "type",
       "end"
      ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 61",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
     }
    ],
-   "gaps": [
-    "start"
-   ],
+   "gaps": [],
    "notes": "Mengalahkan Kadiri sekitar 1805.",
-   "audited": "2026-12-24"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:badung",
@@ -2653,8 +2689,8 @@
    "gaps": [
     "end"
    ],
-   "notes": "Konteks kolonial: dibentuk lewat kebijakan Belanda untuk mengurangi jumlah domain, bekerja sama dengan penguasa setempat (D-15). Pendahulunya tetap entri terpisah: Lidak, Jenilu, dan Naitimu (sebelumnya tergabung dalam Kakuluk Mesak), Fialaran, serta Lamaknen, Makir, dan Lamaksanulu yang masih kandidat. Dilebur ke swapraja Belu dengan keputusan 28 November 1924, muncul lagi pada masa Jepang (1942-1945), dan berlanjut di bawah pemerintah Indonesia; tahun akhirnya belum bersumber. Berbeda dari Kerajaan Tasifeto di Wikipedia Indonesia, yang merujuk ke Fialaran.",
-   "audited": "2026-12-24"
+   "notes": "Konteks kolonial: dibentuk lewat kebijakan Belanda untuk mengurangi jumlah domain, bekerja sama dengan penguasa setempat (D-15). Pendahulunya tetap entri terpisah: Lidak, Jenilu, dan Naitimu (sebelumnya tergabung dalam Kakuluk Mesak), Fialaran, serta Lamaknen, Makir, Lamaksanulu, dan Silawan. Dilebur ke swapraja Belu dengan keputusan 28 November 1924, muncul lagi pada masa Jepang (1942-1945), dan berlanjut di bawah pemerintah Indonesia; tahun akhirnya belum bersumber. Berbeda dari Kerajaan Tasifeto di Wikipedia Indonesia, yang merujuk ke Fialaran.",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:bone",
@@ -11881,6 +11917,875 @@
     "end"
    ],
    "notes": "Kemudian menjadi wilayah bawahan Buton. Tahun-tahun raja di Taniputera (1700-1962) berasal dari sebuah blog (catatan kaki 777), jadi tidak dipakai.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:kadiri-lombok",
+   "level": 1,
+   "name": "Kadiri (Lombok)",
+   "names": [
+    {
+     "text": "Kadiri",
+     "lang": "en",
+     "source": "src:candrasangkala"
+    },
+    {
+     "text": "Kediri",
+     "lang": "en",
+     "source": "src:candrasangkala"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1804,
+    "latest": 1805,
+    "precision": "range",
+    "source": "src:candrasangkala",
+    "note": "Hägerdal: dikalahkan dan digabung ke Pagesangan; kronogram Bali menyebut 1804, laporan Belanda 1805."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:candrasangkala",
+     "citation": "Hans Hägerdal, Candrasangkala: The Balinese Art of Dating Events, repositori DiVA (diva2:206791).",
+     "url": "https://www.diva-portal.org/smash/get/diva2:206791/FULLTEXT01.pdf",
+     "locator": "Hlm. 159, 164, dan 203",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Kerajaan kecil keluarga Karangasem di Lombok Barat; rajanya, Anak Agung Nyoman Rai, gugur melawan Pagesangan.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:sengkongo",
+   "level": 1,
+   "name": "Sengkongo",
+   "names": [
+    {
+     "text": "Sengkongo",
+     "lang": "en",
+     "source": "src:candrasangkala"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1802,
+    "latest": 1803,
+    "precision": "range",
+    "source": "src:candrasangkala",
+    "note": "Hägerdal: rajanya diracun dan wilayahnya diambil alih Pagutan; kronogram menyebut 1802, sumber lain 1803."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:candrasangkala",
+     "citation": "Hans Hägerdal, Candrasangkala: The Balinese Art of Dating Events, repositori DiVA (diva2:206791).",
+     "url": "https://www.diva-portal.org/smash/get/diva2:206791/FULLTEXT01.pdf",
+     "locator": "Hlm. 159, 164, dan 203",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Kerajaan kecil keluarga Karangasem di Lombok.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:pagutan",
+   "level": 1,
+   "name": "Pagutan",
+   "names": [
+    {
+     "text": "Pagutan",
+     "lang": "en",
+     "source": "src:candrasangkala"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1691,
+    "latest": 1705,
+    "precision": "range",
+    "source": "src:taniputera",
+    "note": "Taniputera: Karangasem menaklukkan Lombok pada 1691 lalu mendirikan Pagesangan dan Pagutan, pada masa tiga raja yang memerintah bersama 1680-1705."
+   },
+   "end": {
+    "earliest": 1838,
+    "latest": 1838,
+    "precision": "year",
+    "source": "src:candrasangkala",
+    "note": "Hägerdal: dikalahkan Mataram (Lombok) pada 1838."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:candrasangkala",
+     "citation": "Hans Hägerdal, Candrasangkala: The Balinese Art of Dating Events, repositori DiVA (diva2:206791).",
+     "url": "https://www.diva-portal.org/smash/get/diva2:206791/FULLTEXT01.pdf",
+     "locator": "Hlm. 159, 164-165, dan 203",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 61",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Mengambil alih Sengkongo sekitar 1803.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:mataram-lombok",
+   "level": 1,
+   "name": "Mataram (Lombok)",
+   "names": [
+    {
+     "text": "Mataram",
+     "lang": "en",
+     "source": "src:candrasangkala"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1894,
+    "latest": 1894,
+    "precision": "year",
+    "source": "src:candrasangkala",
+    "note": "Hägerdal: Belanda campur tangan dalam perang antara raja Bali di Lombok dan orang Sasak timur pada 1894, lalu menawan rajanya."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:candrasangkala",
+     "citation": "Hans Hägerdal, Candrasangkala: The Balinese Art of Dating Events, repositori DiVA (diva2:206791).",
+     "url": "https://www.diva-portal.org/smash/get/diva2:206791/FULLTEXT01.pdf",
+     "locator": "Hlm. 126, 129, 160, 165, dan 203",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 64-66",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Cabang keluarga Karangasem. Mengalahkan Pagutan dan Karangasem-Lombok pada 1838-1839, lalu menguasai Karangasem di Bali sejak 1849 (Taniputera). Bukan Mataram di Jawa.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:amabi",
+   "level": 1,
+   "name": "Amabi",
+   "names": [
+    {
+     "text": "Amabi",
+     "lang": "en",
+     "source": "src:hagerdal-timor"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1910,
+    "latest": 1917,
+    "precision": "range",
+    "source": "src:hagerdal-kupang",
+    "note": "Hägerdal (Moussons): kerajaan-kerajaan kecil di sekitar Kupang digabung menjadi beberapa swapraja lebih besar pada 1910 dan 1917; tahun untuk Amabi sendiri tidak disebut."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:hagerdal-timor",
+     "citation": "Hans Hägerdal, Lords of the Land, Lords of the Sea: Conflict and Adaptation in Early Colonial Timor, 1600-1800, KITLV Press, 2012 (akses terbuka).",
+     "url": "https://archive.org/details/oapen-20.500.12657-34566",
+     "locator": "Hlm. 111-112, 202-203, dan 418",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:hagerdal-kupang",
+     "citation": "Hans Hägerdal, \"White and Dark Stranger Kings: Kupang in the Early Colonial Era\", Moussons 12, 2008, doi:10.4000/moussons.1510.",
+     "url": "https://journals.openedition.org/moussons/1510",
+     "locator": "Paragraf 1-4 dan bagian penutup",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Penguasa pertama yang terdokumentasi disebut pada 1652. Semula di pedalaman (Mollo); setelah kalah dari Portugis, sebagian penduduknya pindah ke Kupang pada 1658 dan menjadi sekutu VOC.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:taebenu",
+   "level": 1,
+   "name": "Taebenu",
+   "names": [
+    {
+     "text": "Taebenu",
+     "lang": "en",
+     "source": "src:hagerdal-timor"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1910,
+    "latest": 1917,
+    "precision": "range",
+    "source": "src:hagerdal-kupang",
+    "note": "Hägerdal (Moussons): kerajaan-kerajaan kecil di sekitar Kupang digabung menjadi beberapa swapraja lebih besar pada 1910 dan 1917; tahun untuk Taebenu sendiri tidak disebut."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:hagerdal-timor",
+     "citation": "Hans Hägerdal, Lords of the Land, Lords of the Sea: Conflict and Adaptation in Early Colonial Timor, 1600-1800, KITLV Press, 2012 (akses terbuka).",
+     "url": "https://archive.org/details/oapen-20.500.12657-34566",
+     "locator": "Hlm. 95-96, 102, 207-209, dan 419",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:hagerdal-kupang",
+     "citation": "Hans Hägerdal, \"White and Dark Stranger Kings: Kupang in the Early Colonial Era\", Moussons 12, 2008, doi:10.4000/moussons.1510.",
+     "url": "https://journals.openedition.org/moussons/1510",
+     "locator": "Paragraf 1-4 dan bagian penutup",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Berasal dari kawasan Sorbian di Timor barat laut; pernah ditaklukkan Sonbai pada 1640-an dan bergantung pada Amarasi. Sebagian pindah ke Kupang pada 1688 dan diakui sebagai sekutu VOC pada 1694.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:fatuaruin",
+   "level": 1,
+   "name": "Fatuaruin",
+   "names": [
+    {
+     "text": "Fatuaruin",
+     "lang": "en",
+     "source": "src:hagerdal-timor"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1915,
+    "latest": 1915,
+    "precision": "year",
+    "source": "src:therik",
+    "note": "Therik: domain digabung ke dalam swapraja Malaka lewat kesepakatan 29 Mei 1915; sesudahnya hanya berstatus distrik."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:hagerdal-timor",
+     "citation": "Hans Hägerdal, Lords of the Land, Lords of the Sea: Conflict and Adaptation in Early Colonial Timor, 1600-1800, KITLV Press, 2012 (akses terbuka).",
+     "url": "https://archive.org/details/oapen-20.500.12657-34566",
+     "locator": "Hlm. 65",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:therik",
+     "citation": "Tom Therik, Wehali: The Female Land. Traditions of a Timorese Ritual Centre, ANU Press.",
+     "url": "https://press-files.anu.edu.au/downloads/press/n9794/pdf/book.pdf",
+     "locator": "Hlm. 24 dan 26-27",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Salah satu dari empat kerajaan inti dataran Belu Selatan, bersama Wehali dan Wewiku (Hägerdal). Kedudukan liurai, penguasa eksekutif yang biasa disebut liurai Wehali.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:haitimuk",
+   "level": 1,
+   "name": "Haitimuk",
+   "names": [
+    {
+     "text": "Haitimuk",
+     "lang": "en",
+     "source": "src:hagerdal-timor"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1915,
+    "latest": 1915,
+    "precision": "year",
+    "source": "src:therik",
+    "note": "Therik: domain digabung ke dalam swapraja Malaka lewat kesepakatan 29 Mei 1915; sesudahnya hanya berstatus distrik."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:hagerdal-timor",
+     "citation": "Hans Hägerdal, Lords of the Land, Lords of the Sea: Conflict and Adaptation in Early Colonial Timor, 1600-1800, KITLV Press, 2012 (akses terbuka).",
+     "url": "https://archive.org/details/oapen-20.500.12657-34566",
+     "locator": "Hlm. 65",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:therik",
+     "citation": "Tom Therik, Wehali: The Female Land. Traditions of a Timorese Ritual Centre, ANU Press.",
+     "url": "https://press-files.anu.edu.au/downloads/press/n9794/pdf/book.pdf",
+     "locator": "Hlm. 22, 24, dan 26-27",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Salah satu dari empat kerajaan inti dataran Belu Selatan, bersama Wehali dan Wewiku (Hägerdal).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:mande-u",
+   "level": 1,
+   "name": "Mande'u",
+   "names": [
+    {
+     "text": "Mande'u",
+     "lang": "en",
+     "source": "src:therik"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": {
+    "earliest": 1915,
+    "latest": 1915,
+    "precision": "year",
+    "source": "src:therik",
+    "note": "Therik: domain digabung ke dalam swapraja Malaka lewat kesepakatan 29 Mei 1915; sesudahnya hanya berstatus distrik."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:therik",
+     "citation": "Tom Therik, Wehali: The Female Land. Traditions of a Timorese Ritual Centre, ANU Press.",
+     "url": "https://press-files.anu.edu.au/downloads/press/n9794/pdf/book.pdf",
+     "locator": "Hlm. 3, 24, dan 26-27",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Swapraja di Belu dalam daftar Belanda tahun 1904; menurut tradisi mengakui Maromak Oan Wehali. Status `limited` karena hanya diketahui dari daftar swapraja Belanda, tanpa keterangan tentang bentuk dan asal-usulnya (Therik).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:silawan",
+   "level": 1,
+   "name": "Silawan",
+   "names": [
+    {
+     "text": "Silawang",
+     "lang": "en",
+     "source": "src:hagerdal-timor"
+    },
+    {
+     "text": "Silawan",
+     "lang": "en",
+     "source": "src:therik"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1916,
+    "latest": 1916,
+    "precision": "year",
+    "source": "src:therik",
+    "note": "Therik: digabung ke dalam swapraja Belu Tasifeto pada 1916; sesudahnya hanya berstatus distrik."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:hagerdal-timor",
+     "citation": "Hans Hägerdal, Lords of the Land, Lords of the Sea: Conflict and Adaptation in Early Colonial Timor, 1600-1800, KITLV Press, 2012 (akses terbuka).",
+     "url": "https://archive.org/details/oapen-20.500.12657-34566",
+     "locator": "Hlm. 49, 167, dan 346",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:therik",
+     "citation": "Tom Therik, Wehali: The Female Land. Traditions of a Timorese Ritual Centre, ANU Press.",
+     "url": "https://press-files.anu.edu.au/downloads/press/n9794/pdf/book.pdf",
+     "locator": "Hlm. 24-25",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Rajanya dibaptis misionaris Dominikan pada 1630-an. Hägerdal memasukkannya di antara kerajaan Tetun utara.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:lamaknen",
+   "level": 1,
+   "name": "Lamaknen",
+   "names": [
+    {
+     "text": "Lamaknen",
+     "lang": "en",
+     "source": "src:hagerdal-timor"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1958,
+    "latest": 1958,
+    "precision": "year",
+    "source": "src:therik",
+    "note": "Therik: domain-domain swapraja berakhir secara administratif dengan UU 69/1958. Lamaknen sempat dilebur ke Belu Tasifeto (1916) dan Belu (1924), lalu dipulihkan sebagai swapraja lewat rapat 5 Agustus 1945."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:hagerdal-timor",
+     "citation": "Hans Hägerdal, Lords of the Land, Lords of the Sea: Conflict and Adaptation in Early Colonial Timor, 1600-1800, KITLV Press, 2012 (akses terbuka).",
+     "url": "https://archive.org/details/oapen-20.500.12657-34566",
+     "locator": "Hlm. 378 dan 384",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:therik",
+     "citation": "Tom Therik, Wehali: The Female Land. Traditions of a Timorese Ritual Centre, ANU Press.",
+     "url": "https://press-files.anu.edu.au/downloads/press/n9794/pdf/book.pdf",
+     "locator": "Hlm. 22, 24-26, dan 28-29",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:schapper",
+     "citation": "Antoinette Schapper, Bunaq: A Papuan Language of Central Timor, disertasi, Australian National University, 2009.",
+     "url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Papuan/Bunaq%20-%20A%20Papuan%20language%20of%20central%20Timor%20%28Schapper%29.pdf",
+     "locator": "PDF 7 dan 46",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Domain orang Bunak. Tercantum dalam kontrak Paravicini 1756 di bawah Wehali.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:makir",
+   "level": 1,
+   "name": "Makir",
+   "names": [
+    {
+     "text": "Makir",
+     "lang": "en",
+     "source": "src:therik"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": {
+    "earliest": 1916,
+    "latest": 1916,
+    "precision": "year",
+    "source": "src:therik",
+    "note": "Therik: digabung ke dalam swapraja Belu Tasifeto pada 1916; sesudahnya hanya berstatus distrik."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:therik",
+     "citation": "Tom Therik, Wehali: The Female Land. Traditions of a Timorese Ritual Centre, ANU Press.",
+     "url": "https://press-files.anu.edu.au/downloads/press/n9794/pdf/book.pdf",
+     "locator": "Hlm. 24-26",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Domain orang Bunak dalam daftar swapraja Belanda tahun 1904; sejak 1945 bagian Lamaknen. Status `limited` karena hanya diketahui dari daftar swapraja Belanda, tanpa keterangan tentang bentuk dan asal-usulnya (Therik).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:lamaksanulu",
+   "level": 1,
+   "name": "Lamaksanulu",
+   "names": [
+    {
+     "text": "Lamaksanulu",
+     "lang": "en",
+     "source": "src:therik"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": {
+    "earliest": 1916,
+    "latest": 1916,
+    "precision": "year",
+    "source": "src:therik",
+    "note": "Therik: digabung ke dalam swapraja Belu Tasifeto pada 1916; sesudahnya hanya berstatus distrik."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:therik",
+     "citation": "Tom Therik, Wehali: The Female Land. Traditions of a Timorese Ritual Centre, ANU Press.",
+     "url": "https://press-files.anu.edu.au/downloads/press/n9794/pdf/book.pdf",
+     "locator": "Hlm. 24-26",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Domain orang Bunak dalam daftar swapraja Belanda tahun 1904; sejak 1945 bagian Lamaknen. Status `limited` karena hanya diketahui dari daftar swapraja Belanda, tanpa keterangan tentang bentuk dan asal-usulnya (Therik).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:maukatar",
+   "level": 1,
+   "name": "Maukatar",
+   "names": [
+    {
+     "text": "Maukatar",
+     "lang": "en",
+     "source": "src:therik"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1911,
+    "latest": 1916,
+    "precision": "range",
+    "source": "src:therik",
+    "note": "Therik: diserahkan kepada Portugis menurut perjanjian 1904, yang disahkan pada 1909 dan dijalankan pada 1916. Schapper: Belanda setuju mundur setelah bentrokan pada 1911."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:therik",
+     "citation": "Tom Therik, Wehali: The Female Land. Traditions of a Timorese Ritual Centre, ANU Press.",
+     "url": "https://press-files.anu.edu.au/downloads/press/n9794/pdf/book.pdf",
+     "locator": "Hlm. 24-25",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:schapper",
+     "citation": "Antoinette Schapper, Bunaq: A Papuan Language of Central Timor, disertasi, Australian National University, 2009.",
+     "url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Papuan/Bunaq%20-%20A%20Papuan%20language%20of%20central%20Timor%20%28Schapper%29.pdf",
+     "locator": "PDF 46 dan 48",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Kantong wilayah Belanda di bagian timur Timor, kini di Timor-Leste; diakui sebagai wilayah Belanda sejak 1860 (Schapper).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:harneno",
+   "level": 1,
+   "name": "Harneno",
+   "names": [
+    {
+     "text": "Harneno",
+     "lang": "en",
+     "source": "src:hagerdal-timor"
+    }
+   ],
+   "region": "bali-nusa-tenggara",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:hagerdal-timor",
+     "citation": "Hans Hägerdal, Lords of the Land, Lords of the Sea: Conflict and Adaptation in Early Colonial Timor, 1600-1800, KITLV Press, 2012 (akses terbuka).",
+     "url": "https://archive.org/details/oapen-20.500.12657-34566",
+     "locator": "Hlm. 112 dan 167",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:therik",
+     "citation": "Tom Therik, Wehali: The Female Land. Traditions of a Timorese Ritual Centre, ANU Press.",
+     "url": "https://press-files.anu.edu.au/downloads/press/n9794/pdf/book.pdf",
+     "locator": "Hlm. 24 dan 28",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Domain orang Dawan (Atoni). Tercantum sebagai swapraja di Belu pada 1904, lalu masuk onderafdeeling Timor Tengah Utara sejak 1915; tahun akhirnya belum bersumber.",
    "audited": "2026-12-26"
   }
  ]

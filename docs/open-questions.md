@@ -41,3 +41,5 @@
 - ~~Q-19 Benih baru Sulawesi putaran ketiga.~~ **Terjawab (pemilik, 26 Des 2026): D-19.**
 - ~~Q-20 Benih baru Kalimantan putaran ketiga.~~ **Terjawab (pemilik, 26 Des 2026): D-20.**
 - ~~Q-21 Benih baru Sulawesi putaran keempat.~~ **Terjawab (pemilik, 26 Des 2026): D-21.**
+- Q-22 (R2-08) 8 usulan benih baru di `docs/triage/bali-nusa-tenggara-2.md`: Nyalian, Sukawati, Tamanbali, Karangasem-Lombok, Kupang (Helong), Amfoan, Ambeno, dan Nenometa.
+  Usul eksekutor: setuju. Belum ditambahkan; tidak menghambat audit.

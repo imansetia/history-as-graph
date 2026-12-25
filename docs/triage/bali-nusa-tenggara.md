@@ -36,8 +36,8 @@ Klungkung sudah diproses di R1-05.
 | Manggarai (`pol:manggarai`) | `kingdom` | 1924–1930 | 1960 | `limited` | worldmark, wiki-manggarai |
 | Fialaran (`pol:fialaran`) | `principality` | – | 1916 | `confirmed` | hagerdal-timor, therik |
 | Naitimu (`pol:naitimu`) | `principality` | – | 1914 | `limited` | therik |
-| Payangan (`pol:payangan`) | `principality` | – | 1843 | `limited` | candrasangkala |
-| Pagesangan (`pol:pagesangan`) | `principality` | – | 1836 | `confirmed` | candrasangkala |
+| Payangan (`pol:payangan`) | `principality` | 1776 | 1843 | `confirmed` | candrasangkala, taniputera |
+| Pagesangan (`pol:pagesangan`) | `principality` | 1691–1705 | 1836 | `confirmed` | candrasangkala, taniputera |
 | Badung (`pol:badung`) | `kingdom` | – | 1906 | `confirmed` | farram, candrasangkala |
 | Tabanan (`pol:tabanan`) | `kingdom` | – | 1906 | `confirmed` | farram, candrasangkala |
 | Bangli (`pol:bangli`) | `kingdom` | – | – | `limited` | farram |
@@ -80,7 +80,7 @@ Klungkung sudah diproses di R1-05.
 | Noimuti (`wd:Q1995514`) | Hägerdal (hlm. 356 dan 370): desa dataran tinggi yang bergantung pada Sonbai, lalu pusat perlawanan setelah 1749; belum jelas apakah polity tersendiri |
 
 ## Antrean putaran kedua (D-15)
-Sudah menjadi benih dan kandidat, **belum ditriase**. Tidak satu pun ditemukan di Wikidata sebagai polity.
+Sudah menjadi benih dan kandidat, ditriase di `docs/triage/bali-nusa-tenggara-2.md`. Tidak satu pun ditemukan di Wikidata sebagai polity.
 
 | Kelompok | Benih | Sumber |
 |---|---|---|
@@ -93,7 +93,7 @@ Belu Tasifeto masuk registri sebagai swapraja gabungan berpemerintahan lokal (D-
 Belum diaudit: Sumba, Flores selain Larantuka, Sikka, dan Manggarai, serta Rote, Sabu, Solor, dan Alor.
 
 ## Keterbatasan
-- 32 dari 37 entri belum punya rentang tanggal lengkap (12 tanpa tahun sama sekali), jadi tampil di kolom "tanpa tanggal".
+- 30 dari 37 entri belum punya rentang tanggal lengkap (12 tanpa tahun sama sekali), jadi tampil di kolom "tanpa tanggal".
 - Akhir domain di Belu adalah tahun penggabungan administratif ke swapraja yang lebih besar; penguasanya sering tetap ada sebagai kepala distrik.
 - Farram dan Suwitha tidak dapat diunduh langsung; angka dari Farram hlm. 10 dan 58 mengikuti pembacaan auditor.
 - Buku Hägerdal tentang Timor dibaca lewat teks OCR di archive.org.

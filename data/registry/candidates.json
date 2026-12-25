@@ -20,10 +20,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:amabi",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:amanuban",
@@ -524,10 +524,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:fatuaruin",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:haitimuk",
@@ -549,10 +549,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:haitimuk",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:harneno",
@@ -574,10 +574,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:harneno",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:heshun",
@@ -715,10 +715,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:kadiri-lombok",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:kaidipang",
@@ -1015,10 +1015,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:lamaknen",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:lamaksanulu",
@@ -1040,10 +1040,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:lamaksanulu",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:lamatti",
@@ -1215,10 +1215,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:makir",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:malusetasi",
@@ -1290,10 +1290,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:mande-u",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:mandul-tidung",
@@ -1340,10 +1340,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:mataram-lombok",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:maukatar",
@@ -1365,10 +1365,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:maukatar",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:medang",
@@ -1544,10 +1544,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:pagutan",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:pambauang",
@@ -1929,10 +1929,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sengkongo",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:seram",
@@ -2054,10 +2054,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:silawan",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:soppengriaja",
@@ -2104,10 +2104,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": "Hägerdal memakai Sorbian terutama sebagai nama kawasan di utara Timor Barat yang kemudian disebut Amfoan (hlm. 76-77 dan 102-103); belum jelas apakah polity",
-   "reviewed": "2026-12-24"
+   "status_reason": "bukan polity: Hägerdal (hlm. 206) menyebut Sorbian istilah geografis, sedangkan nama dinastinya Amfoan",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:suhaid",
@@ -2229,10 +2229,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:taebenu",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:tahuna",
@@ -5310,8 +5310,8 @@
    ],
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": "Hägerdal (hlm. 356 dan 370): desa dataran tinggi yang bergantung pada Sonbai, lalu pusat perlawanan setelah 1749; belum jelas apakah polity tersendiri",
-   "reviewed": "2026-12-24"
+   "status_reason": "Hägerdal (hlm. 356 dan 370): semula bawahan Sonbai, lalu permukiman kubu anti-Belanda setelah 1749. Therik (hlm. 25): kantong Portugis yang diserahkan ke Belanda pada 1916 dan masuk swapraja Miomafo. Belum jelas apakah polity tersendiri",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q2029522",
