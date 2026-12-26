@@ -44,3 +44,4 @@
 - ~~Q-22 Benih baru Bali–Nusa Tenggara putaran ketiga.~~ **Terjawab (pemilik, 26 Des 2026): D-22.**
 - ~~Q-23 Tahun akhir delapan kerajaan Bali.~~ **Terjawab (pemilik, 26 Des 2026): D-23.**
 - ~~Q-24 Benih baru Maluku–Papua dan pemisahan `seed:aru`.~~ **Terjawab (pemilik, 26 Des 2026): D-24.**
+- Q-25 Lima benih baru Aceh: Daya, Peureulak (Perlak), Tamiang, Linge, dan Trumon (`docs/triage/sumatra.md`). Usul eksekutor: tambahkan. Tidak menghambat.
