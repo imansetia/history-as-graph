@@ -933,8 +933,8 @@
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "makalah Suprayitno tentang hubungan Melaka dan Kampar gagal diunduh (server lambat); sumber lain hanya media sosial. Hubungannya dengan Pelalawan dan Kampar Kiri diperiksa di putaran kedua",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:kapuas-hulu-neo-swapraja",
@@ -1876,10 +1876,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q11939974",
+   "status_reason": "nama dan tempat sama: Pannai di Padang Lawas",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:piasa-kapuas-hulu",
@@ -4676,10 +4676,10 @@
     98.4247,
     3.91139
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:langkat",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q734867",
@@ -5106,10 +5106,10 @@
     95.31667,
     5.55
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:aceh",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q1150344",
@@ -5627,10 +5627,10 @@
     103.61,
     -1.59
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:jambi",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q1794655",
@@ -5895,10 +5895,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:indragiri",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q2060657",
@@ -6415,10 +6415,10 @@
     99.1667,
     3
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:asahan",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q2649311",
@@ -6584,10 +6584,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:siak",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q3048747",
@@ -6817,10 +6817,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:melayu",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q3177663",
@@ -6953,10 +6953,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:pagaruyung",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q3233989",
@@ -7089,10 +7089,10 @@
     97.2005618,
     5.1340555
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:samudra-pasai",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q3403538",
@@ -7351,10 +7351,10 @@
     104.553183,
     0.981666
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:riau-lingga",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q3503555",
@@ -7399,10 +7399,10 @@
     "via": "cliopatria"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:palembang",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q3503559",
@@ -7445,10 +7445,10 @@
     98.956266,
     3.5674287
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:serdang",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q4118614",
@@ -7613,10 +7613,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:dharmasraya",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q5326812",
@@ -8058,8 +8058,8 @@
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "nama Zabag dari sumber Arab; identitasnya dengan Sriwijaya atau Jawa diperdebatkan, dan belum ada sumber akademik terbaca",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q10997467",
@@ -8285,14 +8285,14 @@
     "wikidata:name"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "prasasti Paṇai abad ke-11 dari Padang Lawas tercatat dalam daftar Griffiths (HAL, hal-01920769), tetapi edisi dan pembahasan kerajaannya (Griffiths 2014; Archipel 2007) belum terbaca",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q11940659",
@@ -8526,10 +8526,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:haru",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q12491027",
@@ -10727,10 +10727,10 @@
     100.36666666666666,
     -0.95
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:barus",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q20427320",
@@ -13159,10 +13159,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q234197",
+   "status_reason": "nama dan tempat sama: Kerajaan Sriwijaya; Wikidata punya dua item",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q97308507",
@@ -13761,10 +13761,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q3503555",
+   "status_reason": "satu polity yang berubah bentuk: kerajaan Ki Gede ing Suro menjadi kesultanan (Darmawan, hlm. 49)",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q115515660",

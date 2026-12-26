@@ -174,10 +174,10 @@
    },
    "end": {
     "earliest": 1945,
-    "latest": 1945,
-    "precision": "year",
-    "source": "src:gultom",
-    "note": "Gultom: kehilangan kekuasaan politik setelah Perang Dunia II dan proklamasi; sejak 1945 hanya seremonial. Wikidata mencatat 1946; belum ada sumber terbaca yang menopang tahun itu."
+    "latest": 1948,
+    "precision": "range",
+    "source": "src:ichsan",
+    "note": "Gultom: kehilangan kekuasaan politik setelah proklamasi; sejak 1945 hanya seremonial. Ichsan: Negara Sumatera Timur memutuskan penghapusan daerah swapraja pada Oktober 1948."
    },
    "external_ids": {
     "wikidata": "Q2030015"
@@ -211,11 +211,23 @@
       "start",
       "end"
      ]
+    },
+    {
+     "id": "src:ichsan",
+     "citation": "Mhd. Alif Ichsan, Bangsawan Melayu Deli Pasca-Revolusi Sosial, 1946-1950an, tesis S2 Sejarah, Universitas Gadjah Mada, 2023.",
+     "url": "https://etd.repository.ugm.ac.id/penelitian/detail/227608",
+     "locator": "Abstrak",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "region",
+      "end"
+     ]
     }
    ],
    "gaps": [],
    "notes": "Tarmizi: lepas dari Aceh pada 1669 dan diakui lepas dari Aceh dan Siak pada 1861. Kedua sumber bukan karya sejarawan arsip; perlu sumber yang lebih kuat.",
-   "audited": "2026-12-24"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:klungkung",
@@ -13993,6 +14005,997 @@
    ],
    "gaps": [],
    "notes": "Tipe `other` karena berbentuk republik. Masuk registri sebagai negara bentukan 1945-1950 (D-13).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:samudra-pasai",
+   "level": 1,
+   "name": "Samudra Pasai",
+   "names": [
+    {
+     "text": "Samudra Pasai",
+     "lang": "en",
+     "source": "src:hadi"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1521,
+    "latest": 1524,
+    "precision": "range",
+    "source": "src:hadi",
+    "note": "Hadi: Portugis menduduki Pasai pada 1521, lalu Aceh merebutnya dari Portugis pada 1524."
+   },
+   "external_ids": {
+    "wikidata": "Q3284315"
+   },
+   "sources": [
+    {
+     "id": "src:hadi",
+     "citation": "Amirul Hadi, Aceh and the Portuguese: A Study of the Struggle of Islam in Southeast Asia, 1500-1579, tesis M.A., McGill University, 1992.",
+     "url": "https://mcgill.scholaris.ca/items/a814fa17-9547-4d2c-b983-318c6850f86d",
+     "locator": "Hlm. 10-18",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:hasbi",
+     "citation": "Baiquni Hasbi dan Rasyidin Muhammad, \"Pasai and Constantinople: Hybrid Legitimacies and Multiple Identities in the 15th Century Muslim Societies\", Al-Jami'ah 63(1), 2025, hlm. 115-141, doi:10.14421/ajis.2025.631.115-141.",
+     "url": "https://www.aljamiah.or.id/ajis/article/download/63105/994",
+     "locator": "Hlm. 115-126",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Tahun berdiri tidak diketahui. Marco Polo singgah pada 1292, dan Hadi menyebutnya kesultanan Islam paling awal di Nusantara. Samudra dan Pasai semula dua kota berdekatan yang bersatu di bawah Sultan al-Malik al-Zahir (1289-1326).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:aceh",
+   "level": 1,
+   "name": "Kesultanan Aceh",
+   "names": [
+    {
+     "text": "Aceh Dar al-Salam",
+     "lang": "en",
+     "source": "src:hadi"
+    },
+    {
+     "text": "Sultanate of Aceh",
+     "lang": "en",
+     "source": "src:britannica-acehnese-war"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1451,
+    "latest": 1500,
+    "precision": "range",
+    "source": "src:hadi",
+    "note": "Hadi, mengutip Iskandar: mungkin didirikan pada akhir abad ke-15, berdasarkan nisan Muzaffar Syah (wafat 1497). Dibaca sebagai paruh kedua abad itu."
+   },
+   "end": {
+    "earliest": 1903,
+    "latest": 1904,
+    "precision": "range",
+    "source": "src:britannica-acehnese-war",
+    "note": "Britannica: sultan terakhir, Muhammad Daud Syah, menyerah pada 1903, dan seluruh wilayahnya ditaklukkan pada 1904."
+   },
+   "external_ids": {
+    "wikidata": "Q1061057"
+   },
+   "sources": [
+    {
+     "id": "src:hadi",
+     "citation": "Amirul Hadi, Aceh and the Portuguese: A Study of the Struggle of Islam in Southeast Asia, 1500-1579, tesis M.A., McGill University, 1992.",
+     "url": "https://mcgill.scholaris.ca/items/a814fa17-9547-4d2c-b983-318c6850f86d",
+     "locator": "Hlm. 10, 22-25, dan 53-55",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:britannica-acehnese-war",
+     "citation": "Encyclopaedia Britannica, \"Acehnese War\".",
+     "url": "https://www.britannica.com/event/Acehnese-War",
+     "locator": "Artikel utama",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Lamuri dan Aceh bersatu lewat perkawinan menjelang akhir abad ke-15. Ali Mughayat Syah merebut Daya (1520), Pidie (1521), dan Pasai (1524), sehingga menjadi sultan pertama yang menguasai seluruh kawasan Aceh (Hadi).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:haru",
+   "level": 1,
+   "name": "Haru",
+   "names": [
+    {
+     "text": "Kingdom of Aru",
+     "lang": "en",
+     "source": "src:suprayitno-aru"
+    },
+    {
+     "text": "Aru",
+     "lang": "en",
+     "source": "src:hadi"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1564,
+    "latest": 1700,
+    "precision": "range",
+    "source": "src:suprayitno-aru",
+    "note": "Dua keterangan. Hadi: Aceh merebut Haru pada 1539, kehilangannya pada 1540, lalu merebutnya lagi pada 1564 dan mengangkat putra sultan Aceh sebagai penguasanya. Suprayitno dan Saiful: sumber Cina, Arab, dan Eropa mencatat keberadaannya sampai abad ke-17."
+   },
+   "external_ids": {
+    "wikidata": "Q12491026"
+   },
+   "sources": [
+    {
+     "id": "src:suprayitno-aru",
+     "citation": "Suprayitno dan Saiful, \"Archaeological and Historical Analysis of Batu Aceh Gravestones and the Kingdom of Aru in Kelambir Lima, North Sumatra\", Eminak 1(49), 2025, doi:10.33782/eminak2025.1(49).780.",
+     "url": "https://www.eminak.net.ua/index.php/eminak/article/download/780/604",
+     "locator": "Hlm. 276",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:hadi",
+     "citation": "Amirul Hadi, Aceh and the Portuguese: A Study of the Struggle of Islam in Southeast Asia, 1500-1579, tesis M.A., McGill University, 1992.",
+     "url": "https://mcgill.scholaris.ca/items/a814fa17-9547-4d2c-b983-318c6850f86d",
+     "locator": "Hlm. 65-66",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Tahun berdiri tidak diketahui; utusannya datang ke istana Kubilai Khan pada 1282 dan 1290 (Suprayitno dan Saiful). Pusatnya berpindah-pindah di pesisir timur Sumatra bagian utara. Bukan Kepulauan Aru di Maluku.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:barus",
+   "level": 1,
+   "name": "Barus",
+   "names": [
+    {
+     "text": "Barus",
+     "lang": "en",
+     "source": "src:drakard-review"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": "Pada akhir abad ke-17 sampai pertengahan abad ke-19 diperintah dua keluarga raja, Hulu dan Hilir.",
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q20427315"
+   },
+   "sources": [
+    {
+     "id": "src:drakard-review",
+     "citation": "Ulasan atas Jane Drakard, A Malay Frontier: Unity and Duality in a Sumatran Kingdom (Cornell SEAP, 1990), Southeast Asian Studies (Kyoto) 28(3), 1990.",
+     "url": "https://www.jstage.jst.go.jp/article/tak/28/3/28_KJ00000131608/_pdf",
+     "locator": "Hlm. 444-446",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:hadi",
+     "citation": "Amirul Hadi, Aceh and the Portuguese: A Study of the Struggle of Islam in Southeast Asia, 1500-1579, tesis M.A., McGill University, 1992.",
+     "url": "https://mcgill.scholaris.ca/items/a814fa17-9547-4d2c-b983-318c6850f86d",
+     "locator": "Hlm. 66-67",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Pelabuhan kamper dan kemenyan yang sudah dikenal sejak abad ke-10, juga dengan nama Fansur; itu usia pelabuhannya, bukan tahun berdiri kerajaannya. Sultan Aceh mengangkat penguasa Barus sebagai sultan pada abad ke-16 (Hadi). Kedua keluarga raja dihapus setelah Barus masuk Hindia Belanda; tahunnya tidak disebut di ulasan yang dibaca.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:melayu",
+   "level": 1,
+   "name": "Melayu",
+   "names": [
+    {
+     "text": "Malayu",
+     "lang": "en",
+     "source": "src:rajani"
+    },
+    {
+     "text": "Malayu",
+     "lang": "id",
+     "source": "src:amerta-padangroco"
+    },
+    {
+     "text": "Malayu",
+     "lang": "id",
+     "source": "src:kurnia"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q3112053"
+   },
+   "sources": [
+    {
+     "id": "src:rajani",
+     "citation": "M.C. Chand Chirayu Rajani, \"Background to the Sri Vijaya Story, Part V\" (artikel ulasan), Journal of the Siam Society 64(2), 1976.",
+     "url": "https://thesiamsociety.org/wp-content/uploads/1976/03/JSS_064_2l_ChandChirayuRajani_ReviewArticleBackgroundToSriVijayaV.pdf",
+     "locator": "Hlm. 238-240",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:amerta-padangroco",
+     "citation": "\"Arca Bhairawa (Hayagrīwa Lokeśwara) Padangroco Berlanggam Seni Siŋhasāri\", Amerta 40(1), 2022, hlm. 41-56, doi:10.55981/amt.v40i1.19.",
+     "url": "https://ejournal.brin.go.id/amerta/article/download/19/3",
+     "locator": "Hlm. 42-46",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:kurnia",
+     "citation": "Sultan Kurnia dkk., \"Genealogy of the Raja Alam Pagaruyung Dynasty in Kitab Salasilah Rajo-Rajo di Minangkabau (1336-1825)\", Journal of Philology and Historical Review 1(2), 2023, hlm. 129-147, doi:10.61540/jphr.v1i2.65.",
+     "url": "https://journals.regalia-institute.com/index.php/JPHR/article/download/65/29",
+     "locator": "Hlm. 146",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Mengirim utusan ke Cina pada 1282. Pada 1286 raja Singhasari, Kertanagara, mengirim arca Amoghapasa untuk rakyat Malayu; rajanya saat itu bergelar Mauliwarmadewa. Rajani menempatkan pusatnya di Muara Takus, tetapi arca itu ditemukan di Padang Roco, Dharmasraya. Awal, akhir, dan hubungannya dengan Sriwijaya, Dharmasraya, dan Pagaruyung dikerjakan di Tingkat 2.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:dharmasraya",
+   "level": 1,
+   "name": "Dharmasraya",
+   "names": [
+    {
+     "text": "Dharmasraya",
+     "lang": "en",
+     "source": "src:rajani"
+    },
+    {
+     "text": "Dharmasraya",
+     "lang": "id",
+     "source": "src:amerta-padangroco"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q5269336"
+   },
+   "sources": [
+    {
+     "id": "src:rajani",
+     "citation": "M.C. Chand Chirayu Rajani, \"Background to the Sri Vijaya Story, Part V\" (artikel ulasan), Journal of the Siam Society 64(2), 1976.",
+     "url": "https://thesiamsociety.org/wp-content/uploads/1976/03/JSS_064_2l_ChandChirayuRajani_ReviewArticleBackgroundToSriVijayaV.pdf",
+     "locator": "Hlm. 238",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    },
+    {
+     "id": "src:amerta-padangroco",
+     "citation": "\"Arca Bhairawa (Hayagrīwa Lokeśwara) Padangroco Berlanggam Seni Siŋhasāri\", Amerta 40(1), 2022, hlm. 41-56, doi:10.55981/amt.v40i1.19.",
+     "url": "https://ejournal.brin.go.id/amerta/article/download/19/3",
+     "locator": "Hlm. 42-46",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:kurnia",
+     "citation": "Sultan Kurnia dkk., \"Genealogy of the Raja Alam Pagaruyung Dynasty in Kitab Salasilah Rajo-Rajo di Minangkabau (1336-1825)\", Journal of Philology and Historical Review 1(2), 2023, hlm. 129-147, doi:10.61540/jphr.v1i2.65.",
+     "url": "https://journals.regalia-institute.com/index.php/JPHR/article/download/65/29",
+     "locator": "Hlm. 130 dan 146",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Disebut dalam prasasti Padang Roco 1286 sebagai tempat arca kiriman Kertanagara ditegakkan. Kurnia dkk.: Adityawarman memindahkan pusat kerajaan dari sini ke Saruaso, lalu ke Pagaruyung. Status `limited` karena sumber-sumber itu bisa juga dibaca sebagai pusat Kerajaan Melayu, bukan kerajaan tersendiri.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:pagaruyung",
+   "level": 1,
+   "name": "Pagaruyung",
+   "names": [
+    {
+     "text": "Pagaruyung",
+     "lang": "en",
+     "source": "src:kurnia"
+    },
+    {
+     "text": "Kerajaan Pagaruyung",
+     "lang": "id",
+     "source": "src:kurnia"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q3177715"
+   },
+   "sources": [
+    {
+     "id": "src:kurnia",
+     "citation": "Sultan Kurnia dkk., \"Genealogy of the Raja Alam Pagaruyung Dynasty in Kitab Salasilah Rajo-Rajo di Minangkabau (1336-1825)\", Journal of Philology and Historical Review 1(2), 2023, hlm. 129-147, doi:10.61540/jphr.v1i2.65.",
+     "url": "https://journals.regalia-institute.com/index.php/JPHR/article/download/65/29",
+     "locator": "Hlm. 129-131 dan 143-146",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Kurnia dkk. memulai daftar rajanya dari Adityawarman (1336-1376), yang memindahkan pusat kerajaan ke dataran tinggi; itu pemindahan ibu kota, bukan tahun berdiri. Keluarga raja banyak yang terbunuh atau melarikan diri dalam peristiwa Koto Tangah, dan kedudukan Sultan Alam Bagagarsyah sesudahnya diperdebatkan (1820-1833). Tahun akhir 1833 hanya ditemukan di Wikipedia, jadi dikosongkan.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:jambi",
+   "level": 1,
+   "name": "Kesultanan Jambi",
+   "names": [
+    {
+     "text": "Kesultanan Jambi",
+     "lang": "id",
+     "source": "src:sumarni"
+    },
+    {
+     "text": "Sultanate of Jambi",
+     "lang": "en",
+     "source": "src:purnomo"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1906,
+    "latest": 1906,
+    "precision": "year",
+    "source": "src:sumarni",
+    "note": "Sumarni: menyerah kepada Belanda pada 1903, digabung dengan Keresidenan Palembang, dan resmi dibubarkan pada 1906."
+   },
+   "external_ids": {
+    "wikidata": "Q1679856"
+   },
+   "sources": [
+    {
+     "id": "src:sumarni",
+     "citation": "Neni Sumarni, \"Sejarah Kesultanan Jambi Menurut Naskah 'Ini Sajarah Kerajaan Jambi'\", Malay Studies: History, Culture and Civilization 1(1), 2022, hlm. 1-17, doi:10.30631/malay.v1i1.1428.",
+     "url": "https://e-journal.lp2m.uinjambi.ac.id/ojp/index.php/malay/article/download/1428/705",
+     "locator": "PDF hlm. 1-4",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:purnomo",
+     "citation": "Budi Purnomo, \"Penetration of Dutch Colonial Power Against the Sultanate of Jambi, 1615-1904\", Journal of Maritime Studies and National Integration 4(1), 2020, hlm. 54-63, doi:10.14710/jmsni.v4i1.7498.",
+     "url": "https://ejournal2.undip.ac.id/index.php/jmsni/article/download/7498/4308",
+     "locator": "Hlm. 54-61",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Naskah istana memulai daftar rajanya dari Tun Telanai (sekitar 1400-1460); tahun berdiri tidak dipastikan. Sultan Thaha gugur pada 21 April 1904 dalam perlawanan terhadap Belanda (Purnomo). Berbeda dari Kerajaan Melayu kuno di kawasan yang sama.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:palembang",
+   "level": 1,
+   "name": "Kesultanan Palembang",
+   "names": [
+    {
+     "text": "Palembang Sultanate",
+     "lang": "en",
+     "source": "src:darmawan"
+    },
+    {
+     "text": "Sultanate of Palembang Darussalam",
+     "lang": "en",
+     "source": "src:syawaludin"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": "Kerajaan bawahan Mataram sebelum menjadi kesultanan; satu polity yang berubah bentuk.",
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1552,
+    "latest": 1589,
+    "precision": "range",
+    "source": "src:darmawan",
+    "note": "Darmawan: didirikan Ki Gede ing Suro Tuo (memerintah 1552-1573) dan Ki Gede ing Suro Mudo (1573-1590); catatan Belanda mengaitkan pendiriannya dengan runtuhnya Pajang pada 1580-an."
+   },
+   "end": {
+    "earliest": 1823,
+    "latest": 1825,
+    "precision": "range",
+    "source": "src:darmawan",
+    "note": "Syawaludin dkk., mengutip Rahim: dihapus lewat perjanjian penyerahan kekuasaan pada Agustus 1823. Darmawan: berakhir pada 1825, setelah sultan terakhir dikalahkan dan dibuang."
+   },
+   "external_ids": {
+    "wikidata": "Q3503555"
+   },
+   "sources": [
+    {
+     "id": "src:darmawan",
+     "citation": "Alan Darmawan, \"Where are the Palembang Kraton Manuscripts? Trajectories of a Royal Library\", Archipel 110, 2025.",
+     "url": "https://journals.openedition.org/archipel/8530",
+     "locator": "Hlm. 48-49 dan 55",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:syawaludin",
+     "citation": "Mohammad Syawaludin, M. Sirajudin Fikri, dan Yulion Zalpa, \"Malay Political Tradition: The Appointment and Succession Analysis of The Sultanate of Palembang Darussalam\", Society 7(2), 2019, hlm. 213-232, doi:10.33019/society.v7i2.108.",
+     "url": "https://pdfs.semanticscholar.org/5c4e/be8e07a2ebd044e473d69f87831426ab8b28.pdf",
+     "locator": "Hlm. 218-221",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Belanda membakar keraton Kuto Gawang pada 1659. Penggantinya, Sultan Abdurrahman, melepaskan diri dari Mataram dan memakai gelar sultan (Syawaludin dkk.).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:siak",
+   "level": 1,
+   "name": "Kesultanan Siak Sri Indrapura",
+   "names": [
+    {
+     "text": "Siak Sri Indrapura Sultanate",
+     "lang": "en",
+     "source": "src:hasudungan"
+    },
+    {
+     "text": "Siak Sri Indrapura",
+     "lang": "en",
+     "source": "src:porath"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1723,
+    "latest": 1723,
+    "precision": "year",
+    "source": "src:hasudungan",
+    "note": "Hasudungan dan Sunarti: didirikan Raja Kecik di tepi Sungai Buantan pada 1723, setelah kehilangan takhta Johor."
+   },
+   "end": {
+    "earliest": 1945,
+    "latest": 1945,
+    "precision": "year",
+    "source": "src:porath",
+    "note": "Porath: dihapus pada 1945. Hasudungan dan Sunarti: Sultan Syarif Kasim II menyatakan kerajaannya bergabung dengan Republik Indonesia setelah proklamasi."
+   },
+   "external_ids": {
+    "wikidata": "Q2988765"
+   },
+   "sources": [
+    {
+     "id": "src:hasudungan",
+     "citation": "Anju Nofarof Hasudungan dan Linda Sunarti, \"Siak Sri Indrapura Sultanate: Role in Shipping and Trade in the Malacca Strait in the 18th Century\", Yupa: Historical Studies Journal 8(4), 2024, hlm. 446-462.",
+     "url": "https://jurnal.fkip.unmul.ac.id/index.php/yupa/article/download/4249/1774",
+     "locator": "Hlm. 449-453",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:porath",
+     "citation": "Nathan Porath, \"The Orang Batin/Orang Sakai in the Malay Kingdom of Siak Sri Indrapura\", Asian Ethnology 77(1-2), 2018.",
+     "url": "https://nanzan-u.repo.nii.ac.jp/record/3335/files/ae770102_13_porath_nathan2.pdf",
+     "locator": "Hlm. 286, 292, dan 301",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Sebelum 1723 kawasan Siak berada di bawah Melaka lalu Johor. Di bawah perlindungan Belanda pada abad ke-19 dan ke-20.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:indragiri",
+   "level": 1,
+   "name": "Kesultanan Indragiri",
+   "names": [
+    {
+     "text": "Kesultanan Indragiri",
+     "lang": "id",
+     "source": "src:syadzali"
+    },
+    {
+     "text": "Indragiri",
+     "lang": "id",
+     "source": "src:sumarni"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q2040947"
+   },
+   "sources": [
+    {
+     "id": "src:syadzali",
+     "citation": "Asyhadi Mufsi Syadzali, \"Antara Sakral dan Profan: Analisis Konsep Budaya atas Penempatan Makam Kesultanan Indragiri terhadap Sungai Indragiri\", Khazanah: Jurnal Sejarah dan Kebudayaan Islam.",
+     "url": "https://rjfahuinib.org/index.php/khazanah/article/download/184/134",
+     "locator": "Hlm. 86-88 dan 100",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:sumarni",
+     "citation": "Neni Sumarni, \"Sejarah Kesultanan Jambi Menurut Naskah 'Ini Sajarah Kerajaan Jambi'\", Malay Studies: History, Culture and Civilization 1(1), 2022, hlm. 1-17, doi:10.30631/malay.v1i1.1428.",
+     "url": "https://e-journal.lp2m.uinjambi.ac.id/ojp/index.php/malay/article/download/1428/705",
+     "locator": "PDF hlm. 13",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Syadzali menyebut Raja Narasinga II (1473-1508) sebagai sultan ke-4, jadi kerajaannya lebih tua; tahun berdiri tidak dipastikan. Pusatnya berpindah dari Kota Lama ke Japura, lalu ke Rengat. Sultan terakhir yang disebut, Mahmudsyah, memerintah 1912-1963; tahun berakhirnya kesultanan belum bersumber.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:riau-lingga",
+   "level": 1,
+   "name": "Kesultanan Riau-Lingga",
+   "names": [
+    {
+     "text": "Riau-Lingga Sultanate",
+     "lang": "en",
+     "source": "src:nor-dahlan"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1824,
+    "latest": 1824,
+    "precision": "year",
+    "source": "src:nor-dahlan",
+    "note": "Nor dan Dahlan: Traktat London 1824 membelah Kesultanan Johor-Riau; hanya sebagian wilayahnya, Riau-Lingga, tetap di bawah kesultanan ini."
+   },
+   "end": {
+    "earliest": 1913,
+    "latest": 1913,
+    "precision": "year",
+    "source": "src:nor-dahlan",
+    "note": "Nor dan Dahlan: sultannya diberhentikan pada Februari 1911, tetapi pemerintahannya baru dihapus lewat keputusan gubernur jenderal pada 1913."
+   },
+   "external_ids": {
+    "wikidata": "Q3503553"
+   },
+   "sources": [
+    {
+     "id": "src:nor-dahlan",
+     "citation": "Mohd Roslan Mohd Nor dan Ahmad Dahlan, \"The Activism and Survival of the Riau-Lingga 'Ulama' in the Dutch East Indies Colonial Era (1900-1913)\", Journal of Indonesian Islam 12(1), 2018, hlm. 69-84, doi:10.15642/JIIS.2018.12.1.69-84.",
+     "url": "https://jiis.uinsa.ac.id/index.php/JIIs/article/download/531/pdf_28",
+     "locator": "Hlm. 69-72 dan 79-82",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Pecahan Kesultanan Johor-Riau. Nor dan Dahlan memakai nama yang sama untuk masa 1722-1824; masa itu termasuk Johor, yang masuk wilayah perbatasan.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:langkat",
+   "level": 1,
+   "name": "Kesultanan Langkat",
+   "names": [
+    {
+     "text": "Kesultanan Langkat",
+     "lang": "id",
+     "source": "src:windari"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1568,
+    "latest": 1568,
+    "precision": "year",
+    "source": "src:windari",
+    "note": "Windari: didirikan Dewa Syahdan, petinggi Haru yang menyelamatkan diri dari serangan Aceh, pada 1568."
+   },
+   "end": {
+    "earliest": 1946,
+    "latest": 1948,
+    "precision": "range",
+    "source": "src:ichsan",
+    "note": "Windari menyebut runtuhnya kesultanan bersama Revolusi Sosial (1946). Ichsan: Negara Sumatera Timur memutuskan penghapusan daerah swapraja pada Oktober 1948."
+   },
+   "external_ids": {
+    "wikidata": "Q734024"
+   },
+   "sources": [
+    {
+     "id": "src:windari",
+     "citation": "Sri Windari, \"Kesultanan Langkat di Sumatera Utara pada Masa Sultan Abdul Aziz\", JUSPI 1(1), 2017.",
+     "url": "https://jurnal.uinsu.ac.id/index.php/juspi/article/download/902/798",
+     "locator": "Hlm. 29-30 dan 34",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:ichsan",
+     "citation": "Mhd. Alif Ichsan, Bangsawan Melayu Deli Pasca-Revolusi Sosial, 1946-1950an, tesis S2 Sejarah, Universitas Gadjah Mada, 2023.",
+     "url": "https://etd.repository.ugm.ac.id/penelitian/detail/227608",
+     "locator": "Abstrak",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Berada di bawah Aceh sampai awal abad ke-19; Belanda mengakui rajanya sebagai sultan pada 1877 (Windari).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:serdang",
+   "level": 1,
+   "name": "Kesultanan Serdang",
+   "names": [
+    {
+     "text": "Kesultanan Serdang",
+     "lang": "id",
+     "source": "src:sidiq"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1723,
+    "latest": 1723,
+    "precision": "year",
+    "source": "src:sidiq",
+    "note": "Sidiq dkk.: berdiri sebagai pecahan Deli ketika Tuanku Umar diangkat menjadi raja pertama pada 1723."
+   },
+   "end": {
+    "earliest": 1946,
+    "latest": 1948,
+    "precision": "range",
+    "source": "src:sidiq",
+    "note": "Sidiq dkk.: berdiri sampai 1946. Ichsan: Negara Sumatera Timur memutuskan penghapusan daerah swapraja pada Oktober 1948."
+   },
+   "external_ids": {
+    "wikidata": "Q3503559"
+   },
+   "sources": [
+    {
+     "id": "src:sidiq",
+     "citation": "Ricu Sidiq dkk., \"Sejarah Berdirinya Kesultanan Serdang 1723-1946\", Jurnal Pendidikan Sejarah 11(2), 2022, doi:10.21009/JPS.112.05.",
+     "url": "https://journal.unj.ac.id/unj/index.php/jps/article/download/30375/13999",
+     "locator": "Hlm. 90 dan 94",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:ichsan",
+     "citation": "Mhd. Alif Ichsan, Bangsawan Melayu Deli Pasca-Revolusi Sosial, 1946-1950an, tesis S2 Sejarah, Universitas Gadjah Mada, 2023.",
+     "url": "https://etd.repository.ugm.ac.id/penelitian/detail/227608",
+     "locator": "Abstrak",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Perpecahan dari Deli terjadi setelah perebutan takhta sejak 1720.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:asahan",
+   "level": 1,
+   "name": "Kesultanan Asahan",
+   "names": [
+    {
+     "text": "Kesultanan Asahan",
+     "lang": "id",
+     "source": "src:saragih"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1620,
+    "latest": 1630,
+    "precision": "range",
+    "source": "src:saragih",
+    "note": "Saragih memberi dua tahun untuk penobatan sultan pertama, Abdul Jalil putra Iskandar Muda dari Aceh: 1620 di pendahuluan, 1630 di badan artikel. Penobatan itu disebutnya awal kerajaan."
+   },
+   "end": {
+    "earliest": 1946,
+    "latest": 1948,
+    "precision": "range",
+    "source": "src:saragih",
+    "note": "Saragih: runtuh akibat Revolusi Sosial, Maret 1946. Ichsan: Negara Sumatera Timur memutuskan penghapusan daerah swapraja pada Oktober 1948."
+   },
+   "external_ids": {
+    "wikidata": "Q2634240"
+   },
+   "sources": [
+    {
+     "id": "src:saragih",
+     "citation": "Deby Chintia Saragih, \"Sejarah Kesultanan Asahan di Kota Tanjung Balai, Sumatra Utara\", Journal of Samudra Social Studies Research 3(1), 2025.",
+     "url": "https://ejurnalunsam.id/index.php/JSSSR/article/download/11219/5223/",
+     "locator": "Hlm. 6, 9, 11, dan 26-28",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:ichsan",
+     "citation": "Mhd. Alif Ichsan, Bangsawan Melayu Deli Pasca-Revolusi Sosial, 1946-1950an, tesis S2 Sejarah, Universitas Gadjah Mada, 2023.",
+     "url": "https://etd.repository.ugm.ac.id/penelitian/detail/227608",
+     "locator": "Abstrak",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Awal berdirinya bersandar pada cerita rakyat tentang persinggahan Iskandar Muda.",
    "audited": "2026-12-26"
   }
  ]
