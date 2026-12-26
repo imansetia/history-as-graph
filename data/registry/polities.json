@@ -16310,7 +16310,7 @@
      "id": "src:pranata",
      "citation": "Allan Dwi Pranata, Melacak Jejak Arsitek Negara Kesatuan Republik Indonesia (Studi Eksploratif Perspektif Non-Western Komunikasi Politik, Komunikasi Instruksional, Komunikasi Dakwah, Jurnalisme Islam dan Komunikasi Internasional Mohammad Natsir), skripsi, Universitas Brawijaya, 2018.",
      "url": "https://repository.ub.ac.id/168978/1/Allan%20Dwi%20Pranata.pdf",
-     "locator": "Hlm. 164-167",
+     "locator": "Hlm. 164-168",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -16465,13 +16465,7 @@
    "type": "kingdom",
    "type_notes": null,
    "evidence_status": "confirmed",
-   "start": {
-    "earliest": 701,
-    "latest": 800,
-    "precision": "century",
-    "source": "src:herlina-sunda",
-    "note": "Herlina: berdiri pada abad ke-8, berpusat di sekitar Bogor sekarang."
-   },
+   "start": null,
    "end": {
     "earliest": 1579,
     "latest": 1579,
@@ -16494,7 +16488,6 @@
       "name",
       "region",
       "type",
-      "start",
       "end"
      ]
     },
@@ -16525,8 +16518,10 @@
      ]
     }
    ],
-   "gaps": [],
-   "notes": "Dua prasasti dari abad ke-10 dan ke-11 menyebut raja Sunda secara tertulis: Kebon Kopi II (Gunawan menghitungnya sekitar 932) dan Sang Hyang Tapak (1030 menurut Herlina). Pakuan Pajajaran adalah ibu kotanya. Pusat kekuasaannya beberapa kali berpindah antara Pakuan dan Galuh/Kawali; sejak Sri Baduga (1482-1521) keduanya di bawah satu raja.",
+   "gaps": [
+    "start"
+   ],
+   "notes": "Dua prasasti dari abad ke-10 dan ke-11 menyebut raja Sunda secara tertulis: Kebon Kopi II (sekitar 932 menurut bacaan Bosch yang dikutip Gunawan, hlm. 35) dan Sang Hyang Tapak (1030 menurut Herlina). Pakuan Pajajaran adalah ibu kotanya. Pusat kekuasaannya beberapa kali berpindah antara Pakuan dan Galuh/Kawali; sejak Sri Baduga (1482-1521) keduanya di bawah satu raja. Tahun berdirinya dikosongkan karena Herlina tidak konsisten: abstraknya menulis berdiri pada abad ke-8, tetapi pendahuluannya (hlm. 167) menulis kerajaan ini sudah ada menjelang berakhirnya Tarumanagara pada abad ke-7.",
    "audited": "2026-12-26"
   },
   {
@@ -16546,13 +16541,7 @@
    "type": "kingdom",
    "type_notes": null,
    "evidence_status": "confirmed",
-   "start": {
-    "earliest": 701,
-    "latest": 800,
-    "precision": "century",
-    "source": "src:lubis-galuh",
-    "note": "Lubis dkk.: kerajaan Sunda dan Galuh bertahan dari abad ke-8. Batas ini berarti kerajaannya sudah ada pada abad ke-8, bukan tahun berdiri."
-   },
+   "start": null,
    "end": null,
    "external_ids": {
     "wikidata": "Q5519387"
@@ -16568,8 +16557,7 @@
      "supports": [
       "name",
       "region",
-      "type",
-      "start"
+      "type"
      ]
     },
     {
@@ -16587,9 +16575,10 @@
     }
    ],
    "gaps": [
+    "start",
     "end"
    ],
-   "notes": "Berpusat di Kawali, Ciamis. Akhirnya kosong karena sumbernya tidak sepakat: judul artikel Lubis dkk. membatasi pada abad ke-15, tetapi hlm. 9 menyebut kedua kerajaan bertahan sampai abad ke-16. Herlina: pusat Kawali dan Pakuan bergabung di bawah Sri Baduga (1482-1521); Galuh disebut lagi di antara wilayah Sunda yang direbut Banten. Kisah Sanjaya merebut takhta Galuh berasal dari Carita Parahyangan.",
+   "notes": "Berpusat di Kawali, Ciamis. Akhirnya kosong karena sumbernya tidak sepakat: judul artikel Lubis dkk. membatasi pada abad ke-15, tetapi hlm. 9 menyebut kedua kerajaan bertahan sampai abad ke-16. Herlina: pusat Kawali dan Pakuan bergabung di bawah Sri Baduga (1482-1521); Galuh disebut lagi di antara wilayah Sunda yang direbut Banten. Kisah Sanjaya merebut takhta Galuh berasal dari Carita Parahyangan. Tahun berdirinya tidak diketahui. Lubis dkk. (hlm. 9) hanya menyebut kerajaan ini bertahan dari abad ke-8; Herlina (hlm. 167) menulis bahwa Galuh sudah ada menjelang berakhirnya Tarumanagara pada abad ke-7.",
    "audited": "2026-12-26"
   },
   {
@@ -16620,13 +16609,7 @@
    "type_notes": null,
    "evidence_status": "confirmed",
    "start": null,
-   "end": {
-    "earliest": 1006,
-    "latest": 1016,
-    "precision": "range",
-    "source": "src:pradipta",
-    "note": "Pradipta: serangan Wurawari memecah kerajaan (pralaya) pada 1006 (hlm. 171) atau 1006/1016 (hlm. 183), lalu Airlangga menyatukan pecahannya."
-   },
+   "end": null,
    "external_ids": {
     "wikidata": "Q402580"
    },
@@ -16660,7 +16643,7 @@
      "id": "src:kusen",
      "citation": "Kusen, \"Raja-raja Mataram Kuna dari Sanjaya Sampai Balitung: Sebuah Rekonstruksi Berdasarkan Prasasti Wanua Tengah III\", Berkala Arkeologi 14(2), 1994.",
      "url": "https://web.archive.org/web/2022id_/https://berkalaarkeologi.kemdikbud.go.id/index.php/berkalaarkeologi/article/download/721/655",
-     "locator": "Lampiran 2 (PDF 14)",
+     "locator": "Lampiran 2, hlm. 94 (PDF 14)",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -16675,15 +16658,15 @@
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
-      "name",
-      "end"
+      "name"
      ]
     }
    ],
    "gaps": [
-    "start"
+    "start",
+    "end"
    ],
-   "notes": "Awalnya kosong: Bastiawan dkk. menempatkan masa Jawa Tengah pada awal abad ke-8 sampai awal abad ke-10 tanpa menyebut pendirian, dan Kusen mencatat Sanjaya memerintah 717-746 (tahun raja, bukan tahun berdiri). Pusat kekuasaan pindah ke Jawa Timur pada abad ke-10; menurut Bastiawan dkk. perpindahan itu mungkin terjadi sebelum Raja Wawa (928). Mereka juga menulis bahwa masa Sindok (929-944) dalam kajian modern masih dianggap lanjutan Mataram Kuno. Medang adalah nama tempat dalam rumusan prasasti, bukan kerajaan lain (Griffiths dkk.).",
+   "notes": "Awalnya kosong: Bastiawan dkk. menempatkan masa Jawa Tengah pada awal abad ke-8 sampai awal abad ke-10 tanpa menyebut pendirian, dan Kusen mencatat Sanjaya memerintah 717-746 (tahun raja, bukan tahun berdiri). Pusat kekuasaan pindah ke Jawa Timur pada abad ke-10; menurut Bastiawan dkk. perpindahan itu mungkin terjadi sebelum Raja Wawa (928). Mereka juga menulis bahwa masa Sindok (929-944) dalam kajian modern masih dianggap lanjutan Mataram Kuno. Medang adalah nama tempat dalam rumusan prasasti, bukan kerajaan lain (Griffiths dkk.). Akhirnya kosong. Kehancuran ibu kota karena serangan Wurawari (pralaya) ditulis 1006 atau 1016 oleh Pradipta (hlm. 171 dan 183) dan 1017 oleh Herlina (hlm. 168); Airlangga lalu menyatukan kembali pecahan kerajaannya. Belum ada sumber epigrafi terbaca yang menyatakan kerajaan ini berakhir pada tahun-tahun itu.",
    "audited": "2026-12-26"
   },
   {
@@ -16709,7 +16692,7 @@
     "latest": 1053,
     "precision": "range",
     "source": "src:bastiawan-janggala",
-    "note": "Bastiawan dkk.: pembagian kerajaan Airlangga terjadi pada 974 Saka, yaitu 1052-1053, dan menghasilkan Janggala dan Panjalu/Kadiri."
+    "note": "Bastiawan dkk.: pembagian kerajaan Airlangga terjadi pada 974 Saka, yaitu 1052-1053, dan menghasilkan Janggala dan Panjalu/Kadiri. Angka itu berasal dari Desawarnana (abad ke-14), sedangkan pemerintahan Airlangga dihitung sampai 1046."
    },
    "external_ids": {
     "wikidata": "Q12491034"
@@ -16829,7 +16812,7 @@
     "latest": 1053,
     "precision": "range",
     "source": "src:bastiawan-janggala",
-    "note": "Bastiawan dkk.: lahir dari pembagian kerajaan Airlangga pada 974 Saka, yaitu 1052-1053. Prasasti kerajaan yang menyebut dirinya demikian baru muncul pada abad ke-12 (daftar Krom mulai 1117), jadi kedaulatannya sebelum itu belum terbukti."
+    "note": "Bastiawan dkk.: lahir dari pembagian kerajaan Airlangga pada 974 Saka, yaitu 1052-1053. Prasasti kerajaan yang menyebut dirinya demikian baru muncul pada abad ke-12 (daftar Krom mulai 1117), jadi kedaulatannya sebelum itu belum terbukti. Tahun pembagiannya berasal dari Desawarnana (abad ke-14)."
    },
    "end": {
     "earliest": 1222,
@@ -16901,7 +16884,7 @@
     "latest": 1292,
     "precision": "year",
     "source": "src:bastiawan-janggala",
-    "note": "Bastiawan dkk.: masa Singhasari 1222-1292. Miksic: Kertanagara memerintah 1268-1292."
+    "note": "Bastiawan dkk.: masa Singhasari 1222-1292. Britannica: Jayakatwang dari Kadiri merebut istana dan menggantikan Kertanagara sebelum pasukan Mongol datang pada 1292. Miksic: Kertanagara memerintah 1268-1292."
    },
    "external_ids": {
     "wikidata": "Q2060657"
@@ -16911,7 +16894,7 @@
      "id": "src:bastiawan-janggala",
      "citation": "Eko Bastiawan, Kunto Sofianto, Gani Ahmad Jaelani, dan Arlo Griffiths, \"When, Where, and What were Janggala and Kadiri? Delimiting periods and territories in the early history of Java\", Indonesia and the Malay World 54(159), 2026, hlm. 184-233, doi:10.1080/13639811.2026.2654324.",
      "url": "https://www.tandfonline.com/doi/full/10.1080/13639811.2026.2654324",
-     "locator": "Bagian \"Periodisation and territory in early Javanese history\" dan bagian \"Reviewing the evidence\"",
+     "locator": "Bagian \"Periodisation and territory in early Javanese history\" dan \"Reviewing the evidence\", serta catatan 24",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -16932,6 +16915,18 @@
      "supports": [
       "name",
       "type"
+     ]
+    },
+    {
+     "id": "src:britannica",
+     "citation": "Encyclopaedia Britannica, \"Majapahit empire\".",
+     "url": "https://www.britannica.com/place/Majapahit-empire",
+     "locator": "Paragraf 1",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "end"
      ]
     }
    ],
@@ -16966,14 +16961,14 @@
     "latest": 1518,
     "precision": "range",
     "source": "src:putri-demak",
-    "note": "Sumber berbeda: didirikan Raden Fatah pada 1478 (Putri dan Hudaidah); berdiri pada 1518 (Facal). Maulana dkk. menghitung masa Raden Patah mulai 1475."
+    "note": "Sumber berbeda: didirikan Raden Fatah pada 1478 (Putri dan Hudaidah); berdiri pada 1518 (Facal). Maulana dkk. menghitung masa Raden Patah mulai 1475. De Graaf dan Pigeaud (hlm. 7) tidak memberi tahun: penguasa Muslim pertamanya hidup pada perempat terakhir abad ke-15 di bawah penguasa setempat, dan pemerintahan Muslim baru ditegakkan penggantinya pada awal abad ke-16. Menurut Putri dan Hudaidah, 1518 adalah tahun wafat Raden Fatah."
    },
    "end": {
     "earliest": 1546,
-    "latest": 1560,
+    "latest": 1589,
     "precision": "range",
-    "source": "src:fahmi-pajang",
-    "note": "Sumber berbeda: berakhir pada 1546 (Fahmi); berakhir dengan kematian Arya Penangsang pada 1549 (Putri dan Hudaidah); Arya Penangsang memerintah sampai 1554 (Maulana dkk.); kekuasaan beralih ke Pajang pada 1560 (Susilo dan Asmara)."
+    "source": "src:graaf-pigeaud",
+    "note": "Sumber berbeda. De Graaf dan Pigeaud (hlm. 9): penguasa semi-merdeka terakhirnya lari ke Banten pada 1588 atau 1589, lalu Demak menjadi provinsi Mataram. Sumber lain memakai berakhirnya kekuasaan Demak atas Jawa: 1546 (Fahmi), 1549 (Putri dan Hudaidah), 1554 sebagai akhir masa Arya Penangsang (Maulana dkk.), dan 1560 (Susilo dan Asmara)."
    },
    "external_ids": {
     "wikidata": "Q49322"
@@ -17046,6 +17041,20 @@
       "name",
       "end"
      ]
+    },
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 7-9 (PDF 17-19)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
     }
    ],
    "gaps": [],
@@ -17078,10 +17087,10 @@
    },
    "end": {
     "earliest": 1582,
-    "latest": 1587,
+    "latest": 1588,
     "precision": "range",
-    "source": "src:fahmi-pajang",
-    "note": "Sumber berbeda: pusat kerajaan berpindah ke Kota Gede dan menjadi Mataram pada 1582 (Qomarun dan Prayitno); Mataram menggantikannya sesudah kekalahan Arya Pangiri (1586) dan wafatnya Pangeran Benawa (1587) (Fahmi, hlm. 82)."
+    "source": "src:graaf-pigeaud",
+    "note": "Sumber berbeda. De Graaf dan Pigeaud: sultannya wafat pada 1587 (hlm. 21), dan pada 1588 Senapati diakui sebagai penguasa tertinggi Mataram dan Pajang (hlm. 22); penguasa Pajang lalu menjadi bawahan Mataram sampai pemberontakan 1618. Fahmi (hlm. 82): digantikan Mataram sejak 1586-1587. Qomarun dan Prayitno: berpindah ke Kota Gede pada 1582."
    },
    "external_ids": {
     "wikidata": "Q2390716"
@@ -17138,7 +17147,6 @@
      "supports": [
       "name",
       "region",
-      "type",
       "start",
       "end"
      ]
@@ -17155,6 +17163,20 @@
       "region",
       "type",
       "start"
+     ]
+    },
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 20-22 (PDF 30-32)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
      ]
     }
    ],
@@ -17186,10 +17208,10 @@
    "evidence_status": "confirmed",
    "start": {
     "earliest": 1576,
-    "latest": 1587,
+    "latest": 1588,
     "precision": "range",
-    "source": "src:fahmi-pajang",
-    "note": "Sumber berbeda: sekitar 1576 (Britannica); 1582 (Qomarun dan Prayitno); sejak 1586-1587, ketika Senopati menjadi raja pertama sesudah Pajang (Fahmi). Carey menulis sekitar 1574 untuk masa Mataram tanpa menjelaskan pendiriannya."
+    "source": "src:graaf-pigeaud",
+    "note": "Sumber berbeda. De Graaf dan Pigeaud: Ki Pamanahan tetap bawahan Pajang sampai wafat pada 1584, dan Senapati diakui sebagai penguasa tertinggi pada 1588 (hlm. 22); masa pemerintahannya dihitung 1575-1601 (hlm. 25). Britannica: sekitar 1576. Qomarun dan Prayitno: 1582. Fahmi: 1586-1587. Carey (hlm. 588): sekitar 1574 untuk masa Mataram."
    },
    "end": {
     "earliest": 1755,
@@ -17227,7 +17249,6 @@
      "supports": [
       "name",
       "region",
-      "type",
       "start"
      ]
     },
@@ -17249,7 +17270,7 @@
      "id": "src:carey-prophecy",
      "citation": "Peter Carey, The Power of Prophecy: Prince Dipanagara and the End of an Old Order in Java, 1785-1855, KITLV Press, edisi kedua, 2008 (akses terbuka).",
      "url": "https://library.oapen.org/bitstream/id/7533103e-9bd0-4f8e-b8eb-de2e2756938f/403791.pdf",
-     "locator": "Hlm. 13 (PDF 44)",
+     "locator": "Hlm. 13, 105, dan 588 (PDF 44, 136, dan 619)",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -17270,10 +17291,24 @@
       "region",
       "type"
      ]
+    },
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 21-22 dan 25 (PDF 31-32 dan 35)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
     }
    ],
    "gaps": [],
-   "notes": "Bermula dari tanah Mentaok, bawahan Pajang. Kartasura (1680-1745; Carey, hlm. 105) adalah ibu kotanya, bukan kerajaan lain. Sesudah 1755 warisannya menjadi Surakarta, Yogyakarta, Mangkunegaran, dan Pakualaman (Ricklefs).",
+   "notes": "Bermula dari tanah Mentaok, bawahan Pajang. Kartasura (1680-1745; Carey, hlm. 105) adalah ibu kotanya, bukan kerajaan lain: keratonnya jatuh pada 1742, lalu Pakubuwana II pindah ke Surakarta (Ricklefs, hlm. 6-7; Qomarun dan Prayitno, hlm. 82). Sesudah 1755 warisannya menjadi Surakarta, Yogyakarta, Mangkunegaran, dan Pakualaman (Ricklefs).",
    "audited": "2026-12-26"
   },
   {
@@ -17295,17 +17330,17 @@
    "evidence_status": "confirmed",
    "start": {
     "earliest": 1524,
-    "latest": 1526,
+    "latest": 1552,
     "precision": "range",
     "source": "src:facal",
-    "note": "Facal: berdiri pada 1524. Wibowo: pusat kekuasaan pindah dari Banten Girang ke pesisir pada 1526 dan masa Islam bermula dari situ. Nurtawab: awal abad ke-16."
+    "note": "Sumber berbeda: berdiri pada 1524 (Facal); kadipaten ini menjadi kesultanan dengan penobatan Hasanuddin pada 1552 (Wibowo, hlm. 108). De Graaf dan Pigeaud: Sunan Gunung Jati mendirikan komunitas Muslim di Banten sekitar 1525, dan Hasanuddin dianggap raja pertamanya. Nurtawab: awal abad ke-16. Tahun 1526 (Wibowo) adalah perpindahan ibu kota, jadi tidak dipakai."
    },
    "end": {
-    "earliest": 1813,
+    "earliest": 1808,
     "latest": 1813,
-    "precision": "year",
+    "precision": "range",
     "source": "src:nurtawab-banten",
-    "note": "Nurtawab: Raffles membubarkan kesultanan dan memaksa sultan turun takhta pada 1813. Sebelumnya Daendels menganeksasinya pada 1808."
+    "note": "Nurtawab: Daendels menganeksasi kesultanan pada 1808 (hlm. 119 dan 122; hlm. 123 menyebutnya penghapusan), lalu Raffles membubarkannya sepenuhnya dan memaksa sultan turun takhta pada 1813. Carey (hlm. 217) menyebut penghapusan oleh Daendels."
    },
    "external_ids": {
     "wikidata": "Q734867"
@@ -17315,7 +17350,7 @@
      "id": "src:nurtawab-banten",
      "citation": "Ervan Nurtawab, \"The Abolished Sultanate and its Royal Library: Arabic Qur'an Commentaries from Eighteenth-Century Banten\", Archipel 110, 2025, hlm. 119-144, doi:10.4000/15d9o.",
      "url": "https://journals.openedition.org/archipel/pdf/9536",
-     "locator": "Hlm. 119-122 (PDF 5-8)",
+     "locator": "Hlm. 119-123 (PDF 5-9)",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -17343,7 +17378,7 @@
      "id": "src:wibowo-banten",
      "citation": "Tubagus Umar Syarif Hadi Wibowo, \"Cosmopolitanism of the Sultanate of Banten: An Overview of Settlement and Social Structure of the 15th Century\", Indonesian Historical Studies 5(2), 2021, hlm. 105-114, doi:10.14710/ihis.v5i2.11242.",
      "url": "https://ejournal2.undip.ac.id/index.php/ihis/article/download/11242/7050",
-     "locator": "Hlm. 108-109",
+     "locator": "Hlm. 108 (PDF 4)",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -17364,10 +17399,22 @@
       "name",
       "type"
      ]
+    },
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 12 (PDF 22)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
     }
    ],
    "gaps": [],
-   "notes": "Ada dua pandangan tentang akhirnya: Nurtawab sendiri menyebut penghapusan 1808 (hlm. 123) dan pembubaran total 1813 (hlm. 119 dan 122); Carey (hlm. 217) menyebut penghapusan oleh Daendels. Tahun 1813 dipakai karena sultan terakhir baru turun saat itu.",
+   "notes": null,
    "audited": "2026-12-26"
   },
   {
@@ -17393,18 +17440,18 @@
    "type_notes": null,
    "evidence_status": "confirmed",
    "start": {
-    "earliest": 1527,
+    "earliest": 1479,
     "latest": 1527,
-    "precision": "year",
-    "source": "src:facal",
-    "note": "Facal: berdiri pada 1527. Tendi mencatat Susuhunan Jati dilantik memimpin Cirebon pada 1479; itu pelantikan penguasa, bukan pendirian."
+    "precision": "range",
+    "source": "src:erwantoro-cirebon",
+    "note": "Sumber berbeda: didirikan Syarif Hidayatullah pada 1479 (Erwantoro, hlm. 181); berdiri pada 1527 (Facal). De Graaf dan Pigeaud menempatkan kedatangan Sunan Gunung Jati di Demak sekitar 1525 dan pemerintahannya di Cirebon sesudah itu, tanpa tahun berdiri."
    },
    "end": {
     "earliest": 1677,
-    "latest": 1681,
-    "precision": "range",
-    "source": "src:tendi-1685",
-    "note": "Batas ini ditafsirkan dari dua kejadian: Banten melantik tiga penguasa Cirebon tidak lama sesudah Mataram diserang pada 1677 (Tendi, hlm. 75-76), dan ketiganya membuat perjanjian dengan VOC pada 1681 (Dwicahyo)."
+    "latest": 1677,
+    "precision": "year",
+    "source": "src:erwantoro-cirebon",
+    "note": "Erwantoro (hlm. 179) dan Hernawan (hlm. 309-311): pada 1677 Sultan Ageng Tirtayasa dari Banten mengangkat dua sultan dan satu panembahan, sehingga Cirebon terbagi."
    },
    "external_ids": {
     "wikidata": "Q2077648"
@@ -17420,8 +17467,7 @@
      "supports": [
       "name",
       "region",
-      "type",
-      "end"
+      "type"
      ]
     },
     {
@@ -17433,9 +17479,7 @@
      "kind": "academic",
      "supports": [
       "name",
-      "region",
-      "type",
-      "end"
+      "region"
      ]
     },
     {
@@ -17450,6 +17494,47 @@
       "region",
       "type",
       "start"
+     ]
+    },
+    {
+     "id": "src:erwantoro-cirebon",
+     "citation": "Heru Erwantoro, \"Sejarah Singkat Kerajaan Cirebon\", Patanjala 4(1), 2012, hlm. 170-183.",
+     "url": "https://web.archive.org/web/2024id_/http://ejurnalpatanjala.kemdikbud.go.id/patanjala/index.php/patanjala/article/download/130/83",
+     "locator": "Hlm. 179 dan 181 (PDF 10 dan 12)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:hernawan-cirebon",
+     "citation": "Wawan Hernawan, \"Cirebon Kraton in the Flow of History (1452-1809 AD.)\", Jurnal Lektur Keagamaan 21(1), 2023, hlm. 289-324, doi:10.31291/jlka.v21.i1.1122.",
+     "url": "https://web.archive.org/web/2024id_/https://jlka.kemenag.go.id/index.php/lektur/article/download/1122/501",
+     "locator": "Hlm. 309-311 (PDF 21-23)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 11-12 (PDF 21-22)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
      ]
     }
    ],
@@ -17535,6 +17620,18 @@
       "region",
       "type",
       "end"
+     ]
+    },
+    {
+     "id": "src:qomarun-solo",
+     "citation": "Qomarun dan Budi Prayitno, \"Morfologi Kota Solo (Tahun 1500-2000)\", Dimensi Teknik Arsitektur 35(1), 2007, hlm. 80-87.",
+     "url": "https://dimensi.petra.ac.id/index.php/ars/article/download/16628/16620",
+     "locator": "Hlm. 81 (PDF 2)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
      ]
     }
    ],
@@ -17626,7 +17723,7 @@
     }
    ],
    "gaps": [],
-   "notes": "Ricklefs menyebutnya salah satu dari dua keraton senior pecahan Mataram. Akhir berarti berakhirnya kesultanan sebagai pemerintahan tersendiri. Keratonnya tidak dihapus dan sultan memimpin daerah istimewa itu (Thaib).",
+   "notes": "Ricklefs menyebutnya salah satu dari dua keraton senior pecahan Mataram. Akhir berarti kesultanan ini digabung dengan Pakualaman menjadi Daerah Istimewa Yogyakarta, bukan dibubarkan. Menurut Thaib, penggabungan itu berjalan de facto antara 5 September 1945 dan 18 Mei 1946 (hlm. 247), lalu de jure lewat UU 3/1950; birokrasi keraton tidak dihapus dan baru dipisahkan dari pemerintah daerah pada 18 April 1951 (hlm. 248).",
    "audited": "2026-12-26"
   },
   {
@@ -17707,7 +17804,6 @@
      "supports": [
       "name",
       "region",
-      "type",
       "end"
      ]
     }
@@ -17774,7 +17870,7 @@
      "id": "src:ricklefs-islamisation",
      "citation": "M.C. Ricklefs, Islamisation and Its Opponents in Java: A Political, Social, Cultural and Religious History, c. 1930 to the Present, NUS Press, 2012 (akses terbuka).",
      "url": "https://openresearchlibrary.org/ext/api/media/954e8fb6-ced5-4ee2-b54a-ea1189c7f798/assets/external_content.pdf",
-     "locator": "Hlm. 7 (PDF 30)",
+     "locator": "Hlm. 7 (PDF 30) dan 373 (PDF 396)",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -17799,7 +17895,7 @@
     }
    ],
    "gaps": [],
-   "notes": "Paku Alam VIII tetap memimpin pemerintahan sehari-hari daerah istimewa sesudah 1950 (Thaib).",
+   "notes": "Akhir berarti wilayahnya digabung dengan Kasultanan menjadi Daerah Istimewa Yogyakarta, bukan dibubarkan. Menurut Thaib, penggabungan itu berjalan de facto antara 5 September 1945 dan 18 Mei 1946 (hlm. 247), lalu de jure lewat UU 3/1950. Paku Alam VIII tetap memimpin pemerintahan sehari-hari daerah istimewa (hlm. 248), dan puranya tetap ada: Ricklefs (hlm. 373, catatan 7) mencatat upacara labuhan Pakualaman pada 2009.",
    "audited": "2026-12-26"
   }
  ]

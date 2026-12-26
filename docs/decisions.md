@@ -26,3 +26,4 @@
 - **D-24 Benih Maluku–Papua putaran kedua (pemilik, 26 Des 2026).** 16 benih dan 2 kelompok (Kei; Seram, Seram Laut, dan Gorong) dari triase Maluku–Papua ditambahkan sebagai antrean; triasenya dikerjakan nanti. Benih `seed:aru` diganti nama menjadi "Aru (Maluku)" dan dilepas dari Kerajaan Haru di Sumatra (`wd:Q12491026`).
 - **D-25 Benih Aceh (pemilik, 26 Des 2026).** Lima benih dari triase Sumatra putaran pertama ditambahkan: Daya, Peureulak, Tamiang, Linge, dan Trumon.
 - **D-26 Benih Sumatra putaran ketiga (pemilik, 26 Des 2026).** 14 benih dari triase Sumatra putaran kedua ditambahkan sebagai antrean; triasenya dikerjakan nanti. "Panai (Labuhanbilik)" diberi keterangan tempat supaya tidak tertukar dengan Pannai kuno.
+- **D-27 Benih Jawa (pemilik, 26 Des 2026).** Tiga benih dari triase Jawa putaran pertama ditambahkan: Kanoman, Jipang, dan Saunggalah.

@@ -837,6 +837,39 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "seed:jipang",
+   "names": [
+    {
+     "text": "Jipang",
+     "lang": "id"
+    },
+    {
+     "text": "Kadipaten Jipang",
+     "lang": "id"
+    },
+    {
+     "text": "Jipang Panolan",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:jipang"
+   ],
+   "region_guess": "jawa",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:kabaena-moronene",
    "names": [
     {
@@ -986,6 +1019,35 @@
     "seed:kampung-raja"
    ],
    "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:kanoman",
+   "names": [
+    {
+     "text": "Kanoman",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Kanoman",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:kanoman"
+   ],
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
@@ -2438,6 +2500,35 @@
    "status_ref": "pol:santiaogou",
    "status_reason": null,
    "reviewed": "2026-12-26"
+  },
+  {
+   "id": "seed:saunggalah",
+   "names": [
+    {
+     "text": "Saunggalah",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Saunggalah",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:saunggalah"
+   ],
+   "region_guess": "jawa",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "seed:sawang-sangihe",
@@ -13486,7 +13577,7 @@
    "coord": null,
    "status": "duplicate",
    "status_ref": "wd:Q1469742",
-   "status_reason": "nama sama: Kerajaan Sunda; Wikidata punya dua item",
+   "status_reason": "kerajaan yang sama: item ini hanya tertaut ke halaman Wikipedia bahasa Sunda \"Kerajaan Sunda\", yang memuat raja-raja yang sama (Tarusbawa, Sanjaya, sampai 1579) dan sudah ditandai untuk digabung dengan halaman \"Karajaan Sunda\" milik wd:Q1469742",
    "reviewed": "2026-12-26"
   },
   {
@@ -14617,7 +14708,7 @@
    "coord": null,
    "status": "duplicate",
    "status_ref": "wd:Q402145",
-   "status_reason": "Kartasura adalah ibu kota Mataram pada 1680-1745 (Carey, hlm. 105)",
+   "status_reason": "Kartasura adalah tempat keraton Mataram pada 1680-1745, sebelum Pakubuwana II pindah ke Surakarta (Carey, hlm. 105; Ricklefs, hlm. 6-7; Qomarun dan Prayitno, hlm. 82)",
    "reviewed": "2026-12-26"
   },
   {
