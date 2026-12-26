@@ -242,11 +242,11 @@
     "note": "Kronik yang dibahas Hägerdal mencatat naiknya Dewa Agung Jambe di Klungkung pada 1683 dan kekalahan Agung di Gelgel pada 1686."
    },
    "end": {
-    "earliest": 1908,
-    "latest": 1908,
+    "earliest": 1958,
+    "latest": 1958,
     "precision": "year",
-    "source": "src:australian-museum",
-    "note": "Puputan Klungkung 28 April 1908, akhir kemerdekaan kerajaan."
+    "source": "src:uu69",
+    "note": "UU 69/1958 mengakhiri kontrak politik swaprajanya pada 14 Agustus 1958 (D-23)."
    },
    "external_ids": {
     "wikidata": "Q11299497"
@@ -275,8 +275,7 @@
      "supports": [
       "name",
       "region",
-      "type",
-      "end"
+      "type"
      ]
     },
     {
@@ -288,12 +287,26 @@
      "kind": "primary",
      "supports": [
       "name",
-      "region"
+      "region",
+      "end"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 68-69",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
      ]
     }
    ],
    "gaps": [],
-   "notes": "Penerus istana Gelgel; hubungan kedua polity dikerjakan di Tingkat 2. Kemudian ada swapraja dengan nama yang sama. UU 69/1958 masih menyebut swaprajanya dan mengakhiri kontrak politiknya pada 14 Agustus 1958.",
+   "notes": "Penerus istana Gelgel; hubungan kedua polity dikerjakan di Tingkat 2. Kemerdekaannya berakhir dengan Puputan Klungkung, 28 April 1908 (Australian Museum). Raja terakhirnya, Dewa Agung Oka Geg, memerintah 1929-1950 (Taniputera, hlm. 69).",
    "audited": "2026-12-26"
   },
   {
@@ -684,11 +697,11 @@
     "note": "Hägerdal: Panji Sakti bangkit sekitar 1660 menurut data Belanda. Farram (hlm. 10, mengikuti Sastrodiwiryo): berkuasa sejak 1629; Hägerdal menolak kronologi babad."
    },
    "end": {
-    "earliest": 1849,
-    "latest": 1849,
+    "earliest": 1958,
+    "latest": 1958,
     "precision": "year",
-    "source": "src:candrasangkala",
-    "note": "Hägerdal: 1846 kalah sementara; runtuh sebenarnya akibat ekspedisi Belanda ketiga pada 1849."
+    "source": "src:uu69",
+    "note": "UU 69/1958 mengakhiri kontrak politik swaprajanya pada 14 Agustus 1958 (D-23). Taniputera menyebut swapraja-swapraja dihapus setelah masa raja terakhir (1948-1950), tanpa tahun pasti."
    },
    "external_ids": {
     "wikidata": "Q16171688"
@@ -705,8 +718,7 @@
       "name",
       "region",
       "type",
-      "start",
-      "end"
+      "start"
      ]
     },
     {
@@ -731,12 +743,26 @@
      "kind": "primary",
      "supports": [
       "name",
-      "region"
+      "region",
+      "end"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 43-44",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
      ]
     }
    ],
    "gaps": [],
-   "notes": "Kemudian ada swapraja dengan nama yang sama. UU 69/1958 masih menyebut swaprajanya dan mengakhiri kontrak politiknya pada 14 Agustus 1958.",
+   "notes": "Hägerdal: kalah sementara pada 1846, lalu runtuh akibat ekspedisi Belanda ketiga pada 1849. Kemudian diperintah regent dan langsung oleh Belanda; rajanya dipulihkan pada 1929 (Taniputera, hlm. 43-44).",
    "audited": "2026-12-26"
   },
   {
@@ -831,7 +857,13 @@
    "type_notes": null,
    "evidence_status": "confirmed",
    "start": null,
-   "end": null,
+   "end": {
+    "earliest": 1958,
+    "latest": 1958,
+    "precision": "year",
+    "source": "src:uu69",
+    "note": "UU 69/1958 mengakhiri kontrak politik swaprajanya pada 14 Agustus 1958 (D-23)."
+   },
    "external_ids": {
     "wikidata": "Q19745978"
    },
@@ -882,15 +914,15 @@
      "kind": "primary",
      "supports": [
       "name",
-      "region"
+      "region",
+      "end"
      ]
     }
    ],
    "gaps": [
-    "start",
-    "end"
+    "start"
    ],
-   "notes": "Hägerdal: menaklukkan Lombok sejak sekitar 1691; Selaparang direbut pada 1692. Tahun berdiri tidak diketahui; Taniputera mencatat penobatan I Gusti Anglurah Ketut Karang pada 1660 atau 1661, bukan raja pertama. Kedudukan rajanya dipulihkan Belanda pada 30 Juni 1938 sebagai swapraja. UU 69/1958 masih menyebut swaprajanya dan mengakhiri kontrak politiknya pada 14 Agustus 1958.",
+   "notes": "Hägerdal: menaklukkan Lombok sejak sekitar 1691; Selaparang direbut pada 1692. Tahun berdiri tidak diketahui; Taniputera mencatat penobatan I Gusti Anglurah Ketut Karang pada 1660 atau 1661, bukan raja pertama. Kedudukan rajanya dipulihkan Belanda pada 30 Juni 1938 sebagai swapraja.",
    "audited": "2026-12-26"
   },
   {
@@ -911,7 +943,13 @@
    "type_notes": null,
    "evidence_status": "confirmed",
    "start": null,
-   "end": null,
+   "end": {
+    "earliest": 1958,
+    "latest": 1958,
+    "precision": "year",
+    "source": "src:uu69",
+    "note": "UU 69/1958 mengakhiri kontrak politik swaprajanya pada 14 Agustus 1958 (D-23)."
+   },
    "external_ids": {
     "wikidata": "Q56228987"
    },
@@ -951,15 +989,15 @@
      "kind": "primary",
      "supports": [
       "name",
-      "region"
+      "region",
+      "end"
      ]
     }
    ],
    "gaps": [
-    "start",
-    "end"
+    "start"
    ],
-   "notes": "Dahulu bagian Mengwi, lalu melepaskan diri; raja pertamanya Gusti Agung Basangtamiang, tanpa tahun (Taniputera). Farram hanya menyebutnya dalam daftar sembilan kerajaan Bali. Versi lain menyebut raja pertamanya Gusti Ngurah Agung Jembrana (1705-1755), tetapi itu berasal dari blog. Sempat diperintah langsung oleh Belanda; kedudukannya dipulihkan dengan raja terakhir, Anak Agung Bagus Negara (1929-1950). UU 69/1958 masih menyebut swaprajanya dan mengakhiri kontrak politiknya pada 14 Agustus 1958.",
+   "notes": "Dahulu bagian Mengwi, lalu melepaskan diri; raja pertamanya Gusti Agung Basangtamiang, tanpa tahun (Taniputera). Farram hanya menyebutnya dalam daftar sembilan kerajaan Bali. Versi lain menyebut raja pertamanya Gusti Ngurah Agung Jembrana (1705-1755), tetapi itu berasal dari blog. Sempat diperintah langsung oleh Belanda; kedudukannya dipulihkan dengan raja terakhir, Anak Agung Bagus Negara (1929-1950).",
    "audited": "2026-12-26"
   },
   {
@@ -2058,11 +2096,11 @@
    "evidence_status": "confirmed",
    "start": null,
    "end": {
-    "earliest": 1906,
-    "latest": 1906,
+    "earliest": 1958,
+    "latest": 1958,
     "precision": "year",
-    "source": "src:candrasangkala",
-    "note": "Hägerdal: dikalahkan ekspedisi Belanda pada 1906; keluarga raja gugur dalam puputan."
+    "source": "src:uu69",
+    "note": "UU 69/1958 mengakhiri kontrak politik swaprajanya pada 14 Agustus 1958 (D-23). Taniputera: Swapraja Badung sudah dihapus pada 1955; UU 69/1958 masih menyebutnya."
    },
    "external_ids": {
     "wikidata": "Q25462868"
@@ -2089,15 +2127,14 @@
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
-      "name",
-      "end"
+      "name"
      ]
     },
     {
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 10 dan 15",
+     "locator": "Hlm. 10, 15, dan 22-23",
      "accessed": "2026-12-26",
      "kind": "reference",
      "supports": [
@@ -2115,14 +2152,15 @@
      "kind": "primary",
      "supports": [
       "name",
-      "region"
+      "region",
+      "end"
      ]
     }
    ],
    "gaps": [
     "start"
    ],
-   "notes": "Tahun berdiri tidak diketahui; Taniputera mengaitkan kemunculannya dengan berdirinya Puri Alang Badung dan Puri Pemecutan, tanpa tahun. Tahun 1906 adalah kekalahan kerajaannya. Kemudian ada Swapraja Badung, yang menurut Taniputera dihapus pada 1955. UU 69/1958 masih menyebut swaprajanya dan mengakhiri kontrak politiknya pada 14 Agustus 1958.",
+   "notes": "Tahun berdiri tidak diketahui; Taniputera mengaitkan kemunculannya dengan berdirinya Puri Alang Badung dan Puri Pemecutan, tanpa tahun. Hägerdal: kerajaannya dikalahkan ekspedisi Belanda pada 1906 dan keluarga raja gugur dalam puputan. Sesudah itu diperintah langsung; pada 1929 diangkat seorang regent, lalu kedudukan rajanya dipulihkan sebagai swapraja (Taniputera, hlm. 22-23).",
    "audited": "2026-12-26"
   },
   {
@@ -2144,11 +2182,11 @@
    "evidence_status": "confirmed",
    "start": null,
    "end": {
-    "earliest": 1906,
-    "latest": 1906,
+    "earliest": 1958,
+    "latest": 1958,
     "precision": "year",
-    "source": "src:candrasangkala",
-    "note": "Hägerdal: menyerah tanpa pertempuran pada 1906; raja dan seorang putranya bunuh diri."
+    "source": "src:uu69",
+    "note": "UU 69/1958 mengakhiri kontrak politik swaprajanya pada 14 Agustus 1958 (D-23). Taniputera: Tabanan menjadi kabupaten pada 15 Juli 1950; UU 69/1958 masih menyebut swaprajanya."
    },
    "external_ids": {},
    "sources": [
@@ -2173,15 +2211,14 @@
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
-      "name",
-      "end"
+      "name"
      ]
     },
     {
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 104",
+     "locator": "Hlm. 104 dan 113",
      "accessed": "2026-12-26",
      "kind": "reference",
      "supports": [
@@ -2199,14 +2236,15 @@
      "kind": "primary",
      "supports": [
       "name",
-      "region"
+      "region",
+      "end"
      ]
     }
    ],
    "gaps": [
     "start"
    ],
-   "notes": "Tahun berdiri tidak diketahui; menurut Babad Arya Tabanan, raja pertamanya Arya Kenceng dari Majapahit (Taniputera). UU 69/1958 masih menyebut swaprajanya dan mengakhiri kontrak politiknya pada 14 Agustus 1958.",
+   "notes": "Tahun berdiri tidak diketahui; menurut Babad Arya Tabanan, raja pertamanya Arya Kenceng dari Majapahit (Taniputera). Hägerdal: menyerah tanpa pertempuran kepada Belanda pada 1906; raja dan seorang putranya bunuh diri. Penguasanya dipulihkan pada 1929 (Taniputera, hlm. 113).",
    "audited": "2026-12-26"
   },
   {
@@ -2227,7 +2265,13 @@
    "type_notes": null,
    "evidence_status": "confirmed",
    "start": null,
-   "end": null,
+   "end": {
+    "earliest": 1958,
+    "latest": 1958,
+    "precision": "year",
+    "source": "src:uu69",
+    "note": "UU 69/1958 mengakhiri kontrak politik swaprajanya pada 14 Agustus 1958 (D-23)."
+   },
    "external_ids": {
     "wikidata": "Q65208343"
    },
@@ -2267,15 +2311,15 @@
      "kind": "primary",
      "supports": [
       "name",
-      "region"
+      "region",
+      "end"
      ]
     }
    ],
    "gaps": [
-    "start",
-    "end"
+    "start"
    ],
-   "notes": "Keluarga penguasanya masih kerabat Tamanbali dan Nyalian (Taniputera). Farram hanya menyebutnya dalam daftar sembilan kerajaan Bali. Sudah disebut sebagai kerajaan sekitar awal abad ke-18 (Taniputera, hlm. 7), jadi berdiri sebelumnya. UU 69/1958 masih menyebut swaprajanya dan mengakhiri kontrak politiknya pada 14 Agustus 1958.",
+   "notes": "Keluarga penguasanya masih kerabat Tamanbali dan Nyalian (Taniputera). Farram hanya menyebutnya dalam daftar sembilan kerajaan Bali. Sudah disebut sebagai kerajaan sekitar awal abad ke-18 (Taniputera, hlm. 7), jadi berdiri sebelumnya.",
    "audited": "2026-12-26"
   },
   {
@@ -2302,7 +2346,13 @@
     "source": "src:taniputera",
     "note": "Taniputera memberi dua keterangan yang bertentangan: berdiri pada paruh kedua abad ke-17 (hlm. 7), atau baru dianggap kerajaan setelah Dewa Manggis IV pindah ke istana baru di Gianyar pada 1771 (hlm. 47)."
    },
-   "end": null,
+   "end": {
+    "earliest": 1958,
+    "latest": 1958,
+    "precision": "year",
+    "source": "src:uu69",
+    "note": "UU 69/1958 mengakhiri kontrak politik swaprajanya pada 14 Agustus 1958 (D-23)."
+   },
    "external_ids": {
     "wikidata": "Q109440976"
    },
@@ -2343,14 +2393,13 @@
      "kind": "primary",
      "supports": [
       "name",
-      "region"
+      "region",
+      "end"
      ]
     }
    ],
-   "gaps": [
-    "end"
-   ],
-   "notes": "Menurut Babad Manggis Gianyar, leluhur rajanya Dewa Manggis, putra Dalem Seganing dari Gelgel (Taniputera). Farram hanya menyebutnya dalam daftar sembilan kerajaan Bali. Swaprajanya dibentuk pada 1938. UU 69/1958 masih menyebut swaprajanya dan mengakhiri kontrak politiknya pada 14 Agustus 1958.",
+   "gaps": [],
+   "notes": "Menurut Babad Manggis Gianyar, leluhur rajanya Dewa Manggis, putra Dalem Seganing dari Gelgel (Taniputera). Farram hanya menyebutnya dalam daftar sembilan kerajaan Bali. Swaprajanya dibentuk pada 1938.",
    "audited": "2026-12-26"
   },
   {

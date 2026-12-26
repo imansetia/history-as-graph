@@ -42,7 +42,4 @@
 - ~~Q-20 Benih baru Kalimantan putaran ketiga.~~ **Terjawab (pemilik, 26 Des 2026): D-20.**
 - ~~Q-21 Benih baru Sulawesi putaran keempat.~~ **Terjawab (pemilik, 26 Des 2026): D-21.**
 - ~~Q-22 Benih baru Bali–Nusa Tenggara putaran ketiga.~~ **Terjawab (pemilik, 26 Des 2026): D-22.**
-- Q-23 (audit R2-08, S-02) Tahun akhir delapan kerajaan Bali. Setelah dikalahkan atau diperintah langsung oleh Belanda, kedudukan rajanya dipulihkan sebagai
-  swapraja (1929-1938), dan UU 69/1958 mengakhiri kontrak politiknya pada 14 Agustus 1958. Sekarang Badung dan Tabanan memakai 1906, Klungkung 1908, Buleleng
-  1849, sedangkan Jembrana, Bangli, Karangasem, dan Gianyar kosong. Usul eksekutor: pakai 1958 untuk kedelapannya, dengan tahun kekalahan dan masa jeda di
-  `notes`, sama seperti kerajaan Sulawesi yang berakhir lewat UU 29/1959 (mis. Bone). Tidak menghambat audit.
+- ~~Q-23 Tahun akhir delapan kerajaan Bali.~~ **Terjawab (pemilik, 26 Des 2026): D-23.**

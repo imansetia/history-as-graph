@@ -16,10 +16,10 @@ Klungkung sudah diproses di R1-05.
 | Polity | Tipe | Mulai | Akhir | Status bukti | Sumber |
 |---|---|---|---|---|---|
 | Gelgel (`pol:gelgel`) | `kingdom` | 1300–1353 | 1651–1686 | `confirmed` | suwitha, hagerdal-gelgel |
-| Buleleng (`pol:buleleng`) | `kingdom` | 1629–1665 | 1849 | `confirmed` | candrasangkala, farram, uu69 |
+| Buleleng (`pol:buleleng`) | `kingdom` | 1629–1665 | 1958 | `confirmed` | candrasangkala, farram, uu69, taniputera |
 | Mengwi (`pol:mengwi`) | `kingdom` | – | 1891 | `confirmed` | schulte-nordholt, farram, taniputera |
-| Karangasem (`pol:karangasem`) | `kingdom` | – | – | `confirmed` | candrasangkala, farram, taniputera, uu69 |
-| Jembrana (`pol:jembrana`) | `kingdom` | – | – | `confirmed` | farram, taniputera, uu69 |
+| Karangasem (`pol:karangasem`) | `kingdom` | – | 1958 | `confirmed` | candrasangkala, farram, taniputera, uu69 |
+| Jembrana (`pol:jembrana`) | `kingdom` | – | 1958 | `confirmed` | farram, taniputera, uu69 |
 | Bedahulu (`pol:bedahulu`) | `kingdom` | 701–883 | 1343–1347 | `limited` | wiki-bedahulu |
 | Kesultanan Bima (`pol:bima`) | `sultanate` | – | 1958 | `confirmed` | noorduyn, boers, held, wiki-bima |
 | Dompu (`pol:dompu`) | `sultanate` | – | 1955–1959 | `confirmed` | noorduyn, boers, held |
@@ -38,10 +38,10 @@ Klungkung sudah diproses di R1-05.
 | Naitimu (`pol:naitimu`) | `principality` | – | 1914 | `limited` | therik |
 | Payangan (`pol:payangan`) | `principality` | 1776 | 1843 | `confirmed` | candrasangkala, taniputera |
 | Pagesangan (`pol:pagesangan`) | `principality` | 1691–1705 | 1836 | `confirmed` | candrasangkala, taniputera |
-| Badung (`pol:badung`) | `kingdom` | – | 1906 | `confirmed` | farram, candrasangkala, taniputera, uu69 |
-| Tabanan (`pol:tabanan`) | `kingdom` | – | 1906 | `confirmed` | farram, candrasangkala, taniputera, uu69 |
-| Bangli (`pol:bangli`) | `kingdom` | – | – | `confirmed` | farram, taniputera, uu69 |
-| Gianyar (`pol:gianyar`) | `kingdom` | 1651–1771 | – | `confirmed` | farram, taniputera, uu69 |
+| Badung (`pol:badung`) | `kingdom` | – | 1958 | `confirmed` | farram, candrasangkala, taniputera, uu69 |
+| Tabanan (`pol:tabanan`) | `kingdom` | – | 1958 | `confirmed` | farram, candrasangkala, taniputera, uu69 |
+| Bangli (`pol:bangli`) | `kingdom` | – | 1958 | `confirmed` | farram, taniputera, uu69 |
+| Gianyar (`pol:gianyar`) | `kingdom` | 1651–1771 | 1958 | `confirmed` | farram, taniputera, uu69 |
 | Langko (`pol:langko`) | `principality` | – | 1691 | `confirmed` | candrasangkala |
 | Tambora (`pol:tambora`) | `principality` | – | 1815 | `confirmed` | boers |
 | Sanggar (`pol:sanggar`) | `principality` | – | – | `confirmed` | boers, held |
@@ -93,7 +93,7 @@ Belu Tasifeto masuk registri sebagai swapraja gabungan berpemerintahan lokal (D-
 Belum diaudit: Sumba, Flores selain Larantuka, Sikka, dan Manggarai, serta Rote, Sabu, Solor, dan Alor.
 
 ## Keterbatasan
-- 31 dari 37 entri belum punya rentang tanggal lengkap (11 tanpa tahun sama sekali), jadi tampil di kolom "tanpa tanggal".
+- 30 dari 37 entri belum punya rentang tanggal lengkap (8 tanpa tahun sama sekali), jadi tampil di kolom "tanpa tanggal".
 - Akhir domain di Belu adalah tahun penggabungan administratif ke swapraja yang lebih besar; penguasanya sering tetap ada sebagai kepala distrik.
 - Farram dan Suwitha tidak dapat diunduh langsung; angka dari Farram hlm. 10 dan 58 mengikuti pembacaan auditor.
 - Buku Hägerdal tentang Timor dibaca lewat teks OCR di archive.org.
