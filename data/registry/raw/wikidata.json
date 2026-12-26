@@ -3,6 +3,7 @@
   "fetched_at": "2026-12-26",
   "endpoints": [
    "https://qlever.cs.uni-freiburg.de/api/wikidata",
+   "https://query.wikidata.org/sparql",
    "https://www.wikidata.org/w/api.php"
   ],
   "query_version": 2,
@@ -15,9 +16,9 @@
   "license": "CC0",
   "counts": {
    "class": 207,
-   "name": 1177,
+   "name": 1192,
    "excluded": 57,
-   "items": 1333
+   "items": 1348
   }
  },
  "items": [
@@ -5062,6 +5063,36 @@
    ]
   },
   {
+   "qid": "Q319611",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sechium edule",
+    "id": "labu siam"
+   },
+   "aliases": {
+    "en": [
+     "chayote",
+     "Sechium edule (Jacq.) Sw."
+    ],
+    "id": [
+     "jipang",
+     "gambas",
+     "Sechium edule"
+    ]
+   },
+   "p31": [
+    "Q16521",
+    "Q3314483"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:jipang"
+   ]
+  },
+  {
    "qid": "Q333483",
    "redirected_from": [],
    "labels": {
@@ -5719,6 +5750,32 @@
    ],
    "found_by": [
     "name:seed:pagaruyung-minangkabau"
+   ]
+  },
+  {
+   "qid": "Q643143",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kraton Kanoman",
+    "id": "Keraton Kanoman"
+   },
+   "aliases": {
+    "id": [
+     "Kanoman"
+    ]
+   },
+   "p31": [
+    "Q16560"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    108.57091691627097,
+    -6.726290847074585
+   ],
+   "found_by": [
+    "name:seed:kanoman"
    ]
   },
   {
@@ -11126,6 +11183,38 @@
    ]
   },
   {
+   "qid": "Q4185201",
+   "redirected_from": [],
+   "labels": {
+    "en": "Jipang",
+    "id": "Jipang"
+   },
+   "aliases": {
+    "en": [
+     "Desa Jipang"
+    ],
+    "id": [
+     "Desa Jipang",
+     "desa Jipang",
+     "Jipang, Karang Lewas, Banyumas",
+     "Jipang, Karanglewas, Banyumas"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    109.18805555556,
+    -7.4033333333333
+   ],
+   "found_by": [
+    "name:seed:jipang"
+   ]
+  },
+  {
    "qid": "Q4189992",
    "redirected_from": [],
    "labels": {
@@ -16030,6 +16119,37 @@
    ]
   },
   {
+   "qid": "Q10954038",
+   "redirected_from": [],
+   "labels": {
+    "en": "Jipang",
+    "id": "Jipang"
+   },
+   "aliases": {
+    "en": [
+     "Desa Jipang"
+    ],
+    "id": [
+     "Jipang, Bantar Kawung, Brebes",
+     "Jipang, Bantarkawung, Brebes",
+     "Desa Jipang"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    108.90166666667,
+    -7.1997222222222
+   ],
+   "found_by": [
+    "name:seed:jipang"
+   ]
+  },
+  {
    "qid": "Q10995345",
    "redirected_from": [],
    "labels": {
@@ -16079,6 +16199,36 @@
     "candidate",
     "class",
     "name:seed:kotawaringin"
+   ]
+  },
+  {
+   "qid": "Q11001798",
+   "redirected_from": [],
+   "labels": {
+    "en": "Jipang",
+    "id": "Jipang"
+   },
+   "aliases": {
+    "en": [
+     "Desa Jipang"
+    ],
+    "id": [
+     "Jipang, Cepu, Blora",
+     "Desa Jipang"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    111.56305555556,
+    -7.1988888888889
+   ],
+   "found_by": [
+    "name:seed:jipang"
    ]
   },
   {
@@ -16135,6 +16285,37 @@
    ]
   },
   {
+   "qid": "Q11032920",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kanoman",
+    "id": "Kanoman"
+   },
+   "aliases": {
+    "en": [
+     "Cikanoman",
+     "Desa Cikanoman"
+    ],
+    "id": [
+     "Desa Kanoman",
+     "Kanoman, Cibeber, Cianjur"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    107.08111111111,
+    -6.9272222222222
+   ],
+   "found_by": [
+    "name:seed:kanoman"
+   ]
+  },
+  {
    "qid": "Q11058426",
    "redirected_from": [],
    "labels": {
@@ -16162,6 +16343,36 @@
    ],
    "found_by": [
     "name:seed:bulungan"
+   ]
+  },
+  {
+   "qid": "Q11058429",
+   "redirected_from": [],
+   "labels": {
+    "en": "Jipang",
+    "id": "Jipang"
+   },
+   "aliases": {
+    "en": [
+     "Desa Jipang"
+    ],
+    "id": [
+     "Jipang, Penawangan, Grobogan",
+     "Desa Jipang"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    110.79944444444,
+    -7.0963888888889
+   ],
+   "found_by": [
+    "name:seed:jipang"
    ]
   },
   {
@@ -16537,6 +16748,7 @@
     3.174414
    ],
    "found_by": [
+    "candidate",
     "name:seed:lima-laras"
    ]
   },
@@ -18018,6 +18230,68 @@
    ],
    "found_by": [
     "name:seed:kampung-raja"
+   ]
+  },
+  {
+   "qid": "Q12489144",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kanoman",
+    "id": "Kanoman"
+   },
+   "aliases": {
+    "en": [
+     "Desa Kanoman"
+    ],
+    "id": [
+     "Kanoman, Panjatan, Kulon Progo",
+     "Desa Kanoman"
+    ]
+   },
+   "p31": [
+    "Q125310816",
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    110.16768802055618,
+    -7.91311630721192
+   ],
+   "found_by": [
+    "name:seed:kanoman"
+   ]
+  },
+  {
+   "qid": "Q12489145",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kanoman",
+    "id": "Kanoman"
+   },
+   "aliases": {
+    "en": [
+     "Desa Kanoman"
+    ],
+    "id": [
+     "Kanoman, Karang Nongko, Klaten",
+     "Desa Kanoman",
+     "Kanoman, Karangnongko, Klaten"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    110.54374,
+    -7.66492
+   ],
+   "found_by": [
+    "name:seed:kanoman"
    ]
   },
   {
@@ -22819,6 +23093,34 @@
    ]
   },
   {
+   "qid": "Q14633594",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kanoman",
+    "id": "Kanoman"
+   },
+   "aliases": {
+    "id": [
+     "Pekon Kanoman",
+     "Desa Kanoman",
+     "Kanoman, Semaka, Tanggamus"
+    ]
+   },
+   "p31": [
+    "Q19944049"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    104.498,
+    -5.49
+   ],
+   "found_by": [
+    "name:seed:kanoman"
+   ]
+  },
+  {
    "qid": "Q14635433",
    "redirected_from": [],
    "labels": {
@@ -25118,6 +25420,23 @@
    "found_by": [
     "candidate",
     "class"
+   ]
+  },
+  {
+   "qid": "Q19746037",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kanoman Sultanate",
+    "id": "Kesultanan Kanoman"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:kanoman"
    ]
   },
   {
@@ -28126,6 +28445,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:kuala-batee"
    ]
   },
@@ -29714,6 +30034,34 @@
    ]
   },
   {
+   "qid": "Q26318553",
+   "redirected_from": [],
+   "labels": {
+    "en": "Jipang",
+    "id": "Jipang"
+   },
+   "aliases": {
+    "id": [
+     "Desa Jipang",
+     "Jipang, Bontonompo Selatan, Gowa",
+     "Jipang, Bonto Nompo Selatan, Gowa"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.42293243657085,
+    -5.426526736574494
+   ],
+   "found_by": [
+    "name:seed:jipang"
+   ]
+  },
+  {
    "qid": "Q26337305",
    "redirected_from": [],
    "labels": {
@@ -30076,6 +30424,22 @@
    ],
    "found_by": [
     "name:seed:kulawi"
+   ]
+  },
+  {
+   "qid": "Q28725310",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kadipaten Jipang"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:jipang"
    ]
   },
   {
@@ -31861,6 +32225,22 @@
    ]
   },
   {
+   "qid": "Q56393981",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Saunggalah"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:saunggalah"
+   ]
+  },
+  {
    "qid": "Q57981049",
    "redirected_from": [],
    "labels": {
@@ -33584,6 +33964,35 @@
    ]
   },
   {
+   "qid": "Q109433510",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kanoman Palace Heritage Building Museum",
+    "id": "Museum Gedung Pusaka Keraton Kanoman"
+   },
+   "aliases": {
+    "en": [
+     "Cirebon Kanoman Palace Heritage Building Museum"
+    ],
+    "id": [
+     "Museum Gedung Pusaka Keraton Kanoman Cirebon"
+    ]
+   },
+   "p31": [
+    "Q33506"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    108.56907819191062,
+    -6.722518308270805
+   ],
+   "found_by": [
+    "name:seed:kanoman"
+   ]
+  },
+  {
    "qid": "Q109434019",
    "redirected_from": [],
    "labels": {
@@ -33651,6 +34060,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:rokan-iv-koto"
    ]
   },
@@ -35993,6 +36403,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:sungai-serut"
    ]
   },

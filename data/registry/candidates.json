@@ -11142,6 +11142,36 @@
    "reviewed": null
   },
   {
+   "id": "wd:Q19746037",
+   "names": [
+    {
+     "text": "Kanoman Sultanate",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Kanoman",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q19746037",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:kanoman"
+   ],
+   "region_guess": "jawa",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "wd:Q19746546",
    "names": [
     {
@@ -12046,6 +12076,32 @@
     "latest": 1454,
     "via": "wikidata"
    },
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q28725310",
+   "names": [
+    {
+     "text": "Kadipaten Jipang",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q28725310",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:jipang"
+   ],
+   "region_guess": "jawa",
+   "start_raw": null,
+   "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
@@ -13337,6 +13393,32 @@
    ],
    "seed_refs": [],
    "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56393981",
+   "names": [
+    {
+     "text": "Kerajaan Saunggalah",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56393981",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:saunggalah"
+   ],
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
