@@ -14997,6 +14997,1482 @@
    "gaps": [],
    "notes": "Awal berdirinya bersandar pada cerita rakyat tentang persinggahan Iskandar Muda.",
    "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:lamuri",
+   "level": 1,
+   "name": "Lamuri",
+   "names": [
+    {
+     "text": "Lamuri",
+     "lang": "en",
+     "source": "src:hadi"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 801,
+    "latest": 900,
+    "precision": "century",
+    "source": "src:hadi",
+    "note": "Hadi, mengutip Iskandar: didirikan pada abad ke-9 dengan ibu kota Krueng Raya."
+   },
+   "end": {
+    "earliest": 1451,
+    "latest": 1500,
+    "precision": "range",
+    "source": "src:hadi",
+    "note": "Hadi: bersatu dengan Aceh di bawah Syamsu Syah, sebelum Ali Mughayat Syah; dibaca sebagai paruh kedua abad ke-15."
+   },
+   "external_ids": {
+    "wikidata": "Q6849895"
+   },
+   "sources": [
+    {
+     "id": "src:hadi",
+     "citation": "Amirul Hadi, Aceh and the Portuguese: A Study of the Struggle of Islam in Southeast Asia, 1500-1579, tesis M.A., McGill University, 1992.",
+     "url": "https://mcgill.scholaris.ca/items/a814fa17-9547-4d2c-b983-318c6850f86d",
+     "locator": "Hlm. 22-25",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Dikenal pedagang Arab, Cina, dan Eropa; tertulis Ilamuridesam dalam prasasti Tanjore. Mengirim utusan ke Cina sejak 1286. Para penulis yang dikutip Hadi berbeda pendapat apakah Lamuri berubah nama menjadi Aceh atau kerajaan tersendiri.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:pidie",
+   "level": 1,
+   "name": "Pidie",
+   "names": [
+    {
+     "text": "Pidie",
+     "lang": "en",
+     "source": "src:hadi"
+    },
+    {
+     "text": "Pedir",
+     "lang": "en",
+     "source": "src:hadi"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1521,
+    "latest": 1521,
+    "precision": "year",
+    "source": "src:hadi",
+    "note": "Hadi: Aceh merebutnya dari Portugis pada 1521, lalu menyatukannya ke dalam Aceh Dar al-Salam."
+   },
+   "external_ids": {
+    "wikidata": "Q11940659"
+   },
+   "sources": [
+    {
+     "id": "src:hadi",
+     "citation": "Amirul Hadi, Aceh and the Portuguese: A Study of the Struggle of Islam in Southeast Asia, 1500-1579, tesis M.A., McGill University, 1992.",
+     "url": "https://mcgill.scholaris.ca/items/a814fa17-9547-4d2c-b983-318c6850f86d",
+     "locator": "Hlm. 9-10, 18-21, dan 53-54",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Pelabuhan lada besar pada awal abad ke-16. Menurut Tome Pires, pernah membawahi Aceh dan Lamuri. Rajanya melarikan diri ke Haru. Tahun berdiri belum bersumber.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:daya-aceh",
+   "level": 1,
+   "name": "Daya (Aceh)",
+   "names": [
+    {
+     "text": "Daya",
+     "lang": "en",
+     "source": "src:hadi"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1520,
+    "latest": 1520,
+    "precision": "year",
+    "source": "src:hadi",
+    "note": "Hadi: direbut Ibrahim, saudara Sultan Aceh, pada 1520."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:hadi",
+     "citation": "Amirul Hadi, Aceh and the Portuguese: A Study of the Struggle of Islam in Southeast Asia, 1500-1579, tesis M.A., McGill University, 1992.",
+     "url": "https://mcgill.scholaris.ca/items/a814fa17-9547-4d2c-b983-318c6850f86d",
+     "locator": "Hlm. 10, 21-22, dan 53-54",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Di pantai barat Aceh. Menurut Hadi, sejarah awalnya hampir tidak diketahui; makam salah satu sultannya bertahun 1508.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:peureulak",
+   "level": 1,
+   "name": "Peureulak",
+   "names": [
+    {
+     "text": "Perlak",
+     "lang": "id",
+     "source": "src:rahman-perlak"
+    },
+    {
+     "text": "Peureulak",
+     "lang": "en",
+     "source": "src:hadi"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": {
+    "earliest": 1292,
+    "latest": 1292,
+    "precision": "year",
+    "source": "src:rahman-perlak",
+    "note": "Rahman dkk.: setelah sultan terakhir wafat pada 1292, Perlak disatukan dengan Samudra Pasai."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:rahman-perlak",
+     "citation": "Ade Aulia Rahman dkk., \"Kerajaan Perlak: Kerajaan Islam Tertua di Indonesia\", Pendas: Jurnal Ilmiah Pendidikan Dasar 10(2), 2025.",
+     "url": "https://journal.unpas.ac.id/index.php/pendas/article/download/27463/14185",
+     "locator": "Hlm. 230-234",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:hadi",
+     "citation": "Amirul Hadi, Aceh and the Portuguese: A Study of the Struggle of Islam in Southeast Asia, 1500-1579, tesis M.A., McGill University, 1992.",
+     "url": "https://mcgill.scholaris.ca/items/a814fa17-9547-4d2c-b983-318c6850f86d",
+     "locator": "Hlm. 10-11",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Rahman dkk. menulis kerajaan Islamnya diproklamasikan pada 1 Muharam 225 H (840), berdasarkan naskah Idhar al-Haq dan silsilah raja; itu tradisi, jadi tidak dipakai sebagai tahun berdiri. Marco Polo menulis pada 1292 bahwa penduduk kotanya sudah banyak yang Islam (Hadi). Status `limited` karena riwayat politiknya bersandar pada naskah tradisi itu.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:linge",
+   "level": 1,
+   "name": "Linge",
+   "names": [
+    {
+     "text": "Linge",
+     "lang": "en",
+     "source": "src:prasetiya"
+    },
+    {
+     "text": "Lingga",
+     "lang": "en",
+     "source": "src:hadi"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:prasetiya",
+     "citation": "Angga Prasetiya, Warto, dan Sudiyanto, \"Discourse on Gayo through Historical Narration: Linge Kingdom, Loyang Mendale, and Loyang Ujung Karang\", International Journal of Social Science and Human Research 5(12), 2022, hlm. 5901-5913, doi:10.47191/ijsshr/v5-i12-75.",
+     "url": "https://ijsshr.in/v5i12/Doc/75.pdf",
+     "locator": "Hlm. 5901-5904",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:hadi",
+     "citation": "Amirul Hadi, Aceh and the Portuguese: A Study of the Struggle of Islam in Southeast Asia, 1500-1579, tesis M.A., McGill University, 1992.",
+     "url": "https://mcgill.scholaris.ca/items/a814fa17-9547-4d2c-b983-318c6850f86d",
+     "locator": "Hlm. 10",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Kerajaan orang Gayo di pedalaman Aceh. Menurut Hadi, bersama Peureulak dan Tamiang membentuk persekutuan Pasai. Status `limited` karena Prasetiya dkk. menunjukkan bahwa teks-teks tentang Linge saling bertentangan.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:trumon",
+   "level": 1,
+   "name": "Trumon",
+   "names": [
+    {
+     "text": "Trumon",
+     "lang": "en",
+     "source": "src:inayatillah"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1778,
+    "latest": 1778,
+    "precision": "year",
+    "source": "src:inayatillah",
+    "note": "Inayatillah dkk.: peristiwa pada 1778 menandai berdirinya Kuala Batee dan Trumon sebagai kerajaan merdeka."
+   },
+   "end": null,
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:inayatillah",
+     "citation": "Inayatillah dkk., \"The Strategic Role of Islamic Kingdoms in Aceh in the 18th and 19th Centuries: The Case of Trade in Kuala Batee and Trumon\", Journal of Al-Tamaddun 19(1), 2024, hlm. 311-334, doi:10.22452/JAT.vol19no1.22.",
+     "url": "https://ejournal.um.edu.my/index.php/JAT/article/download/50102/17129",
+     "locator": "Hlm. 311 dan 316-317",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    }
+   ],
+   "gaps": [
+    "end"
+   ],
+   "notes": "Di pantai barat daya Aceh, pecahan Susoh. Belanda mengakui kedaulatannya lewat perjanjian 1830. Tahun akhirnya belum bersumber.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:bilah",
+   "level": 1,
+   "name": "Kesultanan Bilah",
+   "names": [
+    {
+     "text": "Kesultanan Bilah",
+     "lang": "id",
+     "source": "src:rambe-bilah"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1630,
+    "latest": 1650,
+    "precision": "range",
+    "source": "src:rambe-bilah",
+    "note": "Rambe dkk. menyebut sekitar 1630 (hlm. 25) dan pertengahan abad ke-17 (simpulan); yang kedua dibaca sampai 1650."
+   },
+   "end": {
+    "earliest": 1946,
+    "latest": 1948,
+    "precision": "range",
+    "source": "src:rambe-bilah",
+    "note": "Rambe dkk.: berakhir pada 1946 akibat Revolusi Sosial. Ichsan: Negara Sumatera Timur memutuskan penghapusan daerah swapraja pada Oktober 1948."
+   },
+   "external_ids": {
+    "wikidata": "Q15788609"
+   },
+   "sources": [
+    {
+     "id": "src:rambe-bilah",
+     "citation": "Sabda Firmansyah Rambe, Laila Rohani, dan Abdul Karim Batubara, \"Sejarah Kesultanan Bilah pada Masa Kolonial Belanda, 1865-1942\", Warisan: Journal of History and Cultural Heritage 3(1), 2022, hlm. 25-32, doi:10.34007/warisan.v3i1.1215.",
+     "url": "https://mahesainstitute.web.id/ojs2/index.php/warisan/article/download/1215/712",
+     "locator": "Hlm. 25, 27-28, dan 31",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:ichsan",
+     "citation": "Mhd. Alif Ichsan, Bangsawan Melayu Deli Pasca-Revolusi Sosial, 1946-1950an, tesis S2 Sejarah, Universitas Gadjah Mada, 2023.",
+     "url": "https://etd.repository.ugm.ac.id/penelitian/detail/227608",
+     "locator": "Abstrak",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Didirikan Sultan Tahir Indra Alam, keturunan raja Pinang Awan (Kota Pinang). Para penulisnya mengakui bahwa riwayat awalnya banyak berasal dari cerita rakyat.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:kota-pinang",
+   "level": 1,
+   "name": "Kesultanan Kota Pinang",
+   "names": [
+    {
+     "text": "Kesultanan Kotapinang",
+     "lang": "id",
+     "source": "src:sari-kotapinang"
+    },
+    {
+     "text": "Kota Pinang",
+     "lang": "id",
+     "source": "src:rambe-bilah"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1401,
+    "latest": 1500,
+    "precision": "century",
+    "source": "src:sari-kotapinang",
+    "note": "Sari: berdiri sekitar abad ke-15. Wikidata mencatat 1630, tetapi tahun itu tidak ditemukan di sumber yang dibuka."
+   },
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q11950939"
+   },
+   "sources": [
+    {
+     "id": "src:sari-kotapinang",
+     "citation": "Sri Wulan Sari, \"Kerajaan Kota Pinang dalam Nuansa Islam\", Jasmerah: Journal of Education and Historical Studies 3(1), 2021, hlm. 1-10.",
+     "url": "https://jurnal.unimed.ac.id/2012/index.php/jasmerah/article/download/179253/131479",
+     "locator": "Hlm. 4-5",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:rambe-bilah",
+     "citation": "Sabda Firmansyah Rambe, Laila Rohani, dan Abdul Karim Batubara, \"Sejarah Kesultanan Bilah pada Masa Kolonial Belanda, 1865-1942\", Warisan: Journal of History and Cultural Heritage 3(1), 2022, hlm. 25-32, doi:10.34007/warisan.v3i1.1215.",
+     "url": "https://mahesainstitute.web.id/ojs2/index.php/warisan/article/download/1215/712",
+     "locator": "Hlm. 28",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "end"
+   ],
+   "notes": "Semula bernama Pinang Awan. Rajanya dihubungkan dengan Pagaruyung dan menjadi asal keluarga raja Bilah, Panai, dan Kampung Raja (Sari). Sari menulis kerajaannya bertahan sampai abad ke-20, tanpa tahun akhir.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:kualuh",
+   "level": 1,
+   "name": "Kualuh",
+   "names": [
+    {
+     "text": "Kesultanan Kualuh",
+     "lang": "id",
+     "source": "src:ansari-panai"
+    },
+    {
+     "text": "Kerajaan Kualuh",
+     "lang": "id",
+     "source": "src:sari-kotapinang"
+    },
+    {
+     "text": "Kerajaan Kualuh dan Leidong",
+     "lang": "id",
+     "source": "src:sidiq"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q3403538"
+   },
+   "sources": [
+    {
+     "id": "src:ansari-panai",
+     "citation": "Zuldi Ansari dan Sori Monang An-nadwi, \"Dinamika Kesultanan Panai Tahun 1862-1946\", Mutiara: Jurnal Penelitian dan Karya Ilmiah 2(3), 2024, hlm. 209-229, doi:10.59059/mutiara.v2i2.1194.",
+     "url": "https://journal.staiypiqbaubau.ac.id/index.php/Mutiara/article/download/1194/1435",
+     "locator": "Hlm. 216-217",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:sari-kotapinang",
+     "citation": "Sri Wulan Sari, \"Kerajaan Kota Pinang dalam Nuansa Islam\", Jasmerah: Journal of Education and Historical Studies 3(1), 2021, hlm. 1-10.",
+     "url": "https://jurnal.unimed.ac.id/2012/index.php/jasmerah/article/download/179253/131479",
+     "locator": "Hlm. 5",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    },
+    {
+     "id": "src:sidiq",
+     "citation": "Ricu Sidiq dkk., \"Sejarah Berdirinya Kesultanan Serdang 1723-1946\", Jurnal Pendidikan Sejarah 11(2), 2022, doi:10.21009/JPS.112.05.",
+     "url": "https://journal.unj.ac.id/unj/index.php/jps/article/download/30375/13999",
+     "locator": "Hlm. 91",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Status `limited` karena ketiga sumber hanya menyebutnya di samping kerajaan tetangga. Artikel khususnya (Lestari dkk., 1829-1937) belum terbaca. Wikidata mencatat 1868-1945.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:lima-puluh",
+   "level": 1,
+   "name": "Lima Puluh",
+   "names": [
+    {
+     "text": "Lima Puluh",
+     "lang": "id",
+     "source": "src:ramadhan-limalaras"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q11931938"
+   },
+   "sources": [
+    {
+     "id": "src:ramadhan-limalaras",
+     "citation": "Muhammad Syukri Ramadhan, \"Pola Komunikasi Datuk Mad Yudha dalam Mengembangkan Islam di Kerajaan Lima Laras Tahun 1883-1919 Masehi\", JUSPI 1(2), 2017.",
+     "url": "https://jurnal.uinsu.ac.id/index.php/juspi/article/download/1204/959",
+     "locator": "Hlm. 226",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Kerajaan kecil di Batu Bara, di samping Lima Laras dan Indrapura; banyak yang bernaung pada Asahan dan kerajaan besar lain. Status `limited` karena hanya disebut dalam satu daftar.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:pelalawan",
+   "level": 1,
+   "name": "Pelalawan",
+   "names": [
+    {
+     "text": "Kerajaan Pelalawan",
+     "lang": "id",
+     "source": "src:wardana"
+    },
+    {
+     "text": "Kerajaan Pekantua Kampar",
+     "lang": "id",
+     "source": "src:wardana"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1945,
+    "latest": 1945,
+    "precision": "year",
+    "source": "src:wardana",
+    "note": "Wardana: Sultan Syarif Harun menyatakan kerajaannya bersatu dengan Republik Indonesia pada 20 Oktober 1945."
+   },
+   "external_ids": {
+    "wikidata": "Q12491400"
+   },
+   "sources": [
+    {
+     "id": "src:wardana",
+     "citation": "M. Heru Wardana, Strategi Bimas Kementerian Agama Kabupaten Pelalawan dalam Mengembangkan Dakwah, tesis, UIN Sultan Syarif Kasim Riau, 2018, bab IV.",
+     "url": "https://repository.uin-suska.ac.id/15747/9/9.%20BAB%20IV_2018208MD.pdf",
+     "locator": "Hlm. 40-43",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:wahyuni",
+     "citation": "Ida Wahyuni, Bunari, dan Asril, \"Tragedi di Mempusun: Perang antara Kerajaan Siak dan Kerajaan Pelalawan (1806-1811)\", Jurnal Dinamika Sosial Budaya 25(1), 2023, hlm. 71-81, doi:10.26623/jdsb.v25i1.4169.",
+     "url": "https://journals.usm.ac.id/index.php/jdsb/article/download/4169/3213/20082",
+     "locator": "Hlm. 71-73",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Satu kerajaan yang dua kali berganti nama: Pekantua, lalu Pekantua Kampar setelah dikalahkan Melaka, lalu Pelalawan ketika pusatnya pindah ke Sungai Rasau sekitar 1725. Wardana, dari dokumen setempat, menyebut Maharaja Indera mendirikan Pekantua sekitar 1380; itu tradisi yang daftar rajanya tidak lengkap, jadi tidak dipakai sebagai tahun berdiri. Diperintah keturunan Siak sejak akhir abad ke-18.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:gunung-sahilan",
+   "level": 1,
+   "name": "Gunung Sahilan",
+   "names": [
+    {
+     "text": "Kerajaan Gunung Sahilan",
+     "lang": "id",
+     "source": "src:amanan"
+    },
+    {
+     "text": "Kampar Kiri",
+     "lang": "id",
+     "source": "src:amanan"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1501,
+    "latest": 1550,
+    "precision": "range",
+    "source": "src:mulianto",
+    "note": "Mulianto dan Fikri: berdiri pada awal abad ke-16 sebagai kerajaan bawahan Pagaruyung; dibaca sebagai paruh pertama abad itu."
+   },
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q109436300"
+   },
+   "sources": [
+    {
+     "id": "src:amanan",
+     "citation": "Amanan, \"Reorganisasi Kekuasaan Lokal di Gunung Sahilan: Dari Kedaulatan Kerajaan ke Pemerintahan Kolonial Belanda, 1905-1938\", Ensiklopedia Research and Community Service Review 5(12), 2026.",
+     "url": "https://jurnal.ensiklopediaku.org/ojs-2.4.8-3/index.php/erw/article/download/4079/pdf",
+     "locator": "Hlm. 53-57",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:mulianto",
+     "citation": "Budi Mulianto dan Rijalul Fikri, \"Struktur Legitimasi dalam Masyarakat Indonesia (Studi Pengukuhan Kembali Kerajaan Gunung Sahilan Kabupaten Kampar Provinsi Riau)\", Jurnal Wedana 4(1), 2018.",
+     "url": "https://journal.uir.ac.id/index.php/wedana/article/download/2156/1345",
+     "locator": "Hlm. 493",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    }
+   ],
+   "gaps": [
+    "end"
+   ],
+   "notes": "Menandatangani korte verklaring pada 1905. Sejak 1938 swaprajanya disebut Kampar Kiri. Tahun akhirnya belum bersumber.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:tambusai",
+   "level": 1,
+   "name": "Tambusai",
+   "names": [
+    {
+     "text": "Kerajaan Tambusai",
+     "lang": "id",
+     "source": "src:toro"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q138454591"
+   },
+   "sources": [
+    {
+     "id": "src:toro",
+     "citation": "Yulian Toro dan Intan Almadina, \"Studi tentang Kompleks Makam Raja Rambah, Desa Kumu, Kabupaten Rokan Hulu\", Jurnal Sosial dan Teknologi 2(1), 2022.",
+     "url": "https://sostech.greenvest.co.id/index.php/sostech/article/download/288/785",
+     "locator": "Hlm. 1.809",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Satu dari lima kerajaan Rokan Hulu, bersama Rambah, Kepenuhan, Rokan IV Koto, dan Kunto Darussalam. Status `limited` karena sumbernya hanya menyebutnya dalam daftar.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:jambu-lipo",
+   "level": 1,
+   "name": "Jambu Lipo",
+   "names": [
+    {
+     "text": "Kerajaan Jambu Lipo",
+     "lang": "id",
+     "source": "src:puspita"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q19727607"
+   },
+   "sources": [
+    {
+     "id": "src:puspita",
+     "citation": "Nia Febria Puspita dan Abdul Salam, \"Tuanku Rajo Firman Bagindo Tan Ameh Rajo Alam ke XIV Kerajaan Jambu Lipo Kecamatan Lubuk Tarok Kabupaten Sijunjung (1984-2021)\", Kronologi 7(2), 2025.",
+     "url": "https://kronologi.ppj.unp.ac.id/index.php/jk/article/download/937/557",
+     "locator": "Hlm. 151-152",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Kerajaan kecil di Lubuk Tarok, Sijunjung. Puspita dan Salam menyebut keyakinan bahwa ia sudah ada sejak abad ke-10, tetapi mengkritiknya karena hanya empat belas raja yang tercatat. Status `limited` karena asal-usulnya belum berdasar sumber sezaman.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:selebar",
+   "level": 1,
+   "name": "Selebar",
+   "names": [
+    {
+     "text": "Kerajaan Selebar",
+     "lang": "id",
+     "source": "src:herlina-bengkulu"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q56229007"
+   },
+   "sources": [
+    {
+     "id": "src:herlina-bengkulu",
+     "citation": "Nina Herlina, \"Bengkulu; Sebelum dan Sesudah Traktat London\", Jurnal Kajian Budaya dan Humaniora 6(2), 2024, hlm. 103-109.",
+     "url": "https://ejournal.lintasbudayanusantara.net/index.php/jkbh/article/download/234/169",
+     "locator": "Hlm. 103 dan 105",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Kerajaan lada di Bengkulu; bersama Sungai Serut disebut kerajaan penting pada abad ke-13 sampai ke-16. Perjanjian dengan Inggris pada 1695 memuat ketentuan khusus bagi Pangeran Selebar. Status `limited` karena hanya satu sumber, yang bersandar pada tambo.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:sekala-brak",
+   "level": 1,
+   "name": "Sekala Brak",
+   "names": [
+    {
+     "text": "Kerajaan Paksi Pak Sekala Brak",
+     "lang": "id",
+     "source": "src:chandra"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": "Satu kerajaan yang diperintah empat kepaksian: Pernong, Bejalan Diway, Belunguh, dan Nyerupa.",
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q12490901"
+   },
+   "sources": [
+    {
+     "id": "src:chandra",
+     "citation": "Randika Deva Chandra, Putut Wisnu Kurniawan, dan Yulia Siska, \"Eksistensi Kerajaan Adat Paksi Pak Sekala Brak Kepaksian Pernong Lampung (Tinjauan Historis dari Tahun 1283-1945)\", Palapa: Jurnal Ilmiah Mahasiswa Pendidikan Sejarah, STKIP PGRI Bandar Lampung, 2021.",
+     "url": "https://eskripsi.stkippgribl.ac.id/index.php/palapa/article/download/140/105",
+     "locator": "Hlm. 1 dan 7-10",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Menurut tradisi yang dikutip Chandra dkk., berdiri sekitar 1283 setelah empat bersaudara dari Pagaruyung mengalahkan suku Tumi; itu tidak dipakai sebagai tahun berdiri. Belanda memecahnya menjadi marga-marga. Status `limited` karena sumbernya satu artikel yang bersandar pada wawancara.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:darah-putih",
+   "level": 1,
+   "name": "Keratuan Darah Putih",
+   "names": [
+    {
+     "text": "Keratuan Islam Darah Putih",
+     "lang": "id",
+     "source": "src:arfi"
+    },
+    {
+     "text": "Keratuan Darah Putih",
+     "lang": "en",
+     "source": "src:eminak-darahputih"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1501,
+    "latest": 1600,
+    "precision": "century",
+    "source": "src:arfi",
+    "note": "Arfi: berdiri sekitar abad ke-16; raja pertamanya, Ratu Darah Putih, disebut anak Fatahillah."
+   },
+   "end": {
+    "earliest": 1856,
+    "latest": 1856,
+    "precision": "year",
+    "source": "src:arfi",
+    "note": "Arfi: perlawanan 1850-1856 menjadi akhir pemerintahan Islam yang ada di Lampung, yaitu keratuan ini."
+   },
+   "external_ids": {
+    "wikidata": "Q124618640"
+   },
+   "sources": [
+    {
+     "id": "src:arfi",
+     "citation": "Binti Fadilah Arfi, \"Perlawanan Keratuan Islam Darah Putih terhadap Kolonialisme Belanda di Lampung Tahun 1850-1856 M\", JUSPI 1(1), 2017.",
+     "url": "https://jurnal.uinsu.ac.id/index.php/juspi/article/download/1005/803",
+     "locator": "Hlm. 87, 89, dan 105",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:eminak-darahputih",
+     "citation": "Nanang Saptono, Nurul Laili, dan Hary Ganjar Budiman, \"Pepper, Power, and Resistance: The Keratuan Darah Putih and Global Trade Networks in South Lampung (17th-18th Century)\", Eminak 1(53), 2026, doi:10.33782/eminak2026.1(53).854.",
+     "url": "https://www.eminak.net.ua/index.php/eminak/article/download/854/681",
+     "locator": "Hlm. 379-382",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Berpusat di Kalianda dan Rajabasa, Lampung Selatan; berkerabat dengan Banten. Pemimpin terakhirnya, Radin Intan II, melawan Belanda.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:sibayak-lingga",
+   "level": 1,
+   "name": "Sibayak Lingga",
+   "names": [
+    {
+     "text": "Sibayak Lingga",
+     "lang": "id",
+     "source": "src:lumbangaol"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": {
+    "earliest": 1946,
+    "latest": 1948,
+    "precision": "range",
+    "source": "src:lumbangaol",
+    "note": "Lumbangaol: Revolusi Sosial 1946 memusnahkan kerajaan-kerajaan di Sumatera Timur, termasuk Karo. Ichsan: Negara Sumatera Timur memutuskan penghapusan daerah swapraja pada Oktober 1948."
+   },
+   "external_ids": {
+    "wikidata": "Q56229004"
+   },
+   "sources": [
+    {
+     "id": "src:lumbangaol",
+     "citation": "Donal Eryxon Lumbangaol, Sibayak Suka pada Saat dan Setelah Revolusi Sosial di Desa Suka Kecamatan Tigapanah Kabupaten Karo, skripsi, Universitas Negeri Medan, 2012, bab I.",
+     "url": "https://digilib.unimed.ac.id/id/eprint/17579/5/5.%20NIM.%20308121048%20Bab%20I.pdf",
+     "locator": "Hlm. 1-3",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:ichsan",
+     "citation": "Mhd. Alif Ichsan, Bangsawan Melayu Deli Pasca-Revolusi Sosial, 1946-1950an, tesis S2 Sejarah, Universitas Gadjah Mada, 2023.",
+     "url": "https://etd.repository.ugm.ac.id/penelitian/detail/227608",
+     "locator": "Abstrak",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Satu dari lima kerajaan Sibayak di dataran tinggi Karo, yang dijadikan lima swapraja (landschap) setelah Belanda menaklukkan Tanah Karo pada 1904. Status `limited` karena sumbernya satu bab skripsi, yang menyebut Sibayak sebagai kerajaan tradisional dan juga sebagai bentukan Belanda.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:sibayak-barusjahe",
+   "level": 1,
+   "name": "Sibayak Barusjahe",
+   "names": [
+    {
+     "text": "Sibayak Barusjahe",
+     "lang": "id",
+     "source": "src:lumbangaol"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": {
+    "earliest": 1946,
+    "latest": 1948,
+    "precision": "range",
+    "source": "src:lumbangaol",
+    "note": "Lumbangaol: Revolusi Sosial 1946 memusnahkan kerajaan-kerajaan di Sumatera Timur, termasuk Karo. Ichsan: Negara Sumatera Timur memutuskan penghapusan daerah swapraja pada Oktober 1948."
+   },
+   "external_ids": {
+    "wikidata": "Q56229002"
+   },
+   "sources": [
+    {
+     "id": "src:lumbangaol",
+     "citation": "Donal Eryxon Lumbangaol, Sibayak Suka pada Saat dan Setelah Revolusi Sosial di Desa Suka Kecamatan Tigapanah Kabupaten Karo, skripsi, Universitas Negeri Medan, 2012, bab I.",
+     "url": "https://digilib.unimed.ac.id/id/eprint/17579/5/5.%20NIM.%20308121048%20Bab%20I.pdf",
+     "locator": "Hlm. 1-3",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:ichsan",
+     "citation": "Mhd. Alif Ichsan, Bangsawan Melayu Deli Pasca-Revolusi Sosial, 1946-1950an, tesis S2 Sejarah, Universitas Gadjah Mada, 2023.",
+     "url": "https://etd.repository.ugm.ac.id/penelitian/detail/227608",
+     "locator": "Abstrak",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Satu dari lima kerajaan Sibayak di dataran tinggi Karo, yang dijadikan lima swapraja (landschap) setelah Belanda menaklukkan Tanah Karo pada 1904. Status `limited` karena sumbernya satu bab skripsi, yang menyebut Sibayak sebagai kerajaan tradisional dan juga sebagai bentukan Belanda.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:sibayak-sarinembah",
+   "level": 1,
+   "name": "Sibayak Sarinembah",
+   "names": [
+    {
+     "text": "Sibayak Sarinembah",
+     "lang": "id",
+     "source": "src:lumbangaol"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": {
+    "earliest": 1946,
+    "latest": 1948,
+    "precision": "range",
+    "source": "src:lumbangaol",
+    "note": "Lumbangaol: Revolusi Sosial 1946 memusnahkan kerajaan-kerajaan di Sumatera Timur, termasuk Karo. Ichsan: Negara Sumatera Timur memutuskan penghapusan daerah swapraja pada Oktober 1948."
+   },
+   "external_ids": {
+    "wikidata": "Q56229005"
+   },
+   "sources": [
+    {
+     "id": "src:lumbangaol",
+     "citation": "Donal Eryxon Lumbangaol, Sibayak Suka pada Saat dan Setelah Revolusi Sosial di Desa Suka Kecamatan Tigapanah Kabupaten Karo, skripsi, Universitas Negeri Medan, 2012, bab I.",
+     "url": "https://digilib.unimed.ac.id/id/eprint/17579/5/5.%20NIM.%20308121048%20Bab%20I.pdf",
+     "locator": "Hlm. 1-3",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:ichsan",
+     "citation": "Mhd. Alif Ichsan, Bangsawan Melayu Deli Pasca-Revolusi Sosial, 1946-1950an, tesis S2 Sejarah, Universitas Gadjah Mada, 2023.",
+     "url": "https://etd.repository.ugm.ac.id/penelitian/detail/227608",
+     "locator": "Abstrak",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Satu dari lima kerajaan Sibayak di dataran tinggi Karo, yang dijadikan lima swapraja (landschap) setelah Belanda menaklukkan Tanah Karo pada 1904. Status `limited` karena sumbernya satu bab skripsi, yang menyebut Sibayak sebagai kerajaan tradisional dan juga sebagai bentukan Belanda.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:sibayak-suka",
+   "level": 1,
+   "name": "Sibayak Suka",
+   "names": [
+    {
+     "text": "Sibayak Suka",
+     "lang": "id",
+     "source": "src:lumbangaol"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": {
+    "earliest": 1946,
+    "latest": 1948,
+    "precision": "range",
+    "source": "src:lumbangaol",
+    "note": "Lumbangaol: Revolusi Sosial 1946 memusnahkan kerajaan-kerajaan di Sumatera Timur, termasuk Karo. Ichsan: Negara Sumatera Timur memutuskan penghapusan daerah swapraja pada Oktober 1948."
+   },
+   "external_ids": {
+    "wikidata": "Q56229006"
+   },
+   "sources": [
+    {
+     "id": "src:lumbangaol",
+     "citation": "Donal Eryxon Lumbangaol, Sibayak Suka pada Saat dan Setelah Revolusi Sosial di Desa Suka Kecamatan Tigapanah Kabupaten Karo, skripsi, Universitas Negeri Medan, 2012, bab I.",
+     "url": "https://digilib.unimed.ac.id/id/eprint/17579/5/5.%20NIM.%20308121048%20Bab%20I.pdf",
+     "locator": "Hlm. 1-3",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:ichsan",
+     "citation": "Mhd. Alif Ichsan, Bangsawan Melayu Deli Pasca-Revolusi Sosial, 1946-1950an, tesis S2 Sejarah, Universitas Gadjah Mada, 2023.",
+     "url": "https://etd.repository.ugm.ac.id/penelitian/detail/227608",
+     "locator": "Abstrak",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Satu dari lima kerajaan Sibayak di dataran tinggi Karo, yang dijadikan lima swapraja (landschap) setelah Belanda menaklukkan Tanah Karo pada 1904. Status `limited` karena sumbernya satu bab skripsi, yang menyebut Sibayak sebagai kerajaan tradisional dan juga sebagai bentukan Belanda.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:sibayak-kutabuluh",
+   "level": 1,
+   "name": "Sibayak Kutabuluh",
+   "names": [
+    {
+     "text": "Sibayak Kutabuluh",
+     "lang": "id",
+     "source": "src:lumbangaol"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": {
+    "earliest": 1946,
+    "latest": 1948,
+    "precision": "range",
+    "source": "src:lumbangaol",
+    "note": "Lumbangaol: Revolusi Sosial 1946 memusnahkan kerajaan-kerajaan di Sumatera Timur, termasuk Karo. Ichsan: Negara Sumatera Timur memutuskan penghapusan daerah swapraja pada Oktober 1948."
+   },
+   "external_ids": {
+    "wikidata": "Q56229003"
+   },
+   "sources": [
+    {
+     "id": "src:lumbangaol",
+     "citation": "Donal Eryxon Lumbangaol, Sibayak Suka pada Saat dan Setelah Revolusi Sosial di Desa Suka Kecamatan Tigapanah Kabupaten Karo, skripsi, Universitas Negeri Medan, 2012, bab I.",
+     "url": "https://digilib.unimed.ac.id/id/eprint/17579/5/5.%20NIM.%20308121048%20Bab%20I.pdf",
+     "locator": "Hlm. 1-3",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:ichsan",
+     "citation": "Mhd. Alif Ichsan, Bangsawan Melayu Deli Pasca-Revolusi Sosial, 1946-1950an, tesis S2 Sejarah, Universitas Gadjah Mada, 2023.",
+     "url": "https://etd.repository.ugm.ac.id/penelitian/detail/227608",
+     "locator": "Abstrak",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Satu dari lima kerajaan Sibayak di dataran tinggi Karo, yang dijadikan lima swapraja (landschap) setelah Belanda menaklukkan Tanah Karo pada 1904. Status `limited` karena sumbernya satu bab skripsi, yang menyebut Sibayak sebagai kerajaan tradisional dan juga sebagai bentukan Belanda.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:urung-senembah",
+   "level": 1,
+   "name": "Urung Senembah",
+   "names": [
+    {
+     "text": "Kerajaan Urung Senembah",
+     "lang": "id",
+     "source": "src:maulana-senembah"
+    },
+    {
+     "text": "Kedjoroean Senembah",
+     "lang": "id",
+     "source": "src:aini-hamparan"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": "Kejuruan di bawah Aceh, lalu bagian Deli dan Serdang.",
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q97228254"
+   },
+   "sources": [
+    {
+     "id": "src:maulana-senembah",
+     "citation": "Muhammad Akbar Maulana dan Jufri Naldo, \"Perkembangan Kerajaan Urung Senembah dan Peninggalannya di Patumbak, 1620-2023\", Santhet: Jurnal Sejarah, Pendidikan dan Humaniora 8(1), 2024, hlm. 342-348, doi:10.36526/santhet.v8i1.3584.",
+     "url": "https://ejournal.unibabwi.ac.id/index.php/santhet/article/download/3584/2208",
+     "locator": "Hlm. 342-346",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:aini-hamparan",
+     "citation": "Nur Aini, Hasan Asari, dan Zuhriah, \"Sejarah Kedatukan Urung Sapuluh Dua Kuta Hamparan Perak Kabupaten Deli Serdang, 1823-1946\", Warisan: Journal of History and Cultural Heritage, 2021.",
+     "url": "https://mahesainstitute.web.id/ojs2/index.php/warisan/article/download/568/334",
+     "locator": "Hlm. 75",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Didirikan marga Barus dari Karo. Maulana dan Naldo memakai 1620 sebagai awal bahasan tanpa menjelaskan pendiriannya. Bersama Serbanyaman, Sepuluh Dua Kuta, dan Sukapiring menjadi empat suku penopang Deli.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:sukapiring",
+   "level": 1,
+   "name": "Urung Sukapiring",
+   "names": [
+    {
+     "text": "Urung Sukapiring",
+     "lang": "id",
+     "source": "src:aini-hamparan"
+    },
+    {
+     "text": "Kerajaan Urung Sukapiring",
+     "lang": "id",
+     "source": "src:maulana-senembah"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q56229010"
+   },
+   "sources": [
+    {
+     "id": "src:aini-hamparan",
+     "citation": "Nur Aini, Hasan Asari, dan Zuhriah, \"Sejarah Kedatukan Urung Sapuluh Dua Kuta Hamparan Perak Kabupaten Deli Serdang, 1823-1946\", Warisan: Journal of History and Cultural Heritage, 2021.",
+     "url": "https://mahesainstitute.web.id/ojs2/index.php/warisan/article/download/568/334",
+     "locator": "Hlm. 75-76 dan 78",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:maulana-senembah",
+     "citation": "Muhammad Akbar Maulana dan Jufri Naldo, \"Perkembangan Kerajaan Urung Senembah dan Peninggalannya di Patumbak, 1620-2023\", Santhet: Jurnal Sejarah, Pendidikan dan Humaniora 8(1), 2024, hlm. 342-348, doi:10.36526/santhet.v8i1.3584.",
+     "url": "https://ejournal.unibabwi.ac.id/index.php/santhet/article/download/3584/2208",
+     "locator": "Hlm. 346",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Kedatukan Karo di Deli, salah satu dari empat penopang Kesultanan Deli. Status `limited` karena kedua sumber hanya menyebutnya sepintas.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:negara-sumatera-timur",
+   "level": 1,
+   "name": "Negara Sumatera Timur",
+   "names": [
+    {
+     "text": "Negara Sumatera Timur",
+     "lang": "id",
+     "source": "src:ichsan"
+    },
+    {
+     "text": "State of East Sumatra",
+     "lang": "en",
+     "source": "src:wiki-nst"
+    }
+   ],
+   "region": "sumatra",
+   "other_regions": [],
+   "scope": "core",
+   "type": "other",
+   "type_notes": "Negara bagian bentukan Belanda.",
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1947,
+    "latest": 1947,
+    "precision": "year",
+    "source": "src:wiki-nst",
+    "note": "Wikipedia: dibentuk Belanda pada 25 Desember 1947. Tahun ini baru bersumber wiki."
+   },
+   "end": {
+    "earliest": 1950,
+    "latest": 1950,
+    "precision": "year",
+    "source": "src:ichsan",
+    "note": "Ichsan: melebur ke Republik Indonesia pada 1950. Wikipedia: menjadi bagian provinsi Sumatera Utara pada 15 Agustus 1950."
+   },
+   "external_ids": {
+    "wikidata": "Q1192437"
+   },
+   "sources": [
+    {
+     "id": "src:ichsan",
+     "citation": "Mhd. Alif Ichsan, Bangsawan Melayu Deli Pasca-Revolusi Sosial, 1946-1950an, tesis S2 Sejarah, Universitas Gadjah Mada, 2023.",
+     "url": "https://etd.repository.ugm.ac.id/penelitian/detail/227608",
+     "locator": "Abstrak",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    },
+    {
+     "id": "src:wiki-nst",
+     "citation": "Wikipedia bahasa Inggris, \"State of East Sumatra\".",
+     "url": "https://en.wikipedia.org/wiki/State_of_East_Sumatra",
+     "locator": "Kotak info dan bagian pembuka",
+     "accessed": "2026-12-26",
+     "kind": "wiki",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Tipe `other` karena berbentuk negara bagian. Masuk registri sebagai negara bentukan 1945-1950 (D-13). Menghapus daerah swapraja pada Oktober 1948 (Ichsan).",
+   "audited": "2026-12-26"
   }
  ]
 }

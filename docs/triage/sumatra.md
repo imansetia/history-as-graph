@@ -7,7 +7,7 @@ Tanggal: 2026-12-26. Lingkup: semua kandidat dan benih yang sudah bertanda wilay
 | Naik ke Tingkat 1 | 15 |
 | Duplikat | 3 |
 | Ditolak | 0 |
-| Belum cukup sumber | 3 |
+| Belum cukup sumber | 3 (Kampar diselesaikan di putaran kedua) |
 
 7 dari 15 entri punya rentang tanggal lengkap; 1 berstatus `limited`.
 
@@ -41,7 +41,7 @@ Entri lama yang ikut diperbarui: akhir `pol:deli` menjadi 1945–1948 karena kep
 | Kingdom of Palembang (`wd:Q112963228`) | duplikat dari `wd:Q3503555` | satu polity yang berubah bentuk: kerajaan Ki Gede ing Suro menjadi kesultanan (Darmawan, hlm. 49) |
 | Pane (`seed:pane`) | duplikat dari `wd:Q11939974` | nama dan tempat sama: Pannai di Padang Lawas |
 | Pannai (`wd:Q11939974`) | belum cukup sumber | prasasti Paṇai abad ke-11 dari Padang Lawas tercatat dalam daftar Griffiths (HAL, hal-01920769), tetapi edisi dan pembahasan kerajaannya (Griffiths 2014; Archipel 2007) belum terbaca |
-| Kampar (`seed:kampar`) | belum cukup sumber | makalah Suprayitno tentang hubungan Melaka dan Kampar gagal diunduh (server lambat); sumber lain hanya media sosial. Hubungannya dengan Pelalawan dan Kampar Kiri diperiksa di putaran kedua |
+| Kampar (`seed:kampar`) | diselesaikan di putaran kedua | duplikat dari Pelalawan; lihat `docs/triage/sumatra-2.md` |
 | Zabag kingdom (`wd:Q8063424`) | belum cukup sumber | nama Zabag dari sumber Arab; identitasnya dengan Sriwijaya atau Jawa diperdebatkan, dan belum ada sumber akademik terbaca |
 
 ## Benih baru

@@ -586,10 +586,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:daya-aceh",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:dirma",
@@ -960,9 +960,9 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": "makalah Suprayitno tentang hubungan Melaka dan Kampar gagal diunduh (server lambat); sumber lain hanya media sosial. Hubungannya dengan Pelalawan dan Kampar Kiri diperiksa di putaran kedua",
+   "status": "duplicate",
+   "status_ref": "wd:Q12491400",
+   "status_reason": "kerajaan yang sama: Pekantua Kampar berganti nama menjadi Pelalawan sekitar 1725 (Wardana, hlm. 41)",
    "reviewed": "2026-12-26"
   },
   {
@@ -1451,10 +1451,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:linge",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:majene",
@@ -1971,10 +1971,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:peureulak",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:piasa-kapuas-hulu",
@@ -2768,8 +2768,8 @@
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "Hadi (hlm. 10) menyebutnya bagian persekutuan Pasai, sedangkan artikel arsitektur (Jurnal Mesil 2024) menyebut empat kerajaan di Tamiang: Karang, Benua Raja, Bendahara, dan Seruway. Belum jelas apakah satu polity",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:tanete",
@@ -2949,10 +2949,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:trumon",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:ugar-fakfak",
@@ -5185,7 +5185,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": [
@@ -5194,8 +5194,8 @@
    ],
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "Hadi (hlm. 10) mencatat Meulaboh di antara kerajaan yang disebut Tome Pires, tetapi menulis bahwa keterangannya tidak cukup",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q1061057",
@@ -5353,7 +5353,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": {
     "earliest": 1947,
     "latest": 1947,
@@ -5365,10 +5365,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:negara-sumatera-timur",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q1317579",
@@ -7265,7 +7265,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": {
     "earliest": 1868,
     "latest": 1868,
@@ -7277,10 +7277,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:kualuh",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q3446211",
@@ -8039,14 +8039,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:lamuri",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q6863163",
@@ -8403,17 +8403,17 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": [
     99.41622,
     3.167327
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:lima-puluh",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q11939974",
@@ -8461,14 +8461,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:pidie",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q11950939",
@@ -8500,7 +8500,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": {
     "earliest": 1630,
     "latest": 1630,
@@ -8512,10 +8512,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:kota-pinang",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q12483254",
@@ -8620,14 +8620,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sekala-brak",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q12491026",
@@ -8866,14 +8866,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "belum ada sumber akademik terbaca (OpenAlex dan Firecrawl)",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q12491032",
@@ -9630,7 +9630,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": {
     "earliest": 1725,
     "latest": 1725,
@@ -9638,10 +9638,10 @@
    },
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:pelalawan",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q12496829",
@@ -10010,7 +10010,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": {
     "earliest": 1630,
     "latest": 1630,
@@ -10022,10 +10022,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:bilah",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q15824305",
@@ -10049,7 +10049,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": {
     "earliest": 1630,
     "latest": 1630,
@@ -10061,10 +10061,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q11950939",
+   "status_reason": "nama dan tempat sama: Kesultanan Kota Pinang; Wikidata punya dua item",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q16171688",
@@ -10370,14 +10370,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:jambu-lipo",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q19727609",
@@ -10975,7 +10975,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": {
     "earliest": 501,
     "latest": 600,
@@ -10989,8 +10989,8 @@
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "skripsi UNJA 2022 menghubungkannya dengan awal Kesultanan Indragiri, tetapi berkasnya gagal diunduh; mungkin duplikat dari wd:Q2040947",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q20581158",
@@ -11782,14 +11782,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity tersendiri: satu dari empat kepaksian yang bersama-sama memerintah Sekala Brak (Chandra dkk., hlm. 7)",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56228973",
@@ -11805,14 +11805,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity tersendiri: satu dari empat kepaksian yang bersama-sama memerintah Sekala Brak (Chandra dkk., hlm. 7)",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56228974",
@@ -11828,14 +11828,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity tersendiri: satu dari empat kepaksian yang bersama-sama memerintah Sekala Brak (Chandra dkk., hlm. 7)",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56228975",
@@ -11899,14 +11899,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "belum ada sumber akademik terbaca; letaknya pun belum dipastikan",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56228979",
@@ -12374,14 +12374,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sibayak-barusjahe",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56229003",
@@ -12401,14 +12401,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sibayak-kutabuluh",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56229004",
@@ -12428,14 +12428,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sibayak-lingga",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56229005",
@@ -12455,14 +12455,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sibayak-sarinembah",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56229006",
@@ -12482,14 +12482,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sibayak-suka",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56229007",
@@ -12505,14 +12505,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:selebar",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56229008",
@@ -12574,14 +12574,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sukapiring",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56229011",
@@ -12597,14 +12597,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity: Suwarnabhumi adalah nama untuk Sumatra, seperti dalam prasasti 1286 (Rajani, hlm. 238); kerajaannya adalah Melayu (wd:Q3112053)",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56229012",
@@ -13282,14 +13282,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:urung-senembah",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q97263896",
@@ -13598,14 +13598,14 @@
     "wikidata:name"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:gunung-sahilan",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q109439274",
@@ -14233,7 +14233,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": {
     "earliest": 1401,
     "latest": 1401,
@@ -14241,10 +14241,10 @@
    },
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:darah-putih",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q125659289",
@@ -14537,14 +14537,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "kerajaan di Bintan dalam Sejarah Melayu; belum ada sumber akademik terbaca",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q135269755",
@@ -14736,14 +14736,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:tambusai",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q139542837",
