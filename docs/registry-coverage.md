@@ -4,23 +4,23 @@ Dihasilkan oleh `python -m hag.registry.coverage`; jangan diedit tangan. Data me
 
 **Sel menghitung kemungkinan keberadaan. Satu polity bisa muncul di banyak abad, jadi sel tidak boleh dijumlahkan.**
 
-- Entri terverifikasi: 188, termasuk 128 tanpa rentang tanggal lengkap.
-- Kandidat belum diputuskan: 179, termasuk 114 tanpa rentang tanggal lengkap.
+- Entri terverifikasi: 202, termasuk 140 tanpa rentang tanggal lengkap.
+- Kandidat belum diputuskan: 160, termasuk 98 tanpa rentang tanggal lengkap.
 
 ## Status kandidat
 | Status | Jumlah |
 | --- | --- |
-| `unreviewed` | 179 |
-| `promoted` | 188 |
-| `duplicate` | 14 |
-| `rejected` | 41 |
+| `unreviewed` | 160 |
+| `promoted` | 202 |
+| `duplicate` | 15 |
+| `rejected` | 45 |
 | `reference` | 5 |
 
 ## Tingkat kedalaman
 | Tingkat | Jumlah |
 | --- | --- |
-| 0 (kandidat belum diputuskan) | 179 |
-| 1 | 188 |
+| 0 (kandidat belum diputuskan) | 160 |
+| 1 | 202 |
 
 ## Matriks wilayah × abad
 Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bukan bukti tidak ada.
@@ -32,40 +32,32 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 | bali-nusa-tenggara | · | · | · | · | · | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 2 / 0 | 2 / 0 | 1 / 0 | 1 / 0 | 6 / 0 | 6 / 0 | 6 / 0 | 4 / 0 | 44 / 8 |
 | kalimantan | · | · | · | · | · | · | · | · | · | · | 1 / 0 | 2 / 0 | 2 / 0 | 4 / 0 | 6 / 0 | 18 / 0 | 23 / 0 | 17 / 0 | 25 / 8 |
 | sulawesi | · | · | · | · | · | · | · | · | · | · | 2 / 0 | 7 / 0 | 9 / 0 | 16 / 0 | 18 / 0 | 20 / 0 | 22 / 0 | 19 / 0 | 57 / 9 |
-| maluku-papua | · | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 1 | 2 / 11 |
+| maluku-papua | · | · | · | · | · | · | · | · | · | · | · | · | · | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 14 / 0 |
 | perbatasan | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 3 | 0 / 5 | 0 / 4 | 0 / 4 | 0 / 4 | 0 / 3 | 0 / 1 |
-| belum ditentukan | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 4 | 0 / 4 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 5 | 0 / 6 | 0 / 6 | 0 / 6 | 0 / 9 | 0 / 13 | 0 / 14 | 0 / 14 | 0 / 67 |
+| belum ditentukan | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 4 | 0 / 4 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 5 | 0 / 6 | 0 / 6 | 0 / 6 | 0 / 9 | 0 / 13 | 0 / 14 | 0 / 13 | 0 / 62 |
 
 ## Benih yang belum ditemukan di Wikidata atau Cliopatria
 - Amfoan (`seed:amfoan`, bali-nusa-tenggara)
-- Banda (`seed:banda`, maluku-papua)
 - Bulo-Bulo (Sinjai) (`seed:bulo-bulo-sinjai`, sulawesi)
 - Hulu Aik (`seed:hulu-aik`, kalimantan)
 - Kabaena (Moronene) (`seed:kabaena-moronene`, sulawesi)
 - Kampar (`seed:kampar`, sumatra)
 - Kapuas Hulu (neo-swapraja) (`seed:kapuas-hulu-neo-swapraja`, kalimantan)
 - Karangasem-Lombok (`seed:karangasem-lombok`, bali-nusa-tenggara)
-- Kei (`seed:kei`, maluku-papua)
 - Kupang (Helong) (`seed:kupang-helong`, bali-nusa-tenggara)
 - Lamatti (`seed:lamatti`, sulawesi)
 - Mandul (Tidung) (`seed:mandul-tidung`, kalimantan)
 - Medang (`seed:medang`, jawa)
-- Misool (`seed:misool`, maluku-papua)
 - Nenometa (Anas) (`seed:nenometa-anas`, bali-nusa-tenggara)
 - Nyalian (`seed:nyalian`, bali-nusa-tenggara)
-- Obi (`seed:obi`, maluku-papua)
-- Onin (`seed:onin-fakfak`, maluku-papua)
 - Pane (`seed:pane`, sumatra)
 - Pinoh (`seed:pinoh`, kalimantan)
 - Poleang (Moronene) (`seed:poleang-moronene`, sulawesi)
-- Raja Ampat (`seed:raja-ampat`, maluku-papua)
 - Rumbia (Moronene) (`seed:rumbia-moronene`, sulawesi)
 - Sembawang (Tidung) (`seed:sembawang-tidung`, kalimantan)
-- Seram (`seed:seram`, maluku-papua)
 - Sesayap (Tidung) (`seed:sesayap-tidung`, kalimantan)
 - Sukawati (Bali) (`seed:sukawati-bali`, bali-nusa-tenggara)
 - Tondong (Sinjai) (`seed:tondong-sinjai`, sulawesi)
-- Waigeo (`seed:waigeo`, maluku-papua)
 
 ## Kelompok yang belum diaudit
 - Batak (sumatra)
@@ -96,7 +88,6 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 - Berau: Sultanate of Bulungan (`wd:Q3503548`), Kesultanan Berau (`wd:Q12491395`)
 - Binuang: Binuang Kingdom (`wd:Q121535142`), Binuang Kingdom (`wd:Q121535896`)
 - Demak: Sultanate of Demak (`wd:Q49322`), kerajaan demak (`wd:Q20581158`)
-- Jailolo: Kesultanan Jailolo (`wd:Q56229013`), Sultanate of Jailolo (`wd:Q98115359`)
 - Jambi: Jambi Sultanate (`wd:Q1679856`), Melayu (`wd:Q3112053`)
 - Pahang: Pahang Sultanate (`wd:Q30592233`), Pahang Kingdom (`wd:Q48724193`)
 - Palembang: Palembang Sultanate (`wd:Q3503555`), Kingdom of Palembang (`wd:Q112963228`)
@@ -116,7 +107,6 @@ Hanya usulan berdasarkan nama atau QID yang sama; penggabungan diputuskan manusi
 - berau: Sultanate of Bulungan (`wd:Q3503548`), Kesultanan Berau (`wd:Q12491395`)
 - binuang: Binuang Kingdom (`wd:Q121535142`), Binuang Kingdom (`wd:Q121535896`)
 - demak: Sultanate of Demak (`wd:Q49322`), kerajaan demak (`wd:Q20581158`)
-- jailolo: Kesultanan Jailolo (`wd:Q56229013`), Sultanate of Jailolo (`wd:Q98115359`)
 - jambi: Jambi Sultanate (`wd:Q1679856`), Melayu (`wd:Q3112053`)
 - kartasura: Kartosuro (`wd:Q11240305`), Kasunanan Kartasura (`wd:Q120239797`)
 - kota pinang: Tasik (`wd:Q11950939`), Kota Pinang (`wd:Q15824305`)

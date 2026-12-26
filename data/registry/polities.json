@@ -540,13 +540,25 @@
       "region",
       "type"
      ]
+    },
+    {
+     "id": "src:uu60",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 60 Tahun 1958 tentang Penetapan Undang-Undang Darurat Nomor 23 Tahun 1957 tentang Pembentukan Daerah-Daerah Swatantra Tingkat II dalam Wilayah Daerah Swatantra Tingkat I Maluku, diundangkan 31 Juli 1958.",
+     "url": "https://www.peraturan.go.id/files/uu60-1958.pdf",
+     "locator": "Penjelasan umum, butir 3 (PDF hlm. 6)",
+     "accessed": "2026-12-26",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region"
+     ]
     }
    ],
    "gaps": [
     "start",
     "end"
    ],
-   "notes": "Tahun berdiri tidak diketahui. Daftar penguasa yang dikutip De Clercq dimulai Kaicil Mashur Malamo pada 1257, menurut tradisi istana; Jainalabidin (1486) adalah penguasa pertama yang bergelar sultan. Britannica: sultan menjadi vasal VOC, dan Belanda memegang kekuasaan eksekutif sampai Republik Indonesia berdiri. Tahun berakhirnya kesultanan belum bersumber.",
+   "notes": "Tahun berdiri tidak diketahui. Daftar penguasa yang dikutip De Clercq dimulai Kaicil Mashur Malamo pada 1257, menurut tradisi istana; Jainalabidin (1486) adalah penguasa pertama yang bergelar sultan. Britannica: sultan menjadi vasal VOC, dan Belanda memegang kekuasaan eksekutif sampai Republik Indonesia berdiri. UU 60/1958 mencatat bahwa swapraja Ternate, Tidore, dan Bacan membentuk pemerintahan gabungan Maluku Utara pada 14 April 1949, yang menjadi \"Daerah\" dengan UU Negara Indonesia Timur 44/1950. Undang-undang itu tidak menyebut kapan tiap swapraja berakhir, jadi `end` dikosongkan.",
    "audited": "2026-12-26"
   },
   {
@@ -563,6 +575,11 @@
      "text": "Kerajaan Sran",
      "lang": "id",
      "source": "src:usmany"
+    },
+    {
+     "text": "Kerajaan Komisi",
+     "lang": "id",
+     "source": "src:taniputera"
     }
    ],
    "region": "maluku-papua",
@@ -573,10 +590,10 @@
    "evidence_status": "limited",
    "start": {
     "earliest": 1309,
-    "latest": 1309,
-    "precision": "year",
-    "source": "src:usmany",
-    "note": "Usmany: Kerajaan Sran berdiri pada 1309 dengan raja pertama Imaga. Auditor menemukan pernyataan yang sama di teks penuh artikel (audit S-05); bukti di balik tahun itu belum ditelusuri."
+    "latest": 1500,
+    "precision": "range",
+    "source": "src:taniputera",
+    "note": "Usmany: Kerajaan Sran berdiri pada 1309 dengan raja pertama Imaga. Taniputera: cikal bakalnya, kerajaan Eraam Moon, berdiri di Pulau Adi kurang lebih pada abad ke-15. Bukti di balik kedua angka belum ditelusuri."
    },
    "end": null,
    "external_ids": {
@@ -596,12 +613,26 @@
       "type",
       "start"
      ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 903-905",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
     }
    ],
    "gaps": [
     "end"
    ],
-   "notes": "Usmany: pusatnya berpindah dari Patimunin ke Pulau Adi, lalu ke kota Kaimana. Status `limited` karena hanya bersumber satu artikel, dan bukti di balik tahun berdirinya belum ditelusuri.",
+   "notes": "Usmany: pusatnya berpindah dari Patimunin ke Pulau Adi, lalu ke kota Kaimana. Status `limited` karena sebagian besar riwayatnya berasal dari silsilah keluarga raja, dan bukti di balik tahun berdirinya belum ditelusuri.",
    "audited": "2026-12-26"
   },
   {
@@ -13029,6 +13060,946 @@
     "end"
    ],
    "notes": "Domain orang Dawan (Atoni). Tercantum sebagai swapraja di Belu pada 1904, lalu masuk onderafdeeling Timor Tengah Utara sejak 1915; tahun akhirnya belum bersumber. Pada masa Jepang (1942-1945) dimasukkan ke Tasifeto (Therik, hlm. 28).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:tidore",
+   "level": 1,
+   "name": "Kesultanan Tidore",
+   "names": [
+    {
+     "text": "Tidore",
+     "lang": "en",
+     "source": "src:widjojo"
+    },
+    {
+     "text": "Kesultanan Tidore",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "maluku-papua",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": "Dipimpin kolano sebelum menjadi kesultanan; satu polity yang berubah bentuk.",
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q4118614"
+   },
+   "sources": [
+    {
+     "id": "src:widjojo",
+     "citation": "Muridan Satrio Widjojo, Cross-Cultural Alliance-Making and Local Resistance in Maluku during the Revolt of Prince Nuku, c. 1780-1810, disertasi, Universiteit Leiden, 2007.",
+     "url": "https://scholarlypublications.universiteitleiden.nl/handle/1887/12311",
+     "locator": "Hlm. 3-4 dan 26-27",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:hagerdal-papua",
+     "citation": "Hans Hägerdal, \"Enslaved Blacks from the East\", e-Journal of Portuguese History 24, 2026, hlm. 210-237 (naskah akhir penulis, repositori DiVA).",
+     "url": "https://diva-portal.org/smash/get/diva2:2115509/FULLTEXT01.pdf",
+     "locator": "Hlm. 215-217",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 884-894",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:de-clercq",
+     "citation": "F.S.A. de Clercq, Ternate: The Residency and Its Sultanate (Bijdragen tot de kennis der Residentie Ternate, 1890), terj. Paul Michael Taylor dan Marie N. Richards, Smithsonian Institution Libraries.",
+     "url": "https://www.sil.si.edu/DigitalCollections/anthropology/ternate/ternate.pdf",
+     "locator": "Kronologi tahun 1495 [hlm. 150 edisi asli]",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu60",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 60 Tahun 1958 tentang Penetapan Undang-Undang Darurat Nomor 23 Tahun 1957 tentang Pembentukan Daerah-Daerah Swatantra Tingkat II dalam Wilayah Daerah Swatantra Tingkat I Maluku, diundangkan 31 Juli 1958.",
+     "url": "https://www.peraturan.go.id/files/uu60-1958.pdf",
+     "locator": "Penjelasan umum, butir 3 (PDF hlm. 6)",
+     "accessed": "2026-12-26",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Tahun berdiri tidak diketahui. Taniputera memperkirakan Tidore sudah ada sejak abad ke-13; itu patokan keberadaan, bukan tahun berdiri. De Clercq dan Taniputera menyebut Ciliati (1495) sultan pertama. Takhta kosong sejak 1905 sampai Zainal Abidin Syah dipilih pada 1946 (Taniputera). UU 60/1958 mencatat bahwa swapraja Ternate, Tidore, dan Bacan membentuk pemerintahan gabungan Maluku Utara pada 14 April 1949, yang menjadi \"Daerah\" dengan UU Negara Indonesia Timur 44/1950. Undang-undang itu tidak menyebut kapan tiap swapraja berakhir, jadi `end` dikosongkan.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:bacan",
+   "level": 1,
+   "name": "Kesultanan Bacan",
+   "names": [
+    {
+     "text": "Bacan",
+     "lang": "en",
+     "source": "src:widjojo"
+    },
+    {
+     "text": "Kesultanan Bacan",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "maluku-papua",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1301,
+    "latest": 1400,
+    "precision": "century",
+    "source": "src:taniputera",
+    "note": "Taniputera (hlm. 822): Bacan \"diperkirakan berdiri pada abad 14\". Perkiraan ensiklopedia; bukti di baliknya tidak disebut."
+   },
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q104476046"
+   },
+   "sources": [
+    {
+     "id": "src:widjojo",
+     "citation": "Muridan Satrio Widjojo, Cross-Cultural Alliance-Making and Local Resistance in Maluku during the Revolt of Prince Nuku, c. 1780-1810, disertasi, Universiteit Leiden, 2007.",
+     "url": "https://scholarlypublications.universiteitleiden.nl/handle/1887/12311",
+     "locator": "Hlm. 26-27 dan 96-97",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 822-827",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:hagerdal-papua",
+     "citation": "Hans Hägerdal, \"Enslaved Blacks from the East\", e-Journal of Portuguese History 24, 2026, hlm. 210-237 (naskah akhir penulis, repositori DiVA).",
+     "url": "https://diva-portal.org/smash/get/diva2:2115509/FULLTEXT01.pdf",
+     "locator": "Hlm. 215",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    },
+    {
+     "id": "src:uu60",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 60 Tahun 1958 tentang Penetapan Undang-Undang Darurat Nomor 23 Tahun 1957 tentang Pembentukan Daerah-Daerah Swatantra Tingkat II dalam Wilayah Daerah Swatantra Tingkat I Maluku, diundangkan 31 Juli 1958.",
+     "url": "https://www.peraturan.go.id/files/uu60-1958.pdf",
+     "locator": "Penjelasan umum, butir 3 (PDF hlm. 6)",
+     "accessed": "2026-12-26",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "end"
+   ],
+   "notes": "Menurut Taniputera semula berpusat di Makian, lalu pindah ke Kasiruta. Takhta kosong pada 1889-1900. UU 60/1958 mencatat bahwa swapraja Ternate, Tidore, dan Bacan membentuk pemerintahan gabungan Maluku Utara pada 14 April 1949, yang menjadi \"Daerah\" dengan UU Negara Indonesia Timur 44/1950. Undang-undang itu tidak menyebut kapan tiap swapraja berakhir, jadi `end` dikosongkan.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:jailolo",
+   "level": 1,
+   "name": "Kesultanan Jailolo",
+   "names": [
+    {
+     "text": "Jailolo",
+     "lang": "en",
+     "source": "src:widjojo"
+    },
+    {
+     "text": "Kesultanan Jailolo",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "maluku-papua",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1551,
+    "latest": 1832,
+    "precision": "range",
+    "source": "src:taniputera",
+    "note": "Tiga versi. Widjojo (hlm. 12): ditaklukkan Ternate dan Portugis pada 1551, dan penguasanya diturunkan menjadi sangaji di bawah Ternate. Taniputera (hlm. 831): kolano terakhir, Kaicil Alam, wafat pada 1684 dan kerajaannya berakhir. Taniputera (hlm. 835): kesultanan yang dihidupkan kembali dihapus Belanda pada 1832."
+   },
+   "external_ids": {
+    "wikidata": "Q98115359"
+   },
+   "sources": [
+    {
+     "id": "src:widjojo",
+     "citation": "Muridan Satrio Widjojo, Cross-Cultural Alliance-Making and Local Resistance in Maluku during the Revolt of Prince Nuku, c. 1780-1810, disertasi, Universiteit Leiden, 2007.",
+     "url": "https://scholarlypublications.universiteitleiden.nl/handle/1887/12311",
+     "locator": "Hlm. 12 dan 97",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 828-836",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Taniputera: belum dapat dipastikan kapan berdiri. Setelah lama tidak punya raja di negerinya sendiri, Jailolo dihidupkan kembali oleh Sultan Nuku dari Tidore dengan Muhammad Arif Billa sebagai sultan. Pada 1826-1832 penerusnya memerintah di pantai utara Seram dengan nama Kerajaan Seram. Upaya menghidupkannya lagi pada 1876 dan 1914 gagal.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:salawati",
+   "level": 1,
+   "name": "Salawati",
+   "names": [
+    {
+     "text": "Salawati",
+     "lang": "en",
+     "source": "src:widjojo"
+    }
+   ],
+   "region": "maluku-papua",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q115515660"
+   },
+   "sources": [
+    {
+     "id": "src:widjojo",
+     "citation": "Muridan Satrio Widjojo, Cross-Cultural Alliance-Making and Local Resistance in Maluku during the Revolt of Prince Nuku, c. 1780-1810, disertasi, Universiteit Leiden, 2007.",
+     "url": "https://scholarlypublications.universiteitleiden.nl/handle/1887/12311",
+     "locator": "Hlm. 115-116",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:hagerdal-papua",
+     "citation": "Hans Hägerdal, \"Enslaved Blacks from the East\", e-Journal of Portuguese History 24, 2026, hlm. 210-237 (naskah akhir penulis, repositori DiVA).",
+     "url": "https://diva-portal.org/smash/get/diva2:2115509/FULLTEXT01.pdf",
+     "locator": "Hlm. 215 dan 217",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 901",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Berpusat di Pulau Salawati. Salah satu dari empat kerajaan Raja Ampat, bersama Waigeo, Misool, dan Waigama. Mengakui kekuasaan Sultan Tidore; Hägerdal menilai hubungan itu bukan pemerintahan langsung. Taniputera menyebut raja-raja yang disahkan pemerintah kolonial sejak 1873. Berbeda dari Sailolof di bagian selatan pulau yang sama.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:waigeo",
+   "level": 1,
+   "name": "Waigeo",
+   "names": [
+    {
+     "text": "Waigeo",
+     "lang": "en",
+     "source": "src:widjojo"
+    }
+   ],
+   "region": "maluku-papua",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:widjojo",
+     "citation": "Muridan Satrio Widjojo, Cross-Cultural Alliance-Making and Local Resistance in Maluku during the Revolt of Prince Nuku, c. 1780-1810, disertasi, Universiteit Leiden, 2007.",
+     "url": "https://scholarlypublications.universiteitleiden.nl/handle/1887/12311",
+     "locator": "Hlm. 115-116",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:hagerdal-papua",
+     "citation": "Hans Hägerdal, \"Enslaved Blacks from the East\", e-Journal of Portuguese History 24, 2026, hlm. 210-237 (naskah akhir penulis, repositori DiVA).",
+     "url": "https://diva-portal.org/smash/get/diva2:2115509/FULLTEXT01.pdf",
+     "locator": "Hlm. 215 dan 217",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 902",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Berpusat di Pulau Waigeo. Salah satu dari empat kerajaan Raja Ampat, bersama Salawati, Misool, dan Waigama. Mengakui kekuasaan Sultan Tidore; Hägerdal menilai hubungan itu bukan pemerintahan langsung. Asal-usul rajanya dalam tradisi (telur di Sungai Wawage dan pahlawan Gurabesi) bukan tanggal berdiri.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:misool",
+   "level": 1,
+   "name": "Misool",
+   "names": [
+    {
+     "text": "Misool",
+     "lang": "en",
+     "source": "src:widjojo"
+    }
+   ],
+   "region": "maluku-papua",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:widjojo",
+     "citation": "Muridan Satrio Widjojo, Cross-Cultural Alliance-Making and Local Resistance in Maluku during the Revolt of Prince Nuku, c. 1780-1810, disertasi, Universiteit Leiden, 2007.",
+     "url": "https://scholarlypublications.universiteitleiden.nl/handle/1887/12311",
+     "locator": "Hlm. 115-116",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:hagerdal-papua",
+     "citation": "Hans Hägerdal, \"Enslaved Blacks from the East\", e-Journal of Portuguese History 24, 2026, hlm. 210-237 (naskah akhir penulis, repositori DiVA).",
+     "url": "https://diva-portal.org/smash/get/diva2:2115509/FULLTEXT01.pdf",
+     "locator": "Hlm. 215 dan 217",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 901-902",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Berada di sisi timur Pulau Misool, dengan pusat di Lilinta menurut Taniputera. Salah satu dari empat kerajaan Raja Ampat, bersama Salawati, Waigeo, dan Waigama. Mengakui kekuasaan Sultan Tidore; Hägerdal menilai hubungan itu bukan pemerintahan langsung. Waigama adalah kerajaan lain di pulau yang sama.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:obi",
+   "level": 1,
+   "name": "Obi",
+   "names": [
+    {
+     "text": "Obi",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "maluku-papua",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 841",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Taniputera: kerajaan kecil di Pulau Obi yang ditaklukkan Bacan; tahunnya tidak disebut. De Clercq (kronologi tahun 1682, catatan kaki) mencatat Sultan Bacan menyerahkan Pulau Obi kepada VOC lewat akta 9 Mei 1682, jadi penaklukan terjadi sebelumnya. Status `limited` karena hanya satu ensiklopedia yang menyebutnya kerajaan.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:banda",
+   "level": 1,
+   "name": "Banda",
+   "names": [
+    {
+     "text": "Banda",
+     "lang": "en",
+     "source": "src:widjojo"
+    }
+   ],
+   "region": "maluku-papua",
+   "other_regions": [],
+   "scope": "core",
+   "type": "other",
+   "type_notes": "Kepulauan yang dipimpin para orang kaya, bukan seorang raja.",
+   "evidence_status": "limited",
+   "start": null,
+   "end": {
+    "earliest": 1621,
+    "latest": 1621,
+    "precision": "year",
+    "source": "src:widjojo",
+    "note": "Widjojo: seluruh Banda ditaklukkan VOC pada 1621, para orang kaya terkemuka dihukum mati pada 8 Mei 1621, dan masyarakat aslinya hampir habis."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:widjojo",
+     "citation": "Muridan Satrio Widjojo, Cross-Cultural Alliance-Making and Local Resistance in Maluku during the Revolt of Prince Nuku, c. 1780-1810, disertasi, Universiteit Leiden, 2007.",
+     "url": "https://scholarlypublications.universiteitleiden.nl/handle/1887/12311",
+     "locator": "Hlm. 20-23",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "type",
+    "start"
+   ],
+   "notes": "Tipe `other` karena sumber hanya menyebut para orang kaya sebagai pemimpin yang menandatangani kontrak dengan VOC (1602-1609); bentuk ikatan antarkampungnya tidak dijelaskan. Status `limited` karena belum jelas apakah Banda satu polity atau kumpulan kampung.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:iha",
+   "level": 1,
+   "name": "Iha",
+   "names": [
+    {
+     "text": "Kerajaan Iha",
+     "lang": "id",
+     "source": "src:handoko-sirisori"
+    }
+   ],
+   "region": "maluku-papua",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q6412603"
+   },
+   "sources": [
+    {
+     "id": "src:handoko-sirisori",
+     "citation": "Wuri Handoko, \"Ekspansi dan Rivalitas Kekuasaan Islam: Pengaruhnya di Wilayah Siri Sori Islam, Pulau Saparua, Maluku Tengah\", Kapata Arkeologi 5(8), 2009, doi:10.24832/kapata.v5i8.106.",
+     "url": "https://ejournal.brin.go.id/kapata/article/view/11599",
+     "locator": "Bagian \"Agenda Islamisasi dan Ekspansi Kekuasaan\"",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 894",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Kerajaan Islam di bagian utara Pulau Saparua, sejajar dengan Honimoa (Siri Sori) di tenggara. Taniputera memasukkannya sebagai negeri dalam uli dan juga sebagai kerajaan di Maluku Tengah. Tahun kekalahannya dari VOC belum ditemukan di sumber yang bisa dibuka. Status `limited` karena Handoko bersandar pada satu buku (Hitipeuw 1984) yang belum terbaca.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:sahulau",
+   "level": 1,
+   "name": "Sahulau",
+   "names": [
+    {
+     "text": "Kerajaan Sahulau",
+     "lang": "id",
+     "source": "src:sudarmika"
+    },
+    {
+     "text": "Sahulau",
+     "lang": "id",
+     "source": "src:taniputera"
+    }
+   ],
+   "region": "maluku-papua",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": {
+    "earliest": 1501,
+    "latest": 1600,
+    "precision": "century",
+    "source": "src:sudarmika",
+    "note": "Sudarmika dan Handoko: diperkirakan berdiri pada abad ke-16, berdasarkan keramik di situs dan tradisi pendiri La Ode Muna dari Buton. Penulisnya menyebut dasar ini masih lemah."
+   },
+   "end": {
+    "earliest": 1858,
+    "latest": 1858,
+    "precision": "year",
+    "source": "src:sudarmika",
+    "note": "Sudarmika dan Handoko, mengutip Matulessy: hancur dalam perang melawan Belanda pada 12-24 Februari 1858."
+   },
+   "external_ids": {
+    "wikidata": "Q135298076"
+   },
+   "sources": [
+    {
+     "id": "src:sudarmika",
+     "citation": "GM Sudarmika dan Wuri Handoko, \"Kerajaan Sahulau: Melacak Fragmen Sejarah yang Hilang, Potret Sejarah, Tutur dan Arkeologi\", Kapata Arkeologi 3(4), 2007, hlm. 50-73, doi:10.24832/kapata.v3i4.60.",
+     "url": "https://ejournal.brin.go.id/kapata/article/view/11791",
+     "locator": "Hlm. 54-55 dan 66-68",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 894",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Berpusat di pedalaman Seram bagian selatan, di atas Teluk Elpaputih. Status `limited` karena bukti arkeologinya sedikit dan sebagian besar riwayatnya berasal dari tradisi tutur.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:sekar",
+   "level": 1,
+   "name": "Sekar",
+   "names": [
+    {
+     "text": "Sekar",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Kerajaan Sekar Pikpik",
+     "lang": "id",
+     "source": "src:ernas"
+    }
+   ],
+   "region": "maluku-papua",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q125668212"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 902 dan 906-908",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:ernas",
+     "citation": "Saidin Ernas, \"Politik Simbol dan Harmoni Sosial: Makna Satu Tungku Tiga Batu dalam Dinamika Politik Lokal di Fakfak Papua Barat\", Dialektika 9(2), 2015, hlm. 1-18.",
+     "url": "https://jurnal.iainambon.ac.id/index.php/DT/article/download/226/169/703",
+     "locator": "Hlm. 14",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Salah satu petuanan di Semenanjung Onin. Taniputera menyebut raja-rajanya sejak sekitar 1850; pemerintah kolonial mengesahkan rajanya pada 1896. Ernas menyebut tujuh kerajaan Fakfak berdiri sejak abad ke-17 sebagai pengaruh kesultanan Maluku; pernyataan itu umum, jadi tidak dipakai sebagai tahun berdiri.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:patipi",
+   "level": 1,
+   "name": "Patipi",
+   "names": [
+    {
+     "text": "Patippi",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Kerajaan Patipi",
+     "lang": "id",
+     "source": "src:ernas"
+    }
+   ],
+   "region": "maluku-papua",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q126362486"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 902 dan 905",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:ernas",
+     "citation": "Saidin Ernas, \"Politik Simbol dan Harmoni Sosial: Makna Satu Tungku Tiga Batu dalam Dinamika Politik Lokal di Fakfak Papua Barat\", Dialektika 9(2), 2015, hlm. 1-18.",
+     "url": "https://jurnal.iainambon.ac.id/index.php/DT/article/download/226/169/703",
+     "locator": "Hlm. 14",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Salah satu petuanan di Semenanjung Onin. Ernas menyebut tujuh kerajaan Fakfak berdiri sejak abad ke-17 sebagai pengaruh kesultanan Maluku; pernyataan itu umum, jadi tidak dipakai sebagai tahun berdiri. Status `limited` karena kedua sumber hanya menyebut nama dan dua rajanya, tanpa keterangan bentuk dan asal-usul.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:arguni",
+   "level": 1,
+   "name": "Arguni",
+   "names": [
+    {
+     "text": "Arguni",
+     "lang": "id",
+     "source": "src:taniputera"
+    },
+    {
+     "text": "Kerajaan Arguni",
+     "lang": "id",
+     "source": "src:ernas"
+    }
+   ],
+   "region": "maluku-papua",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q139542837"
+   },
+   "sources": [
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 899 dan 902",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:ernas",
+     "citation": "Saidin Ernas, \"Politik Simbol dan Harmoni Sosial: Makna Satu Tungku Tiga Batu dalam Dinamika Politik Lokal di Fakfak Papua Barat\", Dialektika 9(2), 2015, hlm. 1-18.",
+     "url": "https://jurnal.iainambon.ac.id/index.php/DT/article/download/226/169/703",
+     "locator": "Hlm. 14",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Salah satu petuanan di Semenanjung Onin. Rajanya pada 1932, Irit, digaji pemerintah kolonial. Ernas menyebut tujuh kerajaan Fakfak berdiri sejak abad ke-17 sebagai pengaruh kesultanan Maluku; pernyataan itu umum, jadi tidak dipakai sebagai tahun berdiri. Status `limited` karena kedua sumber hanya menyebut nama dan satu rajanya.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:maluku-selatan",
+   "level": 1,
+   "name": "Republik Maluku Selatan",
+   "names": [
+    {
+     "text": "Republik Maluku Selatan",
+     "lang": "id",
+     "source": "src:engelenhoven"
+    },
+    {
+     "text": "South Moluccan Republic",
+     "lang": "en",
+     "source": "src:britannica-ambon"
+    }
+   ],
+   "region": "maluku-papua",
+   "other_regions": [],
+   "scope": "core",
+   "type": "other",
+   "type_notes": "Republik yang diproklamasikan sepihak.",
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1950,
+    "latest": 1950,
+    "precision": "year",
+    "source": "src:engelenhoven",
+    "note": "Van Engelenhoven: diproklamasikan di Ambon pada 25 April 1950."
+   },
+   "end": {
+    "earliest": 1950,
+    "latest": 1950,
+    "precision": "year",
+    "source": "src:engelenhoven",
+    "note": "Van Engelenhoven: dikalahkan tentara Indonesia pada November 1950. Britannica menyebut perang gerilya di Seram berlanjut lebih dari sepuluh tahun; itu perlawanan, bukan pemerintahan atas wilayahnya."
+   },
+   "external_ids": {
+    "wikidata": "Q1414395"
+   },
+   "sources": [
+    {
+     "id": "src:engelenhoven",
+     "citation": "Gerlov van Engelenhoven, Postcolonial Memory in the Netherlands: Meaningful Voices, Meaningful Silences, Amsterdam University Press, 2023, doi:10.5117/9789463726177 (akses terbuka).",
+     "url": "https://library.oapen.org/bitstream/handle/20.500.12657/59198/9789048555796.pdf",
+     "locator": "Hlm. 23 dan 39",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:britannica-ambon",
+     "citation": "Encyclopaedia Britannica, \"Ambon\".",
+     "url": "https://www.britannica.com/place/Ambon-island-Indonesia",
+     "locator": "Bagian sejarah, paragraf tentang 1950",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Tipe `other` karena berbentuk republik. Masuk registri sebagai negara bentukan 1945-1950 (D-13).",
    "audited": "2026-12-26"
   }
  ]
