@@ -44,8 +44,8 @@ Entri lama yang ikut diperbarui: akhir `pol:deli` menjadi 1945–1948 karena kep
 | Kampar (`seed:kampar`) | belum cukup sumber | makalah Suprayitno tentang hubungan Melaka dan Kampar gagal diunduh (server lambat); sumber lain hanya media sosial. Hubungannya dengan Pelalawan dan Kampar Kiri diperiksa di putaran kedua |
 | Zabag kingdom (`wd:Q8063424`) | belum cukup sumber | nama Zabag dari sumber Arab; identitasnya dengan Sriwijaya atau Jawa diperdebatkan, dan belum ada sumber akademik terbaca |
 
-## Usulan benih baru
-Disebut sumber yang dibaca, tetapi belum ada di registri. **Belum ditambahkan; menunggu pemilik (Q-25).**
+## Benih baru
+Disebut sumber yang dibaca, tetapi belum ada di registri. **Ditambahkan ke antrean atas persetujuan pemilik (D-25).**
 
 | Wilayah | Usulan | Sumber |
 |---|---|---|

@@ -563,6 +563,35 @@
    "reviewed": "2026-12-26"
   },
   {
+   "id": "seed:daya-aceh",
+   "names": [
+    {
+     "text": "Daya (Aceh)",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Daya",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:daya-aceh"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:dirma",
    "names": [
     {
@@ -1395,6 +1424,39 @@
    "reviewed": "2026-12-26"
   },
   {
+   "id": "seed:linge",
+   "names": [
+    {
+     "text": "Linge",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Linge",
+     "lang": "id"
+    },
+    {
+     "text": "Lingga (Gayo)",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:linge"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:majene",
    "names": [
     {
@@ -1880,6 +1942,39 @@
    "status_ref": "wd:Q11939974",
    "status_reason": "nama dan tempat sama: Pannai di Padang Lawas",
    "reviewed": "2026-12-26"
+  },
+  {
+   "id": "seed:peureulak",
+   "names": [
+    {
+     "text": "Peureulak",
+     "lang": "id"
+    },
+    {
+     "text": "Perlak",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Perlak",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:peureulak"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "seed:piasa-kapuas-hulu",
@@ -2648,6 +2743,35 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "seed:tamiang",
+   "names": [
+    {
+     "text": "Tamiang",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Tamiang",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:tamiang"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:tanete",
    "names": [
     {
@@ -2793,6 +2917,35 @@
     "seed:tondong-sinjai"
    ],
    "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:trumon",
+   "names": [
+    {
+     "text": "Trumon",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Trumon",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:trumon"
+   ],
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
