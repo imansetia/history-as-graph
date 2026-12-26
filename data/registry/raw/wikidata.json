@@ -16,9 +16,9 @@
   "license": "CC0",
   "counts": {
    "class": 207,
-   "name": 1192,
-   "excluded": 57,
-   "items": 1348
+   "name": 1235,
+   "excluded": 60,
+   "items": 1391
   }
  },
  "items": [
@@ -417,6 +417,47 @@
    ],
    "found_by": [
     "name:seed:aru-haru"
+   ]
+  },
+  {
+   "qid": "Q1218",
+   "redirected_from": [],
+   "labels": {
+    "en": "Jerusalem",
+    "id": "Yerusalem"
+   },
+   "aliases": {
+    "en": [
+     "J'lem",
+     "Aelia Capitolina",
+     "Mint of Aelia Capitolina"
+    ],
+    "id": [
+     "Aelia Capitolina"
+    ]
+   },
+   "p31": [
+    "Q108178728",
+    "Q1135201",
+    "Q116291627",
+    "Q1200957",
+    "Q15239622",
+    "Q1549591",
+    "Q15661340",
+    "Q2202509",
+    "Q3505887",
+    "Q515",
+    "Q51929311"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    35.234156,
+    31.776679
+   ],
+   "found_by": [
+    "name:seed:kudus"
    ]
   },
   {
@@ -1228,6 +1269,36 @@
    ]
   },
   {
+   "qid": "Q10620",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kudus",
+    "id": "Kudus"
+   },
+   "aliases": {
+    "en": [
+     "Kudus Regency"
+    ],
+    "id": [
+     "Kabupaten Kudus",
+     "Kab. Kudus"
+    ]
+   },
+   "p31": [
+    "Q3191695"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    110.86666666667,
+    -6.8
+   ],
+   "found_by": [
+    "name:seed:kudus"
+   ]
+  },
+  {
    "qid": "Q11066",
    "redirected_from": [],
    "labels": {
@@ -1258,6 +1329,37 @@
    ]
   },
   {
+   "qid": "Q11077",
+   "redirected_from": [],
+   "labels": {
+    "en": "Gresik",
+    "id": "Gresik"
+   },
+   "aliases": {
+    "en": [
+     "Gresik Regency"
+    ],
+    "id": [
+     "Pudak",
+     "Kab. Gresik",
+     "Kabupaten Gresik"
+    ]
+   },
+   "p31": [
+    "Q3191695"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    112.553,
+    -7.1933
+   ],
+   "found_by": [
+    "name:seed:gresik"
+   ]
+  },
+  {
    "qid": "Q11084",
    "redirected_from": [],
    "labels": {
@@ -1285,6 +1387,128 @@
    ],
    "found_by": [
     "name:seed:kediri"
+   ]
+  },
+  {
+   "qid": "Q11112",
+   "redirected_from": [],
+   "labels": {
+    "en": "Pamekasan",
+    "id": "Pamekasan"
+   },
+   "aliases": {
+    "en": [
+     "Pamekasan Regency"
+    ],
+    "id": [
+     "Kab. Pamekasan",
+     "Kabupaten Pamekasan"
+    ]
+   },
+   "p31": [
+    "Q3191695"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    113.5,
+    -7.0666666666667
+   ],
+   "found_by": [
+    "name:seed:pamekasan"
+   ]
+  },
+  {
+   "qid": "Q11115",
+   "redirected_from": [],
+   "labels": {
+    "en": "Pasuruan",
+    "id": "Pasuruan"
+   },
+   "aliases": {
+    "en": [
+     "Pasuruan Regency"
+    ],
+    "id": [
+     "Kab. Pasuruan",
+     "Kabupaten Pasuruan"
+    ]
+   },
+   "p31": [
+    "Q3191695"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    112.83333,
+    -7.73333
+   ],
+   "found_by": [
+    "name:seed:pasuruan"
+   ]
+  },
+  {
+   "qid": "Q11137",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sumenep",
+    "id": "Sumenep"
+   },
+   "aliases": {
+    "en": [
+     "Sumenep Regency"
+    ],
+    "id": [
+     "Daerah Garam",
+     "Kab. Sumenep",
+     "Kabupaten Sumenep"
+    ]
+   },
+   "p31": [
+    "Q3191695"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    113.86666666667,
+    -7.0166666666667
+   ],
+   "found_by": [
+    "name:seed:sumenep"
+   ]
+  },
+  {
+   "qid": "Q11141",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tuban",
+    "id": "Tuban"
+   },
+   "aliases": {
+    "en": [
+     "Tuban Regency"
+    ],
+    "id": [
+     "Bumi Wali",
+     "Kab. Tuban",
+     "Kabupaten Tuban"
+    ]
+   },
+   "p31": [
+    "Q3191695"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    112.05,
+    -6.88333
+   ],
+   "found_by": [
+    "name:seed:tuban"
    ]
   },
   {
@@ -1321,6 +1545,39 @@
    ],
    "found_by": [
     "name:seed:kediri"
+   ]
+  },
+  {
+   "qid": "Q11449",
+   "redirected_from": [],
+   "labels": {
+    "en": "Pasuruan",
+    "id": "Pasuruan"
+   },
+   "aliases": {
+    "en": [
+     "Pasoeroean",
+     "Pasuruan City"
+    ],
+    "id": [
+     "Kota Pasuruan"
+    ]
+   },
+   "p31": [
+    "Q3199141"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+1686-06-17T00:00:00Z",
+    "precision": 11
+   },
+   "end": null,
+   "coord": [
+    112.90647777778,
+    -7.6406222222222
+   ],
+   "found_by": [
+    "name:seed:pasuruan"
    ]
   },
   {
@@ -9632,6 +9889,28 @@
    ]
   },
   {
+   "qid": "Q2872157",
+   "redirected_from": [],
+   "labels": {
+    "en": "Gresik railway station",
+    "id": "Stasiun Gresik"
+   },
+   "aliases": {},
+   "p31": [
+    "Q55488"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    112.658,
+    -7.15278
+   ],
+   "found_by": [
+    "name:seed:gresik"
+   ]
+  },
+  {
    "qid": "Q2880038",
    "redirected_from": [],
    "labels": {
@@ -10157,6 +10436,39 @@
     "candidate",
     "class",
     "name:seed:pagaruyung-minangkabau"
+   ]
+  },
+  {
+   "qid": "Q3179574",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tuban",
+    "id": "Tuban"
+   },
+   "aliases": {
+    "en": [
+     "Desa Tuban",
+     "Kelurahan Tuban",
+     "Tuban, Kuta"
+    ],
+    "id": [
+     "Kelurahan Tuban",
+     "Tuban, Kuta, Badung"
+    ]
+   },
+   "p31": [
+    "Q26211545",
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.177,
+    -8.74278
+   ],
+   "found_by": [
+    "name:seed:tuban"
    ]
   },
   {
@@ -11154,6 +11466,41 @@
     "candidate",
     "class",
     "name:seed:tidore"
+   ]
+  },
+  {
+   "qid": "Q4119464",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kota Kudus",
+    "id": "Kota Kudus"
+   },
+   "aliases": {
+    "en": [
+     "Kudus Town",
+     "Kudus District",
+     "Kudus Town District",
+     "Kota Kudus District"
+    ],
+    "id": [
+     "Kecamatan Kota Kudus",
+     "Kecamatan Kudus",
+     "Kota Kudus, Kudus"
+    ]
+   },
+   "p31": [
+    "Q3147563",
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    110.84388888889,
+    -6.8025
+   ],
+   "found_by": [
+    "name:seed:kudus"
    ]
   },
   {
@@ -13070,6 +13417,33 @@
    ]
   },
   {
+   "qid": "Q4210740",
+   "redirected_from": [],
+   "labels": {
+    "en": "Panarukan",
+    "id": "Panarukan"
+   },
+   "aliases": {
+    "id": [
+     "Desa Panarukan",
+     "Panarukan, Dusun Utara, Barito Selatan"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    114.95759313924142,
+    -1.36936765146502
+   ],
+   "found_by": [
+    "name:seed:panarukan"
+   ]
+  },
+  {
    "qid": "Q4211425",
    "redirected_from": [],
    "labels": {
@@ -14367,6 +14741,40 @@
    ]
   },
   {
+   "qid": "Q5607612",
+   "redirected_from": [],
+   "labels": {
+    "en": "Gresi",
+    "id": "bahasa Gresi"
+   },
+   "aliases": {
+    "en": [
+     "Gresi language"
+    ],
+    "id": [
+     "Gresi",
+     "Geresi",
+     "bahasa Geresi",
+     "Glesi",
+     "bahasa Glesi",
+     "Gresik",
+     "bahasa Gresik",
+     "Klesi",
+     "bahasa Klesi"
+    ]
+   },
+   "p31": [
+    "Q1288568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:gresik"
+   ]
+  },
+  {
    "qid": "Q5769444",
    "redirected_from": [],
    "labels": {
@@ -15389,6 +15797,33 @@
    ]
   },
   {
+   "qid": "Q7311705",
+   "redirected_from": [],
+   "labels": {
+    "en": "Remember the sabbath day, to keep it holy",
+    "id": "Kuduskanlah hari Sabat"
+   },
+   "aliases": {
+    "en": [
+     "Third Commandment",
+     "Third Commandment (Catholic)",
+     "Fourth Commandment",
+     "Fourth Commandment (Jewish)",
+     "Fourth Commandment (Protestant)"
+    ]
+   },
+   "p31": [
+    "Q1497090"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:kudus"
+   ]
+  },
+  {
    "qid": "Q7362320",
    "redirected_from": [],
    "labels": {
@@ -15670,6 +16105,38 @@
    ]
   },
   {
+   "qid": "Q7699747",
+   "redirected_from": [],
+   "labels": {
+    "en": "Gresik",
+    "id": "Gresik"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Gresik",
+     "Gresik District"
+    ],
+    "id": [
+     "Gresik, Gresik",
+     "Kecamatan Gresik"
+    ]
+   },
+   "p31": [
+    "Q3147563",
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    112.65222222222,
+    -7.1591666666667
+   ],
+   "found_by": [
+    "name:seed:gresik"
+   ]
+  },
+  {
    "qid": "Q7828387",
    "redirected_from": [],
    "labels": {
@@ -15787,6 +16254,37 @@
    "found_by": [
     "candidate",
     "name:seed:sriwijaya"
+   ]
+  },
+  {
+   "qid": "Q8167730",
+   "redirected_from": [],
+   "labels": {
+    "en": "Panarukan",
+    "id": "Panarukan"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Panarukan",
+     "Panarukan District"
+    ],
+    "id": [
+     "Panarukan, Situbondo",
+     "Kecamatan Panarukan"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    113.95666666667,
+    -7.7027777777778
+   ],
+   "found_by": [
+    "name:seed:panarukan"
    ]
   },
   {
@@ -16119,6 +16617,38 @@
    ]
   },
   {
+   "qid": "Q10817819",
+   "redirected_from": [],
+   "labels": {
+    "en": "Pamekasan",
+    "id": "Pamekasan"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Pamekasan",
+     "Pamekasan District"
+    ],
+    "id": [
+     "Pamekasan, Pamekasan",
+     "Kecamatan Pamekasan"
+    ]
+   },
+   "p31": [
+    "Q3147563",
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    113.47388888889,
+    -7.1552777777778
+   ],
+   "found_by": [
+    "name:seed:pamekasan"
+   ]
+  },
+  {
    "qid": "Q10954038",
    "redirected_from": [],
    "labels": {
@@ -16147,6 +16677,34 @@
    ],
    "found_by": [
     "name:seed:jipang"
+   ]
+  },
+  {
+   "qid": "Q10984914",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tuban",
+    "id": "Tuban"
+   },
+   "aliases": {
+    "id": [
+     "Desa Tuban",
+     "Tuban, Gondang Rejo, Karanganyar",
+     "Tuban, Gondangrejo, Karanganyar"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    110.81284899314949,
+    -7.470304889728823
+   ],
+   "found_by": [
+    "name:seed:tuban"
    ]
   },
   {
@@ -16699,6 +17257,37 @@
    "coord": null,
    "found_by": [
     "name:seed:loloda"
+   ]
+  },
+  {
+   "qid": "Q11773508",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sumenep",
+    "id": "Kota Sumenep"
+   },
+   "aliases": {
+    "en": [
+     "Sumenep District"
+    ],
+    "id": [
+     "Kota Sumenep, Sumenep",
+     "Kecamatan Kota Sumenep"
+    ]
+   },
+   "p31": [
+    "Q3147563",
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    113.86042,
+    -7.01152
+   ],
+   "found_by": [
+    "name:seed:sumenep"
    ]
   },
   {
@@ -18165,6 +18754,23 @@
    "found_by": [
     "candidate",
     "class"
+   ]
+  },
+  {
+   "qid": "Q12488403",
+   "redirected_from": [],
+   "labels": {
+    "en": "Duchy of Sumenep",
+    "id": "Kadipaten Sumenep"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sumenep"
    ]
   },
   {
@@ -20477,6 +21083,101 @@
    ]
   },
   {
+   "qid": "Q12503686",
+   "redirected_from": [],
+   "labels": {
+    "en": "Pasuruan",
+    "id": "Pasuruan"
+   },
+   "aliases": {
+    "en": [
+     "Desa Pasuruan"
+    ],
+    "id": [
+     "Pasuruan, Pabedilan, Cirebon",
+     "Desa Pasuruan"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    108.79472222222,
+    -6.8608333333333
+   ],
+   "found_by": [
+    "name:seed:pasuruan"
+   ]
+  },
+  {
+   "qid": "Q12503687",
+   "redirected_from": [],
+   "labels": {
+    "en": "Pasuruan",
+    "id": "Pasuruan"
+   },
+   "aliases": {
+    "en": [
+     "Pasuruan Village"
+    ],
+    "id": [
+     "Pasuruan, Penengahan, Lampung Selatan",
+     "Desa Pasuruan"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    105.68194023838238,
+    -5.743440598454889
+   ],
+   "found_by": [
+    "name:seed:pasuruan"
+   ]
+  },
+  {
+   "qid": "Q12503690",
+   "redirected_from": [],
+   "labels": {
+    "en": "Pasuruhan",
+    "id": "Pasuruhan"
+   },
+   "aliases": {
+    "en": [
+     "Pasuruan",
+     "Desa Pasuruan",
+     "Desa Pasuruhan"
+    ],
+    "id": [
+     "Desa Pasuruhan",
+     "Desa Pasuruan",
+     "Pasuruhan, Bulu, Temanggung",
+     "Pasuruan",
+     "Pasuruan, Bulu, Temanggung"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    110.1154538,
+    -7.3066712
+   ],
+   "found_by": [
+    "name:seed:pasuruan"
+   ]
+  },
+  {
    "qid": "Q12503707",
    "redirected_from": [],
    "labels": {
@@ -22731,6 +23432,38 @@
    ]
   },
   {
+   "qid": "Q13542894",
+   "redirected_from": [],
+   "labels": {
+    "en": "Penarukan",
+    "id": "Penarukan"
+   },
+   "aliases": {
+    "en": [
+     "Panarukan"
+    ],
+    "id": [
+     "Penarukan, Kepanjen, Malang",
+     "Panarukan, Kepanjen, Malang",
+     "Kelurahan Panarukan",
+     "Kelurahan Penarukan"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    112.57722222222,
+    -8.1397222222222
+   ],
+   "found_by": [
+    "name:seed:panarukan"
+   ]
+  },
+  {
    "qid": "Q13544899",
    "redirected_from": [],
    "labels": {
@@ -24465,6 +25198,37 @@
    ]
   },
   {
+   "qid": "Q17058459",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tuban",
+    "id": "Tuban"
+   },
+   "aliases": {
+    "en": [
+     "Tuban District"
+    ],
+    "id": [
+     "Tuban, Tuban",
+     "Kecamatan Tuban"
+    ]
+   },
+   "p31": [
+    "Q3147563",
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    112.05,
+    -6.9
+   ],
+   "found_by": [
+    "name:seed:tuban"
+   ]
+  },
+  {
    "qid": "Q17133955",
    "redirected_from": [],
    "labels": {
@@ -25062,6 +25826,36 @@
    ]
   },
   {
+   "qid": "Q19728049",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kudus",
+    "id": "Kudus"
+   },
+   "aliases": {
+    "en": [
+     "Desa Kudus"
+    ],
+    "id": [
+     "Kudus, Klakah, Lumajang",
+     "Desa Kudus"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    113.26527777778,
+    -8.0347222222222
+   ],
+   "found_by": [
+    "name:seed:kudus"
+   ]
+  },
+  {
    "qid": "Q19728211",
    "redirected_from": [],
    "labels": {
@@ -25261,6 +26055,28 @@
    ]
   },
   {
+   "qid": "Q19741177",
+   "redirected_from": [],
+   "labels": {
+    "en": "Panarukan railway station",
+    "id": "Stasiun Panarukan"
+   },
+   "aliases": {},
+   "p31": [
+    "Q55488"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    113.935,
+    -7.698055555555555
+   ],
+   "found_by": [
+    "name:seed:panarukan"
+   ]
+  },
+  {
    "qid": "Q19745625",
    "redirected_from": [],
    "labels": {
@@ -25436,6 +26252,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:kanoman"
    ]
   },
@@ -27436,6 +28253,31 @@
    ]
   },
   {
+   "qid": "Q24849756",
+   "redirected_from": [],
+   "labels": {
+    "en": "Panarukan Reef"
+   },
+   "aliases": {
+    "en": [
+     "Panarukan Reef"
+    ]
+   },
+   "p31": [
+    "Q184358"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.1,
+    -8.0833333333333
+   ],
+   "found_by": [
+    "name:seed:panarukan"
+   ]
+  },
+  {
    "qid": "Q24854674",
    "redirected_from": [],
    "labels": {
@@ -27606,6 +28448,35 @@
    ]
   },
   {
+   "qid": "Q24966884",
+   "redirected_from": [],
+   "labels": {
+    "en": "Gresik Island",
+    "id": "Pulau Gresik"
+   },
+   "aliases": {
+    "en": [
+     "Pulau Gresik"
+    ],
+    "id": [
+     "Gresik"
+    ]
+   },
+   "p31": [
+    "Q207524"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    109.1126444,
+    -1.6962
+   ],
+   "found_by": [
+    "name:seed:gresik"
+   ]
+  },
+  {
    "qid": "Q24989516",
    "redirected_from": [],
    "labels": {
@@ -27712,6 +28583,37 @@
    ]
   },
   {
+   "qid": "Q25019319",
+   "redirected_from": [],
+   "labels": {
+    "en": "Gresik Island",
+    "id": "Pulau Gresik"
+   },
+   "aliases": {
+    "en": [
+     "Berisi",
+     "Berisi Island"
+    ],
+    "id": [
+     "Pulau Berisi",
+     "Gresik"
+    ]
+   },
+   "p31": [
+    "Q207524"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    108.7157889,
+    -2.5854361
+   ],
+   "found_by": [
+    "name:seed:gresik"
+   ]
+  },
+  {
    "qid": "Q25019792",
    "redirected_from": [],
    "labels": {
@@ -27741,6 +28643,37 @@
    ],
    "found_by": [
     "name:seed:kisar"
+   ]
+  },
+  {
+   "qid": "Q25020436",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tuban Island",
+    "id": "Pulau Tuban"
+   },
+   "aliases": {
+    "en": [
+     "Tuban"
+    ],
+    "id": [
+     "Pulau Tubuan",
+     "Tuban",
+     "Pulau Tuban"
+    ]
+   },
+   "p31": [
+    "Q207524"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    127.587917,
+    -3.359836
+   ],
+   "found_by": [
+    "name:seed:tuban"
    ]
   },
   {
@@ -30335,6 +31268,24 @@
    ]
   },
   {
+   "qid": "Q27929556",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sumenep Waterfall"
+   },
+   "aliases": {},
+   "p31": [
+    "Q34038"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sumenep"
+   ]
+  },
+  {
    "qid": "Q28041017",
    "redirected_from": [],
    "labels": {
@@ -30439,6 +31390,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:jipang"
    ]
   },
@@ -30927,6 +31879,25 @@
    "coord": null,
    "found_by": [
     "name:seed:lore"
+   ]
+  },
+  {
+   "qid": "Q37462266",
+   "redirected_from": [],
+   "labels": {
+    "en": "Gresik",
+    "id": "Gresik"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:gresik"
    ]
   },
   {
@@ -32208,6 +33179,22 @@
    ]
   },
   {
+   "qid": "Q56392646",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Wengker"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:wengker"
+   ]
+  },
+  {
    "qid": "Q56393926",
    "redirected_from": [],
    "labels": {
@@ -32237,6 +33224,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:saunggalah"
    ]
   },
@@ -33941,6 +34929,31 @@
    ]
   },
   {
+   "qid": "Q108940621",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sumenep Palace Museum",
+    "id": "Museum Keraton Sumenep"
+   },
+   "aliases": {},
+   "p31": [
+    "Q33506"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+1965-03-09T00:00:00Z",
+    "precision": 11
+   },
+   "end": null,
+   "coord": [
+    113.86235,
+    -7.00828
+   ],
+   "found_by": [
+    "name:seed:sumenep"
+   ]
+  },
+  {
    "qid": "Q109003289",
    "redirected_from": [],
    "labels": {
@@ -35173,6 +36186,24 @@
    ]
   },
   {
+   "qid": "Q122046135",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kudus"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:kudus"
+   ]
+  },
+  {
    "qid": "Q122118517",
    "redirected_from": [],
    "labels": {
@@ -35876,6 +36907,24 @@
    ]
   },
   {
+   "qid": "Q133454482",
+   "redirected_from": [],
+   "labels": {
+    "id": "Sumenep Abad ke-19: Tanah, Pajak, dan Layanan Wajib"
+   },
+   "aliases": {},
+   "p31": [
+    "Q47461344"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sumenep"
+   ]
+  },
+  {
    "qid": "Q133835161",
    "redirected_from": [],
    "labels": {
@@ -36082,6 +37131,64 @@
    ]
   },
   {
+   "qid": "Q135435190",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sumenep Madurese",
+    "id": "Bahasa Madura Sumenep"
+   },
+   "aliases": {
+    "id": [
+     "Dialek Sumenep"
+    ]
+   },
+   "p31": [
+    "Q34770"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sumenep"
+   ]
+  },
+  {
+   "qid": "Q136098220",
+   "redirected_from": [],
+   "labels": {
+    "en": "Alun-Alun Arek Lancor Pamekasan",
+    "id": "Alun-Alun Arek Lancor Pamekasan"
+   },
+   "aliases": {
+    "en": [
+     "Arek Lancor Town Square Pamekasan",
+     "Arek Lancor Park Pamekasan",
+     "Pamekasan Town Square",
+     "Arek Lancor Town Square",
+     "Arek Lancor Park"
+    ],
+    "id": [
+     "Taman Arek Lancor Pamekasan",
+     "Alun-Alun Pamekasan",
+     "Arek lancor"
+    ]
+   },
+   "p31": [
+    "Q22698"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    113.48265489452572,
+    -7.160522976731883
+   ],
+   "found_by": [
+    "name:seed:pamekasan"
+   ]
+  },
+  {
    "qid": "Q136452271",
    "redirected_from": [],
    "labels": {
@@ -36170,6 +37277,51 @@
    "found_by": [
     "candidate",
     "class"
+   ]
+  },
+  {
+   "qid": "Q137206772",
+   "redirected_from": [],
+   "labels": {
+    "en": "The History of Sumenep",
+    "id": "Sajarah Sumenep"
+   },
+   "aliases": {
+    "id": [
+     "Sajarah",
+     "Sumenep"
+    ]
+   },
+   "p31": [
+    "Q87167"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sumenep"
+   ]
+  },
+  {
+   "qid": "Q137364669",
+   "redirected_from": [],
+   "labels": {
+    "id": "Panarukan"
+   },
+   "aliases": {},
+   "p31": [
+    "Q44782"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    113.9333,
+    -7.7
+   ],
+   "found_by": [
+    "name:seed:panarukan"
    ]
   },
   {
@@ -36504,6 +37656,28 @@
    ]
   },
   {
+   "qid": "Q139601581",
+   "redirected_from": [],
+   "labels": {
+    "en": "Pamekasan Avalokitesvara Temple",
+    "id": "Vihara Avalokitesvara Pamekasan"
+   },
+   "aliases": {},
+   "p31": [
+    "Q5393308"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    113.5811517,
+    -7.1468032
+   ],
+   "found_by": [
+    "name:seed:pamekasan"
+   ]
+  },
+  {
    "qid": "Q139718545",
    "redirected_from": [],
    "labels": {
@@ -36555,6 +37729,31 @@
    "coord": null,
    "found_by": [
     "name:seed:langko"
+   ]
+  },
+  {
+   "qid": "Q141265750",
+   "redirected_from": [],
+   "labels": {
+    "en": "Pamekasan Madurese",
+    "id": "Bahasa Madura Pamekasan"
+   },
+   "aliases": {
+    "en": [
+     "Pamekasan dialect"
+    ],
+    "id": [
+     "Bahasa Madura dialek Pamekasan",
+     "Dialek Pamekasan"
+    ]
+   },
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:pamekasan"
    ]
   },
   {

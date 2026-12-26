@@ -9396,6 +9396,36 @@
    "reviewed": "2026-12-26"
   },
   {
+   "id": "wd:Q12488403",
+   "names": [
+    {
+     "text": "Duchy of Sumenep",
+     "lang": "en"
+    },
+    {
+     "text": "Kadipaten Sumenep",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12488403",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:sumenep"
+   ],
+   "region_guess": "jawa",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "wd:Q12490901",
    "names": [
     {
@@ -13710,6 +13740,32 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "wd:Q56392646",
+   "names": [
+    {
+     "text": "Kerajaan Wengker",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56392646",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:wengker"
+   ],
+   "region_guess": "jawa",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "wd:Q56393926",
    "names": [
     {
@@ -15818,6 +15874,45 @@
    "status_ref": "pol:arguni",
    "status_reason": null,
    "reviewed": "2026-12-26"
+  },
+  {
+   "id": "wd:Q141265750",
+   "names": [
+    {
+     "text": "Pamekasan Madurese",
+     "lang": "en"
+    },
+    {
+     "text": "Bahasa Madura Pamekasan",
+     "lang": "id"
+    },
+    {
+     "text": "Pamekasan dialect",
+     "lang": "en"
+    },
+    {
+     "text": "Bahasa Madura dialek Pamekasan",
+     "lang": "id"
+    },
+    {
+     "text": "Dialek Pamekasan",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q141265750",
+   "qid_aliases": [],
+   "discovered_via": [
+    "wikidata:name"
+   ],
+   "seed_refs": [],
+   "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "wd:Q141804637",
