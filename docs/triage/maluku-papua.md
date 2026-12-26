@@ -15,8 +15,8 @@ Tanggal: 2026-12-26. Lingkup: semua kandidat dan benih berwilayah Maluku–Papua
 | Polity | Tipe | Mulai | Akhir | Status bukti | Sumber |
 |---|---|---|---|---|---|
 | Kesultanan Tidore (`pol:tidore`) | `sultanate` | – | – | `confirmed` | widjojo, hagerdal-papua, taniputera, de-clercq, uu60 |
-| Kesultanan Bacan (`pol:bacan`) | `sultanate` | 1301–1400 | – | `confirmed` | widjojo, taniputera, hagerdal-papua, uu60 |
-| Kesultanan Jailolo (`pol:jailolo`) | `sultanate` | – | 1551–1832 | `confirmed` | widjojo, taniputera |
+| Kesultanan Bacan (`pol:bacan`) | `sultanate` | – | – | `confirmed` | widjojo, taniputera, hagerdal-papua, uu60 |
+| Kesultanan Jailolo (`pol:jailolo`) | `sultanate` | – | 1832 | `confirmed` | widjojo, taniputera |
 | Salawati (`pol:salawati`) | `kingdom` | – | – | `confirmed` | widjojo, hagerdal-papua, taniputera |
 | Waigeo (`pol:waigeo`) | `kingdom` | – | – | `confirmed` | widjojo, hagerdal-papua, taniputera |
 | Misool (`pol:misool`) | `kingdom` | – | – | `confirmed` | widjojo, hagerdal-papua, taniputera |
@@ -31,7 +31,9 @@ Tanggal: 2026-12-26. Lingkup: semua kandidat dan benih berwilayah Maluku–Papua
 
 `–` berarti belum bersumber dan tercatat di `gaps`. Sitasi lengkap ada di `data/registry/polities.json`.
 
-Entri lama yang ikut diperbarui: `pol:ternate` mendapat UU 60/1958 sebagai patokan masa akhirnya (tahun akhir tetap kosong), dan `pol:kaimana` mendapat Taniputera sebagai sumber kedua, sehingga tahun mulainya menjadi rentang 1309–1500.
+Entri lama yang ikut diperbarui: `pol:ternate` mendapat UU 60/1958 sebagai patokan masa akhirnya (tahun akhir tetap kosong), dan `pol:kaimana` mendapat Taniputera sebagai sumber kedua; tahun mulainya dikosongkan karena kedua sumber berasal dari tradisi yang tidak cocok satu sama lain.
+
+Tabel ini sudah memuat perbaikan audit R2-09 (26 Des 2026).
 
 ## Keputusan lain
 | Kandidat | Keputusan | Alasan |
@@ -60,7 +62,7 @@ Samu-Samu, Mapia, Lautaka, dan Nunusaku tidak diusulkan: tiga yang pertama hanya
 
 ## Cara membaca sumber
 - **PDF yang diurai per halaman (D-17):** Taniputera (halaman cetak = halaman PDF - 15), Widjojo (PDF - 26), Hägerdal 2026 (halaman tercetak di berkas), De Clercq, Adhuri, Ernas, Sudarmika dan Handoko, van Engelenhoven (PDF - 1), dan UU 60/1958.
-- **OCR pihak ketiga:** Handoko 2009 adalah pindaian, dibaca lewat Firecrawl; nomor halamannya tidak dipastikan, jadi locator memakai judul bagian.
+- **OCR pihak ketiga:** Handoko 2009 adalah pindaian, dibaca lewat layanan OCR daring. Nomor halamannya dicocokkan auditor dengan gambar pindaian (audit R2-09).
 - **Laman web:** Britannica.
 - **Gagal diakses, tidak terbaca:** Andaya, *The World of Maluku* (repositori University of Hawaii menampilkan pemeriksaan bot, 96 MB), van Donkersgoed tentang Banda (ditolak server), dan artikel Handoko tentang Jailolo (terunduh, 13 halaman pindaian, belum di-OCR). Andaya adalah buku pokok untuk wilayah ini; klaim yang bergantung padanya tidak diisikan.
 - Bab Maluku dan Papua di Taniputera (hlm. 821-912) dibaca kecuali uraian panjang tentang Ternate dan Tidore, yang hanya dibaca bagian awal dan akhirnya.

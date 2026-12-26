@@ -22,7 +22,7 @@ Tanggal: 2026-12-25. Lingkup: 35 benih yang ditambahkan lewat D-16, yang menghas
 | Manganitu (`pol:manganitu`) | `kingdom` | 1600 | – | `confirmed` | taniputera, lapian |
 | Tabukan (`pol:tabukan`) | `kingdom` | 1530 | – | `confirmed` | taniputera, lapian |
 | Atinggola (`pol:atinggola`) | `kingdom` | 1557 | – | `confirmed` | umar, taniputera, damis |
-| Boalemo (`pol:boalemo`) | `kingdom` | 1601–1790 | 1879 | `confirmed` | umar, taniputera |
+| Boalemo (`pol:boalemo`) | `kingdom` | 1790 | 1879 | `confirmed` | umar, taniputera |
 | Banawa (Donggala) (`pol:banawa`) | `kingdom` | – | 1959 | `confirmed` | taniputera, nadjamuddin, uu29 |
 | Tawaeli (`pol:tawaeli`) | `kingdom` | – | – | `confirmed` | taniputera, nadjamuddin |
 | Sigi (Sigi-Dolo) (`pol:sigi-dolo`) | `kingdom` | – | – | `confirmed` | taniputera, nadjamuddin |

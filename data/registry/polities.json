@@ -588,13 +588,7 @@
    "type": "kingdom",
    "type_notes": null,
    "evidence_status": "limited",
-   "start": {
-    "earliest": 1309,
-    "latest": 1500,
-    "precision": "range",
-    "source": "src:taniputera",
-    "note": "Usmany: Kerajaan Sran berdiri pada 1309 dengan raja pertama Imaga. Taniputera: cikal bakalnya, kerajaan Eraam Moon, berdiri di Pulau Adi kurang lebih pada abad ke-15. Bukti di balik kedua angka belum ditelusuri."
-   },
+   "start": null,
    "end": null,
    "external_ids": {
     "wikidata": "Q104720744"
@@ -610,8 +604,7 @@
      "supports": [
       "name",
       "region",
-      "type",
-      "start"
+      "type"
      ]
     },
     {
@@ -624,15 +617,15 @@
      "supports": [
       "name",
       "region",
-      "type",
-      "start"
+      "type"
      ]
     }
    ],
    "gaps": [
+    "start",
     "end"
    ],
-   "notes": "Usmany: pusatnya berpindah dari Patimunin ke Pulau Adi, lalu ke kota Kaimana. Status `limited` karena sebagian besar riwayatnya berasal dari silsilah keluarga raja, dan bukti di balik tahun berdirinya belum ditelusuri.",
+   "notes": "Tahun berdiri tidak dipastikan. Usmany menulis Kerajaan Sran berdiri pada 1309 dengan raja pertama Imaga. Taniputera menyebut kerajaan Eraam Moon di Pulau Adi, kurang lebih abad ke-15, sebagai cikal bakalnya. Silsilah di Taniputera berasal dari terbitan keluarga raja dan tidak cocok dengan kronologinya: hanya lima raja dari pendirinya sampai raja yang memerintah pada 1898-1923. Usmany: pusatnya berpindah dari Patimunin ke Pulau Adi, lalu ke kota Kaimana. Status `limited` karena sebagian besar riwayatnya berasal dari silsilah keluarga raja.",
    "audited": "2026-12-26"
   },
   {
@@ -756,13 +749,14 @@
      "id": "src:farram",
      "citation": "Steven Farram, The Dutch Conquest of Bali, tesis Honours, Northern Territory University (kini Charles Darwin University), 1997.",
      "url": "https://researchers.cdu.edu.au/files/35306545/Thesis_CDU_6198_Farram_S.pdf",
-     "locator": "Hlm. 58, catatan kaki 229: daftar sembilan kerajaan Bali",
+     "locator": "Hlm. 10; hlm. 58, catatan kaki 229: daftar sembilan kerajaan Bali",
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
       "name",
       "region",
-      "type"
+      "type",
+      "start"
      ]
     },
     {
@@ -953,7 +947,7 @@
    "gaps": [
     "start"
    ],
-   "notes": "Hägerdal: menaklukkan Lombok sejak sekitar 1691; Selaparang direbut pada 1692. Tahun berdiri tidak diketahui; Taniputera mencatat penobatan I Gusti Anglurah Ketut Karang pada 1660 atau 1661, bukan raja pertama. Kedudukan rajanya dipulihkan Belanda pada 30 Juni 1938 sebagai swapraja.",
+   "notes": "Hägerdal: menaklukkan Lombok sejak sekitar 1691; Selaparang direbut pada 1692. Tahun berdiri tidak diketahui; Taniputera mencatat penobatan I Gusti Anglurah Ketut Karang pada 1660 atau 1661, bukan raja pertama. Sejak 1908 penguasanya diangkat Belanda sebagai regent; kedudukan rajanya dipulihkan Belanda pada 30 Juni 1938 sebagai swapraja.",
    "audited": "2026-12-26"
   },
   {
@@ -2324,7 +2318,7 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 7 dan 33-37",
+     "locator": "Hlm. 7, 33-37, dan 50",
      "accessed": "2026-12-26",
      "kind": "reference",
      "supports": [
@@ -2350,7 +2344,7 @@
    "gaps": [
     "start"
    ],
-   "notes": "Keluarga penguasanya masih kerabat Tamanbali dan Nyalian (Taniputera). Farram hanya menyebutnya dalam daftar sembilan kerajaan Bali. Sudah disebut sebagai kerajaan sekitar awal abad ke-18 (Taniputera, hlm. 7), jadi berdiri sebelumnya.",
+   "notes": "Keluarga penguasanya masih kerabat Tamanbali dan Nyalian (Taniputera). Farram hanya menyebutnya dalam daftar sembilan kerajaan Bali. Sudah disebut sebagai kerajaan sekitar awal abad ke-18 (Taniputera, hlm. 7), jadi berdiri sebelumnya. Berada di bawah pemerintahan langsung Hindia Belanda sejak awal abad ke-20 (Taniputera, hlm. 37); kedudukan raja-raja Bali dipulihkan pada 1938 (hlm. 50).",
    "audited": "2026-12-26"
   },
   {
@@ -2405,7 +2399,7 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 7, 44, 47, dan 50",
+     "locator": "Hlm. 7, 44, 47-48, dan 50",
      "accessed": "2026-12-26",
      "kind": "reference",
      "supports": [
@@ -2430,7 +2424,7 @@
     }
    ],
    "gaps": [],
-   "notes": "Menurut Babad Manggis Gianyar, leluhur rajanya Dewa Manggis, putra Dalem Seganing dari Gelgel (Taniputera). Farram hanya menyebutnya dalam daftar sembilan kerajaan Bali. Swaprajanya dibentuk pada 1938.",
+   "notes": "Menurut Babad Manggis Gianyar, leluhur rajanya Dewa Manggis, putra Dalem Seganing dari Gelgel (Taniputera). Farram hanya menyebutnya dalam daftar sembilan kerajaan Bali. Berada langsung di bawah pemerintah kolonial sejak 8 Maret 1900 atas permintaan rajanya sendiri, yang menjadi stedehouder; penggantinya sejak 1913 bergelar regent (Taniputera, hlm. 48). Kedudukan raja dipulihkan dan Swapraja Gianyar dibentuk pada 1938 (hlm. 50).",
    "audited": "2026-12-26"
   },
   {
@@ -6668,14 +6662,15 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 290-292",
+     "locator": "Hlm. 290-292; perpecahan: hlm. 301",
      "accessed": "2026-12-24",
      "kind": "reference",
      "supports": [
       "name",
       "region",
       "type",
-      "start"
+      "start",
+      "end"
      ]
     },
     {
@@ -6695,7 +6690,7 @@
    ],
    "gaps": [],
    "notes": null,
-   "audited": "2026-12-24"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:gunung-tabur",
@@ -7751,11 +7746,11 @@
    "type_notes": null,
    "evidence_status": "confirmed",
    "start": {
-    "earliest": 1601,
+    "earliest": 1790,
     "latest": 1790,
-    "precision": "range",
+    "precision": "year",
     "source": "src:umar",
-    "note": "Umar: sekitar 1790. Taniputera: raja pertama, Hurudji, kurang lebih abad ke-17."
+    "note": "Umar: sekitar 1790."
    },
    "end": {
     "earliest": 1879,
@@ -7791,13 +7786,12 @@
       "name",
       "region",
       "type",
-      "start",
       "end"
      ]
     }
    ],
    "gaps": [],
-   "notes": "Beberapa kali berada di bawah Limboto; diakui berdiri sendiri lagi pada 1828. Menurut Hasanuddin, menggantikan Bolango dalam Limo lo Pohalaa pada 1862.",
+   "notes": "Beberapa kali berada di bawah Limboto; diakui berdiri sendiri lagi pada 1828. Menurut Hasanuddin, menggantikan Bolango dalam Limo lo Pohalaa pada 1862. Taniputera menyebut raja pertamanya, Hurudji, memerintah kurang lebih pada abad ke-17; itu masa pemerintahan, bukan tahun berdiri.",
    "audited": "2026-12-26"
   },
   {
@@ -12949,6 +12943,11 @@
      "text": "Maukatar",
      "lang": "en",
      "source": "src:therik"
+    },
+    {
+     "text": "Maucatar",
+     "lang": "en",
+     "source": "src:hagerdal-timor"
     }
    ],
    "region": "bali-nusa-tenggara",
@@ -13158,7 +13157,7 @@
     "start",
     "end"
    ],
-   "notes": "Tahun berdiri tidak diketahui. Taniputera memperkirakan Tidore sudah ada sejak abad ke-13; itu patokan keberadaan, bukan tahun berdiri. De Clercq dan Taniputera menyebut Ciliati (1495) sultan pertama. Takhta kosong sejak 1905 sampai Zainal Abidin Syah dipilih pada 1946 (Taniputera). UU 60/1958 mencatat bahwa swapraja Ternate, Tidore, dan Bacan membentuk pemerintahan gabungan Maluku Utara pada 14 April 1949, yang menjadi \"Daerah\" dengan UU Negara Indonesia Timur 44/1950. Undang-undang itu tidak menyebut kapan tiap swapraja berakhir, jadi `end` dikosongkan.",
+   "notes": "Tahun berdiri tidak diketahui. Taniputera menulis bahwa Tidore diperkirakan \"telah berdiri semenjak abad 13\", tanpa rujukan; itu dipakai sebagai patokan keberadaan, bukan tahun berdiri. De Clercq dan Taniputera menyebut Ciliati (1495) sultan pertama. Takhta kosong sejak 1905 sampai Zainal Abidin Syah dipilih pada 1946 (Taniputera). UU 60/1958 mencatat bahwa swapraja Ternate, Tidore, dan Bacan membentuk pemerintahan gabungan Maluku Utara pada 14 April 1949, yang menjadi \"Daerah\" dengan UU Negara Indonesia Timur 44/1950. Undang-undang itu tidak menyebut kapan tiap swapraja berakhir, jadi `end` dikosongkan.",
    "audited": "2026-12-26"
   },
   {
@@ -13181,15 +13180,9 @@
    "other_regions": [],
    "scope": "core",
    "type": "sultanate",
-   "type_notes": null,
+   "type_notes": "Dipimpin kolano sebelum menjadi kesultanan; satu polity yang berubah bentuk.",
    "evidence_status": "confirmed",
-   "start": {
-    "earliest": 1301,
-    "latest": 1400,
-    "precision": "century",
-    "source": "src:taniputera",
-    "note": "Taniputera (hlm. 822): Bacan \"diperkirakan berdiri pada abad 14\". Perkiraan ensiklopedia; bukti di baliknya tidak disebut."
-   },
+   "start": null,
    "end": null,
    "external_ids": {
     "wikidata": "Q104476046"
@@ -13218,8 +13211,7 @@
      "supports": [
       "name",
       "region",
-      "type",
-      "start"
+      "type"
      ]
     },
     {
@@ -13248,9 +13240,10 @@
     }
    ],
    "gaps": [
+    "start",
     "end"
    ],
-   "notes": "Menurut Taniputera semula berpusat di Makian, lalu pindah ke Kasiruta. Takhta kosong pada 1889-1900. UU 60/1958 mencatat bahwa swapraja Ternate, Tidore, dan Bacan membentuk pemerintahan gabungan Maluku Utara pada 14 April 1949, yang menjadi \"Daerah\" dengan UU Negara Indonesia Timur 44/1950. Undang-undang itu tidak menyebut kapan tiap swapraja berakhir, jadi `end` dikosongkan.",
+   "notes": "Tahun berdiri tidak diketahui. Taniputera memperkirakan abad ke-14 tanpa menyebut rujukan; Hägerdal menulis bahwa asal-usul empat kerajaan Maluku Utara terselubung mitos. Menurut Taniputera semula berpusat di Makian, lalu pindah ke Kasiruta. Takhta kosong pada 1889-1900. UU 60/1958 mencatat bahwa swapraja Ternate, Tidore, dan Bacan membentuk pemerintahan gabungan Maluku Utara pada 14 April 1949, yang menjadi \"Daerah\" dengan UU Negara Indonesia Timur 44/1950. Undang-undang itu tidak menyebut kapan tiap swapraja berakhir, jadi `end` dikosongkan.",
    "audited": "2026-12-26"
   },
   {
@@ -13277,11 +13270,11 @@
    "evidence_status": "confirmed",
    "start": null,
    "end": {
-    "earliest": 1551,
+    "earliest": 1832,
     "latest": 1832,
-    "precision": "range",
+    "precision": "year",
     "source": "src:taniputera",
-    "note": "Tiga versi. Widjojo (hlm. 12): ditaklukkan Ternate dan Portugis pada 1551, dan penguasanya diturunkan menjadi sangaji di bawah Ternate. Taniputera (hlm. 831): kolano terakhir, Kaicil Alam, wafat pada 1684 dan kerajaannya berakhir. Taniputera (hlm. 835): kesultanan yang dihidupkan kembali dihapus Belanda pada 1832."
+    "note": "Taniputera (hlm. 835): Belanda menghapus Kesultanan Jailolo, yang sudah dihidupkan kembali, pada 1832. Kekalahan dan masa jeda sebelumnya ada di `notes`, sama seperti kerajaan yang dipulihkan di Bali (D-23)."
    },
    "external_ids": {
     "wikidata": "Q98115359"
@@ -13318,7 +13311,7 @@
    "gaps": [
     "start"
    ],
-   "notes": "Taniputera: belum dapat dipastikan kapan berdiri. Setelah lama tidak punya raja di negerinya sendiri, Jailolo dihidupkan kembali oleh Sultan Nuku dari Tidore dengan Muhammad Arif Billa sebagai sultan. Pada 1826-1832 penerusnya memerintah di pantai utara Seram dengan nama Kerajaan Seram. Upaya menghidupkannya lagi pada 1876 dan 1914 gagal.",
+   "notes": "Taniputera: belum dapat dipastikan kapan berdiri. Ditaklukkan Ternate dan Portugis pada 1551, dan penguasanya diturunkan menjadi sangaji di bawah Ternate (Widjojo, hlm. 12). Menurut Taniputera, kolano masih ada sampai Kaicil Alam wafat pada 1684, lalu kerajaannya berakhir (hlm. 831). Setelah jeda lebih dari seabad, Jailolo dihidupkan kembali oleh Sultan Nuku dari Tidore dengan Muhammad Arif Billa sebagai sultan. Pada 1826-1832 penerusnya memerintah di pantai utara Seram dengan nama Kerajaan Seram. Upaya menghidupkannya lagi pada 1876 dan 1914 gagal.",
    "audited": "2026-12-26"
   },
   {
@@ -13440,7 +13433,7 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 902",
+     "locator": "Hlm. 900 dan 902",
      "accessed": "2026-12-26",
      "kind": "reference",
      "supports": [
@@ -13563,7 +13556,7 @@
     "start",
     "end"
    ],
-   "notes": "Taniputera: kerajaan kecil di Pulau Obi yang ditaklukkan Bacan; tahunnya tidak disebut. De Clercq (kronologi tahun 1682, catatan kaki) mencatat Sultan Bacan menyerahkan Pulau Obi kepada VOC lewat akta 9 Mei 1682, jadi penaklukan terjadi sebelumnya. Status `limited` karena hanya satu ensiklopedia yang menyebutnya kerajaan.",
+   "notes": "Taniputera: kerajaan kecil di Pulau Obi yang ditaklukkan Bacan; tahunnya tidak disebut. De Clercq (kronologi tahun 1682, catatan kaki) mencatat Sultan Bacan menyerahkan Pulau Obi kepada VOC lewat akta 9 Mei 1682, jadi penaklukan terjadi sebelumnya. Status `limited` karena hanya satu ensiklopedia yang menyebutnya kerajaan. Perlu sumber akademik sebelum statusnya dinaikkan.",
    "audited": "2026-12-26"
   },
   {
@@ -13611,7 +13604,7 @@
     "type",
     "start"
    ],
-   "notes": "Tipe `other` karena sumber hanya menyebut para orang kaya sebagai pemimpin yang menandatangani kontrak dengan VOC (1602-1609); bentuk ikatan antarkampungnya tidak dijelaskan. Status `limited` karena belum jelas apakah Banda satu polity atau kumpulan kampung.",
+   "notes": "Tipe `other`: Widjojo (hlm. 20) menulis bahwa Banda diperintah kelompok orang kaya dan tetua, yang juga menandatangani kontrak dengan VOC (1602-1609); bentuk ikatan antarkampungnya tidak dijelaskan. Status `limited` karena belum jelas apakah Banda satu polity atau kumpulan kampung.",
    "audited": "2026-12-26"
   },
   {
@@ -13641,7 +13634,7 @@
      "id": "src:handoko-sirisori",
      "citation": "Wuri Handoko, \"Ekspansi dan Rivalitas Kekuasaan Islam: Pengaruhnya di Wilayah Siri Sori Islam, Pulau Saparua, Maluku Tengah\", Kapata Arkeologi 5(8), 2009, doi:10.24832/kapata.v5i8.106.",
      "url": "https://ejournal.brin.go.id/kapata/article/view/11599",
-     "locator": "Bagian \"Agenda Islamisasi dan Ekspansi Kekuasaan\"",
+     "locator": "Hlm. 5-6, bagian \"Agenda Islamisasi dan Ekspansi Kekuasaan\"",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -13740,7 +13733,7 @@
     }
    ],
    "gaps": [],
-   "notes": "Berpusat di pedalaman Seram bagian selatan, di atas Teluk Elpaputih. Status `limited` karena bukti arkeologinya sedikit dan sebagian besar riwayatnya berasal dari tradisi tutur.",
+   "notes": "Berpusat di pedalaman Seram bagian selatan, di atas Teluk Elpaputih. Status `limited` karena bukti arkeologinya sedikit dan sebagian besar riwayatnya berasal dari tradisi tutur. Di situsnya juga ditemukan keramik Thailand abad ke-15 sampai ke-16 (hlm. 67).",
    "audited": "2026-12-26"
   },
   {
@@ -13837,7 +13830,7 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 902 dan 905",
+     "locator": "Hlm. 899, 902, dan 905",
      "accessed": "2026-12-26",
      "kind": "reference",
      "supports": [
