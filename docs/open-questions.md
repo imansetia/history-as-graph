@@ -47,3 +47,5 @@
 - ~~Q-25 Lima benih baru Aceh.~~ **Terjawab (pemilik, 26 Des 2026): D-25.**
 - ~~Q-26 14 benih baru Sumatra.~~ **Terjawab (pemilik, 26 Des 2026): D-26.**
 - ~~Q-27 Tiga benih baru Jawa.~~ **Terjawab (pemilik, 26 Des 2026): D-27.**
+- Q-28 11 benih baru Jawa dan Madura (daftar di `docs/triage/jawa-2.md`): Madura Barat, Sumenep, Pamekasan, Tuban, Gresik, Kudus, Pasuruan, Panarukan,
+  Malang-Lumajang, Wengker, dan Timbanganten. Usul eksekutor: tambahkan. Tidak menghambat.

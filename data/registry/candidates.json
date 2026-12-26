@@ -864,10 +864,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q28725310",
+   "status_reason": "benih D-27 yang sama; item Wikidatanya baru ditemukan saat fetch ulang",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:kabaena-moronene",
@@ -1051,10 +1051,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q19746037",
+   "status_reason": "benih D-27 yang sama; item Wikidatanya baru ditemukan saat fetch ulang",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:kapuas-hulu-neo-swapraja",
@@ -2525,10 +2525,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q56393981",
+   "status_reason": "benih D-27 yang sama; item Wikidatanya baru ditemukan saat fetch ulang",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:sawang-sangihe",
@@ -4804,7 +4804,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": {
     "earliest": 1519,
     "latest": 1519,
@@ -4816,10 +4816,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:blambangan",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q402145",
@@ -7007,14 +7007,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:salakanagara",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q2817348",
@@ -8385,14 +8385,14 @@
     "wikidata:name"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:medang-kamulan",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q6849895",
@@ -8717,7 +8717,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": {
     "earliest": 501,
     "latest": 600,
@@ -8729,10 +8729,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:kalingga",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q11240305",
@@ -9055,14 +9055,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "belum ada sumber akademik terbaca yang membahasnya sebagai kerajaan",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q12490901",
@@ -9457,14 +9457,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:kalinyamat",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q12491037",
@@ -9484,14 +9484,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:kanjuruhan",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q12491039",
@@ -9658,14 +9658,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:panjalu-ciamis",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q12491052",
@@ -9826,14 +9826,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sumedang-larang",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q12491060",
@@ -9861,14 +9861,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q1469742",
+   "status_reason": "item ini tertaut ke halaman Wikipedia bahasa Indonesia \"Kerajaan Sunda Galuh\", yaitu Sunda dan Galuh di bawah satu raja; Herlina (hlm. 167-168) membahas penyatuan itu sebagai bagian sejarah Kerajaan Sunda",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q12491061",
@@ -10196,14 +10196,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:pengging",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q12507186",
@@ -10623,17 +10623,17 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": [
     112.63293,
     -7.16988
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:giri",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q16187696",
@@ -11132,14 +11132,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:talaga",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q19746037",
@@ -11166,10 +11166,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:kanoman",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q19746546",
@@ -11355,14 +11355,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:kacirebonan",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q20427303",
@@ -11837,7 +11837,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": {
     "earliest": 1679,
     "latest": 1679,
@@ -11845,10 +11845,10 @@
    },
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:kasepuhan",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q25462868",
@@ -11902,14 +11902,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:galunggung",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q25463267",
@@ -11925,14 +11925,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:tembong-agung",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q25466171",
@@ -12034,7 +12034,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": {
     "earliest": 1625,
@@ -12042,10 +12042,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:surabaya",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q28455836",
@@ -12103,10 +12103,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:jipang",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q30592233",
@@ -12217,14 +12217,14 @@
     "wikidata:name"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "belum ada sumber akademik terbaca yang membahasnya sebagai kerajaan",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q48724193",
@@ -12279,14 +12279,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "Pigeaud dan De Graaf hanya menyebut Bagelen sebagai distrik di sebelah barat Mataram (hlm. 74 dan 88)",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56228968",
@@ -12302,14 +12302,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "belum ada sumber akademik terbaca yang membahasnya sebagai kerajaan",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56228969",
@@ -12325,14 +12325,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:pati",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56228970",
@@ -12348,14 +12348,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:ponorogo",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56228971",
@@ -12371,14 +12371,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "Pigeaud dan De Graaf hanya menyebut Tegal sebagai daerah yang diperintah gubernur Mataram (hlm. 47)",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56228972",
@@ -12464,14 +12464,14 @@
     "wikidata:name"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:banten-girang",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56228976",
@@ -12488,14 +12488,14 @@
     "wikidata:name"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q734867",
+   "status_reason": "Banten pesisir (Surosowan) adalah ibu kota Kesultanan Banten sesudah pindah dari Banten Girang (Wibowo, hlm. 108-109)",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56228977",
@@ -12557,14 +12557,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "belum ada sumber akademik terbaca yang membahasnya sebagai kerajaan",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56228981",
@@ -12627,14 +12627,14 @@
     "wikidata:name"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "belum ada sumber akademik terbaca yang membahasnya sebagai kerajaan",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56228984",
@@ -12651,14 +12651,14 @@
     "wikidata:name"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "belum ada sumber akademik terbaca yang membahasnya sebagai kerajaan",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56228985",
@@ -12675,14 +12675,14 @@
     "wikidata:name"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "belum ada sumber akademik terbaca yang membahasnya sebagai kerajaan",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56228986",
@@ -12867,14 +12867,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "belum ada sumber akademik terbaca yang membahasnya sebagai kerajaan",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56228997",
@@ -12913,14 +12913,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "Palakaran adalah kediaman penguasa Madura Barat (Pigeaud dan De Graaf, indeks hlm. 179); diputuskan bersama usulan benih Madura Barat (Q-28)",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56229000",
@@ -12936,14 +12936,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:rajagaluh",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56229001",
@@ -13392,14 +13392,14 @@
     "wikidata:name"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity tersendiri: Caruban Larang adalah nama kawasan pesisir yang menjadi daerah bawahan Pajajaran sebelum Cirebon berdiri (Hernawan, hlm. 296-297)",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56393981",
@@ -13422,10 +13422,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:saunggalah",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q57981049",
@@ -15154,14 +15154,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "hanya Wikipedia yang ditemukan; sumbernya ensiklopedia Tiongkok dari masa Song",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q135093687",

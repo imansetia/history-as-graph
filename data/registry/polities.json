@@ -17897,6 +17897,1353 @@
    "gaps": [],
    "notes": "Akhir berarti wilayahnya digabung dengan Kasultanan menjadi Daerah Istimewa Yogyakarta, bukan dibubarkan. Menurut Thaib, penggabungan itu berjalan de facto antara 5 September 1945 dan 18 Mei 1946 (hlm. 247), lalu de jure lewat UU 3/1950. Paku Alam VIII tetap memimpin pemerintahan sehari-hari daerah istimewa (hlm. 248), dan puranya tetap ada: Ricklefs (hlm. 373, catatan 7) mencatat upacara labuhan Pakualaman pada 2009.",
    "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:kalingga",
+   "level": 1,
+   "name": "Kalingga (Heling)",
+   "names": [
+    {
+     "text": "Heling",
+     "lang": "en",
+     "source": "src:wuryandari"
+    },
+    {
+     "text": "Kalingga",
+     "lang": "en",
+     "source": "src:wuryandari"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q11237141"
+   },
+   "sources": [
+    {
+     "id": "src:wuryandari",
+     "citation": "Nurni Wahyu Wuryandari, \"Study on the Documents of Java in Siku Quanshu: Historical Knowledge and Historians' Point of View\" (ringkasan disertasi, Tamkang University), Wacana 15(1), 2014, doi:10.17510/wjhi.v15i1.111.",
+     "url": "https://scholarhub.ui.ac.id/wacana/vol15/iss1/11",
+     "locator": "Bagian \"Summary of findings\"",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Dikenal dari sejarah Dinasti Tang: Sejarah Baru Tang menyebut Heling, juga disebut Shepo (Jawa). Kalingga adalah bacaan modern atas nama itu. Status `limited` karena sumber yang terbaca hanya satu ringkasan disertasi, dan letak serta masanya tidak dibahas di sana.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:kanjuruhan",
+   "level": 1,
+   "name": "Kanjuruhan",
+   "names": [
+    {
+     "text": "Kerajaan Kanjuruhan",
+     "lang": "id",
+     "source": "src:imandiharja"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q12491037"
+   },
+   "sources": [
+    {
+     "id": "src:imandiharja",
+     "citation": "Ide Nada Imandiharja dan Mochamad Ikbal Arifyanto, \"Uji Keterkaitan Fenomena Kedatangan Komet 1P/Halley Tahun 760 Masehi dengan Isi Prasasti Dinoyo melalui Pendekatan Arkeoastronomi\", Amerta 41(1), 2023, hlm. 53-66, doi:10.55981/amt.2023.878.",
+     "url": "https://ejournal.brin.go.id/amerta/article/download/878/2138",
+     "locator": "Hlm. 54 dan 56 (PDF 2 dan 4)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Dikenal dari prasasti Dinoyo (760) dan Candi Badut di Malang. Prasasti itu menyebut Dewasimha, putranya Gajayana, dan cucunya Anana. Usia prasasti bukan tahun berdiri, jadi kedua tanggalnya kosong.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:blambangan",
+   "level": 1,
+   "name": "Blambangan",
+   "names": [
+    {
+     "text": "Blambangan",
+     "lang": "en",
+     "source": "src:margana-blambangan"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1293,
+    "latest": 1300,
+    "precision": "range",
+    "source": "src:margana-blambangan",
+    "note": "Margana (hlm. 22): didirikan pada akhir abad ke-13, tidak lama sesudah Majapahit (1293), menurut banyak sejarawan. Ia mengingatkan bahwa keterangan masa awalnya hanya berasal dari tradisi setempat."
+   },
+   "end": {
+    "earliest": 1768,
+    "latest": 1768,
+    "precision": "year",
+    "source": "src:margana-blambangan",
+    "note": "Margana (hlm. 80 dan 94): kejatuhan Blambangan pada 1768. VOC merebutnya sejak 1767 dan mengangkat bupati di sana (hlm. 113)."
+   },
+   "external_ids": {
+    "wikidata": "Q287996"
+   },
+   "sources": [
+    {
+     "id": "src:margana-blambangan",
+     "citation": "Sri Margana, Java's Last Frontier: The Struggle for Hegemony of Blambangan, c. 1763-1813, disertasi, Universiteit Leiden, 2007, bab 1 dan 3.",
+     "url": "https://hdl.handle.net/1887/12547",
+     "locator": "Hlm. 19, 22, dan 51 (berkas bab 1); 80, 94, dan 113 (berkas bab 3)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 18-19 (PDF 28-29)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Kerajaan Hindu terakhir di Jawa. Beberapa kali tunduk kepada tetangganya tanpa bubar: Pasuruan sekitar 1600, Mataram pada 1639 (Pigeaud dan De Graaf, hlm. 18-19), lalu Buleleng dan Mengwi (1697-1764). Nama ini tercatat dalam Nagarakertagama (1365).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:pengging",
+   "level": 1,
+   "name": "Pengging",
+   "names": [
+    {
+     "text": "Pengging",
+     "lang": "en",
+     "source": "src:graaf-pigeaud"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": "Pigeaud dan De Graaf menyebutnya 'state' yang dipimpin seorang penguasa ('ruler') di bawah kerajaan yang lebih besar.",
+   "evidence_status": "limited",
+   "start": null,
+   "end": {
+    "earliest": 1501,
+    "latest": 1550,
+    "precision": "range",
+    "source": "src:graaf-pigeaud",
+    "note": "Pigeaud dan De Graaf: penguasanya masuk Islam pada paruh pertama abad ke-16, lalu dibunuh Sunan Kudus, dan negerinya kehilangan kemerdekaan. Dibaca sebagai paruh pertama abad itu."
+   },
+   "external_ids": {
+    "wikidata": "Q12504651"
+   },
+   "sources": [
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 8 dan 20 (PDF 18 dan 30)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Di lereng tenggara Merapi. Status `limited` karena menurut Pigeaud dan De Graaf sejarahnya sebelum abad ke-16 hanya dikenal dari legenda, antara lain tentang Andaya Ningrat. Sultan Pajang disebut berasal dari keluarga ini.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:jipang",
+   "level": 1,
+   "name": "Jipang",
+   "names": [
+    {
+     "text": "Jipang",
+     "lang": "en",
+     "source": "src:graaf-pigeaud"
+    },
+    {
+     "text": "Jipang",
+     "lang": "id",
+     "source": "src:putri-demak"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": "Pigeaud dan De Graaf menyebutnya 'state' yang dipimpin seorang penguasa ('ruler') di bawah kerajaan yang lebih besar.",
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1549,
+    "latest": 1558,
+    "precision": "range",
+    "source": "src:graaf-pigeaud",
+    "note": "Pigeaud dan De Graaf (hlm. 13): Jipang tidak pernah merdeka lagi sesudah Arya Panangsang tewas. Perang Pajang-Jipang berakhir pada 1558 (hlm. 27; juga Fahmi, hlm. 36). Putri dan Hudaidah (hlm. 194) menulis Arya Penangsang tewas pada 1549."
+   },
+   "external_ids": {
+    "wikidata": "Q28725310"
+   },
+   "sources": [
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 13 dan 26-27 (PDF 23 dan 36-37)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:putri-demak",
+     "citation": "Zuliani Putri dan Hudaidah, \"Sejarah Kesultanan Demak: Dari Raden Fatah Sampai Arya Penangsang\", Tamaddun: Jurnal Sejarah dan Kebudayaan Islam 9(1), 2021.",
+     "url": "https://syekhnurjati.ac.id/jurnal/index.php/tamaddun/article/download/8082/pdf_28",
+     "locator": "Hlm. 191, 193, dan 194",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "end"
+     ]
+    },
+    {
+     "id": "src:fahmi-pajang",
+     "citation": "Sabih Fahmi, Peralihan Kesultanan Pajang ke Mataram: Konfrontasi antara Sultan Hadiwijaya dengan Senopati Ing Alaga (1549-1586 M), skripsi, UIN Sunan Ampel Surabaya, 2019.",
+     "url": "https://web.archive.org/web/2023id_/http://digilib.uinsby.ac.id/36428/1/Sabih%20Fahmi_A92216149.pdf",
+     "locator": "Hlm. 36 (PDF 46)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Juga disebut Jipang/Panolan. Wilayah Arya Panangsang, anggota keluarga Demak yang kalah dari penguasa Pajang.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:kalinyamat",
+   "level": 1,
+   "name": "Kalinyamat (Jepara)",
+   "names": [
+    {
+     "text": "Kali Nyamat",
+     "lang": "en",
+     "source": "src:graaf-pigeaud"
+    },
+    {
+     "text": "Japara",
+     "lang": "en",
+     "source": "src:graaf-pigeaud"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": "Pigeaud dan De Graaf menyebutnya 'state' yang dipimpin seorang penguasa ('ruler') di bawah kerajaan yang lebih besar.",
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1599,
+    "latest": 1599,
+    "precision": "year",
+    "source": "src:graaf-pigeaud",
+    "note": "Pigeaud dan De Graaf (hlm. 11): kemerdekaan Jepara berakhir ketika raja Mataram merebut dan menjarah kotanya pada 1599."
+   },
+   "external_ids": {
+    "wikidata": "Q12491035"
+   },
+   "sources": [
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 11 dan 27 (PDF 21 dan 37)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Kalinyamat adalah tempat kediaman di pedalaman, dan Jepara pelabuhannya. Ratu Kalinyamat memerintah Jepara pada paruh kedua abad ke-16 dan mengirim armada ke Malaka pada 1550 dan 1574. Sebelumnya Jepara berada di bawah Demak.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:pati",
+   "level": 1,
+   "name": "Kadipaten Pati",
+   "names": [
+    {
+     "text": "Pati",
+     "lang": "en",
+     "source": "src:graaf-pigeaud"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": "Pigeaud dan De Graaf menyebutnya 'state' yang dipimpin seorang penguasa ('ruler') di bawah kerajaan yang lebih besar.",
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1627,
+    "latest": 1627,
+    "precision": "year",
+    "source": "src:graaf-pigeaud",
+    "note": "Pigeaud dan De Graaf (hlm. 10): ditaklukkan dan dihancurkan pasukan Sultan Agung pada 1627; keluarga Pragola lenyap."
+   },
+   "external_ids": {
+    "wikidata": "Q56228969"
+   },
+   "sources": [
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 9-10 (PDF 19-20)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Diserahkan raja Pajang kepada Ki Panjawi sesudah Demak pecah pada pertengahan abad ke-16; penerusnya bergelar Pragola. Pati sudah disebut sebelum itu sebagai saingan Demak, jadi tahun berdirinya dikosongkan.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:giri",
+   "level": 1,
+   "name": "Giri",
+   "names": [
+    {
+     "text": "Giri",
+     "lang": "en",
+     "source": "src:graaf-pigeaud"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "other",
+   "type_notes": "Kepangeranan rohani Islam yang dipimpin para sunan; Pigeaud dan De Graaf menyebutnya 'Ecclesiastical State'.",
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q16178404"
+   },
+   "sources": [
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 14-15 dan 45-46 (PDF 24-25 dan 55-56)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Tipe `other` karena berupa negeri rohani yang dipimpin para sunan. Menguasai Gresik sejak sekitar 1535. Mataram merebutnya sekitar 1636, tetapi ahli warisnya kembali memerintah sebagai bawahan, jadi tahun itu bukan akhir. Penguasa Giri masih disebut sebagai musuh Mangkurat II pada 1677-1682 (hlm. 94).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:surabaya",
+   "level": 1,
+   "name": "Surabaya",
+   "names": [
+    {
+     "text": "Surabaya",
+     "lang": "en",
+     "source": "src:graaf-pigeaud"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1625,
+    "latest": 1625,
+    "precision": "year",
+    "source": "src:graaf-pigeaud",
+    "note": "Pigeaud dan De Graaf (hlm. 16): menyerah kepada Mataram pada 1625, dan pangeran terakhirnya, Pekik, dipaksa tinggal di keraton Mataram."
+   },
+   "external_ids": {
+    "wikidata": "Q28163856"
+   },
+   "sources": [
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 15-16 (PDF 25-26)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Tome Pires mencatat seorang raja Muslim di sini pada 1513-1514. Tunduk kepada Demak pada 1530-an, lalu memimpin para pangeran Jawa Timur melawan Mataram.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:ponorogo",
+   "level": 1,
+   "name": "Kadipaten Ponorogo",
+   "names": [
+    {
+     "text": "Kadipaten Ponorogo",
+     "lang": "id",
+     "source": "src:sofiana-ponorogo"
+    },
+    {
+     "text": "Panaraga",
+     "lang": "en",
+     "source": "src:graaf-pigeaud"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q56228970"
+   },
+   "sources": [
+    {
+     "id": "src:sofiana-ponorogo",
+     "citation": "Neng Eri Sofiana, \"Raden Batoro Katong dan Model Rekonsiliasi Hibrida dalam Merintis Kabupaten Ponorogo\", Besari: Journal of Social and Cultural Studies, 2025.",
+     "url": "https://ojisnu.isnuponorogo.org/index.php/besari/article/download/94/114",
+     "locator": "Hlm. 21-22 (PDF 1-2)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 36 dan 133 (PDF 46 dan 143)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Sofiana menulis kadipaten ini didirikan Batara Katong pada 1486 sesudah mengalahkan Wengker, berdasarkan sumber tradisi; tahun itu tidak dipakai sebagai tahun berdiri. Status `limited` karena pada awal abad ke-17 Pigeaud dan De Graaf hanya mencatatnya sebagai daerah yang diperintah gubernur Mataram.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:kasepuhan",
+   "level": 1,
+   "name": "Kesultanan Kasepuhan",
+   "names": [
+    {
+     "text": "Kasepuhan",
+     "lang": "id",
+     "source": "src:erwantoro-cirebon"
+    },
+    {
+     "text": "Kasepuhan",
+     "lang": "en",
+     "source": "src:hernawan-cirebon"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1677,
+    "latest": 1677,
+    "precision": "year",
+    "source": "src:erwantoro-cirebon",
+    "note": "Erwantoro (hlm. 179) dan Hernawan (hlm. 309-310): Sultan Ageng Tirtayasa dari Banten mengangkat Pangeran Martawijaya sebagai Sultan Sepuh pada 1677 dan menetapkan wilayah serta rakyatnya."
+   },
+   "end": {
+    "earliest": 1809,
+    "latest": 1809,
+    "precision": "year",
+    "source": "src:hernawan-cirebon",
+    "note": "Hernawan (hlm. 313) dan Erwantoro (hlm. 181): Daendels menghapus kekuasaan para sultan Cirebon pada 1809."
+   },
+   "external_ids": {
+    "wikidata": "Q25460197"
+   },
+   "sources": [
+    {
+     "id": "src:erwantoro-cirebon",
+     "citation": "Heru Erwantoro, \"Sejarah Singkat Kerajaan Cirebon\", Patanjala 4(1), 2012, hlm. 170-183.",
+     "url": "https://web.archive.org/web/2024id_/http://ejurnalpatanjala.kemdikbud.go.id/patanjala/index.php/patanjala/article/download/130/83",
+     "locator": "Hlm. 179 dan 181 (PDF 10 dan 12)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:hernawan-cirebon",
+     "citation": "Wawan Hernawan, \"Cirebon Kraton in the Flow of History (1452-1809 AD.)\", Jurnal Lektur Keagamaan 21(1), 2023, hlm. 289-324, doi:10.31291/jlka.v21.i1.1122.",
+     "url": "https://web.archive.org/web/2024id_/https://jlka.kemenag.go.id/index.php/lektur/article/download/1122/501",
+     "locator": "Hlm. 309-311 dan 313 (PDF 21-23 dan 25)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:tendi-jaksa",
+     "citation": "Tendi, Djoko Marihandono, dan Abdurakhman, \"Between the Influence of Customary, Dutch, and Islamic Law: Jaksa Pepitu and Their Place in Cirebon Sultanate History\", Al-Jami'ah 57(1), 2019, hlm. 117-142, doi:10.14421/ajis.2019.571.117-142.",
+     "url": "https://aljamiah.or.id/index.php/AJIS/article/download/57105/374",
+     "locator": "Hlm. 124 dan 126",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    },
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 12 (PDF 22)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "region"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Pecahan Kesultanan Cirebon. Keratonnya tetap ada dengan tunjangan pemerintah kolonial sampai 1942 (Pigeaud dan De Graaf, hlm. 12).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:kanoman",
+   "level": 1,
+   "name": "Kesultanan Kanoman",
+   "names": [
+    {
+     "text": "Kanoman",
+     "lang": "id",
+     "source": "src:erwantoro-cirebon"
+    },
+    {
+     "text": "Kanoman",
+     "lang": "en",
+     "source": "src:hernawan-cirebon"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "sultanate",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1677,
+    "latest": 1677,
+    "precision": "year",
+    "source": "src:erwantoro-cirebon",
+    "note": "Erwantoro (hlm. 179) dan Hernawan (hlm. 309-310): Sultan Ageng Tirtayasa dari Banten mengangkat Pangeran Kartawijaya sebagai Sultan Anom pada 1677 dan menetapkan wilayah serta rakyatnya. Lasmiyati menulis keratonnya didirikan pada 1588 menurut candrasengkala di pintunya, padahal menyebut pendirinya Sultan Anom I; tahun itu tidak dipakai."
+   },
+   "end": {
+    "earliest": 1809,
+    "latest": 1809,
+    "precision": "year",
+    "source": "src:hernawan-cirebon",
+    "note": "Hernawan (hlm. 313) dan Erwantoro (hlm. 181): Daendels menghapus kekuasaan para sultan Cirebon pada 1809."
+   },
+   "external_ids": {
+    "wikidata": "Q19746037"
+   },
+   "sources": [
+    {
+     "id": "src:erwantoro-cirebon",
+     "citation": "Heru Erwantoro, \"Sejarah Singkat Kerajaan Cirebon\", Patanjala 4(1), 2012, hlm. 170-183.",
+     "url": "https://web.archive.org/web/2024id_/http://ejurnalpatanjala.kemdikbud.go.id/patanjala/index.php/patanjala/article/download/130/83",
+     "locator": "Hlm. 179 dan 181 (PDF 10 dan 12)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:hernawan-cirebon",
+     "citation": "Wawan Hernawan, \"Cirebon Kraton in the Flow of History (1452-1809 AD.)\", Jurnal Lektur Keagamaan 21(1), 2023, hlm. 289-324, doi:10.31291/jlka.v21.i1.1122.",
+     "url": "https://web.archive.org/web/2024id_/https://jlka.kemenag.go.id/index.php/lektur/article/download/1122/501",
+     "locator": "Hlm. 309-311 dan 313 (PDF 21-23 dan 25)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:lasmiyati-kanoman",
+     "citation": "Lasmiyati, \"Keraton Kanoman di Cirebon (Sejarah dan Perkembangannya)\", Patanjala 5(1), 2013, hlm. 131-147.",
+     "url": "https://web.archive.org/web/2023id_/http://ejurnalpatanjala.kemdikbud.go.id/patanjala/index.php/patanjala/article/download/184/135",
+     "locator": "Hlm. 131 dan 134-135",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    },
+    {
+     "id": "src:tendi-jaksa",
+     "citation": "Tendi, Djoko Marihandono, dan Abdurakhman, \"Between the Influence of Customary, Dutch, and Islamic Law: Jaksa Pepitu and Their Place in Cirebon Sultanate History\", Al-Jami'ah 57(1), 2019, hlm. 117-142, doi:10.14421/ajis.2019.571.117-142.",
+     "url": "https://aljamiah.or.id/index.php/AJIS/article/download/57105/374",
+     "locator": "Hlm. 124 dan 126",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    },
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 12 (PDF 22)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "region"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Pecahan Kesultanan Cirebon. Keratonnya tetap ada dengan tunjangan pemerintah kolonial sampai 1942 (Pigeaud dan De Graaf, hlm. 12).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:kacirebonan",
+   "level": 1,
+   "name": "Kacirebonan",
+   "names": [
+    {
+     "text": "Kacirebonan",
+     "lang": "en",
+     "source": "src:hernawan-cirebon"
+    },
+    {
+     "text": "Kacarbonan",
+     "lang": "en",
+     "source": "src:tendi-jaksa"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": "Dipimpin seorang panembahan, bukan sultan, saat Cirebon dibagi.",
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1809,
+    "latest": 1809,
+    "precision": "year",
+    "source": "src:hernawan-cirebon",
+    "note": "Hernawan (hlm. 313) dan Erwantoro (hlm. 181): Daendels menghapus kekuasaan para sultan Cirebon pada 1809."
+   },
+   "external_ids": {
+    "wikidata": "Q20426557"
+   },
+   "sources": [
+    {
+     "id": "src:hernawan-cirebon",
+     "citation": "Wawan Hernawan, \"Cirebon Kraton in the Flow of History (1452-1809 AD.)\", Jurnal Lektur Keagamaan 21(1), 2023, hlm. 289-324, doi:10.31291/jlka.v21.i1.1122.",
+     "url": "https://web.archive.org/web/2024id_/https://jlka.kemenag.go.id/index.php/lektur/article/download/1122/501",
+     "locator": "Hlm. 309-311 dan 313 (PDF 21-23 dan 25)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:tendi-jaksa",
+     "citation": "Tendi, Djoko Marihandono, dan Abdurakhman, \"Between the Influence of Customary, Dutch, and Islamic Law: Jaksa Pepitu and Their Place in Cirebon Sultanate History\", Al-Jami'ah 57(1), 2019, hlm. 117-142, doi:10.14421/ajis.2019.571.117-142.",
+     "url": "https://aljamiah.or.id/index.php/AJIS/article/download/57105/374",
+     "locator": "Hlm. 126",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name"
+     ]
+    },
+    {
+     "id": "src:dwicahyo-cirebon",
+     "citation": "Satrio Dwicahyo, \"The Unregulated Domain: The Absence of Islam in the 1681 Alliance Treaty between Cirebon and the Dutch East India Company\", Jurnal Tashwirul Afkar 40(2), 2021.",
+     "url": "https://tashwirulafkar.or.id/index.php/afkar/article/download/35/23",
+     "locator": "Hlm. 29 (PDF 3)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Awalnya kosong karena sumbernya berbeda. Dwicahyo menyebut Panembahan Kacirebonan sebagai penguasa ketiga saat Cirebon dibagi, dan Hernawan menulis rumahnya kelak dikenal sebagai Keraton Kacirebonan. Tendi dkk. menulis Kacarbonan baru lahir dari pembagian Kasepuhan. Erwantoro (hlm. 179) menulis panembahan pertama tidak punya wilayah kekuasaan formal. Keraton-keraton Cirebon tetap ada dengan tunjangan pemerintah kolonial sampai 1942 (Pigeaud dan De Graaf, hlm. 12).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:sumedang-larang",
+   "level": 1,
+   "name": "Sumedang Larang",
+   "names": [
+    {
+     "text": "Kerajaan Sumedang Larang",
+     "lang": "id",
+     "source": "src:mahzuni-jatigede"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1580,
+    "latest": 1580,
+    "precision": "year",
+    "source": "src:mahzuni-jatigede",
+    "note": "Mahzuni (hlm. 548 dan 556): zaman kerajaan ini 1580-1620, sesudah Kerajaan Sunda runtuh."
+   },
+   "end": {
+    "earliest": 1620,
+    "latest": 1620,
+    "precision": "year",
+    "source": "src:mahzuni-jatigede",
+    "note": "Mahzuni: 1580-1620. Lasmiyati (hlm. 386): sesudah penguasanya mengakui Mataram, statusnya berubah dari kerajaan menjadi kabupaten."
+   },
+   "external_ids": {
+    "wikidata": "Q12491059"
+   },
+   "sources": [
+    {
+     "id": "src:mahzuni-jatigede",
+     "citation": "Dade Mahzuni, \"Makna Sejarah dan Budaya dalam Situs Jatigede Sumedang\", Patanjala 3(3), 2011, hlm. 547-564.",
+     "url": "https://web.archive.org/web/2023id_/http://ejurnalpatanjala.kemdikbud.go.id/patanjala/index.php/patanjala/article/download/268/214",
+     "locator": "Hlm. 548, 555, dan 556 (PDF 2, 9, dan 10)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    },
+    {
+     "id": "src:lasmiyati-ukur",
+     "citation": "Lasmiyati, \"Dipati Ukur dan Jejak Peninggalannya di Kecamatan Ciparay Kabupaten Bandung (1627-1633)\", Patanjala 8(3), 2016, hlm. 381-396.",
+     "url": "https://web.archive.org/web/2023id_/http://ejurnalpatanjala.kemdikbud.go.id/patanjala/index.php/patanjala/article/download/15/6",
+     "locator": "Hlm. 386 (PDF 6)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Tradisi setempat mengenal raja-raja yang lebih tua sebelum 1580. Mahzuni juga menyebut Kerajaan Tembong Agung untuk masa sebelumnya.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:tembong-agung",
+   "level": 1,
+   "name": "Tembong Agung",
+   "names": [
+    {
+     "text": "Kerajaan Tembong Agung",
+     "lang": "id",
+     "source": "src:mahzuni-jatigede"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "tradition",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q25463267"
+   },
+   "sources": [
+    {
+     "id": "src:mahzuni-jatigede",
+     "citation": "Dade Mahzuni, \"Makna Sejarah dan Budaya dalam Situs Jatigede Sumedang\", Patanjala 3(3), 2011, hlm. 547-564.",
+     "url": "https://web.archive.org/web/2023id_/http://ejurnalpatanjala.kemdikbud.go.id/patanjala/index.php/patanjala/article/download/268/214",
+     "locator": "Hlm. 547, 553, dan 555 (PDF 1, 7, dan 9)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Status `tradition` karena Mahzuni (hlm. 555) masih mempertanyakan apakah kerajaan ini pernah ada. Kalau ada, menurutnya, kerajaan kecil ini berpusat di Darmaraja dan bawahan Kerajaan Sunda.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:panjalu-ciamis",
+   "level": 1,
+   "name": "Panjalu (Ciamis)",
+   "names": [
+    {
+     "text": "Kerajaan Panjalu",
+     "lang": "id",
+     "source": "src:tendi-panjalu"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "tradition",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q12491047"
+   },
+   "sources": [
+    {
+     "id": "src:tendi-panjalu",
+     "citation": "Tendi, \"Pedang Peninggalan Prabu Siliwangi dari Panjalu, Ciamis, Jawa Barat\", Naditira Widya 16(1), 2022, hlm. 23-38, doi:10.24832/nw.v16i1.467.",
+     "url": "https://web.archive.org/web/2023id_/https://naditirawidya.kemdikbud.go.id/index.php/nw/article/download/467/428",
+     "locator": "Hlm. 24-28 (PDF 2-6)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Status `tradition` karena raja-rajanya, antara lain Cakradewa dan Borosngora, hanya dikenal dari babad dan cerita rakyat; pusakanya masih disimpan di Bumi Alit. Bukan Panjalu/Kadiri di Jawa Timur.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:salakanagara",
+   "level": 1,
+   "name": "Salakanagara",
+   "names": [
+    {
+     "text": "Salakanagara",
+     "lang": "id",
+     "source": "src:maulana-salakanagara"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "conjecture",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q2673941"
+   },
+   "sources": [
+    {
+     "id": "src:maulana-salakanagara",
+     "citation": "Wildhan Ichzha Maulana, \"Polemik Salakanagara: Meninjau Kebenaran Bukti Historis Salakanagara dalam Pentas Sejarah Kuno di Indonesia\", Diakronika 23(1), 2023, doi:10.24036/diakronika/vol23-iss1/334.",
+     "url": "http://diakronika.ppj.unp.ac.id/index.php/diakronika/article/download/334/115",
+     "locator": "Abstrak dan bagian pembahasan (PDF 1, 4, dan 10)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Status `conjecture`: menurut Maulana, keberadaannya tidak didukung prasasti, peninggalan arkeologis, atau berita asing sezaman, dan hanya bersandar pada naskah Wangsakerta yang keabsahannya diragukan. Letaknya disebut di Banten.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:medang-kamulan",
+   "level": 1,
+   "name": "Medang Kamulan",
+   "names": [
+    {
+     "text": "Medang Kamulan",
+     "lang": "en",
+     "source": "src:graaf-pigeaud"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "tradition",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q6805133"
+   },
+   "sources": [
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 13 (PDF 23)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Status `tradition`: Pigeaud dan De Graaf menyebutnya kerajaan Jawa asli yang bersifat mitos, di antara dua deretan bukit kapur Jawa Timur. Bukan Mataram Kuno, yang juga dihubungkan dengan nama Medang.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:banten-girang",
+   "level": 1,
+   "name": "Banten Girang",
+   "names": [
+    {
+     "text": "Banten Girang Kingdom",
+     "lang": "en",
+     "source": "src:wibowo-banten"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1526,
+    "latest": 1527,
+    "precision": "range",
+    "source": "src:wibowo-banten",
+    "note": "Wibowo (hlm. 108): menurut sumber Portugis, jatuh ke tangan orang Islam pada akhir 1526 atau awal 1527."
+   },
+   "external_ids": {
+    "wikidata": "Q56228975"
+   },
+   "sources": [
+    {
+     "id": "src:wibowo-banten",
+     "citation": "Tubagus Umar Syarif Hadi Wibowo, \"Cosmopolitanism of the Sultanate of Banten: An Overview of Settlement and Social Structure of the 15th Century\", Indonesian Historical Studies 5(2), 2021, hlm. 105-114, doi:10.14710/ihis.v5i2.11242.",
+     "url": "https://ejournal2.undip.ac.id/index.php/ihis/article/download/11242/7050",
+     "locator": "Hlm. 107-110 (PDF 3-6)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Kerajaan bercorak Hindu di pedalaman Banten, bawahan Pakuan Pajajaran (hlm. 109). Sesudah direbut, pusat pemerintahan pindah ke pesisir dan menjadi Kesultanan Banten.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:talaga",
+   "level": 1,
+   "name": "Talaga",
+   "names": [
+    {
+     "text": "Kerajaan Talaga",
+     "lang": "id",
+     "source": "src:lubis-galuh"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q19746032"
+   },
+   "sources": [
+    {
+     "id": "src:lubis-galuh",
+     "citation": "Nina Herlina Lubis dkk., \"Rekonstruksi Kerajaan Galuh Abad VIII-XV\", Paramita 26(1), 2016, hlm. 9-22.",
+     "url": "https://web.archive.org/web/2023id_/https://journal.unnes.ac.id/nju/index.php/paramita/article/download/5142/4174",
+     "locator": "Hlm. 15 (PDF 7)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "type"
+     ]
+    },
+    {
+     "id": "src:erwantoro-cirebon",
+     "citation": "Heru Erwantoro, \"Sejarah Singkat Kerajaan Cirebon\", Patanjala 4(1), 2012, hlm. 170-183.",
+     "url": "https://web.archive.org/web/2024id_/http://ejurnalpatanjala.kemdikbud.go.id/patanjala/index.php/patanjala/article/download/130/83",
+     "locator": "Hlm. 173 (PDF 4)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    },
+    {
+     "id": "src:hernawan-cirebon",
+     "citation": "Wawan Hernawan, \"Cirebon Kraton in the Flow of History (1452-1809 AD.)\", Jurnal Lektur Keagamaan 21(1), 2023, hlm. 289-324, doi:10.31291/jlka.v21.i1.1122.",
+     "url": "https://web.archive.org/web/2024id_/https://jlka.kemenag.go.id/index.php/lektur/article/download/1122/501",
+     "locator": "Hlm. 302 (PDF 14)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Kerajaan bawahan Sunda yang beragama Buddha (Lubis dkk.). Islam masuk pada 1530, dan Cirebon mengalahkannya dalam pertempuran yang tidak diberi tahun; akhirnya dikosongkan.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:rajagaluh",
+   "level": 1,
+   "name": "Rajagaluh",
+   "names": [
+    {
+     "text": "Rajagaluh",
+     "lang": "en",
+     "source": "src:hernawan-cirebon"
+    },
+    {
+     "text": "Rajagaluh",
+     "lang": "id",
+     "source": "src:erwantoro-cirebon"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q56229000"
+   },
+   "sources": [
+    {
+     "id": "src:hernawan-cirebon",
+     "citation": "Wawan Hernawan, \"Cirebon Kraton in the Flow of History (1452-1809 AD.)\", Jurnal Lektur Keagamaan 21(1), 2023, hlm. 289-324, doi:10.31291/jlka.v21.i1.1122.",
+     "url": "https://web.archive.org/web/2024id_/https://jlka.kemenag.go.id/index.php/lektur/article/download/1122/501",
+     "locator": "Hlm. 297 (PDF 9)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:erwantoro-cirebon",
+     "citation": "Heru Erwantoro, \"Sejarah Singkat Kerajaan Cirebon\", Patanjala 4(1), 2012, hlm. 170-183.",
+     "url": "https://web.archive.org/web/2024id_/http://ejurnalpatanjala.kemdikbud.go.id/patanjala/index.php/patanjala/article/download/130/83",
+     "locator": "Hlm. 173 (PDF 4)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Di Majalengka sekarang; kerajaan bawahan Galuh yang mengawasi Palimanan dan Cirebon. Dikalahkan Cirebon pada masa Sunan Gunung Jati, tanpa tahun. Status `limited` karena kedua sumber hanya menyebutnya sepintas dan bersandar pada babad Cirebon.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:saunggalah",
+   "level": 1,
+   "name": "Saunggalah",
+   "names": [
+    {
+     "text": "Kerajaan Saunggalah",
+     "lang": "id",
+     "source": "src:herlina-sunda"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q56393981"
+   },
+   "sources": [
+    {
+     "id": "src:herlina-sunda",
+     "citation": "Nina Herlina, \"Rekonstruksi Sejarah Kerajaan Sunda\", Kabuyutan 3(3), 2024, hlm. 167-171.",
+     "url": "https://ejournal.lintasbudayanusantara.net/index.php/kabuyutan/article/download/276/207",
+     "locator": "Hlm. 167-168",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Di Kuningan sekarang. Herlina menulis kerajaan ini sudah ada menjelang berakhirnya Tarumanagara, dan Darmasiksa pernah menjadi raja di sana sebelum pindah ke Pakuan. Status `limited` karena hanya satu sumber yang menyebutnya, berdasarkan naskah.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:galunggung",
+   "level": 1,
+   "name": "Galunggung",
+   "names": [
+    {
+     "text": "Galunggung",
+     "lang": "en",
+     "source": "src:gunawan-sunda"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": "Gunawan menyimpulkan bahwa daerah seperti ini punya penguasa bawahan (prebu), tetua, dan pertapa sendiri.",
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q25463226"
+   },
+   "sources": [
+    {
+     "id": "src:gunawan-sunda",
+     "citation": "Aditia Gunawan, Sundanese Religion in the 15th Century, disertasi, HAL tel-05335766, 2025.",
+     "url": "https://hal.science/tel-05335766v1/document",
+     "locator": "Hlm. 638 (PDF 675)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Fragmen Carita Parahyangan mencatat Galunggung mengirim upeti ke Pakuan. Status `limited` karena hanya dikenal dari naskah itu sebagai daerah bawahan Kerajaan Sunda.",
+   "audited": "2026-12-26"
   }
  ]
 }
