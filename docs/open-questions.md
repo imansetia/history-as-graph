@@ -46,3 +46,4 @@
 - ~~Q-24 Benih baru Maluku–Papua dan pemisahan `seed:aru`.~~ **Terjawab (pemilik, 26 Des 2026): D-24.**
 - ~~Q-25 Lima benih baru Aceh.~~ **Terjawab (pemilik, 26 Des 2026): D-25.**
 - ~~Q-26 14 benih baru Sumatra.~~ **Terjawab (pemilik, 26 Des 2026): D-26.**
+- Q-27 Tiga benih baru Jawa (daftar di `docs/triage/jawa.md`): Kanoman (Cirebon), Jipang, dan Saunggalah (Kuningan). Usul eksekutor: tambahkan. Tidak menghambat.

@@ -1792,10 +1792,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q402580",
+   "status_reason": "kerajaan yang sama: Medang adalah nama tempat dalam rumusan prasasti Mataram Kuno (Griffiths dkk., hlm. 175-176)",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:misool",
@@ -4031,10 +4031,10 @@
     110.634,
     -6.88361
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:demak",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q49326",
@@ -4788,10 +4788,10 @@
     110.36444444444444,
     -7.801388888888889
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:mataram-islam",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q402580",
@@ -4848,10 +4848,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:mataram-kuno",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q422065",
@@ -5163,10 +5163,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:banten",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q746628",
@@ -5262,10 +5262,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:kadiri",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q825501",
@@ -5840,10 +5840,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sunda",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q1479726",
@@ -6169,10 +6169,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:mangkunegaran",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q1995514",
@@ -6390,10 +6390,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:singhasari",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q2077648",
@@ -6437,10 +6437,10 @@
     108.5575,
     -6.707222222222223
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:cirebon",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q2114397",
@@ -6485,10 +6485,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:yogyakarta",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q2122499",
@@ -6528,10 +6528,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:surakarta",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q2247225",
@@ -6595,10 +6595,10 @@
     106.9,
     -6.333333333333333
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:tarumanagara",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q2300884",
@@ -6755,10 +6755,10 @@
     110.78555556,
     -7.57416667
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:pajang",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q2554365",
@@ -7310,10 +7310,10 @@
     110.37680272686126,
     -7.8008076625068385
    ],
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:pakualaman",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q3177676",
@@ -7329,14 +7329,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q1469742",
+   "status_reason": "Pakuan Pajajaran adalah ibu kota Kerajaan Sunda (Herlina, hlm. 167-170)",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q3177715",
@@ -8135,10 +8135,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:galuh",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q5769444",
@@ -8661,7 +8661,7 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": {
     "earliest": 1680,
     "latest": 1680,
@@ -8673,10 +8673,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity: Keraton Kartasura adalah istana; kerajaannya Mataram (wd:Q402145)",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q11299497",
@@ -9343,10 +9343,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:kahuripan",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q12491035",
@@ -10320,10 +10320,10 @@
     "via": "wikidata"
    },
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:janggala",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q13408078",
@@ -11427,10 +11427,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q49322",
+   "status_reason": "nama dan tempat sama: Kesultanan Demak; Wikidata punya dua item",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q20581170",
@@ -13484,10 +13484,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q1469742",
+   "status_reason": "nama sama: Kerajaan Sunda; Wikidata punya dua item",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q65923803",
@@ -14611,14 +14611,14 @@
     "wikidata:class"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q402145",
+   "status_reason": "Kartasura adalah ibu kota Mataram pada 1680-1745 (Carey, hlm. 105)",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q121535142",

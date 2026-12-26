@@ -4,23 +4,23 @@ Dihasilkan oleh `python -m hag.registry.coverage`; jangan diedit tangan. Data me
 
 **Sel menghitung kemungkinan keberadaan. Satu polity bisa muncul di banyak abad, jadi sel tidak boleh dijumlahkan.**
 
-- Entri terverifikasi: 242, termasuk 169 tanpa rentang tanggal lengkap.
-- Kandidat belum diputuskan: 147, termasuk 104 tanpa rentang tanggal lengkap.
+- Entri terverifikasi: 259, termasuk 173 tanpa rentang tanggal lengkap.
+- Kandidat belum diputuskan: 124, termasuk 98 tanpa rentang tanggal lengkap.
 
 ## Status kandidat
 | Status | Jumlah |
 | --- | --- |
-| `unreviewed` | 147 |
-| `promoted` | 242 |
-| `duplicate` | 25 |
-| `rejected` | 49 |
+| `unreviewed` | 124 |
+| `promoted` | 259 |
+| `duplicate` | 30 |
+| `rejected` | 50 |
 | `reference` | 5 |
 
 ## Tingkat kedalaman
 | Tingkat | Jumlah |
 | --- | --- |
-| 0 (kandidat belum diputuskan) | 147 |
-| 1 | 242 |
+| 0 (kandidat belum diputuskan) | 124 |
+| 1 | 259 |
 
 ## Matriks wilayah × abad
 Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bukan bukti tidak ada.
@@ -28,13 +28,13 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 | Wilayah | <4 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | tanpa tanggal |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | sumatra | · | · | · | 0 / 1 | 1 / 1 | 1 / 1 | 2 / 1 | 2 / 1 | 2 / 1 | 2 / 1 | 2 / 1 | 1 / 1 | 2 / 1 | 4 / 0 | 7 / 0 | 9 / 0 | 10 / 0 | 9 / 0 | 29 / 21 |
-| jawa | · | · | 0 / 1 | 0 / 1 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 6 | 0 / 4 | 1 / 4 | 1 / 2 | 1 / 4 | 1 / 6 | 0 / 3 | 0 / 5 | 0 / 4 | 0 / 3 | 0 / 4 |
+| jawa | · | · | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 2 / 0 | 2 / 0 | 4 / 0 | 2 / 0 | 3 / 0 | 7 / 0 | 3 / 0 | 5 / 0 | 5 / 0 | 4 / 0 | 4 / 0 |
 | bali-nusa-tenggara | · | · | · | · | · | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 2 / 0 | 2 / 0 | 1 / 0 | 1 / 0 | 6 / 0 | 6 / 0 | 6 / 0 | 4 / 0 | 44 / 8 |
 | kalimantan | · | · | · | · | · | · | · | · | · | · | 1 / 0 | 2 / 0 | 2 / 0 | 4 / 0 | 6 / 0 | 18 / 0 | 23 / 0 | 17 / 0 | 25 / 8 |
 | sulawesi | · | · | · | · | · | · | · | · | · | · | 2 / 0 | 7 / 0 | 9 / 0 | 16 / 0 | 17 / 0 | 20 / 0 | 22 / 0 | 19 / 0 | 57 / 9 |
 | maluku-papua | · | · | · | · | · | · | · | · | · | · | · | · | · | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 14 / 17 |
 | perbatasan | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 3 | 0 / 5 | 0 / 4 | 0 / 4 | 0 / 4 | 0 / 3 | 0 / 1 |
-| belum ditentukan | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 3 | 0 / 3 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 3 | 0 / 4 | 0 / 4 | 0 / 5 | 0 / 6 | 0 / 10 | 0 / 10 | 0 / 9 | 0 / 36 |
+| belum ditentukan | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 3 | 0 / 3 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 3 | 0 / 4 | 0 / 4 | 0 / 5 | 0 / 5 | 0 / 9 | 0 / 10 | 0 / 9 | 0 / 34 |
 
 ## Benih yang belum ditemukan di Wikidata atau Cliopatria
 - Amahai (`seed:amahai`, maluku-papua)
@@ -55,7 +55,6 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 - Lamatti (`seed:lamatti`, sulawesi)
 - Mandul (Tidung) (`seed:mandul-tidung`, kalimantan)
 - Manjuto (`seed:manjuto`, sumatra)
-- Medang (`seed:medang`, jawa)
 - Nenometa (Anas) (`seed:nenometa-anas`, bali-nusa-tenggara)
 - Nyalian (`seed:nyalian`, bali-nusa-tenggara)
 - Panai (Labuhanbilik) (`seed:panai-labuhanbilik`, sumatra)
@@ -107,12 +106,10 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 ## Benih dengan beberapa kandidat
 - Berau: Sultanate of Bulungan (`wd:Q3503548`), Kesultanan Berau (`wd:Q12491395`)
 - Binuang: Binuang Kingdom (`wd:Q121535142`), Binuang Kingdom (`wd:Q121535896`)
-- Demak: Sultanate of Demak (`wd:Q49322`), kerajaan demak (`wd:Q20581158`)
 - Jambi: Jambi Sultanate (`wd:Q1679856`), Melayu (`wd:Q3112053`)
 - Pahang: Pahang Sultanate (`wd:Q30592233`), Pahang Kingdom (`wd:Q48724193`)
 - Sambas: Sultanate of Sambas (`wd:Q3109927`), Kerajaan Sambas (`wd:Q12491052`)
 - Sriwijaya: Srivijaya (`wd:Q234197`), Zabag kingdom (`wd:Q8063424`)
-- Sunda: Sunda Kingdom (`wd:Q1469742`), Kerajaan Sunda (`wd:Q65343031`)
 
 ## Kandidat yang diklaim beberapa benih
 - Melayu: Jambi (`seed:jambi`), Melayu (`seed:melayu`)
@@ -124,16 +121,13 @@ Hanya usulan berdasarkan nama atau QID yang sama; penggabungan diputuskan manusi
 - batoe litjin: Kerajaan Batulicin (`wd:Q12491029`), Kerajaan Cantung (`wd:Q12491032`)
 - berau: Sultanate of Bulungan (`wd:Q3503548`), Kesultanan Berau (`wd:Q12491395`)
 - binuang: Binuang Kingdom (`wd:Q121535142`), Binuang Kingdom (`wd:Q121535896`)
-- demak: Sultanate of Demak (`wd:Q49322`), kerajaan demak (`wd:Q20581158`)
 - jambi: Jambi Sultanate (`wd:Q1679856`), Melayu (`wd:Q3112053`)
-- kartasura: Kartosuro (`wd:Q11240305`), Kasunanan Kartasura (`wd:Q120239797`)
 - kutai: Kutai (`wd:Q1794655`), Kutai Sultanate (`wd:Q12491399`)
 - malaya: Federation of Malaya (`wd:Q1479726`), Langkasuka (`wd:Q2320075`)
 - mataram: Mataram Sultanate (`wd:Q402145`), Mataram kingdom (`wd:Q402580`)
 - pahang: Pahang Sultanate (`wd:Q30592233`), Pahang Kingdom (`wd:Q48724193`)
 - sambas: Sultanate of Sambas (`wd:Q3109927`), Kerajaan Sambas (`wd:Q12491052`)
 - sriwijaya: Srivijaya (`wd:Q234197`), Zabag kingdom (`wd:Q8063424`)
-- sunda: Sunda Kingdom (`wd:Q1469742`), Kerajaan Sunda (`wd:Q65343031`)
 
 ## Item Cliopatria yang hanya bersinggungan
 Tidak menjadi kandidat; diputuskan manusia bila perlu.
