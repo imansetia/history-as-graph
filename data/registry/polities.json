@@ -17988,7 +17988,7 @@
     "start",
     "end"
    ],
-   "notes": "Dikenal dari prasasti Dinoyo (760) dan Candi Badut di Malang. Prasasti itu menyebut Dewasimha, putranya Gajayana, dan cucunya Anana. Usia prasasti bukan tahun berdiri, jadi kedua tanggalnya kosong.",
+   "notes": "Dikenal dari prasasti Dinoyo (760) dan Candi Badut di Malang. Prasasti itu menyebut Dewasimha, putranya Gajayana, dan Anana, cucu Gajayana. Usia prasasti bukan tahun berdiri, jadi kedua tanggalnya kosong.",
    "audited": "2026-12-26"
   },
   {
@@ -18008,13 +18008,7 @@
    "type": "kingdom",
    "type_notes": null,
    "evidence_status": "confirmed",
-   "start": {
-    "earliest": 1293,
-    "latest": 1300,
-    "precision": "range",
-    "source": "src:margana-blambangan",
-    "note": "Margana (hlm. 22): didirikan pada akhir abad ke-13, tidak lama sesudah Majapahit (1293), menurut banyak sejarawan. Ia mengingatkan bahwa keterangan masa awalnya hanya berasal dari tradisi setempat."
-   },
+   "start": null,
    "end": {
     "earliest": 1768,
     "latest": 1768,
@@ -18030,14 +18024,13 @@
      "id": "src:margana-blambangan",
      "citation": "Sri Margana, Java's Last Frontier: The Struggle for Hegemony of Blambangan, c. 1763-1813, disertasi, Universiteit Leiden, 2007, bab 1 dan 3.",
      "url": "https://hdl.handle.net/1887/12547",
-     "locator": "Hlm. 19, 22, dan 51 (berkas bab 1); 80, 94, dan 113 (berkas bab 3)",
+     "locator": "Hlm. 17, 19, 22, 29, dan 51 (berkas bab 1); 80, 94, dan 113 (berkas bab 3)",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
       "name",
       "region",
       "type",
-      "start",
       "end"
      ]
     },
@@ -18055,8 +18048,10 @@
      ]
     }
    ],
-   "gaps": [],
-   "notes": "Kerajaan Hindu terakhir di Jawa. Beberapa kali tunduk kepada tetangganya tanpa bubar: Pasuruan sekitar 1600, Mataram pada 1639 (Pigeaud dan De Graaf, hlm. 18-19), lalu Buleleng dan Mengwi (1697-1764). Nama ini tercatat dalam Nagarakertagama (1365).",
+   "gaps": [
+    "start"
+   ],
+   "notes": "Kerajaan Hindu terakhir di Jawa. Beberapa kali tunduk kepada tetangganya tanpa bubar: Pasuruan sekitar 1600, Mataram pada 1639 (Pigeaud dan De Graaf, hlm. 18-19), lalu Buleleng dan Mengwi (1697-1764). Nama ini tercatat dalam Nagarakertagama (1365). Tahun berdirinya dikosongkan. Margana (hlm. 22) menulis bahwa menurut banyak sejarawan kerajaan ini berdiri pada akhir abad ke-13, tidak lama sesudah Majapahit (1293), tetapi keterangannya hanya berasal dari tradisi setempat yang bercampur mitos.",
    "audited": "2026-12-26"
   },
   {
@@ -18074,7 +18069,7 @@
    "other_regions": [],
    "scope": "core",
    "type": "principality",
-   "type_notes": "Pigeaud dan De Graaf menyebutnya 'state' yang dipimpin seorang penguasa ('ruler') di bawah kerajaan yang lebih besar.",
+   "type_notes": "Pigeaud dan De Graaf hanya memakai istilah umum 'state' dengan seorang penguasa ('ruler'); `principality` adalah pilihan kurator, jadi tipe ini tercatat di `gaps`.",
    "evidence_status": "limited",
    "start": null,
    "end": {
@@ -18098,12 +18093,12 @@
      "supports": [
       "name",
       "region",
-      "type",
       "end"
      ]
     }
    ],
    "gaps": [
+    "type",
     "start"
    ],
    "notes": "Di lereng tenggara Merapi. Status `limited` karena menurut Pigeaud dan De Graaf sejarahnya sebelum abad ke-16 hanya dikenal dari legenda, antara lain tentang Andaya Ningrat. Sultan Pajang disebut berasal dari keluarga ini.",
@@ -18129,7 +18124,7 @@
    "other_regions": [],
    "scope": "core",
    "type": "principality",
-   "type_notes": "Pigeaud dan De Graaf menyebutnya 'state' yang dipimpin seorang penguasa ('ruler') di bawah kerajaan yang lebih besar.",
+   "type_notes": "Putri dan Hudaidah menyebut 'Bupati Jipang' (hlm. 191) dan 'Adipati Jipang' (hlm. 193); Pigeaud dan De Graaf menulis 'state'.",
    "evidence_status": "confirmed",
    "start": null,
    "end": {
@@ -18153,7 +18148,6 @@
      "supports": [
       "name",
       "region",
-      "type",
       "end"
      ]
     },
@@ -18161,12 +18155,12 @@
      "id": "src:putri-demak",
      "citation": "Zuliani Putri dan Hudaidah, \"Sejarah Kesultanan Demak: Dari Raden Fatah Sampai Arya Penangsang\", Tamaddun: Jurnal Sejarah dan Kebudayaan Islam 9(1), 2021.",
      "url": "https://syekhnurjati.ac.id/jurnal/index.php/tamaddun/article/download/8082/pdf_28",
-     "locator": "Hlm. 191, 193, dan 194",
+     "locator": "Hlm. 191, 193, dan 194 (PDF 7, 9, dan 10)",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
       "name",
-      "end"
+      "type"
      ]
     },
     {
@@ -18206,8 +18200,8 @@
    "region": "jawa",
    "other_regions": [],
    "scope": "core",
-   "type": "principality",
-   "type_notes": "Pigeaud dan De Graaf menyebutnya 'state' yang dipimpin seorang penguasa ('ruler') di bawah kerajaan yang lebih besar.",
+   "type": "port-polity",
+   "type_notes": "Pigeaud dan De Graaf menyebut Jepara sebagai negeri kota pelabuhan ('smaller states', 'seaport towns') yang merdeka sampai 1599, dipimpin pangeran dan ratu Kalinyamat.",
    "evidence_status": "confirmed",
    "start": null,
    "end": {
@@ -18257,7 +18251,7 @@
    "other_regions": [],
    "scope": "core",
    "type": "principality",
-   "type_notes": "Pigeaud dan De Graaf menyebutnya 'state' yang dipimpin seorang penguasa ('ruler') di bawah kerajaan yang lebih besar.",
+   "type_notes": "Pigeaud dan De Graaf hanya memakai istilah umum 'state' dengan seorang penguasa ('ruler'); `principality` adalah pilihan kurator, jadi tipe ini tercatat di `gaps`.",
    "evidence_status": "confirmed",
    "start": null,
    "end": {
@@ -18281,12 +18275,12 @@
      "supports": [
       "name",
       "region",
-      "type",
       "end"
      ]
     }
    ],
    "gaps": [
+    "type",
     "start"
    ],
    "notes": "Diserahkan raja Pajang kepada Ki Panjawi sesudah Demak pecah pada pertengahan abad ke-16; penerusnya bergelar Pragola. Pati sudah disebut sebelum itu sebagai saingan Demak, jadi tahun berdirinya dikosongkan.",
@@ -18319,7 +18313,7 @@
      "id": "src:graaf-pigeaud",
      "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
      "url": "https://library.oapen.org/handle/20.500.12657/32288",
-     "locator": "Hlm. 14-15 dan 45-46 (PDF 24-25 dan 55-56)",
+     "locator": "Hlm. 14-15, 45-46, dan 94 (PDF 24-25, 55-56, dan 104)",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -18619,7 +18613,7 @@
      "id": "src:lasmiyati-kanoman",
      "citation": "Lasmiyati, \"Keraton Kanoman di Cirebon (Sejarah dan Perkembangannya)\", Patanjala 5(1), 2013, hlm. 131-147.",
      "url": "https://web.archive.org/web/2023id_/http://ejurnalpatanjala.kemdikbud.go.id/patanjala/index.php/patanjala/article/download/184/135",
-     "locator": "Hlm. 131 dan 134-135",
+     "locator": "Hlm. 131 dan 134-136 (PDF 1 dan 4-6)",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -18652,7 +18646,7 @@
     }
    ],
    "gaps": [],
-   "notes": "Pecahan Kesultanan Cirebon. Keratonnya tetap ada dengan tunjangan pemerintah kolonial sampai 1942 (Pigeaud dan De Graaf, hlm. 12).",
+   "notes": "Pecahan Kesultanan Cirebon. Keratonnya tetap ada dengan tunjangan pemerintah kolonial sampai 1942 (Pigeaud dan De Graaf, hlm. 12). Daftar sultannya tetap berlanjut sesudah 1809 (Lasmiyati, hlm. 136).",
    "audited": "2026-12-26"
   },
   {
@@ -18678,13 +18672,7 @@
    "type_notes": "Dipimpin seorang panembahan, bukan sultan, saat Cirebon dibagi.",
    "evidence_status": "confirmed",
    "start": null,
-   "end": {
-    "earliest": 1809,
-    "latest": 1809,
-    "precision": "year",
-    "source": "src:hernawan-cirebon",
-    "note": "Hernawan (hlm. 313) dan Erwantoro (hlm. 181): Daendels menghapus kekuasaan para sultan Cirebon pada 1809."
-   },
+   "end": null,
    "external_ids": {
     "wikidata": "Q20426557"
    },
@@ -18699,8 +18687,7 @@
      "supports": [
       "name",
       "region",
-      "type",
-      "end"
+      "type"
      ]
     },
     {
@@ -18726,12 +18713,35 @@
       "region",
       "type"
      ]
+    },
+    {
+     "id": "src:erwantoro-cirebon",
+     "citation": "Heru Erwantoro, \"Sejarah Singkat Kerajaan Cirebon\", Patanjala 4(1), 2012, hlm. 170-183.",
+     "url": "https://web.archive.org/web/2024id_/http://ejurnalpatanjala.kemdikbud.go.id/patanjala/index.php/patanjala/article/download/130/83",
+     "locator": "Hlm. 179-181 (PDF 10-12)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "region"
+     ]
+    },
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 12 (PDF 22)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "region"
+     ]
     }
    ],
    "gaps": [
-    "start"
+    "start",
+    "end"
    ],
-   "notes": "Awalnya kosong karena sumbernya berbeda. Dwicahyo menyebut Panembahan Kacirebonan sebagai penguasa ketiga saat Cirebon dibagi, dan Hernawan menulis rumahnya kelak dikenal sebagai Keraton Kacirebonan. Tendi dkk. menulis Kacarbonan baru lahir dari pembagian Kasepuhan. Erwantoro (hlm. 179) menulis panembahan pertama tidak punya wilayah kekuasaan formal. Keraton-keraton Cirebon tetap ada dengan tunjangan pemerintah kolonial sampai 1942 (Pigeaud dan De Graaf, hlm. 12).",
+   "notes": "Awalnya kosong karena sumbernya berbeda. Dwicahyo menyebut Panembahan Kacirebonan sebagai penguasa ketiga saat Cirebon dibagi, dan Hernawan menulis rumahnya kelak dikenal sebagai Keraton Kacirebonan. Tendi dkk. menulis Kacarbonan baru lahir dari pembagian Kasepuhan. Erwantoro (hlm. 179) menulis panembahan pertama tidak punya wilayah kekuasaan formal. Keraton-keraton Cirebon tetap ada dengan tunjangan pemerintah kolonial sampai 1942 (Pigeaud dan De Graaf, hlm. 12). Akhirnya juga kosong karena sumbernya berbeda: Erwantoro (hlm. 180) menulis garis Panembahan Cirebon habis pada 1773 tanpa putra dan peninggalannya dibagi antara Sultan Sepuh dan Sultan Anom, sedangkan penghapusan kekuasaan para sultan Cirebon oleh Daendels pada 1809 (hlm. 181; Hernawan, hlm. 313) tidak menyebut Kacirebonan secara khusus.",
    "audited": "2026-12-26"
   },
   {
@@ -18756,7 +18766,7 @@
     "latest": 1580,
     "precision": "year",
     "source": "src:mahzuni-jatigede",
-    "note": "Mahzuni (hlm. 548 dan 556): zaman kerajaan ini 1580-1620, sesudah Kerajaan Sunda runtuh."
+    "note": "Mahzuni (hlm. 548 dan 556): zaman kerajaan ini 1580-1620, sesudah Kerajaan Sunda runtuh. Ini awal masanya sebagai kerajaan merdeka menurut pembagian zaman Mahzuni; Lasmiyati (hlm. 385) merunut garis penguasanya lebih awal, sejak Prabu Tajimalela."
    },
    "end": {
     "earliest": 1620,
@@ -18788,7 +18798,7 @@
      "id": "src:lasmiyati-ukur",
      "citation": "Lasmiyati, \"Dipati Ukur dan Jejak Peninggalannya di Kecamatan Ciparay Kabupaten Bandung (1627-1633)\", Patanjala 8(3), 2016, hlm. 381-396.",
      "url": "https://web.archive.org/web/2023id_/http://ejurnalpatanjala.kemdikbud.go.id/patanjala/index.php/patanjala/article/download/15/6",
-     "locator": "Hlm. 386 (PDF 6)",
+     "locator": "Hlm. 385-386 (PDF 5-6)",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -18830,7 +18840,7 @@
      "id": "src:mahzuni-jatigede",
      "citation": "Dade Mahzuni, \"Makna Sejarah dan Budaya dalam Situs Jatigede Sumedang\", Patanjala 3(3), 2011, hlm. 547-564.",
      "url": "https://web.archive.org/web/2023id_/http://ejurnalpatanjala.kemdikbud.go.id/patanjala/index.php/patanjala/article/download/268/214",
-     "locator": "Hlm. 547, 553, dan 555 (PDF 1, 7, dan 9)",
+     "locator": "Hlm. 547, 553, 555, dan 556 (PDF 1, 7, 9, dan 10)",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -18918,7 +18928,7 @@
      "id": "src:maulana-salakanagara",
      "citation": "Wildhan Ichzha Maulana, \"Polemik Salakanagara: Meninjau Kebenaran Bukti Historis Salakanagara dalam Pentas Sejarah Kuno di Indonesia\", Diakronika 23(1), 2023, doi:10.24036/diakronika/vol23-iss1/334.",
      "url": "http://diakronika.ppj.unp.ac.id/index.php/diakronika/article/download/334/115",
-     "locator": "Abstrak dan bagian pembahasan (PDF 1, 4, dan 10)",
+     "locator": "Hlm. 88, 91, dan 97 (PDF 1, 4, dan 10)",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -19093,7 +19103,7 @@
     "start",
     "end"
    ],
-   "notes": "Kerajaan bawahan Sunda yang beragama Buddha (Lubis dkk.). Islam masuk pada 1530, dan Cirebon mengalahkannya dalam pertempuran yang tidak diberi tahun; akhirnya dikosongkan.",
+   "notes": "Kerajaan bawahan Sunda yang beragama Buddha (Lubis dkk.). Islam masuk pada 1530, dan Cirebon pernah berperang dengannya tanpa disebut tahun maupun hasilnya; akhirnya dikosongkan.",
    "audited": "2026-12-26"
   },
   {
@@ -19154,7 +19164,7 @@
     "start",
     "end"
    ],
-   "notes": "Di Majalengka sekarang; kerajaan bawahan Galuh yang mengawasi Palimanan dan Cirebon. Dikalahkan Cirebon pada masa Sunan Gunung Jati, tanpa tahun. Status `limited` karena kedua sumber hanya menyebutnya sepintas dan bersandar pada babad Cirebon.",
+   "notes": "Di Majalengka sekarang; kerajaan bawahan Galuh yang mengawasi Palimanan dan Cirebon. Berperang dengan Cirebon pada masa Sunan Gunung Jati; tahun dan hasilnya tidak disebut di halaman itu. Status `limited` karena kedua sumber hanya menyebutnya sepintas dan bersandar pada babad Cirebon.",
    "audited": "2026-12-26"
   },
   {

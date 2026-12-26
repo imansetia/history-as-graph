@@ -9,24 +9,24 @@ Tanggal: 2026-12-26. Lingkup: kandidat tanpa wilayah yang terletak di Jawa dan t
 | Ditolak | 1 |
 | Belum cukup sumber | 12 |
 
-4 dari 23 entri punya rentang tanggal lengkap; 6 berstatus `limited`, 3 `tradition`, dan 1 `conjecture`.
+3 dari 23 entri punya rentang tanggal lengkap; 6 berstatus `limited`, 3 `tradition`, dan 1 `conjecture`.
 
 ## Naik ke Tingkat 1
 | Polity | Tipe | Mulai | Akhir | Status bukti | Sumber |
 |---|---|---|---|---|---|
 | Kalingga (Heling) (`pol:kalingga`) | `kingdom` | – | – | `limited` | wuryandari |
 | Kanjuruhan (`pol:kanjuruhan`) | `kingdom` | – | – | `confirmed` | imandiharja |
-| Blambangan (`pol:blambangan`) | `kingdom` | 1293–1300 | 1768 | `confirmed` | margana-blambangan, graaf-pigeaud |
+| Blambangan (`pol:blambangan`) | `kingdom` | – | 1768 | `confirmed` | margana-blambangan, graaf-pigeaud |
 | Pengging (`pol:pengging`) | `principality` | – | 1501–1550 | `limited` | graaf-pigeaud |
 | Jipang (`pol:jipang`) | `principality` | – | 1549–1558 | `confirmed` | graaf-pigeaud, putri-demak, fahmi-pajang |
-| Kalinyamat (Jepara) (`pol:kalinyamat`) | `principality` | – | 1599 | `confirmed` | graaf-pigeaud |
+| Kalinyamat (Jepara) (`pol:kalinyamat`) | `port-polity` | – | 1599 | `confirmed` | graaf-pigeaud |
 | Kadipaten Pati (`pol:pati`) | `principality` | – | 1627 | `confirmed` | graaf-pigeaud |
 | Giri (`pol:giri`) | `other` | – | – | `confirmed` | graaf-pigeaud |
 | Surabaya (`pol:surabaya`) | `kingdom` | – | 1625 | `confirmed` | graaf-pigeaud |
 | Kadipaten Ponorogo (`pol:ponorogo`) | `principality` | – | – | `limited` | sofiana-ponorogo, graaf-pigeaud |
 | Kesultanan Kasepuhan (`pol:kasepuhan`) | `sultanate` | 1677 | 1809 | `confirmed` | erwantoro-cirebon, hernawan-cirebon, tendi-jaksa, graaf-pigeaud |
 | Kesultanan Kanoman (`pol:kanoman`) | `sultanate` | 1677 | 1809 | `confirmed` | erwantoro-cirebon, hernawan-cirebon, lasmiyati-kanoman, tendi-jaksa, graaf-pigeaud |
-| Kacirebonan (`pol:kacirebonan`) | `principality` | – | 1809 | `confirmed` | hernawan-cirebon, tendi-jaksa, dwicahyo-cirebon |
+| Kacirebonan (`pol:kacirebonan`) | `principality` | – | – | `confirmed` | hernawan-cirebon, tendi-jaksa, dwicahyo-cirebon, erwantoro-cirebon, graaf-pigeaud |
 | Sumedang Larang (`pol:sumedang-larang`) | `kingdom` | 1580 | 1620 | `confirmed` | mahzuni-jatigede, lasmiyati-ukur |
 | Tembong Agung (`pol:tembong-agung`) | `kingdom` | – | – | `tradition` | mahzuni-jatigede |
 | Panjalu (Ciamis) (`pol:panjalu-ciamis`) | `kingdom` | – | – | `tradition` | tendi-panjalu |
@@ -39,6 +39,8 @@ Tanggal: 2026-12-26. Lingkup: kandidat tanpa wilayah yang terletak di Jawa dan t
 | Galunggung (`pol:galunggung`) | `principality` | – | – | `limited` | gunawan-sunda |
 
 `–` berarti belum bersumber dan tercatat di `gaps`. Sitasi lengkap ada di `data/registry/polities.json`.
+
+Tabel ini sudah memuat perbaikan audit R2-13 (26 Des 2026).
 
 ## Keputusan lain
 | Kandidat | Keputusan | Alasan |
@@ -65,11 +67,10 @@ Tanggal: 2026-12-26. Lingkup: kandidat tanpa wilayah yang terletak di Jawa dan t
 ## Pilihan yang perlu diperiksa auditor
 - **Kerajaan dari tradisi tetap naik**, dengan status bukti yang menyatakannya: Tembong Agung, Panjalu, dan Medang Kamulan `tradition`; Salakanagara `conjecture`.
 - **Akhir karena penaklukan Mataram** dipakai untuk Jepara (1599), Surabaya (1625), dan Pati (1627), karena Pigeaud dan De Graaf menyatakan kemerdekaannya berakhir atau keluarganya lenyap. Giri tidak, karena penguasanya kembali sebagai bawahan.
-- **Akhir 1809 untuk tiga keraton Cirebon** adalah penghapusan kekuasaan para sultan oleh Daendels, walaupun keratonnya tetap ada.
-- **Awal Blambangan** (1293-1300) dinyatakan Margana, tetapi ia sendiri mengingatkan bahwa keterangannya berasal dari tradisi.
+- **Akhir 1809 untuk Kasepuhan dan Kanoman** adalah penghapusan kekuasaan para sultan oleh Daendels, walaupun keratonnya tetap ada.
 
-## Usulan benih baru
-Disebut sumber yang dibaca, tetapi belum ada di registri. **Belum ditambahkan; menunggu pemilik (Q-28).** Madura belum punya satu benih pun.
+## Benih baru
+Disebut sumber yang dibaca, tetapi belum ada di registri. **Ditambahkan ke antrean atas persetujuan pemilik (D-28).** Madura belum punya satu benih pun.
 
 | Usulan | Sumber |
 |---|---|
@@ -81,7 +82,7 @@ Disebut sumber yang dibaca, tetapi belum ada di registri. **Belum ditambahkan; m
 | Timbanganten (Bandung) | Lasmiyati, *Dipati Ukur*, hlm. 385 |
 
 ## Cara membaca sumber
-- **PDF yang diurai per halaman (D-17).** Selisih halaman cetak terhadap halaman PDF: Pigeaud dan De Graaf (-10), Margana bab 1 (+15) dan bab 3 (+77), Imandiharja dan Arifyanto (+52), Mahzuni (+546), Lasmiyati *Dipati Ukur* (+380) dan *Kanoman* (+130), Tendi *Panjalu* (+22), Tendi dkk. (+116), Sofiana (+20), Erwantoro (+169), Hernawan (+288), Wibowo (+104), dan Gunawan (-37).
+- **PDF yang diurai per halaman (D-17).** Selisih halaman cetak terhadap halaman PDF: Pigeaud dan De Graaf (-10), Margana bab 1 (+15) dan bab 3 (+77), Imandiharja dan Arifyanto (+52), Mahzuni (+546), Lasmiyati *Dipati Ukur* (+380) dan *Kanoman* (+130), Tendi *Panjalu* (+22), Maulana (+87), Tendi dkk. (+116), Sofiana (+20), Erwantoro (+169), Hernawan (+288), Wibowo (+104), dan Gunawan (-37).
 - Teks Pigeaud dan De Graaf adalah hasil pindaian. Buku ini ringkasan bahasa Inggris dari delapan karya De Graaf, yang ikut ditulis Pigeaud.
 - **PDF yang dibaca lewat pengurai daring:** Wuryandari, karena berkasnya menolak unduhan langsung. Penunjuknya nama bagian.
 - **Salinan arsip web dari berkas resmi:** artikel Patanjala, Naditira Widya, dan Jurnal Lektur Keagamaan.

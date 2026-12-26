@@ -667,6 +667,35 @@
    "reviewed": "2026-12-26"
   },
   {
+   "id": "seed:gresik",
+   "names": [
+    {
+     "text": "Gresik",
+     "lang": "id"
+    },
+    {
+     "text": "Kadipaten Gresik",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:gresik"
+   ],
+   "region_guess": "jawa",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:haitimuk",
    "names": [
     {
@@ -1265,6 +1294,35 @@
    "reviewed": "2026-12-26"
   },
   {
+   "id": "seed:kudus",
+   "names": [
+    {
+     "text": "Kudus",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Kudus",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:kudus"
+   ],
+   "region_guess": "jawa",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:kulawi",
    "names": [
     {
@@ -1602,6 +1660,43 @@
    "reviewed": "2026-12-26"
   },
   {
+   "id": "seed:madura-barat",
+   "names": [
+    {
+     "text": "Madura Barat",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Arosbaya",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Bangkalan",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Madura",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:madura-barat"
+   ],
+   "region_guess": "jawa",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:majene",
    "names": [
     {
@@ -1650,6 +1745,35 @@
    "status_ref": "pol:makir",
    "status_reason": null,
    "reviewed": "2026-12-26"
+  },
+  {
+   "id": "seed:malang-lumajang",
+   "names": [
+    {
+     "text": "Malang-Lumajang",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Lumajang",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:malang-lumajang"
+   ],
+   "region_guess": "jawa",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "seed:malusetasi",
@@ -2097,6 +2221,35 @@
    "reviewed": "2026-12-25"
   },
   {
+   "id": "seed:pamekasan",
+   "names": [
+    {
+     "text": "Pamekasan",
+     "lang": "id"
+    },
+    {
+     "text": "Kadipaten Pamekasan",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:pamekasan"
+   ],
+   "region_guess": "jawa",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:panai-labuhanbilik",
    "names": [
     {
@@ -2117,6 +2270,35 @@
     "seed:panai-labuhanbilik"
    ],
    "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:panarukan",
+   "names": [
+    {
+     "text": "Panarukan",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Panarukan",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:panarukan"
+   ],
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
@@ -2149,6 +2331,35 @@
    "status_ref": "wd:Q11939974",
    "status_reason": "nama dan tempat sama: Pannai di Padang Lawas",
    "reviewed": "2026-12-26"
+  },
+  {
+   "id": "seed:pasuruan",
+   "names": [
+    {
+     "text": "Pasuruan",
+     "lang": "id"
+    },
+    {
+     "text": "Kadipaten Pasuruan",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:pasuruan"
+   ],
+   "region_guess": "jawa",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "seed:peureulak",
@@ -2943,6 +3154,39 @@
    "reviewed": null
   },
   {
+   "id": "seed:sumenep",
+   "names": [
+    {
+     "text": "Sumenep",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Sumenep",
+     "lang": "id"
+    },
+    {
+     "text": "Kadipaten Sumenep",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:sumenep"
+   ],
+   "region_guess": "jawa",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:sungai-lemau",
    "names": [
     {
@@ -3228,6 +3472,35 @@
    "reviewed": "2026-12-26"
   },
   {
+   "id": "seed:timbanganten",
+   "names": [
+    {
+     "text": "Timbanganten",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Timbanganten",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:timbanganten"
+   ],
+   "region_guess": "jawa",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:togean",
    "names": [
     {
@@ -3334,6 +3607,35 @@
    "status_ref": "wd:Q11953238",
    "status_reason": "benih dan item Wikidata untuk kerajaan yang sama",
    "reviewed": "2026-12-26"
+  },
+  {
+   "id": "seed:tuban",
+   "names": [
+    {
+     "text": "Tuban",
+     "lang": "id"
+    },
+    {
+     "text": "Kadipaten Tuban",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:tuban"
+   ],
+   "region_guess": "jawa",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "seed:ugar-fakfak",
@@ -3461,6 +3763,35 @@
    "status_ref": null,
    "status_reason": "nama dinasti, bukan polity; benihnya dihapus (D-14)",
    "reviewed": "2026-12-24"
+  },
+  {
+   "id": "seed:wengker",
+   "names": [
+    {
+     "text": "Wengker",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Wengker",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:wengker"
+   ],
+   "region_guess": "jawa",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "seed:wertuar",

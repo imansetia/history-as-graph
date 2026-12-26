@@ -27,3 +27,4 @@
 - **D-25 Benih Aceh (pemilik, 26 Des 2026).** Lima benih dari triase Sumatra putaran pertama ditambahkan: Daya, Peureulak, Tamiang, Linge, dan Trumon.
 - **D-26 Benih Sumatra putaran ketiga (pemilik, 26 Des 2026).** 14 benih dari triase Sumatra putaran kedua ditambahkan sebagai antrean; triasenya dikerjakan nanti. "Panai (Labuhanbilik)" diberi keterangan tempat supaya tidak tertukar dengan Pannai kuno.
 - **D-27 Benih Jawa (pemilik, 26 Des 2026).** Tiga benih dari triase Jawa putaran pertama ditambahkan: Kanoman, Jipang, dan Saunggalah.
+- **D-28 Benih Madura dan Jawa (pemilik, 26 Des 2026).** 11 benih dari triase Jawa putaran kedua ditambahkan: Madura Barat, Sumenep, Pamekasan, Tuban, Gresik, Kudus, Pasuruan, Panarukan, Malang-Lumajang, Wengker, dan Timbanganten. Madura dicatat di wilayah `jawa`.

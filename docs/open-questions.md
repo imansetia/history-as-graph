@@ -47,5 +47,6 @@
 - ~~Q-25 Lima benih baru Aceh.~~ **Terjawab (pemilik, 26 Des 2026): D-25.**
 - ~~Q-26 14 benih baru Sumatra.~~ **Terjawab (pemilik, 26 Des 2026): D-26.**
 - ~~Q-27 Tiga benih baru Jawa.~~ **Terjawab (pemilik, 26 Des 2026): D-27.**
-- Q-28 11 benih baru Jawa dan Madura (daftar di `docs/triage/jawa-2.md`): Madura Barat, Sumenep, Pamekasan, Tuban, Gresik, Kudus, Pasuruan, Panarukan,
-  Malang-Lumajang, Wengker, dan Timbanganten. Usul eksekutor: tambahkan. Tidak menghambat.
+- ~~Q-28 11 benih baru Jawa dan Madura.~~ **Terjawab (pemilik, 26 Des 2026): D-28.**
+- Q-29 (audit R2-13, S-05) Apakah kerajaan yang hanya dikenal dari mitos (Medang Kamulan) atau naskah yang diragukan (Salakanagara) tetap di Tingkat 1? Usul
+  eksekutor: ya, dengan status bukti `tradition`/`conjecture` dan tanggal kosong, supaya pembaca tahu kerajaan itu diperiksa dan mengapa diragukan. Tidak menghambat.
