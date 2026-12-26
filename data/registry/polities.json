@@ -278,11 +278,23 @@
       "type",
       "end"
      ]
+    },
+    {
+     "id": "src:uu69",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 69 Tahun 1958 tentang Pembentukan Daerah-Daerah Tingkat II dalam Wilayah Daerah-Daerah Tingkat I Bali, Nusa Tenggara Barat dan Nusa Tenggara Timur, diundangkan 14 Agustus 1958.",
+     "url": "https://www.peraturan.go.id/files/uu69-1958.pdf",
+     "locator": "Hlm. 2 (Pasal 1 ayat 1); kontrak politik: hlm. 12-13 (Pasal 13 ayat 2 dan Pasal 15)",
+     "accessed": "2026-12-26",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region"
+     ]
     }
    ],
    "gaps": [],
-   "notes": "Penerus istana Gelgel; hubungan kedua polity dikerjakan di Tingkat 2.",
-   "audited": "2026-12-24"
+   "notes": "Penerus istana Gelgel; hubungan kedua polity dikerjakan di Tingkat 2. Kemudian ada swapraja dengan nama yang sama. UU 69/1958 masih menyebut swaprajanya dan mengakhiri kontrak politiknya pada 14 Agustus 1958.",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:kutai-kertanegara",
@@ -701,7 +713,7 @@
      "id": "src:farram",
      "citation": "Steven Farram, The Dutch Conquest of Bali, tesis Honours, Northern Territory University (kini Charles Darwin University), 1997.",
      "url": "https://researchers.cdu.edu.au/files/35306545/Thesis_CDU_6198_Farram_S.pdf",
-     "locator": "Kalimat tentang sembilan kerajaan Bali (catatan kaki 229)",
+     "locator": "Hlm. 58, catatan kaki 229: daftar sembilan kerajaan Bali",
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
@@ -709,11 +721,23 @@
       "region",
       "type"
      ]
+    },
+    {
+     "id": "src:uu69",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 69 Tahun 1958 tentang Pembentukan Daerah-Daerah Tingkat II dalam Wilayah Daerah-Daerah Tingkat I Bali, Nusa Tenggara Barat dan Nusa Tenggara Timur, diundangkan 14 Agustus 1958.",
+     "url": "https://www.peraturan.go.id/files/uu69-1958.pdf",
+     "locator": "Hlm. 2 (Pasal 1 ayat 1); kontrak politik: hlm. 12-13 (Pasal 13 ayat 2 dan Pasal 15)",
+     "accessed": "2026-12-26",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region"
+     ]
     }
    ],
    "gaps": [],
-   "notes": null,
-   "audited": "2026-12-24"
+   "notes": "Kemudian ada swapraja dengan nama yang sama. UU 69/1958 masih menyebut swaprajanya dan mengakhiri kontrak politiknya pada 14 Agustus 1958.",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:mengwi",
@@ -760,9 +784,22 @@
      "id": "src:farram",
      "citation": "Steven Farram, The Dutch Conquest of Bali, tesis Honours, Northern Territory University (kini Charles Darwin University), 1997.",
      "url": "https://researchers.cdu.edu.au/files/35306545/Thesis_CDU_6198_Farram_S.pdf",
-     "locator": "Kalimat tentang sembilan kerajaan Bali (catatan kaki 229)",
+     "locator": "Hlm. 58, catatan kaki 229: daftar sembilan kerajaan Bali",
      "accessed": "2026-12-24",
      "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 81-82",
+     "accessed": "2026-12-26",
+     "kind": "reference",
      "supports": [
       "name",
       "region",
@@ -773,8 +810,8 @@
    "gaps": [
     "start"
    ],
-   "notes": null,
-   "audited": "2026-12-24"
+   "notes": "Tahun berdiri tidak diketahui. Taniputera: Agung Anom mengukuhkan diri sebagai raja (1690-1722); sumber VOC menyebutnya pada 1710.",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:karangasem",
@@ -814,7 +851,7 @@
      "id": "src:farram",
      "citation": "Steven Farram, The Dutch Conquest of Bali, tesis Honours, Northern Territory University (kini Charles Darwin University), 1997.",
      "url": "https://researchers.cdu.edu.au/files/35306545/Thesis_CDU_6198_Farram_S.pdf",
-     "locator": "Kalimat tentang sembilan kerajaan Bali (catatan kaki 229)",
+     "locator": "Hlm. 58, catatan kaki 229: daftar sembilan kerajaan Bali",
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
@@ -822,14 +859,39 @@
       "region",
       "type"
      ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 61 dan 67",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu69",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 69 Tahun 1958 tentang Pembentukan Daerah-Daerah Tingkat II dalam Wilayah Daerah-Daerah Tingkat I Bali, Nusa Tenggara Barat dan Nusa Tenggara Timur, diundangkan 14 Agustus 1958.",
+     "url": "https://www.peraturan.go.id/files/uu69-1958.pdf",
+     "locator": "Hlm. 2 (Pasal 1 ayat 1); kontrak politik: hlm. 12-13 (Pasal 13 ayat 2 dan Pasal 15)",
+     "accessed": "2026-12-26",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region"
+     ]
     }
    ],
    "gaps": [
     "start",
     "end"
    ],
-   "notes": "Hägerdal: menaklukkan Lombok sejak sekitar 1691; Selaparang direbut pada 1692.",
-   "audited": "2026-12-24"
+   "notes": "Hägerdal: menaklukkan Lombok sejak sekitar 1691; Selaparang direbut pada 1692. Tahun berdiri tidak diketahui; Taniputera mencatat penobatan I Gusti Anglurah Ketut Karang pada 1660 atau 1661, bukan raja pertama. Kedudukan rajanya dipulihkan Belanda pada 30 Juni 1938 sebagai swapraja. UU 69/1958 masih menyebut swaprajanya dan mengakhiri kontrak politiknya pada 14 Agustus 1958.",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:jembrana",
@@ -871,7 +933,7 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 55 dan 60",
+     "locator": "Hlm. 55, 58, dan 60",
      "accessed": "2026-12-26",
      "kind": "reference",
      "supports": [
@@ -879,13 +941,25 @@
       "region",
       "type"
      ]
+    },
+    {
+     "id": "src:uu69",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 69 Tahun 1958 tentang Pembentukan Daerah-Daerah Tingkat II dalam Wilayah Daerah-Daerah Tingkat I Bali, Nusa Tenggara Barat dan Nusa Tenggara Timur, diundangkan 14 Agustus 1958.",
+     "url": "https://www.peraturan.go.id/files/uu69-1958.pdf",
+     "locator": "Hlm. 2 (Pasal 1 ayat 1); kontrak politik: hlm. 12-13 (Pasal 13 ayat 2 dan Pasal 15)",
+     "accessed": "2026-12-26",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region"
+     ]
     }
    ],
    "gaps": [
     "start",
     "end"
    ],
-   "notes": "Dahulu bagian Mengwi, lalu melepaskan diri; raja pertamanya Gusti Agung Basangtamiang, tanpa tahun (Taniputera). Farram hanya menyebutnya dalam daftar sembilan kerajaan Bali.",
+   "notes": "Dahulu bagian Mengwi, lalu melepaskan diri; raja pertamanya Gusti Agung Basangtamiang, tanpa tahun (Taniputera). Farram hanya menyebutnya dalam daftar sembilan kerajaan Bali. Versi lain menyebut raja pertamanya Gusti Ngurah Agung Jembrana (1705-1755), tetapi itu berasal dari blog. Sempat diperintah langsung oleh Belanda; kedudukannya dipulihkan dengan raja terakhir, Anak Agung Bagus Negara (1929-1950). UU 69/1958 masih menyebut swaprajanya dan mengakhiri kontrak politiknya pada 14 Agustus 1958.",
    "audited": "2026-12-26"
   },
   {
@@ -1851,7 +1925,7 @@
     "latest": 1776,
     "precision": "year",
     "source": "src:taniputera",
-    "note": "Taniputera: didirikan Cokorda Made Sukawati pada 1776."
+    "note": "Taniputera: didirikan Cokorda Made Sukawati pada 1776. Babad mencatat Payangan sudah kalah pada 1670; belum pasti apakah kekuasaan yang lebih tua itu kerajaan yang sama, jadi 1670 tidak dipakai."
    },
    "end": {
     "earliest": 1843,
@@ -1894,7 +1968,7 @@
     }
    ],
    "gaps": [],
-   "notes": "Hägerdal: riwayatnya sedikit diketahui; pernah diperintah keluarga Pacung. Babad juga mencatat kekalahan pada 1670.",
+   "notes": "Hägerdal: riwayatnya sedikit diketahui; pernah diperintah keluarga Pacung.",
    "audited": "2026-12-26"
   },
   {
@@ -1919,14 +1993,14 @@
     "latest": 1705,
     "precision": "range",
     "source": "src:taniputera",
-    "note": "Taniputera: Karangasem menaklukkan Lombok pada 1691 lalu mendirikan Pagesangan dan Pagutan, pada masa tiga raja yang memerintah bersama 1680-1705."
+    "note": "Taniputera menempatkan penaklukan Lombok oleh Karangasem (1691) serta pendirian Pagesangan dan Pagutan pada masa tiga raja yang memerintah bersama, 1680-1705, tanpa tahun pendirian. Batas awal 1691 adalah tafsiran: pendirian dianggap sesudah penaklukan."
    },
    "end": {
     "earliest": 1836,
     "latest": 1836,
     "precision": "year",
     "source": "src:candrasangkala",
-    "note": "Silsilah Karangasem pada Hägerdal: raja-raja Pagesangan sampai 1836."
+    "note": "Silsilah Karangasem pada Hägerdal: raja-raja Pagesangan sampai 1836. Ini batas silsilah; nasib pemerintahannya sesudah itu belum bersumber."
    },
    "external_ids": {
     "wikidata": "Q56228993"
@@ -2018,13 +2092,38 @@
       "name",
       "end"
      ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 10 dan 15",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu69",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 69 Tahun 1958 tentang Pembentukan Daerah-Daerah Tingkat II dalam Wilayah Daerah-Daerah Tingkat I Bali, Nusa Tenggara Barat dan Nusa Tenggara Timur, diundangkan 14 Agustus 1958.",
+     "url": "https://www.peraturan.go.id/files/uu69-1958.pdf",
+     "locator": "Hlm. 2 (Pasal 1 ayat 1); kontrak politik: hlm. 12-13 (Pasal 13 ayat 2 dan Pasal 15)",
+     "accessed": "2026-12-26",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region"
+     ]
     }
    ],
    "gaps": [
     "start"
    ],
-   "notes": null,
-   "audited": "2026-12-24"
+   "notes": "Tahun berdiri tidak diketahui; Taniputera mengaitkan kemunculannya dengan berdirinya Puri Alang Badung dan Puri Pemecutan, tanpa tahun. Tahun 1906 adalah kekalahan kerajaannya. Kemudian ada Swapraja Badung, yang menurut Taniputera dihapus pada 1955. UU 69/1958 masih menyebut swaprajanya dan mengakhiri kontrak politiknya pada 14 Agustus 1958.",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:tabanan",
@@ -2077,13 +2176,38 @@
       "name",
       "end"
      ]
+    },
+    {
+     "id": "src:taniputera",
+     "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
+     "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
+     "locator": "Hlm. 104",
+     "accessed": "2026-12-26",
+     "kind": "reference",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    },
+    {
+     "id": "src:uu69",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 69 Tahun 1958 tentang Pembentukan Daerah-Daerah Tingkat II dalam Wilayah Daerah-Daerah Tingkat I Bali, Nusa Tenggara Barat dan Nusa Tenggara Timur, diundangkan 14 Agustus 1958.",
+     "url": "https://www.peraturan.go.id/files/uu69-1958.pdf",
+     "locator": "Hlm. 2 (Pasal 1 ayat 1); kontrak politik: hlm. 12-13 (Pasal 13 ayat 2 dan Pasal 15)",
+     "accessed": "2026-12-26",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region"
+     ]
     }
    ],
    "gaps": [
     "start"
    ],
-   "notes": null,
-   "audited": "2026-12-24"
+   "notes": "Tahun berdiri tidak diketahui; menurut Babad Arya Tabanan, raja pertamanya Arya Kenceng dari Majapahit (Taniputera). UU 69/1958 masih menyebut swaprajanya dan mengakhiri kontrak politiknya pada 14 Agustus 1958.",
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:bangli",
@@ -2125,7 +2249,7 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 33-36",
+     "locator": "Hlm. 7 dan 33-37",
      "accessed": "2026-12-26",
      "kind": "reference",
      "supports": [
@@ -2133,13 +2257,25 @@
       "region",
       "type"
      ]
+    },
+    {
+     "id": "src:uu69",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 69 Tahun 1958 tentang Pembentukan Daerah-Daerah Tingkat II dalam Wilayah Daerah-Daerah Tingkat I Bali, Nusa Tenggara Barat dan Nusa Tenggara Timur, diundangkan 14 Agustus 1958.",
+     "url": "https://www.peraturan.go.id/files/uu69-1958.pdf",
+     "locator": "Hlm. 2 (Pasal 1 ayat 1); kontrak politik: hlm. 12-13 (Pasal 13 ayat 2 dan Pasal 15)",
+     "accessed": "2026-12-26",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region"
+     ]
     }
    ],
    "gaps": [
     "start",
     "end"
    ],
-   "notes": "Keluarga penguasanya masih kerabat Tamanbali dan Nyalian (Taniputera). Farram hanya menyebutnya dalam daftar sembilan kerajaan Bali.",
+   "notes": "Keluarga penguasanya masih kerabat Tamanbali dan Nyalian (Taniputera). Farram hanya menyebutnya dalam daftar sembilan kerajaan Bali. Sudah disebut sebagai kerajaan sekitar awal abad ke-18 (Taniputera, hlm. 7), jadi berdiri sebelumnya. UU 69/1958 masih menyebut swaprajanya dan mengakhiri kontrak politiknya pada 14 Agustus 1958.",
    "audited": "2026-12-26"
   },
   {
@@ -2159,7 +2295,13 @@
    "type": "kingdom",
    "type_notes": null,
    "evidence_status": "confirmed",
-   "start": null,
+   "start": {
+    "earliest": 1651,
+    "latest": 1771,
+    "precision": "range",
+    "source": "src:taniputera",
+    "note": "Taniputera memberi dua keterangan yang bertentangan: berdiri pada paruh kedua abad ke-17 (hlm. 7), atau baru dianggap kerajaan setelah Dewa Manggis IV pindah ke istana baru di Gianyar pada 1771 (hlm. 47)."
+   },
    "end": null,
    "external_ids": {
     "wikidata": "Q109440976"
@@ -2182,21 +2324,33 @@
      "id": "src:taniputera",
      "citation": "Ivan Taniputera, Ensiklopedi Kerajaan-Kerajaan Nusantara: Hikayat dan Sejarah, jilid 2, Ar-Ruzz Media, 2017.",
      "url": "https://difarepositories.uin-suka.ac.id/410/1/ENSIKLOPEDI%20KERAJAAN-KERAJAAN%20NUSANTARA%202.pdf",
-     "locator": "Hlm. 44",
+     "locator": "Hlm. 7, 44, 47, dan 50",
      "accessed": "2026-12-26",
      "kind": "reference",
      "supports": [
       "name",
       "region",
-      "type"
+      "type",
+      "start"
+     ]
+    },
+    {
+     "id": "src:uu69",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 69 Tahun 1958 tentang Pembentukan Daerah-Daerah Tingkat II dalam Wilayah Daerah-Daerah Tingkat I Bali, Nusa Tenggara Barat dan Nusa Tenggara Timur, diundangkan 14 Agustus 1958.",
+     "url": "https://www.peraturan.go.id/files/uu69-1958.pdf",
+     "locator": "Hlm. 2 (Pasal 1 ayat 1); kontrak politik: hlm. 12-13 (Pasal 13 ayat 2 dan Pasal 15)",
+     "accessed": "2026-12-26",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region"
      ]
     }
    ],
    "gaps": [
-    "start",
     "end"
    ],
-   "notes": "Menurut Babad Manggis Gianyar, leluhur rajanya Dewa Manggis, putra Dalem Seganing dari Gelgel (Taniputera). Farram hanya menyebutnya dalam daftar sembilan kerajaan Bali.",
+   "notes": "Menurut Babad Manggis Gianyar, leluhur rajanya Dewa Manggis, putra Dalem Seganing dari Gelgel (Taniputera). Farram hanya menyebutnya dalam daftar sembilan kerajaan Bali. Swaprajanya dibentuk pada 1938. UU 69/1958 masih menyebut swaprajanya dan mengakhiri kontrak politiknya pada 14 Agustus 1958.",
    "audited": "2026-12-26"
   },
   {
@@ -2703,7 +2857,7 @@
      "id": "src:therik",
      "citation": "Tom Therik, Wehali: The Female Land. Traditions of a Timorese Ritual Centre, ANU Press.",
      "url": "https://press-files.anu.edu.au/downloads/press/n9794/pdf/book.pdf",
-     "locator": "Hlm. 24-29",
+     "locator": "Hlm. 22 dan 24-29",
      "accessed": "2026-12-24",
      "kind": "academic",
      "supports": [
@@ -2712,12 +2866,24 @@
       "type",
       "start"
      ]
+    },
+    {
+     "id": "src:uu69",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 69 Tahun 1958 tentang Pembentukan Daerah-Daerah Tingkat II dalam Wilayah Daerah-Daerah Tingkat I Bali, Nusa Tenggara Barat dan Nusa Tenggara Timur, diundangkan 14 Agustus 1958.",
+     "url": "https://www.peraturan.go.id/files/uu69-1958.pdf",
+     "locator": "Hlm. 4 (Pasal 1 ayat 3 angka 11); kontrak politik: hlm. 12-13 (Pasal 13 ayat 2 dan Pasal 15)",
+     "accessed": "2026-12-26",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region"
+     ]
     }
    ],
    "gaps": [
     "end"
    ],
-   "notes": "Konteks kolonial: dibentuk lewat kebijakan Belanda untuk mengurangi jumlah domain, bekerja sama dengan penguasa setempat (D-15). Pendahulunya tetap entri terpisah: Lidak, Jenilu, dan Naitimu (sebelumnya tergabung dalam Kakuluk Mesak), Fialaran, serta Lamaknen, Makir, Lamaksanulu, dan Silawan. Dilebur ke swapraja Belu dengan keputusan 28 November 1924, muncul lagi pada masa Jepang (1942-1945), dan berlanjut di bawah pemerintah Indonesia; tahun akhirnya belum bersumber. Berbeda dari Kerajaan Tasifeto di Wikipedia Indonesia, yang merujuk ke Fialaran.",
+   "notes": "Konteks kolonial: dibentuk lewat kebijakan Belanda untuk mengurangi jumlah domain, bekerja sama dengan penguasa setempat (D-15). Pendahulunya tetap entri terpisah: Lidak, Jenilu, dan Naitimu (sebelumnya tergabung dalam Kakuluk Mesak), Fialaran, serta Lamaknen, Makir, Lamaksanulu, dan Silawan. Dilebur ke swapraja Belu dengan keputusan 28 November 1924, muncul lagi pada masa Jepang (1942-1945), dan berlanjut di bawah pemerintah Indonesia. UU 69/1958 menyebutnya wilayah administratif kesatuan adat di dalam Swapraja Belu dan mengakhiri kontrak politik Belu pada 14 Agustus 1958; Therik (hlm. 22) mengaitkan berakhirnya domain-domain ini dengan UU 69/1958 dan UU 5/1979. Karena itu tahun akhirnya sendiri dikosongkan. Berbeda dari Kerajaan Tasifeto di Wikipedia Indonesia, yang merujuk ke Fialaran. Pada masa Jepang cakupannya ditambah Harneno. Silawan tidak disebut dalam uraian penggabungan 1916 (hlm. 25), tetapi tercantum sebagai distrik di tabel 2.2.",
    "audited": "2026-12-26"
   },
   {
@@ -11963,7 +12129,7 @@
     "latest": 1805,
     "precision": "range",
     "source": "src:candrasangkala",
-    "note": "Hägerdal: dikalahkan dan digabung ke Pagesangan; kronogram Bali menyebut 1804, laporan Belanda 1805."
+    "note": "Hägerdal: dikalahkan dan digabung ke Pagesangan; kronogram Bali menyebut 1804, laporan Belanda 1805; Hägerdal cenderung memilih 1805."
    },
    "external_ids": {},
    "sources": [
@@ -12058,7 +12224,7 @@
     "latest": 1705,
     "precision": "range",
     "source": "src:taniputera",
-    "note": "Taniputera: Karangasem menaklukkan Lombok pada 1691 lalu mendirikan Pagesangan dan Pagutan, pada masa tiga raja yang memerintah bersama 1680-1705."
+    "note": "Taniputera menempatkan penaklukan Lombok oleh Karangasem (1691) serta pendirian Pagesangan dan Pagutan pada masa tiga raja yang memerintah bersama, 1680-1705, tanpa tahun pendirian. Batas awal 1691 adalah tafsiran: pendirian dianggap sesudah penaklukan."
    },
    "end": {
     "earliest": 1838,
@@ -12125,7 +12291,7 @@
     "latest": 1894,
     "precision": "year",
     "source": "src:candrasangkala",
-    "note": "Hägerdal: Belanda campur tangan dalam perang antara raja Bali di Lombok dan orang Sasak timur pada 1894, lalu menawan rajanya."
+    "note": "Hägerdal: Belanda campur tangan dalam perang antara raja Bali di Lombok dan orang Sasak timur pada 1894, lalu menawan rajanya. Silsilah di hlm. 203 mengaitkan cabang Mataram dengan tahun yang sama."
    },
    "external_ids": {},
    "sources": [
@@ -12186,7 +12352,7 @@
     "latest": 1917,
     "precision": "range",
     "source": "src:hagerdal-kupang",
-    "note": "Hägerdal (Moussons): kerajaan-kerajaan kecil di sekitar Kupang digabung menjadi beberapa swapraja lebih besar pada 1910 dan 1917; tahun untuk Amabi sendiri tidak disebut."
+    "note": "Hägerdal (Moussons, paragraf 64): lima kerajaan sekutu di sekitar Kupang digabung menjadi beberapa swapraja lebih besar pada 1910 dan 1917. Tahun untuk Amabi sendiri salah satu dari keduanya, bukan sembarang tahun di antaranya."
    },
    "external_ids": {},
    "sources": [
@@ -12194,7 +12360,7 @@
      "id": "src:hagerdal-timor",
      "citation": "Hans Hägerdal, Lords of the Land, Lords of the Sea: Conflict and Adaptation in Early Colonial Timor, 1600-1800, KITLV Press, 2012 (akses terbuka).",
      "url": "https://archive.org/details/oapen-20.500.12657-34566",
-     "locator": "Hlm. 111-112, 202-203, dan 418",
+     "locator": "Hlm. 49, 111-112, 202-203, dan 418",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -12207,7 +12373,7 @@
      "id": "src:hagerdal-kupang",
      "citation": "Hans Hägerdal, \"White and Dark Stranger Kings: Kupang in the Early Colonial Era\", Moussons 12, 2008, doi:10.4000/moussons.1510.",
      "url": "https://journals.openedition.org/moussons/1510",
-     "locator": "Paragraf 1-4 dan bagian penutup",
+     "locator": "Paragraf 1-4 dan 64",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -12220,7 +12386,7 @@
    "gaps": [
     "start"
    ],
-   "notes": "Penguasa pertama yang terdokumentasi disebut pada 1652. Semula di pedalaman (Mollo); setelah kalah dari Portugis, sebagian penduduknya pindah ke Kupang pada 1658 dan menjadi sekutu VOC.",
+   "notes": "Rajanya sudah disebut dalam riwayat pembaptisan pada 1630-an (hlm. 49); penguasa bernama yang paling awal dalam daftar Hägerdal adalah Sebastião, disebut pada 1652 (hlm. 418). Semula di pedalaman (Mollo); setelah kalah dari Portugis, sebagian penduduknya pindah ke Kupang pada 1658 dan menjadi sekutu VOC.",
    "audited": "2026-12-26"
   },
   {
@@ -12246,7 +12412,7 @@
     "latest": 1917,
     "precision": "range",
     "source": "src:hagerdal-kupang",
-    "note": "Hägerdal (Moussons): kerajaan-kerajaan kecil di sekitar Kupang digabung menjadi beberapa swapraja lebih besar pada 1910 dan 1917; tahun untuk Taebenu sendiri tidak disebut."
+    "note": "Hägerdal (Moussons, paragraf 64): lima kerajaan sekutu di sekitar Kupang digabung menjadi beberapa swapraja lebih besar pada 1910 dan 1917. Tahun untuk Taebenu sendiri salah satu dari keduanya, bukan sembarang tahun di antaranya."
    },
    "external_ids": {},
    "sources": [
@@ -12267,7 +12433,7 @@
      "id": "src:hagerdal-kupang",
      "citation": "Hans Hägerdal, \"White and Dark Stranger Kings: Kupang in the Early Colonial Era\", Moussons 12, 2008, doi:10.4000/moussons.1510.",
      "url": "https://journals.openedition.org/moussons/1510",
-     "locator": "Paragraf 1-4 dan bagian penutup",
+     "locator": "Paragraf 1-4 dan 64",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -12327,7 +12493,7 @@
      "id": "src:therik",
      "citation": "Tom Therik, Wehali: The Female Land. Traditions of a Timorese Ritual Centre, ANU Press.",
      "url": "https://press-files.anu.edu.au/downloads/press/n9794/pdf/book.pdf",
-     "locator": "Hlm. 24 dan 26-27",
+     "locator": "Hlm. 24, 26-28, dan 61",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -12341,7 +12507,7 @@
    "gaps": [
     "start"
    ],
-   "notes": "Salah satu dari empat kerajaan inti dataran Belu Selatan, bersama Wehali dan Wewiku (Hägerdal). Kedudukan liurai, penguasa eksekutif yang biasa disebut liurai Wehali.",
+   "notes": "Salah satu dari empat kerajaan inti dataran Belu Selatan, bersama Wehali dan Wewiku (Hägerdal). Kedudukan liurai, penguasa eksekutif yang biasa disebut liurai Wehali. Menurut tradisi yang dikutip Therik (hlm. 61), termasuk wilayah yang diperintah langsung oleh Maromak Oan Wehali; dalam daftar Belanda 1904 ia swapraja tersendiri. Therik (hlm. 28) juga menyebutnya domain kecil di bawah yurisdiksi Wehali.",
    "audited": "2026-12-26"
   },
   {
@@ -12388,7 +12554,7 @@
      "id": "src:therik",
      "citation": "Tom Therik, Wehali: The Female Land. Traditions of a Timorese Ritual Centre, ANU Press.",
      "url": "https://press-files.anu.edu.au/downloads/press/n9794/pdf/book.pdf",
-     "locator": "Hlm. 22, 24, dan 26-27",
+     "locator": "Hlm. 22, 24, 26-27, dan 61",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -12402,7 +12568,7 @@
    "gaps": [
     "start"
    ],
-   "notes": "Salah satu dari empat kerajaan inti dataran Belu Selatan, bersama Wehali dan Wewiku (Hägerdal).",
+   "notes": "Salah satu dari empat kerajaan inti dataran Belu Selatan, bersama Wehali dan Wewiku (Hägerdal). Menurut tradisi yang dikutip Therik (hlm. 61), termasuk wilayah yang diperintah langsung oleh Maromak Oan Wehali; dalam daftar Belanda 1904 ia swapraja tersendiri.",
    "audited": "2026-12-26"
   },
   {
@@ -12428,7 +12594,7 @@
     "latest": 1915,
     "precision": "year",
     "source": "src:therik",
-    "note": "Therik: domain digabung ke dalam swapraja Malaka lewat kesepakatan 29 Mei 1915; sesudahnya hanya berstatus distrik."
+    "note": "Therik: domain digabung ke dalam swapraja Malaka lewat kesepakatan 29 Mei 1915; pada 1916 tercatat sebagai subdistrik Dirma, dan disetarakan sebagai distrik setelah keputusan 28 November 1924."
    },
    "external_ids": {},
    "sources": [
@@ -12436,7 +12602,7 @@
      "id": "src:therik",
      "citation": "Tom Therik, Wehali: The Female Land. Traditions of a Timorese Ritual Centre, ANU Press.",
      "url": "https://press-files.anu.edu.au/downloads/press/n9794/pdf/book.pdf",
-     "locator": "Hlm. 3, 24, dan 26-27",
+     "locator": "Hlm. 3, 24, 26-27, dan 61",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -12450,7 +12616,7 @@
    "gaps": [
     "start"
    ],
-   "notes": "Swapraja di Belu dalam daftar Belanda tahun 1904; menurut tradisi mengakui Maromak Oan Wehali. Status `limited` karena hanya diketahui dari daftar swapraja Belanda, tanpa keterangan tentang bentuk dan asal-usulnya (Therik).",
+   "notes": "Swapraja di Belu dalam daftar Belanda tahun 1904; menurut tradisi mengakui Maromak Oan Wehali sebagai penguasa tertinggi, tetapi tidak diperintah langsung (hlm. 61). Therik menulis \"Mande'u (Dirma)\" (hlm. 3), tetapi daftar 1904 memuat keduanya sebagai domain berbeda, jadi entrinya dipisah. Status `limited` karena sumbernya hanya satu, dan struktur serta otonominya sebelum penataan ulang oleh Belanda belum terurai.",
    "audited": "2026-12-26"
   },
   {
@@ -12481,7 +12647,7 @@
     "latest": 1916,
     "precision": "year",
     "source": "src:therik",
-    "note": "Therik: digabung ke dalam swapraja Belu Tasifeto pada 1916; sesudahnya hanya berstatus distrik."
+    "note": "Therik: digabung ke dalam swapraja Belu Tasifeto pada 1916; sesudahnya hanya berstatus distrik. Dasarnya tabel 2.2 (hlm. 25); uraian di halaman yang sama tidak menyebut Silawan."
    },
    "external_ids": {},
    "sources": [
@@ -12537,13 +12703,7 @@
    "type_notes": null,
    "evidence_status": "confirmed",
    "start": null,
-   "end": {
-    "earliest": 1958,
-    "latest": 1958,
-    "precision": "year",
-    "source": "src:therik",
-    "note": "Therik: domain-domain swapraja berakhir secara administratif dengan UU 69/1958. Lamaknen sempat dilebur ke Belu Tasifeto (1916) dan Belu (1924), lalu dipulihkan sebagai swapraja lewat rapat 5 Agustus 1945."
-   },
+   "end": null,
    "external_ids": {},
    "sources": [
     {
@@ -12563,14 +12723,13 @@
      "id": "src:therik",
      "citation": "Tom Therik, Wehali: The Female Land. Traditions of a Timorese Ritual Centre, ANU Press.",
      "url": "https://press-files.anu.edu.au/downloads/press/n9794/pdf/book.pdf",
-     "locator": "Hlm. 22, 24-26, dan 28-29",
+     "locator": "Hlm. 22, 24-29, dan 61",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
       "name",
       "region",
-      "type",
-      "end"
+      "type"
      ]
     },
     {
@@ -12584,12 +12743,25 @@
       "name",
       "region"
      ]
+    },
+    {
+     "id": "src:uu69",
+     "citation": "Republik Indonesia, Undang-Undang Nomor 69 Tahun 1958 tentang Pembentukan Daerah-Daerah Tingkat II dalam Wilayah Daerah-Daerah Tingkat I Bali, Nusa Tenggara Barat dan Nusa Tenggara Timur, diundangkan 14 Agustus 1958.",
+     "url": "https://www.peraturan.go.id/files/uu69-1958.pdf",
+     "locator": "Hlm. 4 (Pasal 1 ayat 3 angka 11); kontrak politik: hlm. 12-13 (Pasal 13 ayat 2 dan Pasal 15)",
+     "accessed": "2026-12-26",
+     "kind": "primary",
+     "supports": [
+      "name",
+      "region"
+     ]
     }
    ],
    "gaps": [
-    "start"
+    "start",
+    "end"
    ],
-   "notes": "Domain orang Bunak. Tercantum dalam kontrak Paravicini 1756 di bawah Wehali.",
+   "notes": "Domain orang Bunak. Tercantum dalam kontrak Paravicini 1756 di bawah Wehali. Dilebur ke Belu Tasifeto (1916) dan Belu (keputusan 28 November 1924), lalu dipulihkan sebagai swapraja lewat rapat 5 Agustus 1945 (Therik). UU 69/1958 menyebutnya wilayah administratif kesatuan adat di dalam Swapraja Belu dan mengakhiri kontrak politik Belu pada 14 Agustus 1958; Therik (hlm. 22) mengaitkan berakhirnya domain-domain ini dengan UU 69/1958 dan UU 5/1979. Karena itu tahun akhirnya sendiri dikosongkan.",
    "audited": "2026-12-26"
   },
   {
@@ -12623,7 +12795,7 @@
      "id": "src:therik",
      "citation": "Tom Therik, Wehali: The Female Land. Traditions of a Timorese Ritual Centre, ANU Press.",
      "url": "https://press-files.anu.edu.au/downloads/press/n9794/pdf/book.pdf",
-     "locator": "Hlm. 24-26",
+     "locator": "Hlm. 24-26 dan 29",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -12637,7 +12809,7 @@
    "gaps": [
     "start"
    ],
-   "notes": "Domain orang Bunak dalam daftar swapraja Belanda tahun 1904; sejak 1945 bagian Lamaknen. Status `limited` karena hanya diketahui dari daftar swapraja Belanda, tanpa keterangan tentang bentuk dan asal-usulnya (Therik).",
+   "notes": "Domain orang Bunak dalam daftar swapraja Belanda tahun 1904; sejak 1945 salah satu dari delapan domain Lamaknen (Therik, hlm. 29). Status `limited` karena sumbernya hanya satu, dan struktur serta otonominya sebelum penataan ulang oleh Belanda belum terurai.",
    "audited": "2026-12-26"
   },
   {
@@ -12671,7 +12843,7 @@
      "id": "src:therik",
      "citation": "Tom Therik, Wehali: The Female Land. Traditions of a Timorese Ritual Centre, ANU Press.",
      "url": "https://press-files.anu.edu.au/downloads/press/n9794/pdf/book.pdf",
-     "locator": "Hlm. 24-26",
+     "locator": "Hlm. 24-26 dan 29",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -12685,7 +12857,7 @@
    "gaps": [
     "start"
    ],
-   "notes": "Domain orang Bunak dalam daftar swapraja Belanda tahun 1904; sejak 1945 bagian Lamaknen. Status `limited` karena hanya diketahui dari daftar swapraja Belanda, tanpa keterangan tentang bentuk dan asal-usulnya (Therik).",
+   "notes": "Domain orang Bunak dalam daftar swapraja Belanda tahun 1904; sejak 1945 salah satu dari delapan domain Lamaknen (Therik, hlm. 29). Status `limited` karena sumbernya hanya satu, dan struktur serta otonominya sebelum penataan ulang oleh Belanda belum terurai.",
    "audited": "2026-12-26"
   },
   {
@@ -12706,27 +12878,20 @@
    "type_notes": null,
    "evidence_status": "confirmed",
    "start": null,
-   "end": {
-    "earliest": 1911,
-    "latest": 1916,
-    "precision": "range",
-    "source": "src:therik",
-    "note": "Therik: diserahkan kepada Portugis menurut perjanjian 1904, yang disahkan pada 1909 dan dijalankan pada 1916. Schapper: Belanda setuju mundur setelah bentrokan pada 1911."
-   },
+   "end": null,
    "external_ids": {},
    "sources": [
     {
      "id": "src:therik",
      "citation": "Tom Therik, Wehali: The Female Land. Traditions of a Timorese Ritual Centre, ANU Press.",
      "url": "https://press-files.anu.edu.au/downloads/press/n9794/pdf/book.pdf",
-     "locator": "Hlm. 24-25",
+     "locator": "Hlm. 24-25 dan 60-61",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
       "name",
       "region",
-      "type",
-      "end"
+      "type"
      ]
     },
     {
@@ -12738,15 +12903,28 @@
      "kind": "academic",
      "supports": [
       "name",
+      "region"
+     ]
+    },
+    {
+     "id": "src:hagerdal-timor",
+     "citation": "Hans Hägerdal, Lords of the Land, Lords of the Sea: Conflict and Adaptation in Early Colonial Timor, 1600-1800, KITLV Press, 2012 (akses terbuka).",
+     "url": "https://archive.org/details/oapen-20.500.12657-34566",
+     "locator": "Hlm. 193 (PDF 210)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
       "region",
-      "end"
+      "type"
      ]
     }
    ],
    "gaps": [
-    "start"
+    "start",
+    "end"
    ],
-   "notes": "Kantong wilayah Belanda di bagian timur Timor, kini di Timor-Leste; diakui sebagai wilayah Belanda sejak 1860 (Schapper).",
+   "notes": "Kantong wilayah Belanda di bagian timur Timor, kini di Timor-Leste; diakui sebagai wilayah Belanda sejak 1860 (Schapper). Perjanjian 1904, yang disahkan pada 1909 dan dijalankan pada 1916, menyerahkannya kepada Portugis (Therik); Belanda setuju mundur setelah bentrokan 1911 (Schapper). Itu pergantian penguasa kolonial; akhir pemerintahan setempatnya belum bersumber. Menurut tradisi yang dikutip Therik, namanya juga Okes Foho Rua, dan ia mengakui Maromak Oan Wehali sebagai penguasa tertinggi tanpa diperintah langsung. Hägerdal memakai ejaan Maucatar.",
    "audited": "2026-12-26"
   },
   {
@@ -12801,7 +12979,7 @@
     "start",
     "end"
    ],
-   "notes": "Domain orang Dawan (Atoni). Tercantum sebagai swapraja di Belu pada 1904, lalu masuk onderafdeeling Timor Tengah Utara sejak 1915; tahun akhirnya belum bersumber.",
+   "notes": "Domain orang Dawan (Atoni). Tercantum sebagai swapraja di Belu pada 1904, lalu masuk onderafdeeling Timor Tengah Utara sejak 1915; tahun akhirnya belum bersumber. Pada masa Jepang (1942-1945) dimasukkan ke Tasifeto (Therik, hlm. 28).",
    "audited": "2026-12-26"
   }
  ]

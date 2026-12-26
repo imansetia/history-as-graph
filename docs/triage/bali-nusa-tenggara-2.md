@@ -23,15 +23,17 @@ Tanggal: 2026-12-26. Lingkup: 15 benih yang ditambahkan lewat D-15, ditambah `se
 | Haitimuk (`pol:haitimuk`) | `principality` | – | 1915 | `confirmed` | hagerdal-timor, therik |
 | Mande'u (`pol:mande-u`) | `principality` | – | 1915 | `limited` | therik |
 | Silawan (`pol:silawan`) | `principality` | – | 1916 | `confirmed` | hagerdal-timor, therik |
-| Lamaknen (`pol:lamaknen`) | `principality` | – | 1958 | `confirmed` | hagerdal-timor, therik, schapper |
+| Lamaknen (`pol:lamaknen`) | `principality` | – | – | `confirmed` | hagerdal-timor, therik, schapper, uu69 |
 | Makir (`pol:makir`) | `principality` | – | 1916 | `limited` | therik |
 | Lamaksanulu (`pol:lamaksanulu`) | `principality` | – | 1916 | `limited` | therik |
-| Maukatar (`pol:maukatar`) | `principality` | – | 1911–1916 | `confirmed` | therik, schapper |
+| Maukatar (`pol:maukatar`) | `principality` | – | – | `confirmed` | therik, schapper, hagerdal-timor |
 | Harneno (`pol:harneno`) | `principality` | – | – | `confirmed` | hagerdal-timor, therik |
 
 `–` berarti belum bersumber dan tercatat di `gaps`. Sitasi lengkap ada di `data/registry/polities.json`.
 
-Entri lama yang ikut diperbarui: `pol:pagesangan` mendapat tahun mulai 1691–1705 dan `pol:payangan` 1776, keduanya dari Taniputera; `pol:payangan` menjadi `confirmed`.
+Entri lama yang ikut diperbarui: `pol:pagesangan` mendapat tahun mulai 1691–1705 dan `pol:payangan` 1776, keduanya dari Taniputera; `pol:payangan` menjadi `confirmed`. Catatan `pol:belu-tasifeto` juga diperbarui.
+
+Tabel ini sudah memuat perbaikan audit R2-08 (26 Des 2026).
 
 ## Keputusan lain
 | Kandidat | Keputusan | Alasan |
@@ -51,6 +53,6 @@ Disebut sumber yang dibaca, tetapi belum ada di registri. **Ditambahkan ke antre
 ## Cara membaca sumber
 - **PDF yang diurai per halaman (D-17):** Hägerdal, Lords of the Land (halaman cetak = halaman PDF - 17), Therik (PDF - 22), Hägerdal, Candrasangkala (halaman PDF), Taniputera (PDF - 15), dan Schapper (nomor halaman PDF).
 - **Laman web:** artikel Hägerdal di Moussons, dibaca di laman jurnalnya.
-- **Tidak terbaca:** van der Kraan, *Lombok* (repositori ANU tidak merespons), dan tesis Farram (unduhan gagal). Karena itu akhir Mataram (Lombok) bersandar pada catatan Hägerdal.
+- **Gagal diakses, tidak terbaca (jumlah halaman tidak diketahui):** van der Kraan, *Lombok* (repositori ANU tidak merespons), dan tesis Farram (unduhan gagal). Karena itu akhir Mataram (Lombok) bersandar pada catatan Hägerdal.
 - Untuk domain Belu, tahun akhir adalah saat dilebur ke swapraja gabungan. Penguasa setempat tetap memimpin sebagai kepala distrik sesudahnya.
-- Bab Bali di Taniputera (hlm. 1-154) baru dibuka pada putaran ini. Beberapa entri Bali putaran pertama yang tahunnya kosong mungkin dapat dilengkapi dari sana.
+- Bab Bali di Taniputera meliputi hlm. 1-154. Yang dibaca hanya halaman yang tercantum di locator setiap entri; sisanya hanya ditelusuri dengan kata kunci.
