@@ -8940,7 +8940,7 @@
    "coord": null,
    "status": "unreviewed",
    "status_ref": null,
-   "status_reason": "belum ada sumber akademik terbaca (OpenAlex dan Firecrawl)",
+   "status_reason": "belum ada sumber akademik yang ditemukan",
    "reviewed": "2026-12-26"
   },
   {

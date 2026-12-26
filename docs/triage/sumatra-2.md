@@ -9,19 +9,19 @@ Tanggal: 2026-12-26. Lingkup: kandidat tanpa wilayah yang terletak di Sumatra, l
 | Ditolak | 4 |
 | Belum cukup sumber | 6 |
 
-4 dari 25 entri punya rentang tanggal lengkap; 14 berstatus `limited`.
+4 dari 25 entri punya rentang tanggal lengkap; 15 berstatus `limited`.
 
 ## Naik ke Tingkat 1
 | Polity | Tipe | Mulai | Akhir | Status bukti | Sumber |
 |---|---|---|---|---|---|
-| Lamuri (`pol:lamuri`) | `kingdom` | 801–900 | 1451–1500 | `confirmed` | hadi |
+| Lamuri (`pol:lamuri`) | `kingdom` | 801–900 | 1401–1500 | `confirmed` | hadi |
 | Pidie (`pol:pidie`) | `kingdom` | – | 1521 | `confirmed` | hadi |
 | Daya (Aceh) (`pol:daya-aceh`) | `kingdom` | – | 1520 | `confirmed` | hadi |
-| Peureulak (`pol:peureulak`) | `sultanate` | – | 1292 | `limited` | rahman-perlak, hadi |
+| Peureulak (`pol:peureulak`) | `sultanate` | – | – | `limited` | rahman-perlak, hadi |
 | Linge (`pol:linge`) | `kingdom` | – | – | `limited` | prasetiya, hadi |
-| Trumon (`pol:trumon`) | `kingdom` | 1778 | – | `confirmed` | inayatillah |
-| Kesultanan Bilah (`pol:bilah`) | `sultanate` | 1630–1650 | 1946–1948 | `confirmed` | rambe-bilah, ichsan |
-| Kesultanan Kota Pinang (`pol:kota-pinang`) | `sultanate` | 1401–1500 | – | `confirmed` | sari-kotapinang, rambe-bilah |
+| Trumon (`pol:trumon`) | `kingdom` | – | – | `confirmed` | inayatillah |
+| Kesultanan Bilah (`pol:bilah`) | `sultanate` | 1630–1650 | 1946 | `confirmed` | rambe-bilah |
+| Kesultanan Kota Pinang (`pol:kota-pinang`) | `sultanate` | – | – | `confirmed` | sari-kotapinang, rambe-bilah |
 | Kualuh (`pol:kualuh`) | `sultanate` | – | – | `limited` | ansari-panai, sari-kotapinang, sidiq |
 | Lima Puluh (`pol:lima-puluh`) | `principality` | – | – | `limited` | ramadhan-limalaras |
 | Pelalawan (`pol:pelalawan`) | `kingdom` | – | 1945 | `confirmed` | wardana, wahyuni |
@@ -31,16 +31,18 @@ Tanggal: 2026-12-26. Lingkup: kandidat tanpa wilayah yang terletak di Sumatra, l
 | Selebar (`pol:selebar`) | `kingdom` | – | – | `limited` | herlina-bengkulu |
 | Sekala Brak (`pol:sekala-brak`) | `kingdom` | – | – | `limited` | chandra |
 | Keratuan Darah Putih (`pol:darah-putih`) | `principality` | 1501–1600 | 1856 | `confirmed` | arfi, eminak-darahputih |
-| Sibayak Lingga (`pol:sibayak-lingga`) | `principality` | – | 1946–1948 | `limited` | lumbangaol, ichsan |
-| Sibayak Barusjahe (`pol:sibayak-barusjahe`) | `principality` | – | 1946–1948 | `limited` | lumbangaol, ichsan |
-| Sibayak Sarinembah (`pol:sibayak-sarinembah`) | `principality` | – | 1946–1948 | `limited` | lumbangaol, ichsan |
-| Sibayak Suka (`pol:sibayak-suka`) | `principality` | – | 1946–1948 | `limited` | lumbangaol, ichsan |
-| Sibayak Kutabuluh (`pol:sibayak-kutabuluh`) | `principality` | – | 1946–1948 | `limited` | lumbangaol, ichsan |
-| Urung Senembah (`pol:urung-senembah`) | `principality` | – | – | `confirmed` | maulana-senembah, aini-hamparan |
+| Sibayak Lingga (`pol:sibayak-lingga`) | `principality` | – | 1946 | `limited` | lumbangaol |
+| Sibayak Barusjahe (`pol:sibayak-barusjahe`) | `principality` | – | 1946 | `limited` | lumbangaol |
+| Sibayak Sarinembah (`pol:sibayak-sarinembah`) | `principality` | – | 1946 | `limited` | lumbangaol |
+| Sibayak Suka (`pol:sibayak-suka`) | `principality` | – | – | `limited` | lumbangaol |
+| Sibayak Kutabuluh (`pol:sibayak-kutabuluh`) | `principality` | – | – | `limited` | lumbangaol |
+| Urung Senembah (`pol:urung-senembah`) | `principality` | – | – | `limited` | maulana-senembah, aini-hamparan |
 | Urung Sukapiring (`pol:sukapiring`) | `principality` | – | – | `limited` | aini-hamparan, maulana-senembah |
-| Negara Sumatera Timur (`pol:negara-sumatera-timur`) | `other` | 1947 | 1950 | `confirmed` | ichsan, wiki-nst |
+| Negara Sumatera Timur (`pol:negara-sumatera-timur`) | `other` | 1947 | 1950 | `confirmed` | pranata, ichsan, wiki-nst |
 
 `–` berarti belum bersumber dan tercatat di `gaps`. Sitasi lengkap ada di `data/registry/polities.json`.
+
+Tabel ini sudah memuat perbaikan audit R2-10-11 (26 Des 2026).
 
 ## Keputusan lain
 | Kandidat | Keputusan | Alasan |
@@ -55,7 +57,7 @@ Tanggal: 2026-12-26. Lingkup: kandidat tanpa wilayah yang terletak di Sumatra, l
 | Tamiang (`wd:Q25688484`) | belum cukup sumber | Hadi (hlm. 10) menyebutnya bagian persekutuan Pasai, sedangkan artikel arsitektur (Jurnal Mesil 2024) menyebut empat kerajaan di Tamiang: Karang, Benua Raja, Bendahara, dan Seruway. Belum jelas apakah satu polity |
 | Royaume de Keritang (`wd:Q20465038`) | belum cukup sumber | skripsi UNJA 2022 menghubungkannya dengan awal Kesultanan Indragiri, tetapi berkasnya gagal diunduh; mungkin duplikat dari wd:Q2040947 |
 | Bentan (`wd:Q135184658`) | belum cukup sumber | kerajaan di Bintan dalam Sejarah Melayu; belum ada sumber akademik terbaca |
-| Kerajaan Bungo Satangkai (`wd:Q12491031`) | belum cukup sumber | belum ada sumber akademik terbaca (OpenAlex dan Firecrawl) |
+| Kerajaan Bungo Satangkai (`wd:Q12491031`) | belum cukup sumber | belum ada sumber akademik yang ditemukan |
 | Kerajaan Baringin (`wd:Q56228977`) | belum cukup sumber | belum ada sumber akademik terbaca; letaknya pun belum dipastikan |
 
 Kelima benih Aceh kemudian cocok dengan item Wikidata, jadi benihnya ditandai duplikat dari item itu: Peureulak (`wd:Q7362320`), Trumon (`wd:Q11953238`), Linge (`wd:Q13408078`), Tamiang (`wd:Q25688484`), dan Daya (`wd:Q61118436`). Kelimanya tidak dihitung di tabel jumlah.

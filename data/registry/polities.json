@@ -174,10 +174,10 @@
    },
    "end": {
     "earliest": 1945,
-    "latest": 1948,
-    "precision": "range",
-    "source": "src:ichsan",
-    "note": "Gultom: kehilangan kekuasaan politik setelah proklamasi; sejak 1945 hanya seremonial. Ichsan: Negara Sumatera Timur memutuskan penghapusan daerah swapraja pada Oktober 1948."
+    "latest": 1945,
+    "precision": "year",
+    "source": "src:gultom",
+    "note": "Gultom: kehilangan kekuasaan politik setelah Perang Dunia II dan proklamasi; sejak 1945 hanya seremonial. Wikidata mencatat 1946; belum ada sumber terbaca yang menopang tahun itu."
    },
    "external_ids": {
     "wikidata": "Q2030015"
@@ -211,22 +211,10 @@
       "start",
       "end"
      ]
-    },
-    {
-     "id": "src:ichsan",
-     "citation": "Mhd. Alif Ichsan, Bangsawan Melayu Deli Pasca-Revolusi Sosial, 1946-1950an, tesis S2 Sejarah, Universitas Gadjah Mada, 2023.",
-     "url": "https://etd.repository.ugm.ac.id/penelitian/detail/227608",
-     "locator": "Abstrak",
-     "accessed": "2026-12-26",
-     "kind": "academic",
-     "supports": [
-      "region",
-      "end"
-     ]
     }
    ],
    "gaps": [],
-   "notes": "Tarmizi: lepas dari Aceh pada 1669 dan diakui lepas dari Aceh dan Siak pada 1861. Kedua sumber bukan karya sejarawan arsip; perlu sumber yang lebih kuat.",
+   "notes": "Tarmizi: lepas dari Aceh pada 1669 dan diakui lepas dari Aceh dan Siak pada 1861. Kedua sumber bukan karya sejarawan arsip; perlu sumber yang lebih kuat. Abstrak tesis Ichsan (UGM 2023; naskah penuhnya tertutup) menyebut keputusan Negara Sumatera Timur pada Oktober 1948 untuk menghapus daerah swapraja, tanpa menyebut nama tiap swapraja; karena itu tidak dipakai sebagai tahun akhir.",
    "audited": "2026-12-26"
   },
   {
@@ -448,7 +436,7 @@
     "latest": 1400,
     "precision": "range",
     "source": "src:bulbeck",
-    "note": "Bulbeck: tampak bermula sebagai kerajaan agraris dekat pesisir pada abad ke-13 sampai ke-14."
+    "note": "Bulbeck: tampak bermula sebagai kerajaan agraris dekat pesisir pada abad ke-13 sampai ke-14. Hanya abstrak disertasinya yang dibaca."
    },
    "end": {
     "earliest": 1959,
@@ -503,7 +491,7 @@
    ],
    "gaps": [],
    "notes": "Britannica: Belanda mengalahkan penguasa Gowa pada 1669, tetapi itu bukan akhir polity.",
-   "audited": "2026-12-24"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:ternate",
@@ -3297,7 +3285,7 @@
     "latest": 1505,
     "precision": "range",
     "source": "src:bulbeck",
-    "note": "Bulbeck: didirikan sekitar 1500 akibat sengketa takhta di Gowa. Rentang lima tahun mewakili \"sekitar\"."
+    "note": "Bulbeck: didirikan sekitar 1500 akibat sengketa takhta di Gowa. Rentang lima tahun mewakili \"sekitar\". Hanya abstrak disertasinya yang dibaca."
    },
    "end": null,
    "external_ids": {
@@ -3323,7 +3311,7 @@
     "end"
    ],
    "notes": "Bulbeck: diserap Gowa, lalu muncul lagi sebagai faksi dalam negara gabungan pada abad ke-17.",
-   "audited": "2026-12-24"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:sidenreng",
@@ -3971,7 +3959,7 @@
    "sources": [
     {
      "id": "src:buton-unj",
-     "citation": "\"From Cooperation to Confrontation: The Dynamics of the Buton Sultanate-VOC Relations (1613-1763)\", Jurnal Pendidikan Sejarah, Universitas Negeri Jakarta.",
+     "citation": "Muliadin Iwan, Dewi Susilawati, dan Abrar, \"From Cooperation to Confrontation: The Dynamics of the Buton Sultanate-VOC Relations from Sultan Dayanu Ikhsanuddin to Sultan Himayatuddin Muhammad Saidi (1613-1763)\", Jurnal Pendidikan Sejarah 15(2), 2026, hlm. 20-49, doi:10.21009/JPS.152.10.",
      "url": "https://journal.unj.ac.id/unj/index.php/jps/article/download/69334/26123/208311",
      "locator": "Bagian \"Profile of the Buton Sultanate\"",
      "accessed": "2026-12-24",
@@ -4014,7 +4002,7 @@
    ],
    "gaps": [],
    "notes": null,
-   "audited": "2026-12-24"
+   "audited": "2026-12-26"
   },
   {
    "id": "pol:muna",
@@ -5265,7 +5253,7 @@
    "sources": [
     {
      "id": "src:anu-kutai",
-     "citation": "\"The Earliest Indic State: Kutai\", bab dalam buku ANU Press (p69411).",
+     "citation": "S. Supomo, \"Indic Transformation: The Sanskritization of Jawa and the Javanization of the Bharata\", bagian \"The Earliest Indic State: Kutai\", bab 15 dalam The Austronesians: Historical and Comparative Perspectives, ANU Press.",
      "url": "https://press-files.anu.edu.au/downloads/press/p69411/html/ch15s02.html",
      "locator": "Seluruh bagian",
      "accessed": "2026-12-24",
@@ -14094,10 +14082,10 @@
    "evidence_status": "confirmed",
    "start": {
     "earliest": 1451,
-    "latest": 1500,
+    "latest": 1497,
     "precision": "range",
     "source": "src:hadi",
-    "note": "Hadi, mengutip Iskandar: mungkin didirikan pada akhir abad ke-15, berdasarkan nisan Muzaffar Syah (wafat 1497). Dibaca sebagai paruh kedua abad itu."
+    "note": "Hadi (hlm. 24), mengutip Iskandar: mungkin didirikan pada akhir abad ke-15, berdasarkan nisan Muzaffar Syah (wafat 1497). Dibaca sebagai paruh kedua abad itu, paling lambat 1497. Inayat Syah memerintah di sana pada 1480-1490 (hlm. 22)."
    },
    "end": {
     "earliest": 1903,
@@ -14166,13 +14154,7 @@
    "type_notes": null,
    "evidence_status": "confirmed",
    "start": null,
-   "end": {
-    "earliest": 1564,
-    "latest": 1700,
-    "precision": "range",
-    "source": "src:suprayitno-aru",
-    "note": "Dua keterangan. Hadi: Aceh merebut Haru pada 1539, kehilangannya pada 1540, lalu merebutnya lagi pada 1564 dan mengangkat putra sultan Aceh sebagai penguasanya. Suprayitno dan Saiful: sumber Cina, Arab, dan Eropa mencatat keberadaannya sampai abad ke-17."
-   },
+   "end": null,
    "external_ids": {
     "wikidata": "Q12491026"
    },
@@ -14181,14 +14163,13 @@
      "id": "src:suprayitno-aru",
      "citation": "Suprayitno dan Saiful, \"Archaeological and Historical Analysis of Batu Aceh Gravestones and the Kingdom of Aru in Kelambir Lima, North Sumatra\", Eminak 1(49), 2025, doi:10.33782/eminak2025.1(49).780.",
      "url": "https://www.eminak.net.ua/index.php/eminak/article/download/780/604",
-     "locator": "Hlm. 276",
+     "locator": "Hlm. 276-277",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
       "name",
       "region",
-      "type",
-      "end"
+      "type"
      ]
     },
     {
@@ -14201,15 +14182,15 @@
      "supports": [
       "name",
       "region",
-      "type",
-      "end"
+      "type"
      ]
     }
    ],
    "gaps": [
-    "start"
+    "start",
+    "end"
    ],
-   "notes": "Tahun berdiri tidak diketahui; utusannya datang ke istana Kubilai Khan pada 1282 dan 1290 (Suprayitno dan Saiful). Pusatnya berpindah-pindah di pesisir timur Sumatra bagian utara. Bukan Kepulauan Aru di Maluku.",
+   "notes": "Tahun berdiri tidak diketahui; utusannya datang ke istana Kubilai Khan pada 1282 dan 1290 (Suprayitno dan Saiful). Pusatnya berpindah-pindah di pesisir timur Sumatra bagian utara. Bukan Kepulauan Aru di Maluku. Tahun akhirnya belum bersumber. Aceh merebut Haru pada 1539, kehilangannya pada 1540, lalu merebutnya lagi pada 1564 dan mengangkat putra sultan sebagai penguasanya (Hadi, hlm. 65-66); itu penaklukan dan pergantian penguasa. Suprayitno dan Saiful menulis bahwa sumber asing mencatat keberadaannya sampai abad ke-17.",
    "audited": "2026-12-26"
   },
   {
@@ -14237,7 +14218,7 @@
    "sources": [
     {
      "id": "src:drakard-review",
-     "citation": "Ulasan atas Jane Drakard, A Malay Frontier: Unity and Duality in a Sumatran Kingdom (Cornell SEAP, 1990), Southeast Asian Studies (Kyoto) 28(3), 1990.",
+     "citation": "Taufik Abdullah, ulasan atas Jane Drakard, A Malay Frontier: Unity and Duality in a Sumatran Kingdom (Cornell SEAP, 1990), Southeast Asian Studies (Kyoto) 28(3), 1990, hlm. 444-448.",
      "url": "https://www.jstage.jst.go.jp/article/tak/28/3/28_KJ00000131608/_pdf",
      "locator": "Hlm. 444-446",
      "accessed": "2026-12-26",
@@ -14331,7 +14312,7 @@
      "id": "src:kurnia",
      "citation": "Sultan Kurnia dkk., \"Genealogy of the Raja Alam Pagaruyung Dynasty in Kitab Salasilah Rajo-Rajo di Minangkabau (1336-1825)\", Journal of Philology and Historical Review 1(2), 2023, hlm. 129-147, doi:10.61540/jphr.v1i2.65.",
      "url": "https://journals.regalia-institute.com/index.php/JPHR/article/download/65/29",
-     "locator": "Hlm. 146",
+     "locator": "Hlm. 129 dan 137-138",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -14395,8 +14376,7 @@
      "kind": "academic",
      "supports": [
       "name",
-      "region",
-      "type"
+      "region"
      ]
     },
     {
@@ -14408,7 +14388,8 @@
      "kind": "academic",
      "supports": [
       "name",
-      "region"
+      "region",
+      "type"
      ]
     }
    ],
@@ -14416,7 +14397,7 @@
     "start",
     "end"
    ],
-   "notes": "Disebut dalam prasasti Padang Roco 1286 sebagai tempat arca kiriman Kertanagara ditegakkan. Kurnia dkk.: Adityawarman memindahkan pusat kerajaan dari sini ke Saruaso, lalu ke Pagaruyung. Status `limited` karena sumber-sumber itu bisa juga dibaca sebagai pusat Kerajaan Melayu, bukan kerajaan tersendiri.",
+   "notes": "Disebut dalam prasasti Padang Roco 1286 sebagai tempat arca kiriman Kertanagara ditegakkan. Kurnia dkk.: Adityawarman memindahkan pusat kerajaan dari sini ke Saruaso, lalu ke Pagaruyung. Status `limited` karena sumber-sumber itu bisa juga dibaca sebagai pusat Kerajaan Melayu, bukan kerajaan tersendiri. Tipe `kingdom` bersandar pada Kurnia dkk., yang menyebut Maharaja Dharmasraya dan pusat kerajaan di Batang Hari; Yusuf memakai Dharmasraya hanya sebagai nama tempat.",
    "audited": "2026-12-26"
   },
   {
@@ -14713,7 +14694,7 @@
    "sources": [
     {
      "id": "src:syadzali",
-     "citation": "Asyhadi Mufsi Syadzali, \"Antara Sakral dan Profan: Analisis Konsep Budaya atas Penempatan Makam Kesultanan Indragiri terhadap Sungai Indragiri\", Khazanah: Jurnal Sejarah dan Kebudayaan Islam.",
+     "citation": "Asyhadi Mufsi Syadzali, \"Antara Sakral dan Profan: Analisis Konsep Budaya atas Penempatan Makam Kesultanan Indragiri terhadap Sungai Indragiri\", Khazanah: Jurnal Sejarah dan Kebudayaan Islam, hlm. 85-103.",
      "url": "https://rjfahuinib.org/index.php/khazanah/article/download/184/134",
      "locator": "Hlm. 86-88 dan 100",
      "accessed": "2026-12-26",
@@ -14824,10 +14805,10 @@
    },
    "end": {
     "earliest": 1946,
-    "latest": 1948,
-    "precision": "range",
-    "source": "src:ichsan",
-    "note": "Windari menyebut runtuhnya kesultanan bersama Revolusi Sosial (1946). Ichsan: Negara Sumatera Timur memutuskan penghapusan daerah swapraja pada Oktober 1948."
+    "latest": 1946,
+    "precision": "year",
+    "source": "src:lumbangaol",
+    "note": "Lumbangaol menyebut Langkat di antara kerajaan Sumatera Timur (hlm. 1) dan menulis bahwa Revolusi Sosial 1946 memusnahkan kerajaan-kerajaan di sana (hlm. 2). Windari (hlm. 34) menyebut runtuhnya kesultanan ini bersama Revolusi Sosial, tanpa tahun."
    },
    "external_ids": {
     "wikidata": "Q734024"
@@ -14848,20 +14829,22 @@
      ]
     },
     {
-     "id": "src:ichsan",
-     "citation": "Mhd. Alif Ichsan, Bangsawan Melayu Deli Pasca-Revolusi Sosial, 1946-1950an, tesis S2 Sejarah, Universitas Gadjah Mada, 2023.",
-     "url": "https://etd.repository.ugm.ac.id/penelitian/detail/227608",
-     "locator": "Abstrak",
+     "id": "src:lumbangaol",
+     "citation": "Donal Eryxon Lumbangaol, Sibayak Suka pada Saat dan Setelah Revolusi Sosial di Desa Suka Kecamatan Tigapanah Kabupaten Karo, skripsi, Universitas Negeri Medan, 2012, bab I.",
+     "url": "https://digilib.unimed.ac.id/id/eprint/17579/5/5.%20NIM.%20308121048%20Bab%20I.pdf",
+     "locator": "Hlm. 1-2",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
+      "name",
       "region",
+      "type",
       "end"
      ]
     }
    ],
    "gaps": [],
-   "notes": "Berada di bawah Aceh sampai awal abad ke-19; Belanda mengakui rajanya sebagai sultan pada 1877 (Windari).",
+   "notes": "Berada di bawah Aceh sampai awal abad ke-19; Belanda mengakui rajanya sebagai sultan pada 1877 (Windari). Abstrak tesis Ichsan (UGM 2023; naskah penuhnya tertutup) menyebut keputusan Negara Sumatera Timur pada Oktober 1948 untuk menghapus daerah swapraja, tanpa menyebut nama tiap swapraja; karena itu tidak dipakai sebagai tahun akhir.",
    "audited": "2026-12-26"
   },
   {
@@ -14886,14 +14869,14 @@
     "latest": 1723,
     "precision": "year",
     "source": "src:sidiq",
-    "note": "Sidiq dkk.: berdiri sebagai pecahan Deli ketika Tuanku Umar diangkat menjadi raja pertama pada 1723."
+    "note": "Sidiq dkk.: berdiri sebagai pecahan Deli ketika Tuanku Umar diangkat menjadi raja pertama pada 1723 (hlm. 94). Di hlm. 90 penobatannya ditulis 1728, tetapi masa pemerintahannya 1723-1767."
    },
    "end": {
     "earliest": 1946,
-    "latest": 1948,
-    "precision": "range",
+    "latest": 1946,
+    "precision": "year",
     "source": "src:sidiq",
-    "note": "Sidiq dkk.: berdiri sampai 1946. Ichsan: Negara Sumatera Timur memutuskan penghapusan daerah swapraja pada Oktober 1948."
+    "note": "Sidiq dkk. (hlm. 94): berdiri sampai 1946."
    },
    "external_ids": {
     "wikidata": "Q3503559"
@@ -14913,22 +14896,10 @@
       "start",
       "end"
      ]
-    },
-    {
-     "id": "src:ichsan",
-     "citation": "Mhd. Alif Ichsan, Bangsawan Melayu Deli Pasca-Revolusi Sosial, 1946-1950an, tesis S2 Sejarah, Universitas Gadjah Mada, 2023.",
-     "url": "https://etd.repository.ugm.ac.id/penelitian/detail/227608",
-     "locator": "Abstrak",
-     "accessed": "2026-12-26",
-     "kind": "academic",
-     "supports": [
-      "region",
-      "end"
-     ]
     }
    ],
    "gaps": [],
-   "notes": "Perpecahan dari Deli terjadi setelah perebutan takhta sejak 1720.",
+   "notes": "Perpecahan dari Deli terjadi setelah perebutan takhta sejak 1720. Abstrak tesis Ichsan (UGM 2023; naskah penuhnya tertutup) menyebut keputusan Negara Sumatera Timur pada Oktober 1948 untuk menghapus daerah swapraja, tanpa menyebut nama tiap swapraja; karena itu tidak dipakai sebagai tahun akhir.",
    "audited": "2026-12-26"
   },
   {
@@ -14957,10 +14928,10 @@
    },
    "end": {
     "earliest": 1946,
-    "latest": 1948,
-    "precision": "range",
+    "latest": 1946,
+    "precision": "year",
     "source": "src:saragih",
-    "note": "Saragih: runtuh akibat Revolusi Sosial, Maret 1946. Ichsan: Negara Sumatera Timur memutuskan penghapusan daerah swapraja pada Oktober 1948."
+    "note": "Saragih (hlm. 26-28): runtuh akibat Revolusi Sosial, Maret 1946."
    },
    "external_ids": {
     "wikidata": "Q2634240"
@@ -14980,22 +14951,10 @@
       "start",
       "end"
      ]
-    },
-    {
-     "id": "src:ichsan",
-     "citation": "Mhd. Alif Ichsan, Bangsawan Melayu Deli Pasca-Revolusi Sosial, 1946-1950an, tesis S2 Sejarah, Universitas Gadjah Mada, 2023.",
-     "url": "https://etd.repository.ugm.ac.id/penelitian/detail/227608",
-     "locator": "Abstrak",
-     "accessed": "2026-12-26",
-     "kind": "academic",
-     "supports": [
-      "region",
-      "end"
-     ]
     }
    ],
    "gaps": [],
-   "notes": "Awal berdirinya bersandar pada cerita rakyat tentang persinggahan Iskandar Muda.",
+   "notes": "Awal berdirinya bersandar pada cerita rakyat tentang persinggahan Iskandar Muda. Abstrak tesis Ichsan (UGM 2023; naskah penuhnya tertutup) menyebut keputusan Negara Sumatera Timur pada Oktober 1948 untuk menghapus daerah swapraja, tanpa menyebut nama tiap swapraja; karena itu tidak dipakai sebagai tahun akhir.",
    "audited": "2026-12-26"
   },
   {
@@ -15023,11 +14982,11 @@
     "note": "Hadi, mengutip Iskandar: didirikan pada abad ke-9 dengan ibu kota Krueng Raya."
    },
    "end": {
-    "earliest": 1451,
+    "earliest": 1401,
     "latest": 1500,
-    "precision": "range",
+    "precision": "century",
     "source": "src:hadi",
-    "note": "Hadi: bersatu dengan Aceh di bawah Syamsu Syah, sebelum Ali Mughayat Syah; dibaca sebagai paruh kedua abad ke-15."
+    "note": "Hadi (hlm. 23-24): pada abad ke-15 pusatnya pindah ke Mahkota Alam, lalu bersatu dengan Aceh di bawah Syamsu Syah. Tome Pires pada awal abad ke-16 masih menyebut Lamuri di samping Aceh."
    },
    "external_ids": {
     "wikidata": "Q6849895"
@@ -15091,7 +15050,7 @@
      "id": "src:hadi",
      "citation": "Amirul Hadi, Aceh and the Portuguese: A Study of the Struggle of Islam in Southeast Asia, 1500-1579, tesis M.A., McGill University, 1992.",
      "url": "https://mcgill.scholaris.ca/items/a814fa17-9547-4d2c-b983-318c6850f86d",
-     "locator": "Hlm. 9-10, 18-21, dan 53-54",
+     "locator": "Hlm. 9-10, 18-21, 53-54, dan 65",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -15181,13 +15140,7 @@
    "type_notes": null,
    "evidence_status": "limited",
    "start": null,
-   "end": {
-    "earliest": 1292,
-    "latest": 1292,
-    "precision": "year",
-    "source": "src:rahman-perlak",
-    "note": "Rahman dkk.: setelah sultan terakhir wafat pada 1292, Perlak disatukan dengan Samudra Pasai."
-   },
+   "end": null,
    "external_ids": {
     "wikidata": "Q7362320"
    },
@@ -15202,8 +15155,7 @@
      "supports": [
       "name",
       "region",
-      "type",
-      "end"
+      "type"
      ]
     },
     {
@@ -15220,9 +15172,10 @@
     }
    ],
    "gaps": [
-    "start"
+    "start",
+    "end"
    ],
-   "notes": "Rahman dkk. menulis kerajaan Islamnya diproklamasikan pada 1 Muharam 225 H (840), berdasarkan naskah Idhar al-Haq dan silsilah raja; itu tradisi, jadi tidak dipakai sebagai tahun berdiri. Marco Polo menulis pada 1292 bahwa penduduk kotanya sudah banyak yang Islam (Hadi). Status `limited` karena riwayat politiknya bersandar pada naskah tradisi itu.",
+   "notes": "Rahman dkk. menulis kerajaan Islamnya diproklamasikan pada 1 Muharam 225 H (840), berdasarkan naskah Idhar al-Haq dan silsilah raja; itu tradisi, jadi tidak dipakai sebagai tahun berdiri. Marco Polo menulis pada 1292 bahwa penduduk kotanya sudah banyak yang Islam (Hadi). Status `limited` karena riwayat politiknya bersandar pada naskah tradisi itu. Penyatuannya dengan Pasai pada 1292 (hlm. 232 dan 234) berasal dari naskah tradisi yang sama, jadi juga tidak dipakai.",
    "audited": "2026-12-26"
   },
   {
@@ -15303,13 +15256,7 @@
    "type": "kingdom",
    "type_notes": null,
    "evidence_status": "confirmed",
-   "start": {
-    "earliest": 1778,
-    "latest": 1778,
-    "precision": "year",
-    "source": "src:inayatillah",
-    "note": "Inayatillah dkk.: peristiwa pada 1778 menandai berdirinya Kuala Batee dan Trumon sebagai kerajaan merdeka."
-   },
+   "start": null,
    "end": null,
    "external_ids": {
     "wikidata": "Q11953238"
@@ -15325,15 +15272,15 @@
      "supports": [
       "name",
       "region",
-      "type",
-      "start"
+      "type"
      ]
     }
    ],
    "gaps": [
+    "start",
     "end"
    ],
-   "notes": "Di pantai barat daya Aceh, pecahan Susoh. Belanda mengakui kedaulatannya lewat perjanjian 1830. Tahun akhirnya belum bersumber.",
+   "notes": "Di pantai barat daya Aceh, pecahan Susoh. Belanda mengakui kedaulatannya lewat perjanjian 1830. Tahun akhirnya belum bersumber. Tahun berdiri tidak dipastikan. Inayatillah dkk. (hlm. 317) menulis bahwa peristiwa 1778 menandai berdirinya Trumon, yaitu kedatangan kapal asing dan melemahnya Aceh, tetapi di halaman yang sama kapal Amerika baru tercatat datang sejak 1780-an dan 1799.",
    "audited": "2026-12-26"
   },
   {
@@ -15362,10 +15309,10 @@
    },
    "end": {
     "earliest": 1946,
-    "latest": 1948,
-    "precision": "range",
+    "latest": 1946,
+    "precision": "year",
     "source": "src:rambe-bilah",
-    "note": "Rambe dkk.: berakhir pada 1946 akibat Revolusi Sosial. Ichsan: Negara Sumatera Timur memutuskan penghapusan daerah swapraja pada Oktober 1948."
+    "note": "Rambe dkk. (hlm. 27 dan 31): berakhir pada 1946 akibat Revolusi Sosial."
    },
    "external_ids": {
     "wikidata": "Q15788609"
@@ -15385,22 +15332,10 @@
       "start",
       "end"
      ]
-    },
-    {
-     "id": "src:ichsan",
-     "citation": "Mhd. Alif Ichsan, Bangsawan Melayu Deli Pasca-Revolusi Sosial, 1946-1950an, tesis S2 Sejarah, Universitas Gadjah Mada, 2023.",
-     "url": "https://etd.repository.ugm.ac.id/penelitian/detail/227608",
-     "locator": "Abstrak",
-     "accessed": "2026-12-26",
-     "kind": "academic",
-     "supports": [
-      "region",
-      "end"
-     ]
     }
    ],
    "gaps": [],
-   "notes": "Didirikan Sultan Tahir Indra Alam, keturunan raja Pinang Awan (Kota Pinang). Para penulisnya mengakui bahwa riwayat awalnya banyak berasal dari cerita rakyat.",
+   "notes": "Didirikan Sultan Tahir Indra Alam, keturunan raja Pinang Awan (Kota Pinang). Para penulisnya mengakui bahwa riwayat awalnya banyak berasal dari cerita rakyat. Abstrak tesis Ichsan (UGM 2023; naskah penuhnya tertutup) menyebut keputusan Negara Sumatera Timur pada Oktober 1948 untuk menghapus daerah swapraja, tanpa menyebut nama tiap swapraja; karena itu tidak dipakai sebagai tahun akhir.",
    "audited": "2026-12-26"
   },
   {
@@ -15425,13 +15360,7 @@
    "type": "sultanate",
    "type_notes": null,
    "evidence_status": "confirmed",
-   "start": {
-    "earliest": 1401,
-    "latest": 1500,
-    "precision": "century",
-    "source": "src:sari-kotapinang",
-    "note": "Sari: berdiri sekitar abad ke-15. Wikidata mencatat 1630, tetapi tahun itu tidak ditemukan di sumber yang dibuka."
-   },
+   "start": null,
    "end": null,
    "external_ids": {
     "wikidata": "Q11950939"
@@ -15447,8 +15376,7 @@
      "supports": [
       "name",
       "region",
-      "type",
-      "start"
+      "type"
      ]
     },
     {
@@ -15465,9 +15393,10 @@
     }
    ],
    "gaps": [
+    "start",
     "end"
    ],
-   "notes": "Semula bernama Pinang Awan. Rajanya dihubungkan dengan Pagaruyung dan menjadi asal keluarga raja Bilah, Panai, dan Kampung Raja (Sari). Sari menulis kerajaannya bertahan sampai abad ke-20, tanpa tahun akhir.",
+   "notes": "Semula bernama Pinang Awan. Rajanya dihubungkan dengan Pagaruyung dan menjadi asal keluarga raja Bilah, Panai, dan Kampung Raja (Sari). Sari menulis kerajaannya bertahan sampai abad ke-20, tanpa tahun akhir. Tahun berdiri tidak dipastikan. Sari menyebut sekitar abad ke-15 menurut tarombo, sedangkan Rambe dkk. (hlm. 28) mengingatkan bahwa kisah itu banyak berasal dari cerita rakyat dan mencatat Sultan Musa, keturunan pendirinya, terbunuh sekitar 1617. Wikidata mencatat 1630.",
    "audited": "2026-12-26"
   },
   {
@@ -15687,7 +15616,7 @@
     "latest": 1550,
     "precision": "range",
     "source": "src:mulianto",
-    "note": "Mulianto dan Fikri: berdiri pada awal abad ke-16 sebagai kerajaan bawahan Pagaruyung; dibaca sebagai paruh pertama abad itu."
+    "note": "Mulianto dan Fikri: berdiri pada awal abad ke-16 sebagai kerajaan bawahan Pagaruyung; dibaca sebagai paruh pertama abad itu. Artikelnya tidak menyebut rujukan untuk tahun ini."
    },
    "end": null,
    "external_ids": {
@@ -15938,7 +15867,7 @@
     "latest": 1856,
     "precision": "year",
     "source": "src:arfi",
-    "note": "Arfi: perlawanan 1850-1856 menjadi akhir pemerintahan Islam yang ada di Lampung, yaitu keratuan ini."
+    "note": "Arfi: perlawanan 1850-1856 menjadi akhir pemerintahan Islam yang ada di Lampung, yaitu keratuan ini. Belanda sudah merintis penghapusan sistem keratuan sejak sekitar 1825 dan tidak mengakui penguasanya sebagai ratu (hlm. 106)."
    },
    "external_ids": {
     "wikidata": "Q124618640"
@@ -15948,7 +15877,7 @@
      "id": "src:arfi",
      "citation": "Binti Fadilah Arfi, \"Perlawanan Keratuan Islam Darah Putih terhadap Kolonialisme Belanda di Lampung Tahun 1850-1856 M\", JUSPI 1(1), 2017.",
      "url": "https://jurnal.uinsu.ac.id/index.php/juspi/article/download/1005/803",
-     "locator": "Hlm. 87, 89, dan 105",
+     "locator": "Hlm. 87, 89, dan 105-106",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
@@ -15996,10 +15925,10 @@
    "start": null,
    "end": {
     "earliest": 1946,
-    "latest": 1948,
-    "precision": "range",
+    "latest": 1946,
+    "precision": "year",
     "source": "src:lumbangaol",
-    "note": "Lumbangaol: Revolusi Sosial 1946 memusnahkan kerajaan-kerajaan di Sumatera Timur, termasuk Karo. Ichsan: Negara Sumatera Timur memutuskan penghapusan daerah swapraja pada Oktober 1948."
+    "note": "Lumbangaol (hlm. 2-3): Revolusi Sosial 1946 memusnahkan kerajaan-kerajaan di Sumatera Timur, termasuk di dataran tinggi Karo."
    },
    "external_ids": {
     "wikidata": "Q56229004"
@@ -16018,24 +15947,12 @@
       "type",
       "end"
      ]
-    },
-    {
-     "id": "src:ichsan",
-     "citation": "Mhd. Alif Ichsan, Bangsawan Melayu Deli Pasca-Revolusi Sosial, 1946-1950an, tesis S2 Sejarah, Universitas Gadjah Mada, 2023.",
-     "url": "https://etd.repository.ugm.ac.id/penelitian/detail/227608",
-     "locator": "Abstrak",
-     "accessed": "2026-12-26",
-     "kind": "academic",
-     "supports": [
-      "region",
-      "end"
-     ]
     }
    ],
    "gaps": [
     "start"
    ],
-   "notes": "Satu dari lima kerajaan Sibayak di dataran tinggi Karo, yang dijadikan lima swapraja (landschap) setelah Belanda menaklukkan Tanah Karo pada 1904. Status `limited` karena sumbernya satu bab skripsi, yang menyebut Sibayak sebagai kerajaan tradisional dan juga sebagai bentukan Belanda.",
+   "notes": "Satu dari lima kerajaan Sibayak di dataran tinggi Karo, yang dijadikan lima swapraja (landschap) setelah Belanda menaklukkan Tanah Karo pada 1904. Status `limited` karena sumbernya satu bab skripsi, yang menyebut Sibayak sebagai kerajaan tradisional dan juga sebagai bentukan Belanda. Abstrak tesis Ichsan (UGM 2023; naskah penuhnya tertutup) menyebut keputusan Negara Sumatera Timur pada Oktober 1948 untuk menghapus daerah swapraja, tanpa menyebut nama tiap swapraja; karena itu tidak dipakai sebagai tahun akhir.",
    "audited": "2026-12-26"
   },
   {
@@ -16058,10 +15975,10 @@
    "start": null,
    "end": {
     "earliest": 1946,
-    "latest": 1948,
-    "precision": "range",
+    "latest": 1946,
+    "precision": "year",
     "source": "src:lumbangaol",
-    "note": "Lumbangaol: Revolusi Sosial 1946 memusnahkan kerajaan-kerajaan di Sumatera Timur, termasuk Karo. Ichsan: Negara Sumatera Timur memutuskan penghapusan daerah swapraja pada Oktober 1948."
+    "note": "Lumbangaol (hlm. 2-3): Revolusi Sosial 1946 memusnahkan kerajaan-kerajaan di Sumatera Timur, termasuk di dataran tinggi Karo."
    },
    "external_ids": {
     "wikidata": "Q56229002"
@@ -16080,24 +15997,12 @@
       "type",
       "end"
      ]
-    },
-    {
-     "id": "src:ichsan",
-     "citation": "Mhd. Alif Ichsan, Bangsawan Melayu Deli Pasca-Revolusi Sosial, 1946-1950an, tesis S2 Sejarah, Universitas Gadjah Mada, 2023.",
-     "url": "https://etd.repository.ugm.ac.id/penelitian/detail/227608",
-     "locator": "Abstrak",
-     "accessed": "2026-12-26",
-     "kind": "academic",
-     "supports": [
-      "region",
-      "end"
-     ]
     }
    ],
    "gaps": [
     "start"
    ],
-   "notes": "Satu dari lima kerajaan Sibayak di dataran tinggi Karo, yang dijadikan lima swapraja (landschap) setelah Belanda menaklukkan Tanah Karo pada 1904. Status `limited` karena sumbernya satu bab skripsi, yang menyebut Sibayak sebagai kerajaan tradisional dan juga sebagai bentukan Belanda.",
+   "notes": "Satu dari lima kerajaan Sibayak di dataran tinggi Karo, yang dijadikan lima swapraja (landschap) setelah Belanda menaklukkan Tanah Karo pada 1904. Status `limited` karena sumbernya satu bab skripsi, yang menyebut Sibayak sebagai kerajaan tradisional dan juga sebagai bentukan Belanda. Abstrak tesis Ichsan (UGM 2023; naskah penuhnya tertutup) menyebut keputusan Negara Sumatera Timur pada Oktober 1948 untuk menghapus daerah swapraja, tanpa menyebut nama tiap swapraja; karena itu tidak dipakai sebagai tahun akhir.",
    "audited": "2026-12-26"
   },
   {
@@ -16120,10 +16025,10 @@
    "start": null,
    "end": {
     "earliest": 1946,
-    "latest": 1948,
-    "precision": "range",
+    "latest": 1946,
+    "precision": "year",
     "source": "src:lumbangaol",
-    "note": "Lumbangaol: Revolusi Sosial 1946 memusnahkan kerajaan-kerajaan di Sumatera Timur, termasuk Karo. Ichsan: Negara Sumatera Timur memutuskan penghapusan daerah swapraja pada Oktober 1948."
+    "note": "Lumbangaol (hlm. 2-3): Revolusi Sosial 1946 memusnahkan kerajaan-kerajaan di Sumatera Timur, termasuk di dataran tinggi Karo."
    },
    "external_ids": {
     "wikidata": "Q56229005"
@@ -16142,24 +16047,12 @@
       "type",
       "end"
      ]
-    },
-    {
-     "id": "src:ichsan",
-     "citation": "Mhd. Alif Ichsan, Bangsawan Melayu Deli Pasca-Revolusi Sosial, 1946-1950an, tesis S2 Sejarah, Universitas Gadjah Mada, 2023.",
-     "url": "https://etd.repository.ugm.ac.id/penelitian/detail/227608",
-     "locator": "Abstrak",
-     "accessed": "2026-12-26",
-     "kind": "academic",
-     "supports": [
-      "region",
-      "end"
-     ]
     }
    ],
    "gaps": [
     "start"
    ],
-   "notes": "Satu dari lima kerajaan Sibayak di dataran tinggi Karo, yang dijadikan lima swapraja (landschap) setelah Belanda menaklukkan Tanah Karo pada 1904. Status `limited` karena sumbernya satu bab skripsi, yang menyebut Sibayak sebagai kerajaan tradisional dan juga sebagai bentukan Belanda.",
+   "notes": "Satu dari lima kerajaan Sibayak di dataran tinggi Karo, yang dijadikan lima swapraja (landschap) setelah Belanda menaklukkan Tanah Karo pada 1904. Status `limited` karena sumbernya satu bab skripsi, yang menyebut Sibayak sebagai kerajaan tradisional dan juga sebagai bentukan Belanda. Abstrak tesis Ichsan (UGM 2023; naskah penuhnya tertutup) menyebut keputusan Negara Sumatera Timur pada Oktober 1948 untuk menghapus daerah swapraja, tanpa menyebut nama tiap swapraja; karena itu tidak dipakai sebagai tahun akhir.",
    "audited": "2026-12-26"
   },
   {
@@ -16180,13 +16073,7 @@
    "type_notes": null,
    "evidence_status": "limited",
    "start": null,
-   "end": {
-    "earliest": 1946,
-    "latest": 1948,
-    "precision": "range",
-    "source": "src:lumbangaol",
-    "note": "Lumbangaol: Revolusi Sosial 1946 memusnahkan kerajaan-kerajaan di Sumatera Timur, termasuk Karo. Ichsan: Negara Sumatera Timur memutuskan penghapusan daerah swapraja pada Oktober 1948."
-   },
+   "end": null,
    "external_ids": {
     "wikidata": "Q56229006"
    },
@@ -16195,33 +16082,21 @@
      "id": "src:lumbangaol",
      "citation": "Donal Eryxon Lumbangaol, Sibayak Suka pada Saat dan Setelah Revolusi Sosial di Desa Suka Kecamatan Tigapanah Kabupaten Karo, skripsi, Universitas Negeri Medan, 2012, bab I.",
      "url": "https://digilib.unimed.ac.id/id/eprint/17579/5/5.%20NIM.%20308121048%20Bab%20I.pdf",
-     "locator": "Hlm. 1-3",
+     "locator": "Hlm. 1-4",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
       "name",
       "region",
-      "type",
-      "end"
-     ]
-    },
-    {
-     "id": "src:ichsan",
-     "citation": "Mhd. Alif Ichsan, Bangsawan Melayu Deli Pasca-Revolusi Sosial, 1946-1950an, tesis S2 Sejarah, Universitas Gadjah Mada, 2023.",
-     "url": "https://etd.repository.ugm.ac.id/penelitian/detail/227608",
-     "locator": "Abstrak",
-     "accessed": "2026-12-26",
-     "kind": "academic",
-     "supports": [
-      "region",
-      "end"
+      "type"
      ]
     }
    ],
    "gaps": [
-    "start"
+    "start",
+    "end"
    ],
-   "notes": "Satu dari lima kerajaan Sibayak di dataran tinggi Karo, yang dijadikan lima swapraja (landschap) setelah Belanda menaklukkan Tanah Karo pada 1904. Status `limited` karena sumbernya satu bab skripsi, yang menyebut Sibayak sebagai kerajaan tradisional dan juga sebagai bentukan Belanda.",
+   "notes": "Satu dari lima kerajaan Sibayak di dataran tinggi Karo, yang dijadikan lima swapraja (landschap) setelah Belanda menaklukkan Tanah Karo pada 1904. Status `limited` karena sumbernya satu bab skripsi, yang menyebut Sibayak sebagai kerajaan tradisional dan juga sebagai bentukan Belanda. Abstrak tesis Ichsan (UGM 2023; naskah penuhnya tertutup) menyebut keputusan Negara Sumatera Timur pada Oktober 1948 untuk menghapus daerah swapraja, tanpa menyebut nama tiap swapraja; karena itu tidak dipakai sebagai tahun akhir. Menurut Lumbangaol (hlm. 3), Sibayak Kutabuluh dan Sibayak Suka lolos dari peristiwa Maret 1946; tahun akhirnya belum bersumber. Sejarahnya lebih panjang daripada Sibayak Kutabuluh (hlm. 3).",
    "audited": "2026-12-26"
   },
   {
@@ -16242,13 +16117,7 @@
    "type_notes": null,
    "evidence_status": "limited",
    "start": null,
-   "end": {
-    "earliest": 1946,
-    "latest": 1948,
-    "precision": "range",
-    "source": "src:lumbangaol",
-    "note": "Lumbangaol: Revolusi Sosial 1946 memusnahkan kerajaan-kerajaan di Sumatera Timur, termasuk Karo. Ichsan: Negara Sumatera Timur memutuskan penghapusan daerah swapraja pada Oktober 1948."
-   },
+   "end": null,
    "external_ids": {
     "wikidata": "Q56229003"
    },
@@ -16257,33 +16126,21 @@
      "id": "src:lumbangaol",
      "citation": "Donal Eryxon Lumbangaol, Sibayak Suka pada Saat dan Setelah Revolusi Sosial di Desa Suka Kecamatan Tigapanah Kabupaten Karo, skripsi, Universitas Negeri Medan, 2012, bab I.",
      "url": "https://digilib.unimed.ac.id/id/eprint/17579/5/5.%20NIM.%20308121048%20Bab%20I.pdf",
-     "locator": "Hlm. 1-3",
+     "locator": "Hlm. 1-4",
      "accessed": "2026-12-26",
      "kind": "academic",
      "supports": [
       "name",
       "region",
-      "type",
-      "end"
-     ]
-    },
-    {
-     "id": "src:ichsan",
-     "citation": "Mhd. Alif Ichsan, Bangsawan Melayu Deli Pasca-Revolusi Sosial, 1946-1950an, tesis S2 Sejarah, Universitas Gadjah Mada, 2023.",
-     "url": "https://etd.repository.ugm.ac.id/penelitian/detail/227608",
-     "locator": "Abstrak",
-     "accessed": "2026-12-26",
-     "kind": "academic",
-     "supports": [
-      "region",
-      "end"
+      "type"
      ]
     }
    ],
    "gaps": [
-    "start"
+    "start",
+    "end"
    ],
-   "notes": "Satu dari lima kerajaan Sibayak di dataran tinggi Karo, yang dijadikan lima swapraja (landschap) setelah Belanda menaklukkan Tanah Karo pada 1904. Status `limited` karena sumbernya satu bab skripsi, yang menyebut Sibayak sebagai kerajaan tradisional dan juga sebagai bentukan Belanda.",
+   "notes": "Satu dari lima kerajaan Sibayak di dataran tinggi Karo, yang dijadikan lima swapraja (landschap) setelah Belanda menaklukkan Tanah Karo pada 1904. Status `limited` karena sumbernya satu bab skripsi, yang menyebut Sibayak sebagai kerajaan tradisional dan juga sebagai bentukan Belanda. Abstrak tesis Ichsan (UGM 2023; naskah penuhnya tertutup) menyebut keputusan Negara Sumatera Timur pada Oktober 1948 untuk menghapus daerah swapraja, tanpa menyebut nama tiap swapraja; karena itu tidak dipakai sebagai tahun akhir. Menurut Lumbangaol (hlm. 3), Sibayak Kutabuluh dan Sibayak Suka lolos dari peristiwa Maret 1946; tahun akhirnya belum bersumber. Sibayak ini baru terbentuk setelah kedatangan Belanda (hlm. 3-4), jadi sesudah 1904.",
    "audited": "2026-12-26"
   },
   {
@@ -16307,7 +16164,7 @@
    "scope": "core",
    "type": "principality",
    "type_notes": "Kejuruan di bawah Aceh, lalu bagian Deli dan Serdang.",
-   "evidence_status": "confirmed",
+   "evidence_status": "limited",
    "start": null,
    "end": null,
    "external_ids": {
@@ -16316,7 +16173,7 @@
    "sources": [
     {
      "id": "src:maulana-senembah",
-     "citation": "Muhammad Akbar Maulana dan Jufri Naldo, \"Perkembangan Kerajaan Urung Senembah dan Peninggalannya di Patumbak, 1620-2023\", Santhet: Jurnal Sejarah, Pendidikan dan Humaniora 8(1), 2024, hlm. 342-348, doi:10.36526/santhet.v8i1.3584.",
+     "citation": "Muhammad Akbar Maulana dan Jufri Naldo, \"Perkembangan Kerajaan Urung Senembah dan Peninggalannya di Patumbak, 1620-2023\", Santhet: Jurnal Sejarah, Pendidikan dan Humaniora 8(1), 2024, hlm. 342-348, di berkas PDF tertulis Vol. 7 No. 1, 2023; doi:10.36526/santhet.v8i1.3584.",
      "url": "https://ejournal.unibabwi.ac.id/index.php/santhet/article/download/3584/2208",
      "locator": "Hlm. 342-346",
      "accessed": "2026-12-26",
@@ -16344,7 +16201,7 @@
     "start",
     "end"
    ],
-   "notes": "Didirikan marga Barus dari Karo. Maulana dan Naldo memakai 1620 sebagai awal bahasan tanpa menjelaskan pendiriannya. Bersama Serbanyaman, Sepuluh Dua Kuta, dan Sukapiring menjadi empat suku penopang Deli.",
+   "notes": "Didirikan marga Barus dari Karo. Maulana dan Naldo memakai 1620 sebagai awal bahasan tanpa menjelaskan pendiriannya. Bersama Serbanyaman, Sepuluh Dua Kuta, dan Sukapiring menjadi empat suku penopang Deli. Status `limited` karena hanya satu artikel yang membahasnya, dengan teks berulang dan tanpa penjelasan tentang tahun pendirian.",
    "audited": "2026-12-26"
   },
   {
@@ -16390,7 +16247,7 @@
     },
     {
      "id": "src:maulana-senembah",
-     "citation": "Muhammad Akbar Maulana dan Jufri Naldo, \"Perkembangan Kerajaan Urung Senembah dan Peninggalannya di Patumbak, 1620-2023\", Santhet: Jurnal Sejarah, Pendidikan dan Humaniora 8(1), 2024, hlm. 342-348, doi:10.36526/santhet.v8i1.3584.",
+     "citation": "Muhammad Akbar Maulana dan Jufri Naldo, \"Perkembangan Kerajaan Urung Senembah dan Peninggalannya di Patumbak, 1620-2023\", Santhet: Jurnal Sejarah, Pendidikan dan Humaniora 8(1), 2024, hlm. 342-348, di berkas PDF tertulis Vol. 7 No. 1, 2023; doi:10.36526/santhet.v8i1.3584.",
      "url": "https://ejournal.unibabwi.ac.id/index.php/santhet/article/download/3584/2208",
      "locator": "Hlm. 346",
      "accessed": "2026-12-26",
@@ -16436,19 +16293,33 @@
     "latest": 1947,
     "precision": "year",
     "source": "src:wiki-nst",
-    "note": "Wikipedia: dibentuk Belanda pada 25 Desember 1947. Tahun ini baru bersumber wiki."
+    "note": "Wikipedia: dibentuk Belanda pada 25 Desember 1947. Tahun ini baru bersumber Wikipedia; sumber akademik terbuka yang memuatnya belum ditemukan."
    },
    "end": {
     "earliest": 1950,
     "latest": 1950,
     "precision": "year",
-    "source": "src:ichsan",
-    "note": "Ichsan: melebur ke Republik Indonesia pada 1950. Wikipedia: menjadi bagian provinsi Sumatera Utara pada 15 Agustus 1950."
+    "source": "src:pranata",
+    "note": "Pranata: pada 19 Mei 1950 RIS, yang mewakili Negara Sumatera Timur dan Negara Indonesia Timur, sepakat dengan RI membentuk NKRI. Abstrak tesis Ichsan (naskah penuh tertutup) juga menyebut peleburan pada 1950; Wikipedia menyebut 15 Agustus 1950."
    },
    "external_ids": {
     "wikidata": "Q1192437"
    },
    "sources": [
+    {
+     "id": "src:pranata",
+     "citation": "Allan Dwi Pranata, Melacak Jejak Arsitek Negara Kesatuan Republik Indonesia (Studi Eksploratif Perspektif Non-Western Komunikasi Politik, Komunikasi Instruksional, Komunikasi Dakwah, Jurnalisme Islam dan Komunikasi Internasional Mohammad Natsir), skripsi, Universitas Brawijaya, 2018.",
+     "url": "https://repository.ub.ac.id/168978/1/Allan%20Dwi%20Pranata.pdf",
+     "locator": "Hlm. 164-167",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
     {
      "id": "src:ichsan",
      "citation": "Mhd. Alif Ichsan, Bangsawan Melayu Deli Pasca-Revolusi Sosial, 1946-1950an, tesis S2 Sejarah, Universitas Gadjah Mada, 2023.",
@@ -16458,8 +16329,7 @@
      "kind": "academic",
      "supports": [
       "name",
-      "region",
-      "end"
+      "region"
      ]
     },
     {
@@ -16479,7 +16349,7 @@
     }
    ],
    "gaps": [],
-   "notes": "Tipe `other` karena berbentuk negara bagian. Masuk registri sebagai negara bentukan 1945-1950 (D-13). Menghapus daerah swapraja pada Oktober 1948 (Ichsan).",
+   "notes": "Tipe `other` karena berbentuk negara bagian. Masuk registri sebagai negara bentukan 1945-1950 (D-13). Menghapus daerah swapraja pada Oktober 1948 (Ichsan, hanya abstrak).",
    "audited": "2026-12-26"
   }
  ]

@@ -15,8 +15,8 @@ Tanggal: 2026-12-26. Lingkup: semua kandidat dan benih yang sudah bertanda wilay
 | Polity | Tipe | Mulai | Akhir | Status bukti | Sumber |
 |---|---|---|---|---|---|
 | Samudra Pasai (`pol:samudra-pasai`) | `sultanate` | – | 1521–1524 | `confirmed` | hadi, hasbi |
-| Kesultanan Aceh (`pol:aceh`) | `sultanate` | 1451–1500 | 1903–1904 | `confirmed` | hadi, britannica-acehnese-war |
-| Haru (`pol:haru`) | `kingdom` | – | 1564–1700 | `confirmed` | suprayitno-aru, hadi |
+| Kesultanan Aceh (`pol:aceh`) | `sultanate` | 1451–1497 | 1903–1904 | `confirmed` | hadi, britannica-acehnese-war |
+| Haru (`pol:haru`) | `kingdom` | – | – | `confirmed` | suprayitno-aru, hadi |
 | Barus (`pol:barus`) | `kingdom` | – | – | `confirmed` | drakard-review, hadi |
 | Melayu (`pol:melayu`) | `kingdom` | – | – | `confirmed` | rajani, amerta-padangroco, kurnia |
 | Dharmasraya (`pol:dharmasraya`) | `kingdom` | – | – | `limited` | rajani, amerta-padangroco, kurnia |
@@ -26,13 +26,15 @@ Tanggal: 2026-12-26. Lingkup: semua kandidat dan benih yang sudah bertanda wilay
 | Kesultanan Siak Sri Indrapura (`pol:siak`) | `sultanate` | 1723 | 1945 | `confirmed` | hasudungan, porath |
 | Kesultanan Indragiri (`pol:indragiri`) | `sultanate` | – | – | `confirmed` | syadzali, sumarni |
 | Kesultanan Riau-Lingga (`pol:riau-lingga`) | `sultanate` | 1824 | 1913 | `confirmed` | nor-dahlan |
-| Kesultanan Langkat (`pol:langkat`) | `sultanate` | 1568 | 1946–1948 | `confirmed` | windari, ichsan |
-| Kesultanan Serdang (`pol:serdang`) | `sultanate` | 1723 | 1946–1948 | `confirmed` | sidiq, ichsan |
-| Kesultanan Asahan (`pol:asahan`) | `sultanate` | 1620–1630 | 1946–1948 | `confirmed` | saragih, ichsan |
+| Kesultanan Langkat (`pol:langkat`) | `sultanate` | 1568 | 1946 | `confirmed` | windari, lumbangaol |
+| Kesultanan Serdang (`pol:serdang`) | `sultanate` | 1723 | 1946 | `confirmed` | sidiq |
+| Kesultanan Asahan (`pol:asahan`) | `sultanate` | 1620–1630 | 1946 | `confirmed` | saragih |
 
 `–` berarti belum bersumber dan tercatat di `gaps`. Sitasi lengkap ada di `data/registry/polities.json`.
 
-Entri lama yang ikut diperbarui: akhir `pol:deli` menjadi 1945–1948 karena keputusan Negara Sumatera Timur pada Oktober 1948 yang menghapus daerah swapraja.
+Tabel ini sudah memuat perbaikan audit R2-10-11 (26 Des 2026).
+
+Akhir `pol:deli` sempat diubah menjadi 1945–1948, lalu dikembalikan ke 1945 karena sumber angka 1948 hanya terbuka abstraknya; keputusan Oktober 1948 itu dicatat di `notes`.
 
 ## Keputusan lain
 | Kandidat | Keputusan | Alasan |
