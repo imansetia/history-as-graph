@@ -113,9 +113,9 @@ def test_region_set_in_review_survives_merge() -> None:
 
 
 def test_same_name_different_polities_stay_apart() -> None:
-    """Aru in Sumatra and Aru in Maluku, from the real seed file."""
-    seeds = [s for s in load(DEFAULT_DIR / "seeds.json")["seeds"] if s["id"] in ("seed:aru", "seed:aru-haru")]
-    assert len(seeds) == 2
+    """Aru in Sumatra and Aru in Maluku, as the seed file named them before D-24."""
+    seeds = [{"id": "seed:aru-haru", "kind": "polity", "name": "Aru", "variants": ["Haru"], "region": "sumatra"},
+             {"id": "seed:aru", "kind": "polity", "name": "Aru", "variants": [], "region": "maluku-papua"}]
     assert set(_by_id(merge(seeds, [], [], []))) == {"seed:aru", "seed:aru-haru"}
     result = merge(seeds, [_wd("Q1", "Aru"), _wd("Q2", "Kerajaan Aru")], [], [])
     assert [(c["id"], c["region_guess"], c["seed_refs"]) for c in result] == [

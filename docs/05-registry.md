@@ -144,6 +144,7 @@ Diproses berurutan: Wikidata, Cliopatria, lalu benih.
 - Kandidat `seed:` yang belakangan cocok dengan item impor baru tetap ada dan diusulkan sebagai duplikat.
 - Kandidat yang hilang dari impor berikutnya tetap dipertahankan.
 - Nama benih boleh sama: `seed:aru-haru` (Sumatra) dan `seed:aru` (Maluku) adalah polity berbeda. Pakai kasus ini di tes.
+  Di `seeds.json` yang kedua kini bernama "Aru (Maluku)" supaya tidak menempel ke Haru (D-24).
 - Dua benih berwilayah berbeda cocok ke satu kandidat → `region_guess: null` dan masuk laporan ambigu.
 - Slug bentrok untuk nama Cliopatria yang berbeda → akhiran `-2`, `-3` menurut urutan nama.
 

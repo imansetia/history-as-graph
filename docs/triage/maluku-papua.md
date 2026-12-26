@@ -42,10 +42,10 @@ Entri lama yang ikut diperbarui: `pol:ternate` mendapat UU 60/1958 sebagai patok
 | Kei (`seed:kei`) | ditolak | bukan satu polity: nama kepulauan; Adhuri (Selling the Sea, Fishing for Power, ANU Press, hlm. 30-31) mendaftar 22 kerajaan (ratschap) dengan raja masing-masing |
 | Onin (`seed:onin-fakfak`) | ditolak | bukan satu polity: nama semenanjung dan kota; Taniputera (hlm. 898) dan Ernas (hlm. 14) menyebut beberapa kerajaan di sana. Raja Onin dalam sumber VOC adalah penguasa Rumbati (Hägerdal, hlm. 224) |
 
-Benih `seed:aru` (Maluku) belum punya kandidat sendiri. Karena namanya sama persis, penggabungan menempelkannya ke Kerajaan Haru di Sumatra (`wd:Q12491026`). Sumber yang dibaca tidak menyebut kerajaan di Kepulauan Aru. Pemisahannya diusulkan di Q-24.
+Benih `seed:aru` (Maluku) semula tidak punya kandidat sendiri. Karena namanya sama persis, penggabungan menempelkannya ke Kerajaan Haru di Sumatra (`wd:Q12491026`). Sumber yang dibaca tidak menyebut kerajaan di Kepulauan Aru. Sejak D-24 namanya "Aru (Maluku)" dan benih ini berdiri sendiri di antrean.
 
-## Usulan benih baru
-Disebut sumber yang dibaca, tetapi belum ada di registri. **Belum ditambahkan; menunggu pemilik (Q-24).**
+## Benih baru
+Disebut sumber yang dibaca, tetapi belum ada di registri. **Ditambahkan ke antrean atas persetujuan pemilik (D-24); belum ditriase.**
 
 | Wilayah | Usulan | Sumber |
 |---|---|---|

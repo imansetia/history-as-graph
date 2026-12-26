@@ -26,6 +26,31 @@
    "reviewed": "2026-12-26"
   },
   {
+   "id": "seed:amahai",
+   "names": [
+    {
+     "text": "Amahai",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:amahai"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:amanuban",
    "names": [
     {
@@ -71,6 +96,60 @@
     "seed:amfoan"
    ],
    "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:aru",
+   "names": [
+    {
+     "text": "Aru (Maluku)",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:aru"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:ati-ati",
+   "names": [
+    {
+     "text": "Ati-Ati",
+     "lang": "id"
+    },
+    {
+     "text": "Atiati",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:ati-ati"
+   ],
+   "region_guess": "maluku-papua",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
@@ -642,6 +721,39 @@
    "reviewed": "2026-12-26"
   },
   {
+   "id": "seed:honimoa-siri-sori",
+   "names": [
+    {
+     "text": "Honimoa (Siri Sori)",
+     "lang": "id"
+    },
+    {
+     "text": "Honimoa",
+     "lang": "id"
+    },
+    {
+     "text": "Siri Sori",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:honimoa-siri-sori"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:hulu-aik",
    "names": [
     {
@@ -952,6 +1064,31 @@
    "status_ref": "pol:kendahe-tahuna",
    "status_reason": null,
    "reviewed": "2026-12-26"
+  },
+  {
+   "id": "seed:kisar",
+   "names": [
+    {
+     "text": "Kisar",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:kisar"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "seed:kolongan-sangihe",
@@ -1874,6 +2011,35 @@
    "reviewed": "2026-12-26"
   },
   {
+   "id": "seed:rumbati",
+   "names": [
+    {
+     "text": "Rumbati",
+     "lang": "id"
+    },
+    {
+     "text": "Onin",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:rumbati"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:rumbia-moronene",
    "names": [
     {
@@ -1894,6 +2060,31 @@
     "seed:rumbia-moronene"
    ],
    "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:sailolof",
+   "names": [
+    {
+     "text": "Sailolof",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:sailolof"
+   ],
+   "region_guess": "maluku-papua",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
@@ -2611,6 +2802,35 @@
    "reviewed": null
   },
   {
+   "id": "seed:ugar-fakfak",
+   "names": [
+    {
+     "text": "Ugar (Fakfak)",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Ugar",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:ugar-fakfak"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:unauna",
    "names": [
     {
@@ -2634,6 +2854,31 @@
    "status_ref": "pol:unauna",
    "status_reason": null,
    "reviewed": "2026-12-25"
+  },
+  {
+   "id": "seed:waigama",
+   "names": [
+    {
+     "text": "Waigama",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:waigama"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "seed:waigeo",
@@ -2682,6 +2927,31 @@
    "status_ref": null,
    "status_reason": "nama dinasti, bukan polity; benihnya dihapus (D-14)",
    "reviewed": "2026-12-24"
+  },
+  {
+   "id": "seed:wertuar",
+   "names": [
+    {
+     "text": "Wertuar",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:wertuar"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "wd:Q55",
@@ -8242,10 +8512,9 @@
     "wikidata:name"
    ],
    "seed_refs": [
-    "seed:aru",
     "seed:aru-haru"
    ],
-   "region_guess": null,
+   "region_guess": "sumatra",
    "start_raw": {
     "earliest": 1201,
     "latest": 1300,
@@ -8866,6 +9135,32 @@
     "seed:siang-pangkep"
    ],
    "region_guess": "sulawesi",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q12491058",
+   "names": [
+    {
+     "text": "Kerajaan Tanah Hitu",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q12491058",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:hitu"
+   ],
+   "region_guess": "maluku-papua",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
@@ -11118,6 +11413,32 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "wd:Q31173830",
+   "names": [
+    {
+     "text": "Kerajaan Huamual",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q31173830",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:hoamoal"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "wd:Q32164489",
    "names": [
     {
@@ -12844,6 +13165,48 @@
    "reviewed": null
   },
   {
+   "id": "wd:Q97308507",
+   "names": [
+    {
+     "text": "Soya Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Soya",
+     "lang": "id"
+    },
+    {
+     "text": "Zoja",
+     "lang": "id"
+    },
+    {
+     "text": "Soya",
+     "lang": "id"
+    },
+    {
+     "text": "Soja",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q97308507",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:soya-ambon"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "wd:Q98115359",
    "names": [
     {
@@ -12949,6 +13312,36 @@
    "status_ref": "pol:kaimana",
    "status_reason": null,
    "reviewed": "2026-12-24"
+  },
+  {
+   "id": "wd:Q107272443",
+   "names": [
+    {
+     "text": "Fatagar Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Fatagar",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q107272443",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:fatagar"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "wd:Q107743968",
@@ -13213,6 +13606,62 @@
    "status_ref": "pol:bangkala",
    "status_reason": null,
    "reviewed": "2026-12-26"
+  },
+  {
+   "id": "wd:Q109441946",
+   "names": [
+    {
+     "text": "Kerajaan Moro",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q109441946",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:moro-halmahera"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q109441947",
+   "names": [
+    {
+     "text": "Loloda Kingdom",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Loloda",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q109441947",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:loloda"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "wd:Q109442112",
@@ -14085,6 +14534,36 @@
    "status_ref": "pol:sikka",
    "status_reason": null,
    "reviewed": "2026-12-24"
+  },
+  {
+   "id": "wd:Q137392264",
+   "names": [
+    {
+     "text": "Kingdom of Namatota",
+     "lang": "en"
+    },
+    {
+     "text": "Kerajaan Namatota",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q137392264",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:namatota"
+   ],
+   "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "wd:Q138454591",

@@ -2,6 +2,7 @@
  "meta": {
   "fetched_at": "2026-12-26",
   "endpoints": [
+   "https://query.wikidata.org/sparql",
    "https://qlever.cs.uni-freiburg.de/api/wikidata",
    "https://www.wikidata.org/w/api.php"
   ],
@@ -15,9 +16,9 @@
   "license": "CC0",
   "counts": {
    "class": 207,
-   "name": 1036,
+   "name": 1098,
    "excluded": 53,
-   "items": 1192
+   "items": 1254
   }
  },
  "items": [
@@ -415,7 +416,6 @@
     27.06
    ],
    "found_by": [
-    "name:seed:aru",
     "name:seed:aru-haru"
    ]
   },
@@ -3117,7 +3117,6 @@
     12.515
    ],
    "found_by": [
-    "name:seed:aru",
     "name:seed:aru-haru"
    ]
   },
@@ -5477,7 +5476,6 @@
     52.203083333333
    ],
    "found_by": [
-    "name:seed:aru",
     "name:seed:aru-haru"
    ]
   },
@@ -6066,6 +6064,28 @@
    ]
   },
   {
+   "qid": "Q764240",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kisar",
+    "id": "Kisar"
+   },
+   "aliases": {},
+   "p31": [
+    "Q2590631"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    22.51555556,
+    48.05888889
+   ],
+   "found_by": [
+    "name:seed:kisar"
+   ]
+  },
+  {
    "qid": "Q768990",
    "redirected_from": [],
    "labels": {
@@ -6351,6 +6371,34 @@
    ]
   },
   {
+   "qid": "Q886518",
+   "redirected_from": [],
+   "labels": {
+    "en": "complete blood count",
+    "id": "Hitung darah lengkap"
+   },
+   "aliases": {
+    "en": [
+     "CBC",
+     "complete blood cell count",
+     "full blood count",
+     "full blood exam",
+     "hemogram"
+    ]
+   },
+   "p31": [
+    "Q55215251",
+    "Q886837"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:hitu"
+   ]
+  },
+  {
    "qid": "Q887803",
    "redirected_from": [],
    "labels": {
@@ -6422,6 +6470,27 @@
     "candidate",
     "class",
     "name:seed:bone"
+   ]
+  },
+  {
+   "qid": "Q911377",
+   "redirected_from": [],
+   "labels": {
+    "en": "Katikati"
+   },
+   "aliases": {},
+   "p31": [
+    "Q3957"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    175.91666666667,
+    -37.55
+   ],
+   "found_by": [
+    "name:seed:ati-ati"
    ]
   },
   {
@@ -6903,7 +6972,8 @@
    "end": null,
    "coord": null,
    "found_by": [
-    "name:seed:onin-fakfak"
+    "name:seed:onin-fakfak",
+    "name:seed:rumbati"
    ]
   },
   {
@@ -7469,6 +7539,24 @@
    ]
   },
   {
+   "qid": "Q1542390",
+   "redirected_from": [],
+   "labels": {
+    "en": "Solenostemon"
+   },
+   "aliases": {},
+   "p31": [
+    "Q16521"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:ati-ati"
+   ]
+  },
+  {
    "qid": "Q1574992",
    "redirected_from": [],
    "labels": {
@@ -7498,6 +7586,40 @@
    "coord": null,
    "found_by": [
     "name:seed:cingal"
+   ]
+  },
+  {
+   "qid": "Q1584814",
+   "redirected_from": [],
+   "labels": {
+    "en": "Saparua Island",
+    "id": "Pulau Saparua"
+   },
+   "aliases": {
+    "en": [
+     "Pulau Saparua",
+     "Hanimoa",
+     "Honimoa",
+     "Saparua"
+    ],
+    "id": [
+     "Poelau Saparoea",
+     "Saparua",
+     "Pulau Saparua"
+    ]
+   },
+   "p31": [
+    "Q23442"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    128.666667,
+    -3.554167
+   ],
+   "found_by": [
+    "name:seed:honimoa-siri-sori"
    ]
   },
   {
@@ -7750,6 +7872,40 @@
    "coord": null,
    "found_by": [
     "name:seed:kedah"
+   ]
+  },
+  {
+   "qid": "Q1743695",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kisar Island",
+    "id": "Pulau Kisar"
+   },
+   "aliases": {
+    "en": [
+     "Yotowawa",
+     "Pulau Kisar",
+     "Kissa Island",
+     "Poelaoe Kisar"
+    ],
+    "id": [
+     "Pulau kisar",
+     "Kisar",
+     "Poelaoe Kisar"
+    ]
+   },
+   "p31": [
+    "Q23442"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    127.18583333333333,
+    -8.061666666666667
+   ],
+   "found_by": [
+    "name:seed:kisar"
    ]
   },
   {
@@ -8830,6 +8986,24 @@
    ]
   },
   {
+   "qid": "Q2547749",
+   "redirected_from": [],
+   "labels": {
+    "en": "Hitu"
+   },
+   "aliases": {},
+   "p31": [
+    "Q82794"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:hitu"
+   ]
+  },
+  {
    "qid": "Q2554365",
    "redirected_from": [],
    "labels": {
@@ -9290,6 +9464,25 @@
    ]
   },
   {
+   "qid": "Q2830670",
+   "redirected_from": [],
+   "labels": {
+    "en": "Ati-Atihan Festival",
+    "id": "one direction"
+   },
+   "aliases": {},
+   "p31": [
+    "Q132241"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:ati-ati"
+   ]
+  },
+  {
    "qid": "Q2837225",
    "redirected_from": [],
    "labels": {
@@ -9607,6 +9800,31 @@
    ]
   },
   {
+   "qid": "Q3067153",
+   "redirected_from": [],
+   "labels": {
+    "en": "Fetegar"
+   },
+   "aliases": {
+    "en": [
+     "Fatagar"
+    ]
+   },
+   "p31": [
+    "Q1620908"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    38.7333,
+    9.03333
+   ],
+   "found_by": [
+    "name:seed:fatagar"
+   ]
+  },
+  {
    "qid": "Q3106846",
    "redirected_from": [],
    "labels": {
@@ -9864,7 +10082,6 @@
    "end": null,
    "coord": null,
    "found_by": [
-    "name:seed:aru",
     "name:seed:aru-haru"
    ]
   },
@@ -10073,6 +10290,29 @@
    "coord": null,
    "found_by": [
     "name:seed:nyalian"
+   ]
+  },
+  {
+   "qid": "Q3327384",
+   "redirected_from": [],
+   "labels": {
+    "en": "Amahai",
+    "id": "Amahai"
+   },
+   "aliases": {
+    "en": [
+     "Amahai language"
+    ]
+   },
+   "p31": [
+    "Q1288568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:amahai"
    ]
   },
   {
@@ -11460,6 +11700,33 @@
    ]
   },
   {
+   "qid": "Q4194939",
+   "redirected_from": [],
+   "labels": {
+    "en": "Loloda",
+    "id": "Loloda"
+   },
+   "aliases": {
+    "en": [
+     "Loloda District"
+    ],
+    "id": [
+     "Loloda, Halmahera Barat",
+     "Kecamatan Loloda"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:loloda"
+   ]
+  },
+  {
    "qid": "Q4194960",
    "redirected_from": [],
    "labels": {
@@ -11547,6 +11814,37 @@
    ],
    "found_by": [
     "name:seed:cenrana"
+   ]
+  },
+  {
+   "qid": "Q4195252",
+   "redirected_from": [],
+   "labels": {
+    "en": "Amahai",
+    "id": "Amahai"
+   },
+   "aliases": {
+    "en": [
+     "Amahai District"
+    ],
+    "id": [
+     "Amahai, Maluku Tengah",
+     "Kecamatan Amahai"
+    ]
+   },
+   "p31": [
+    "Q3147563",
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    128.93170652681502,
+    -3.33524708736734
+   ],
+   "found_by": [
+    "name:seed:amahai"
    ]
   },
   {
@@ -13185,6 +13483,43 @@
    ]
   },
   {
+   "qid": "Q4262531",
+   "redirected_from": [],
+   "labels": {
+    "en": "East Kota Kisaran",
+    "id": "Kota Kisaran Timur"
+   },
+   "aliases": {
+    "en": [
+     "Kisaran Timur",
+     "East Kota Kisaran District"
+    ],
+    "id": [
+     "Kota Kisaran Timur, Asahan",
+     "Kecamatan Kota Kisaran Timur",
+     "Kisaran Timur",
+     "Kecamatan Kisaran Timur",
+     "Kisaran Timur, Asahan"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+1982-06-09T00:00:00Z",
+    "precision": 11
+   },
+   "end": null,
+   "coord": [
+    99.62347340938233,
+    2.96534634557118
+   ],
+   "found_by": [
+    "name:seed:kisar"
+   ]
+  },
+  {
    "qid": "Q4263062",
    "redirected_from": [],
    "labels": {
@@ -13231,6 +13566,37 @@
    "coord": null,
    "found_by": [
     "name:seed:lore"
+   ]
+  },
+  {
+   "qid": "Q4272496",
+   "redirected_from": [],
+   "labels": {
+    "en": "Amahai Airport",
+    "id": "Bandar Udara Amahai"
+   },
+   "aliases": {
+    "en": [
+     "AHI",
+     "WAPA"
+    ],
+    "id": [
+     "AHI",
+     "WAPA"
+    ]
+   },
+   "p31": [
+    "Q1248784"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    128.91666667,
+    -3.33333333
+   ],
+   "found_by": [
+    "name:seed:amahai"
    ]
   },
   {
@@ -13370,6 +13736,7 @@
     -9.27388889
    ],
    "found_by": [
+    "candidate",
     "name:seed:ambeno"
    ]
   },
@@ -13405,7 +13772,6 @@
     -21.14417
    ],
    "found_by": [
-    "name:seed:aru",
     "name:seed:aru-haru"
    ]
   },
@@ -13714,7 +14080,8 @@
    "end": null,
    "coord": null,
    "found_by": [
-    "name:seed:onin-fakfak"
+    "name:seed:onin-fakfak",
+    "name:seed:rumbati"
    ]
   },
   {
@@ -13806,6 +14173,32 @@
    ],
    "found_by": [
     "name:seed:kusan"
+   ]
+  },
+  {
+   "qid": "Q5872700",
+   "redirected_from": [],
+   "labels": {
+    "en": "Hitu",
+    "id": "Bahasa Hitu"
+   },
+   "aliases": {
+    "en": [
+     "Hitu language"
+    ]
+   },
+   "p31": [
+    "Q1288568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    128.179995,
+    -3.582114
+   ],
+   "found_by": [
+    "name:seed:hitu"
    ]
   },
   {
@@ -13922,6 +14315,40 @@
    "found_by": [
     "candidate",
     "class"
+   ]
+  },
+  {
+   "qid": "Q6416420",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kisaran",
+    "id": "Kisaran"
+   },
+   "aliases": {
+    "id": [
+     "Kisaran District",
+     "Kisaran, Asahan",
+     "Kota Administratif Kisaran",
+     "Kota Kisaran",
+     "Kotip Kisaran"
+    ]
+   },
+   "p31": [
+    "Q10963374",
+    "Q3147563"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+1982-06-09T00:00:00Z",
+    "precision": 11
+   },
+   "end": null,
+   "coord": [
+    99.61666667,
+    2.98333333
+   ],
+   "found_by": [
+    "name:seed:kisar"
    ]
   },
   {
@@ -14349,7 +14776,8 @@
    "end": null,
    "coord": null,
    "found_by": [
-    "name:seed:onin-fakfak"
+    "name:seed:onin-fakfak",
+    "name:seed:rumbati"
    ]
   },
   {
@@ -14460,6 +14888,34 @@
    "coord": null,
    "found_by": [
     "name:seed:jongkong"
+   ]
+  },
+  {
+   "qid": "Q7400406",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sailolof",
+    "id": "Sailolof"
+   },
+   "aliases": {
+    "id": [
+     "Sailolof, Salawati Selatan, Sorong",
+     "Kampung Sailolof",
+     "Desa Sailolof"
+    ]
+   },
+   "p31": [
+    "Q12488913"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    130.76837919052522,
+    -1.2566017943705976
+   ],
+   "found_by": [
+    "name:seed:sailolof"
    ]
   },
   {
@@ -14808,6 +15264,35 @@
    ],
    "found_by": [
     "name:seed:bacan"
+   ]
+  },
+  {
+   "qid": "Q9149341",
+   "redirected_from": [],
+   "labels": {
+    "en": "Amahai",
+    "id": "Amahai"
+   },
+   "aliases": {
+    "id": [
+     "Amahai, Amahai, Maluku Tengah",
+     "Desa Amahai",
+     "Amahai"
+    ]
+   },
+   "p31": [
+    "Q26211545",
+    "Q97202782"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    128.919,
+    -3.33306
+   ],
+   "found_by": [
+    "name:seed:amahai"
    ]
   },
   {
@@ -15350,6 +15835,58 @@
    ]
   },
   {
+   "qid": "Q11732388",
+   "redirected_from": [],
+   "labels": {
+    "en": "Loloda",
+    "id": "Bahasa Loloda"
+   },
+   "aliases": {
+    "en": [
+     "Loloda language"
+    ]
+   },
+   "p31": [
+    "Q1288568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:loloda"
+   ]
+  },
+  {
+   "qid": "Q11863460",
+   "redirected_from": [],
+   "labels": {
+    "en": "Hitura mine"
+   },
+   "aliases": {
+    "en": [
+     "Hitura nickel mine",
+     "Hitura Ni–Cu–PGE mine"
+    ]
+   },
+   "p31": [
+    "Q820477"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+1970-02-19T00:00:00Z",
+    "precision": 11
+   },
+   "end": null,
+   "coord": [
+    25.023889,
+    63.844722
+   ],
+   "found_by": [
+    "name:seed:hitu"
+   ]
+  },
+  {
    "qid": "Q11931938",
    "redirected_from": [],
    "labels": {
@@ -15555,7 +16092,8 @@
    "end": null,
    "coord": null,
    "found_by": [
-    "name:seed:onin-fakfak"
+    "name:seed:onin-fakfak",
+    "name:seed:rumbati"
    ]
   },
   {
@@ -16425,6 +16963,92 @@
    ]
   },
   {
+   "qid": "Q12485803",
+   "redirected_from": [],
+   "labels": {
+    "en": "Hitulama",
+    "id": "Hitulama"
+   },
+   "aliases": {
+    "id": [
+     "Hitulama, Leihitu, Maluku Tengah",
+     "Desa Hitulama"
+    ]
+   },
+   "p31": [
+    "Q26211545",
+    "Q97202782"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    128.178052,
+    -3.58461
+   ],
+   "found_by": [
+    "name:seed:hitu"
+   ]
+  },
+  {
+   "qid": "Q12485805",
+   "redirected_from": [],
+   "labels": {
+    "en": "Hitumessing",
+    "id": "Hitumessing"
+   },
+   "aliases": {
+    "id": [
+     "Desa Hitumessing",
+     "Hitumessing, Leihitu, Maluku Tengah",
+     "Hitumesing",
+     "Hitumesing, Leihitu, Maluku Tengah"
+    ]
+   },
+   "p31": [
+    "Q26211545",
+    "Q97202782"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:hitu"
+   ]
+  },
+  {
+   "qid": "Q12485899",
+   "redirected_from": [],
+   "labels": {
+    "en": "Huamual Belakang",
+    "id": "Huamual Belakang"
+   },
+   "aliases": {
+    "en": [
+     "Huamual Belakang District"
+    ],
+    "id": [
+     "Huamual Belakang, Seram Bagian Barat",
+     "Kecamatan Huamual Belakang",
+     "Huamual Belakang, Maluku Tengah"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    127.92167351412466,
+    -3.1474824908440633
+   ],
+   "found_by": [
+    "name:seed:hoamoal"
+   ]
+  },
+  {
    "qid": "Q12486549",
    "redirected_from": [],
    "labels": {
@@ -16847,7 +17471,6 @@
    "found_by": [
     "candidate",
     "class",
-    "name:seed:aru",
     "name:seed:aru-haru"
    ]
   },
@@ -17287,6 +17910,22 @@
    "found_by": [
     "candidate",
     "name:seed:siang-pangkep"
+   ]
+  },
+  {
+   "qid": "Q12491058",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Tanah Hitu"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:hitu"
    ]
   },
   {
@@ -17989,6 +18628,33 @@
    ],
    "found_by": [
     "name:seed:letta"
+   ]
+  },
+  {
+   "qid": "Q12495134",
+   "redirected_from": [],
+   "labels": {
+    "en": "Loloda Kepulauan",
+    "id": "Loloda Kepulauan"
+   },
+   "aliases": {
+    "en": [
+     "Loloda Kepulauan District"
+    ],
+    "id": [
+     "Loloda Kepulauan, Halmahera Utara",
+     "Kecamatan Loloda Kepulauan"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:loloda"
    ]
   },
   {
@@ -19006,6 +19672,70 @@
    ],
    "found_by": [
     "name:seed:serdang"
+   ]
+  },
+  {
+   "qid": "Q12515400",
+   "redirected_from": [],
+   "labels": {
+    "en": "Siri Sori Islam",
+    "id": "Siri Sori Islam"
+   },
+   "aliases": {
+    "id": [
+     "Sir Sori, Saparua, Maluku Tengah",
+     "Siri Sori, Saparua Timur, Maluku Tengah",
+     "Siri Sori",
+     "Siri Sori Islam, Saparua Timur, Maluku Tengah",
+     "Negeri Siri Sori Islam"
+    ]
+   },
+   "p31": [
+    "Q26211545",
+    "Q97202782"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    128.702808,
+    -3.591943
+   ],
+   "found_by": [
+    "name:seed:honimoa-siri-sori"
+   ]
+  },
+  {
+   "qid": "Q12515401",
+   "redirected_from": [],
+   "labels": {
+    "en": "Siri Sori Amalatu",
+    "id": "Siri Sori Amalatu"
+   },
+   "aliases": {
+    "id": [
+     "Sirisori Amalatu, Saparua Timur, Maluku Tengah",
+     "Siri-sori Amalatu",
+     "Siri Sori Amalatu, Saparua Timur, Maluku Tengah",
+     "Desa Siri Sori Amalatu",
+     "Siri-Sori Amalatu, Saparua Timur, Maluku Tengah",
+     "Siri-Sori Amalatu",
+     "Negeri Sirisori Amalatu"
+    ]
+   },
+   "p31": [
+    "Q26211545",
+    "Q97202782"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    128.6717699310041,
+    -3.552875395905429
+   ],
+   "found_by": [
+    "name:seed:honimoa-siri-sori"
    ]
   },
   {
@@ -22073,7 +22803,8 @@
    "end": null,
    "coord": null,
    "found_by": [
-    "name:seed:onin-fakfak"
+    "name:seed:onin-fakfak",
+    "name:seed:rumbati"
    ]
   },
   {
@@ -23565,6 +24296,27 @@
    ]
   },
   {
+   "qid": "Q23677256",
+   "redirected_from": [],
+   "labels": {
+    "en": "Atiatia"
+   },
+   "aliases": {},
+   "p31": [
+    "Q355304"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    13.333333333333,
+    3.4166666666667
+   ],
+   "found_by": [
+    "name:seed:ati-ati"
+   ]
+  },
+  {
    "qid": "Q23793582",
    "redirected_from": [],
    "labels": {
@@ -23805,6 +24557,29 @@
    ]
   },
   {
+   "qid": "Q24283394",
+   "redirected_from": [],
+   "labels": {
+    "en": "Siri Sori Islam",
+    "id": "Siri Sori Islam"
+   },
+   "aliases": {
+    "id": [
+     "Sri Sori Islam"
+    ]
+   },
+   "p31": [
+    "Q33384"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:honimoa-siri-sori"
+   ]
+  },
+  {
    "qid": "Q24283423",
    "redirected_from": [],
    "labels": {
@@ -23830,6 +24605,58 @@
    ],
    "found_by": [
     "name:seed:sumbawa"
+   ]
+  },
+  {
+   "qid": "Q24286959",
+   "redirected_from": [],
+   "labels": {
+    "en": "Loloda dialect"
+   },
+   "aliases": {
+    "en": [
+     "Loloda"
+    ]
+   },
+   "p31": [
+    "Q33384"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:loloda"
+   ]
+  },
+  {
+   "qid": "Q24329413",
+   "redirected_from": [],
+   "labels": {
+    "en": "Huamual",
+    "id": "Huamual"
+   },
+   "aliases": {
+    "en": [
+     "Huamual District"
+    ],
+    "id": [
+     "Huamual, Seram Bagian Barat",
+     "Kecamatan Huamual"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    127.99064785770625,
+    -3.3717015126114123
+   ],
+   "found_by": [
+    "name:seed:hoamoal"
    ]
   },
   {
@@ -23898,6 +24725,43 @@
    ]
   },
   {
+   "qid": "Q24392750",
+   "redirected_from": [],
+   "labels": {
+    "en": "Koiwai people",
+    "id": "Suku Koiwai"
+   },
+   "aliases": {
+    "en": [
+     "Aiduma people",
+     "Kajumerah people",
+     "Kaymerah people",
+     "Koiwai people",
+     "Kuiwai people",
+     "Namatota people",
+     "Namatote people"
+    ],
+    "id": [
+     "Kayumerah",
+     "Namatota",
+     "Kuiwai",
+     "Kowiai",
+     "Aiduma"
+    ]
+   },
+   "p31": [
+    "Q41710",
+    "Q83828"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:namatota"
+   ]
+  },
+  {
    "qid": "Q24445006",
    "redirected_from": [],
    "labels": {
@@ -23926,7 +24790,6 @@
     -5.738983576062111
    ],
    "found_by": [
-    "name:seed:aru",
     "name:seed:aru-haru"
    ]
   },
@@ -24552,6 +25415,45 @@
    ]
   },
   {
+   "qid": "Q24854674",
+   "redirected_from": [],
+   "labels": {
+    "en": "Yef Namatota",
+    "id": "Yef Namatota"
+   },
+   "aliases": {
+    "en": [
+     "Namatote",
+     "Yef Namatota",
+     "Kob'jai",
+     "Kowiai",
+     "Koiwai"
+    ],
+    "id": [
+     "Namatote",
+     "Yef Namatota",
+     "Kob'jai",
+     "Kowiai",
+     "Koiwai",
+     "Pulau Namotota",
+     "Pulau Namatote"
+    ]
+   },
+   "p31": [
+    "Q23442"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    133.8935361,
+    -3.7890778
+   ],
+   "found_by": [
+    "name:seed:namatota"
+   ]
+  },
+  {
    "qid": "Q24878376",
    "redirected_from": [],
    "labels": {
@@ -24579,6 +25481,38 @@
    ],
    "found_by": [
     "name:seed:manunggul"
+   ]
+  },
+  {
+   "qid": "Q24880983",
+   "redirected_from": [],
+   "labels": {
+    "en": "South Loloda Islands",
+    "id": "Kepulauan Loloda Selatan"
+   },
+   "aliases": {
+    "en": [
+     "Loloda Eilanden",
+     "South Loloda Islands",
+     "Zuid Loloda Eilanden"
+    ],
+    "id": [
+     "Pulau-pulau Loloda Selatan",
+     "Kepulauan Loloda Selatan"
+    ]
+   },
+   "p31": [
+    "Q33837"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    127.5,
+    1.6666666666667
+   ],
+   "found_by": [
+    "name:seed:loloda"
    ]
   },
   {
@@ -24671,6 +25605,60 @@
    ],
    "found_by": [
     "name:seed:cirebon"
+   ]
+  },
+  {
+   "qid": "Q25019247",
+   "redirected_from": [],
+   "labels": {
+    "en": "Wertuar River",
+    "id": "Sungai Wertuar"
+   },
+   "aliases": {},
+   "p31": [
+    "Q4022"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    132.43333,
+    -2.71667
+   ],
+   "found_by": [
+    "name:seed:wertuar"
+   ]
+  },
+  {
+   "qid": "Q25019792",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kisar Island",
+    "id": "Pulau Kisar"
+   },
+   "aliases": {
+    "en": [
+     "Selatkisar",
+     "Selatkisar Island",
+     "Kisar"
+    ],
+    "id": [
+     "Pulau Selatkisar",
+     "Kisar"
+    ]
+   },
+   "p31": [
+    "Q23442"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    103.416663888889,
+    0.853058333333333
+   ],
+   "found_by": [
+    "name:seed:kisar"
    ]
   },
   {
@@ -24782,6 +25770,32 @@
    ]
   },
   {
+   "qid": "Q25169350",
+   "redirected_from": [],
+   "labels": {
+    "en": "Rumbati",
+    "id": "Rumbati"
+   },
+   "aliases": {
+    "id": [
+     "Rumbati, Furwagi, Fakfak",
+     "Kampung Rumbati",
+     "Desa Rumbati",
+     "Rumbati"
+    ]
+   },
+   "p31": [
+    "Q12488913"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:rumbati"
+   ]
+  },
+  {
    "qid": "Q25182322",
    "redirected_from": [],
    "labels": {
@@ -24833,8 +25847,37 @@
     2.559596853826428
    ],
    "found_by": [
-    "name:seed:aru",
     "name:seed:aru-haru"
+   ]
+  },
+  {
+   "qid": "Q25197352",
+   "redirected_from": [],
+   "labels": {
+    "en": "Waigama",
+    "id": "Waigama"
+   },
+   "aliases": {
+    "id": [
+     "Waigama, Misool Utara, Raja Ampat",
+     "Waigama, Misool, Raja Ampat",
+     "Desa Waigama",
+     "Waigama, Misool (Misool Utara), Raja Ampat",
+     "Kampung Waigama"
+    ]
+   },
+   "p31": [
+    "Q12488913"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    129.8253421,
+    -1.8286614
+   ],
+   "found_by": [
+    "name:seed:waigama"
    ]
   },
   {
@@ -25183,6 +26226,32 @@
    ],
    "found_by": [
     "name:seed:kaimana"
+   ]
+  },
+  {
+   "qid": "Q25340687",
+   "redirected_from": [],
+   "labels": {
+    "en": "Namatota",
+    "id": "Namatota"
+   },
+   "aliases": {
+    "id": [
+     "Namatota, Kaimana, Kaimana",
+     "Kampung Namatota",
+     "Desa Namatota",
+     "Namatota"
+    ]
+   },
+   "p31": [
+    "Q12488913"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:namatota"
    ]
   },
   {
@@ -25680,6 +26749,52 @@
    ]
   },
   {
+   "qid": "Q25893646",
+   "redirected_from": [],
+   "labels": {
+    "id": "Hitu"
+   },
+   "aliases": {
+    "id": [
+     "bahasa Hitu"
+    ]
+   },
+   "p31": [
+    "Q34770"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:hitu"
+   ]
+  },
+  {
+   "qid": "Q25893706",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kisar"
+   },
+   "aliases": {
+    "id": [
+     "bahasa Kisar",
+     "bahasa Meher",
+     "bahasa Yotowawa"
+    ]
+   },
+   "p31": [
+    "Q34770"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:kisar"
+   ]
+  },
+  {
    "qid": "Q25935321",
    "redirected_from": [],
    "labels": {
@@ -26111,6 +27226,25 @@
    ]
   },
   {
+   "qid": "Q26238177",
+   "redirected_from": [],
+   "labels": {
+    "id": "Sailolof"
+   },
+   "aliases": {},
+   "p31": [
+    "Q1945590",
+    "Q83828"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sailolof"
+   ]
+  },
+  {
    "qid": "Q26238313",
    "redirected_from": [],
    "labels": {
@@ -26181,7 +27315,8 @@
    "end": null,
    "coord": null,
    "found_by": [
-    "name:seed:onin-fakfak"
+    "name:seed:onin-fakfak",
+    "name:seed:rumbati"
    ]
   },
   {
@@ -26202,6 +27337,32 @@
    "coord": null,
    "found_by": [
     "name:seed:waigeo"
+   ]
+  },
+  {
+   "qid": "Q26240803",
+   "redirected_from": [],
+   "labels": {
+    "en": "Laloda",
+    "id": "Laloda"
+   },
+   "aliases": {
+    "id": [
+     "Loloda",
+     "suku Loloda"
+    ]
+   },
+   "p31": [
+    "Q1945590",
+    "Q41710",
+    "Q83828"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:loloda"
    ]
   },
   {
@@ -26229,6 +27390,50 @@
    ]
   },
   {
+   "qid": "Q26240977",
+   "redirected_from": [],
+   "labels": {
+    "en": "Amahai",
+    "id": "Amahai"
+   },
+   "aliases": {
+    "id": [
+     "amahai",
+     "amahei"
+    ]
+   },
+   "p31": [
+    "Q1945590",
+    "Q83828"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:amahai"
+   ]
+  },
+  {
+   "qid": "Q26241065",
+   "redirected_from": [],
+   "labels": {
+    "id": "Hitu"
+   },
+   "aliases": {},
+   "p31": [
+    "Q1945590",
+    "Q83828"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:hitu"
+   ]
+  },
+  {
    "qid": "Q26241083",
    "redirected_from": [],
    "labels": {
@@ -26251,6 +27456,25 @@
    "coord": null,
    "found_by": [
     "name:seed:jailolo"
+   ]
+  },
+  {
+   "qid": "Q26241092",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kisar"
+   },
+   "aliases": {},
+   "p31": [
+    "Q1945590",
+    "Q83828"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:kisar"
    ]
   },
   {
@@ -27089,6 +28313,22 @@
    ]
   },
   {
+   "qid": "Q31173830",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Huamual"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:hoamoal"
+   ]
+  },
+  {
    "qid": "Q31212603",
    "redirected_from": [],
    "labels": {
@@ -27275,7 +28515,6 @@
    "end": null,
    "coord": null,
    "found_by": [
-    "name:seed:aru",
     "name:seed:aru-haru"
    ]
   },
@@ -28594,6 +29833,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:tamanbali"
    ]
   },
@@ -28811,7 +30051,8 @@
    "end": null,
    "coord": null,
    "found_by": [
-    "name:seed:onin-fakfak"
+    "name:seed:onin-fakfak",
+    "name:seed:rumbati"
    ]
   },
   {
@@ -29765,6 +31006,29 @@
    ]
   },
   {
+   "qid": "Q97308507",
+   "redirected_from": [],
+   "labels": {
+    "en": "Soya Kingdom",
+    "id": "Kerajaan Soya"
+   },
+   "aliases": {
+    "id": [
+     "Zoja",
+     "Soya",
+     "Soja"
+    ]
+   },
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:soya-ambon"
+   ]
+  },
+  {
    "qid": "Q97309128",
    "redirected_from": [],
    "labels": {
@@ -29992,6 +31256,27 @@
    ]
   },
   {
+   "qid": "Q104850836",
+   "redirected_from": [],
+   "labels": {
+    "en": "Atiati"
+   },
+   "aliases": {},
+   "p31": [
+    "Q23442"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    -157.96069444444444,
+    -9.083169444444444
+   ],
+   "found_by": [
+    "name:seed:ati-ati"
+   ]
+  },
+  {
    "qid": "Q105627075",
    "redirected_from": [],
    "labels": {
@@ -30051,6 +31336,33 @@
    "coord": null,
    "found_by": [
     "name:seed:gowa"
+   ]
+  },
+  {
+   "qid": "Q106570370",
+   "redirected_from": [],
+   "labels": {
+    "en": "Hitu people",
+    "id": "Suku Hitu"
+   },
+   "aliases": {
+    "id": [
+     "Orang Hitu",
+     "Hitu",
+     "Suku Leihitu",
+     "Orang Leihitu",
+     "Leihitu"
+    ]
+   },
+   "p31": [
+    "Q41710"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:hitu"
    ]
   },
   {
@@ -30149,6 +31461,23 @@
    "coord": null,
    "found_by": [
     "name:seed:dirma"
+   ]
+  },
+  {
+   "qid": "Q107272443",
+   "redirected_from": [],
+   "labels": {
+    "en": "Fatagar Kingdom",
+    "id": "Kerajaan Fatagar"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:fatagar"
    ]
   },
   {
@@ -30422,6 +31751,39 @@
    ]
   },
   {
+   "qid": "Q109441946",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Moro"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:moro-halmahera"
+   ]
+  },
+  {
+   "qid": "Q109441947",
+   "redirected_from": [],
+   "labels": {
+    "en": "Loloda Kingdom",
+    "id": "Kerajaan Loloda"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:loloda"
+   ]
+  },
+  {
    "qid": "Q109442112",
    "redirected_from": [],
    "labels": {
@@ -30436,6 +31798,24 @@
    "found_by": [
     "candidate",
     "name:seed:alitta"
+   ]
+  },
+  {
+   "qid": "Q109532280",
+   "redirected_from": [],
+   "labels": {
+    "en": "Ati-Ati"
+   },
+   "aliases": {},
+   "p31": [
+    "Q532"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:ati-ati"
    ]
   },
   {
@@ -30675,6 +32055,27 @@
    ]
   },
   {
+   "qid": "Q111387655",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sailolof"
+   },
+   "aliases": {},
+   "p31": [
+    "Q44782"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    130.75,
+    -1.25
+   ],
+   "found_by": [
+    "name:seed:sailolof"
+   ]
+  },
+  {
    "qid": "Q111768598",
    "redirected_from": [],
    "labels": {
@@ -30696,6 +32097,34 @@
    "coord": null,
    "found_by": [
     "name:seed:paser"
+   ]
+  },
+  {
+   "qid": "Q112220757",
+   "redirected_from": [],
+   "labels": {
+    "en": "Loloda Tengah",
+    "id": "Loloda Tengah"
+   },
+   "aliases": {
+    "en": [
+     "Loloda Tengah District"
+    ],
+    "id": [
+     "Kecamatan Loloda Tengah",
+     "Loloda Tengah, Halmahera Barat, Maluku Utara",
+     "Loloda Tengah, Halmahera Barat"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:loloda"
    ]
   },
   {
@@ -31366,6 +32795,28 @@
    "coord": null,
    "found_by": [
     "name:seed:jongkong"
+   ]
+  },
+  {
+   "qid": "Q122767968",
+   "redirected_from": [],
+   "labels": {
+    "en": "Rumbati No.3"
+   },
+   "aliases": {
+    "en": [
+     "IMO 7331082"
+    ]
+   },
+   "p31": [
+    "Q11446"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:rumbati"
    ]
   },
   {
@@ -32226,6 +33677,47 @@
    ]
   },
   {
+   "qid": "Q137392264",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kingdom of Namatota",
+    "id": "Kerajaan Namatota"
+   },
+   "aliases": {},
+   "p31": [
+    "Q3024240"
+   ],
+   "is_polity_class": true,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:namatota"
+   ]
+  },
+  {
+   "qid": "Q137463578",
+   "redirected_from": [],
+   "labels": {
+    "en": "Namatota Fishing Port",
+    "id": "Calon Pelabuhan Namatota"
+   },
+   "aliases": {},
+   "p31": [
+    "Q1420027"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    133.927372,
+    -3.848913
+   ],
+   "found_by": [
+    "name:seed:namatota"
+   ]
+  },
+  {
    "qid": "Q137508528",
    "redirected_from": [],
    "labels": {
@@ -32272,6 +33764,29 @@
    ]
   },
   {
+   "qid": "Q137525628",
+   "redirected_from": [],
+   "labels": {
+    "en": "Port of Sailolof",
+    "id": "Pelabuhan Sailolof"
+   },
+   "aliases": {
+    "en": [
+     "Sailolof Port"
+    ]
+   },
+   "p31": [
+    "Q44782"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sailolof"
+   ]
+  },
+  {
    "qid": "Q137525864",
    "redirected_from": [],
    "labels": {
@@ -32292,6 +33807,29 @@
    "coord": null,
    "found_by": [
     "name:seed:tappalang"
+   ]
+  },
+  {
+   "qid": "Q137525964",
+   "redirected_from": [],
+   "labels": {
+    "en": "Port of Waigama",
+    "id": "Pelabuhan Waigama"
+   },
+   "aliases": {
+    "en": [
+     "Waigama Port"
+    ]
+   },
+   "p31": [
+    "Q44782"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:waigama"
    ]
   },
   {
@@ -32499,6 +34037,24 @@
    "coord": null,
    "found_by": [
     "name:seed:langko"
+   ]
+  },
+  {
+   "qid": "Q141284010",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kerajaan Loloda: Melacak Jejak Arkeologi dan Sejarah"
+   },
+   "aliases": {},
+   "p31": [
+    "Q13442814"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:loloda"
    ]
   },
   {

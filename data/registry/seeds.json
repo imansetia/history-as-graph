@@ -1,6 +1,6 @@
 {
  "meta": {
-  "origin": "Dokumen pemilik: Registri Lengkap Kerajaan dan Polity Nusantara, bagian 5 (22 Des 2026); 31 benih Bali–Nusa Tenggara dari docs/triage/bali-nusa-tenggara.md (D-14, D-15); 35 benih Sulawesi dan kelompok Talaud dari docs/triage/sulawesi.md (D-16); 20 benih Kalimantan dari docs/triage/kalimantan.md (D-18); 17 benih Sulawesi dari docs/triage/sulawesi-2.md (D-19); 6 benih Kalimantan dari docs/triage/kalimantan-2.md (D-20); 7 benih Sulawesi dari docs/triage/sulawesi-3.md (D-21); 8 benih Bali–Nusa Tenggara dan perbatasan dari docs/triage/bali-nusa-tenggara-2.md (D-22)",
+  "origin": "Dokumen pemilik: Registri Lengkap Kerajaan dan Polity Nusantara, bagian 5 (22 Des 2026); 31 benih Bali–Nusa Tenggara dari docs/triage/bali-nusa-tenggara.md (D-14, D-15); 35 benih Sulawesi dan kelompok Talaud dari docs/triage/sulawesi.md (D-16); 20 benih Kalimantan dari docs/triage/kalimantan.md (D-18); 17 benih Sulawesi dari docs/triage/sulawesi-2.md (D-19); 6 benih Kalimantan dari docs/triage/kalimantan-2.md (D-20); 7 benih Sulawesi dari docs/triage/sulawesi-3.md (D-21); 8 benih Bali–Nusa Tenggara dan perbatasan dari docs/triage/bali-nusa-tenggara-2.md (D-22); 16 benih dan 2 kelompok Maluku–Papua dari docs/triage/maluku-papua.md (D-24)",
   "note": "Benih audit, bukan daftar final dan bukan klaim terverifikasi"
  },
  "seeds": [
@@ -1611,7 +1611,7 @@
   {
    "id": "seed:aru",
    "kind": "polity",
-   "name": "Aru",
+   "name": "Aru (Maluku)",
    "variants": [],
    "region": "maluku-papua"
   },
@@ -1660,9 +1660,153 @@
    "region": "maluku-papua"
   },
   {
+   "id": "seed:waigama",
+   "kind": "polity",
+   "name": "Waigama",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:sailolof",
+   "kind": "polity",
+   "name": "Sailolof",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:rumbati",
+   "kind": "polity",
+   "name": "Rumbati",
+   "variants": [
+    "Onin"
+   ],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:fatagar",
+   "kind": "polity",
+   "name": "Fatagar",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:ati-ati",
+   "kind": "polity",
+   "name": "Ati-Ati",
+   "variants": [
+    "Atiati"
+   ],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:wertuar",
+   "kind": "polity",
+   "name": "Wertuar",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:ugar-fakfak",
+   "kind": "polity",
+   "name": "Ugar (Fakfak)",
+   "variants": [
+    "Kerajaan Ugar"
+   ],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:namatota",
+   "kind": "polity",
+   "name": "Namatota",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:loloda",
+   "kind": "polity",
+   "name": "Loloda",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:moro-halmahera",
+   "kind": "polity",
+   "name": "Moro (Halmahera)",
+   "variants": [
+    "Kerajaan Moro"
+   ],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:hitu",
+   "kind": "polity",
+   "name": "Hitu",
+   "variants": [
+    "Tanah Hitu"
+   ],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:hoamoal",
+   "kind": "polity",
+   "name": "Hoamoal",
+   "variants": [
+    "Huamual",
+    "Kerajaan Luhu"
+   ],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:honimoa-siri-sori",
+   "kind": "polity",
+   "name": "Honimoa (Siri Sori)",
+   "variants": [
+    "Honimoa",
+    "Siri Sori"
+   ],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:soya-ambon",
+   "kind": "polity",
+   "name": "Soya (Ambon)",
+   "variants": [
+    "Kerajaan Soya"
+   ],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:amahai",
+   "kind": "polity",
+   "name": "Amahai",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "seed:kisar",
+   "kind": "polity",
+   "name": "Kisar",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
    "id": "group:papua-pesisir-lain",
    "kind": "group",
    "name": "Papua pesisir lain",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "group:kei",
+   "kind": "group",
+   "name": "Kei",
+   "variants": [],
+   "region": "maluku-papua"
+  },
+  {
+   "id": "group:seram-seram-laut-dan-gorong",
+   "kind": "group",
+   "name": "Seram, Seram Laut, dan Gorong",
    "variants": [],
    "region": "maluku-papua"
   },
