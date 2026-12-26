@@ -50,3 +50,4 @@
 - ~~Q-28 11 benih baru Jawa dan Madura.~~ **Terjawab (pemilik, 26 Des 2026): D-28.**
 - Q-29 (audit R2-13, S-05) Apakah kerajaan yang hanya dikenal dari mitos (Medang Kamulan) atau naskah yang diragukan (Salakanagara) tetap di Tingkat 1? Usul
   eksekutor: ya, dengan status bukti `tradition`/`conjecture` dan tanggal kosong, supaya pembaca tahu kerajaan itu diperiksa dan mengapa diragukan. Tidak menghambat.
+- Q-30 Satu benih baru dari `docs/triage/jawa-3.md`: Lamajang (Lumajang pada masa Wiraraja, akhir abad ke-13). Usul eksekutor: tambahkan. Tidak menghambat.

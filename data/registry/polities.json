@@ -18022,7 +18022,7 @@
    "sources": [
     {
      "id": "src:margana-blambangan",
-     "citation": "Sri Margana, Java's Last Frontier: The Struggle for Hegemony of Blambangan, c. 1763-1813, disertasi, Universiteit Leiden, 2007, bab 1 dan 3.",
+     "citation": "Sri Margana, Java's Last Frontier: The Struggle for Hegemony of Blambangan, c. 1763-1813, disertasi, Universiteit Leiden, 2007, bab 1, 2, dan 3.",
      "url": "https://hdl.handle.net/1887/12547",
      "locator": "Hlm. 17, 19, 22, 29, dan 51 (berkas bab 1); 80, 94, dan 113 (berkas bab 3)",
      "accessed": "2026-12-26",
@@ -19253,6 +19253,678 @@
     "end"
    ],
    "notes": "Fragmen Carita Parahyangan mencatat Galunggung mengirim upeti ke Pakuan. Status `limited` karena hanya dikenal dari naskah itu sebagai daerah bawahan Kerajaan Sunda.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:madura-barat",
+   "level": 1,
+   "name": "Madura Barat (Bangkalan)",
+   "names": [
+    {
+     "text": "Madura",
+     "lang": "en",
+     "source": "src:stenross-madura"
+    },
+    {
+     "text": "West Madura",
+     "lang": "en",
+     "source": "src:graaf-pigeaud"
+    },
+    {
+     "text": "Bangkalan",
+     "lang": "en",
+     "source": "src:graaf-pigeaud"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": "Stenross menyebutnya 'principality'; Romadhon 'kingdom'.",
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1885,
+    "latest": 1885,
+    "precision": "year",
+    "source": "src:stenross-madura",
+    "note": "Stenross (hlm. 59): kepangeranan ini dihapus Belanda pada 1885 dan diganti pemerintahan langsung. Romadhon (hlm. 38) memberi tahun yang sama."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:stenross-madura",
+     "citation": "Kurt Stenross, The Seafarers and Maritime Entrepreneurs of Madura: History, Culture, and Their Role in the Java Sea Timber Trade, disertasi, Murdoch University, 2007.",
+     "url": "https://researchportal.murdoch.edu.au/view/delivery/61MUN_INST/12136357940007891/13136828370007891",
+     "locator": "Hlm. 58-59 (PDF 77-78)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:romadhon-madura",
+     "citation": "Dimas Iqbal Romadhon, Ragapadmi and the First Leper: A Critical History of Leprosy Transmission in Madura, Indonesia, tesis magister, University of Washington, 2018.",
+     "url": "https://digital.lib.washington.edu/bitstreams/e3db3b15-e8a3-445a-8213-821734b8fc81/download",
+     "locator": "Hlm. 38 (PDF 43)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 16-17, 40, dan 96 (PDF 26-27, 50, dan 106)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Beribu kota di Arosbaya, lalu Bangkalan; wilayahnya mencakup Sampang. Penguasa Arosbaya masuk Islam sesudah 1527. Ditaklukkan Mataram pada 1624, tetapi penguasa Bangkalan dibiarkan hidup di keraton Mataram dan keluarganya, Cakraningrat, kemudian memerintah lagi di barat pulau itu (hlm. 96), jadi tahun itu bukan akhir.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:sumenep",
+   "level": 1,
+   "name": "Sumenep",
+   "names": [
+    {
+     "text": "Sumenep",
+     "lang": "en",
+     "source": "src:stenross-madura"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": "Stenross menyebutnya 'principality'; Romadhon dan Iswahyudi 'kingdom'.",
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1883,
+    "latest": 1883,
+    "precision": "year",
+    "source": "src:stenross-madura",
+    "note": "Stenross (hlm. 59): kepangeranan ini dihapus Belanda pada 1883 dan diganti pemerintahan langsung. Romadhon (hlm. 38) memberi tahun yang sama. Iswahyudi: dihapus dengan keputusan Gubernur Jenderal tanggal 18 Oktober 1883."
+   },
+   "external_ids": {
+    "wikidata": "Q12488403"
+   },
+   "sources": [
+    {
+     "id": "src:stenross-madura",
+     "citation": "Kurt Stenross, The Seafarers and Maritime Entrepreneurs of Madura: History, Culture, and Their Role in the Java Sea Timber Trade, disertasi, Murdoch University, 2007.",
+     "url": "https://researchportal.murdoch.edu.au/view/delivery/61MUN_INST/12136357940007891/13136828370007891",
+     "locator": "Hlm. 58-59 (PDF 77-78)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:romadhon-madura",
+     "citation": "Dimas Iqbal Romadhon, Ragapadmi and the First Leper: A Critical History of Leprosy Transmission in Madura, Indonesia, tesis magister, University of Washington, 2018.",
+     "url": "https://digital.lib.washington.edu/bitstreams/e3db3b15-e8a3-445a-8213-821734b8fc81/download",
+     "locator": "Hlm. 38 (PDF 43)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:iswahyudi-madura",
+     "citation": "Iswahyudi, \"The Islamic Policies of the Dutch Colonial Government in Madura at the End of the 19th Century: Kiai Semantri Movement in Sampang Madura in 1895\", Journal of Islamic Studies and Culture 10(1), 2022, doi:10.15640/jisc.v10n1a2.",
+     "url": "https://jisc.thebrpi.org/journals/jisc/Vol_10_No_1_June_2022/2.pdf",
+     "locator": "PDF 2",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 17 dan 40 (PDF 27 dan 50)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Di Madura Timur. Seorang penguasa Sumenep bernama Wira Raja membantu Wijaya mendirikan Majapahit pada akhir abad ke-13; itu sebutan awal, bukan tahun berdiri. Kehilangan kemerdekaan kepada Mataram pada 1624 dan keluarganya dibunuh, tetapi Sumenep kemudian kembali punya penguasa sendiri di bawah VOC.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:pamekasan",
+   "level": 1,
+   "name": "Pamekasan",
+   "names": [
+    {
+     "text": "Pamekasan",
+     "lang": "en",
+     "source": "src:stenross-madura"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1858,
+    "latest": 1858,
+    "precision": "year",
+    "source": "src:stenross-madura",
+    "note": "Stenross (hlm. 59): kepangeranan ini dihapus Belanda pada 1858 dan diganti pemerintahan langsung. Romadhon (hlm. 38) memberi tahun yang sama."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:stenross-madura",
+     "citation": "Kurt Stenross, The Seafarers and Maritime Entrepreneurs of Madura: History, Culture, and Their Role in the Java Sea Timber Trade, disertasi, Murdoch University, 2007.",
+     "url": "https://researchportal.murdoch.edu.au/view/delivery/61MUN_INST/12136357940007891/13136828370007891",
+     "locator": "Hlm. 58-59 (PDF 77-78)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:romadhon-madura",
+     "citation": "Dimas Iqbal Romadhon, Ragapadmi and the First Leper: A Critical History of Leprosy Transmission in Madura, Indonesia, tesis magister, University of Washington, 2018.",
+     "url": "https://digital.lib.washington.edu/bitstreams/e3db3b15-e8a3-445a-8213-821734b8fc81/download",
+     "locator": "Hlm. 38 (PDF 43)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Satu dari tiga kepangeranan di Madura yang mengatur urusannya sendiri berdasarkan kontrak dengan VOC, di samping Madura Barat dan Sumenep.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:tuban",
+   "level": 1,
+   "name": "Tuban",
+   "names": [
+    {
+     "text": "Tuban",
+     "lang": "en",
+     "source": "src:graaf-pigeaud"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "port-polity",
+   "type_notes": "Pigeaud dan De Graaf menyebutnya kota pelabuhan dagang yang penting, dengan penguasa sendiri.",
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1619,
+    "latest": 1619,
+    "precision": "year",
+    "source": "src:graaf-pigeaud",
+    "note": "Pigeaud dan De Graaf (hlm. 14 dan 38): direbut dan dihancurkan pasukan Mataram pada 1619, lalu diperintah gubernur Mataram."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 14 dan 38 (PDF 24 dan 48)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Pelabuhan yang sudah disebut penulis Cina pada abad ke-11. Penguasanya beragama Islam sejak pertengahan abad ke-15 tetapi tetap bawahan Majapahit, lalu mengakui Demak dan Pajang.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:gresik",
+   "level": 1,
+   "name": "Gresik",
+   "names": [
+    {
+     "text": "Gresik",
+     "lang": "en",
+     "source": "src:graaf-pigeaud"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "port-polity",
+   "type_notes": "Kota dagang yang diperintah penguasa keturunan asing.",
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1535,
+    "latest": 1535,
+    "precision": "year",
+    "source": "src:graaf-pigeaud",
+    "note": "Pigeaud dan De Graaf (hlm. 15): sekitar 1535 Sunan Dalem dari Giri menguasai Gresik; sesudah itu kota ini diperintah para sunan Giri."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 14-15 (PDF 24-25)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Pelabuhan penting sejak abad ke-14. Tome Pires pada 1513-1514 mencatat dua penguasa Muslim yang saling berselisih di sini.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:kudus",
+   "level": 1,
+   "name": "Kudus",
+   "names": [
+    {
+     "text": "Kudus",
+     "lang": "en",
+     "source": "src:graaf-pigeaud"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "other",
+   "type_notes": "Kepangeranan rohani Islam yang dipimpin para sunan, seperti Giri.",
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1540,
+    "latest": 1549,
+    "precision": "decade",
+    "source": "src:graaf-pigeaud",
+    "note": "Pigeaud dan De Graaf (hlm. 10): Sunan Kudus memutuskan mendirikan 'kota suci'-nya sendiri pada 1540-an."
+   },
+   "end": {
+    "earliest": 1590,
+    "latest": 1590,
+    "precision": "year",
+    "source": "src:graaf-pigeaud",
+    "note": "Pigeaud dan De Graaf (hlm. 10): penguasa merdeka terakhirnya lari ke Jawa Timur sekitar 1590; sesudah itu Kudus diperintah gubernur Mataram bersama Demak."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 10 dan 15 (PDF 20 dan 25)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "start",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Tipe `other` karena berupa negeri rohani. Didirikan pangulu masjid Demak yang memimpin penyerbuan ke Majapahit pada 1527.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:pasuruan",
+   "level": 1,
+   "name": "Pasuruan",
+   "names": [
+    {
+     "text": "Pasuruhan",
+     "lang": "en",
+     "source": "src:graaf-pigeaud"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": {
+    "earliest": 1616,
+    "latest": 1617,
+    "precision": "range",
+    "source": "src:graaf-pigeaud",
+    "note": "Pigeaud dan De Graaf memberi dua tahun: 1616 (hlm. 18) dan 1617 (hlm. 38) untuk perebutan kotanya oleh Mataram, ketika penguasanya lari ke Surabaya."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 17-19 dan 38 (PDF 27-29 dan 48)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    }
+   ],
+   "gaps": [
+    "start"
+   ],
+   "notes": "Tunduk kepada Demak pada 1530-an. Pada akhir abad ke-16 menjadi kekuatan terbesar di ujung timur Jawa, sampai Kediri dan Madiun, dan mengalahkan Blambangan sekitar 1600. Surapati kemudian memakai kota ini sebagai pusat kekuasaannya; itu polity lain (`pol:malang-lumajang`).",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:panarukan",
+   "level": 1,
+   "name": "Panarukan",
+   "names": [
+    {
+     "text": "Panarukan",
+     "lang": "en",
+     "source": "src:graaf-pigeaud"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": "Pigeaud dan De Graaf hanya memakai istilah umum 'state' dengan seorang penguasa ('ruler'); `principality` adalah pilihan kurator, jadi tipe ini tercatat di `gaps`.",
+   "evidence_status": "limited",
+   "start": null,
+   "end": {
+    "earliest": 1639,
+    "latest": 1639,
+    "precision": "year",
+    "source": "src:graaf-pigeaud",
+    "note": "Pigeaud dan De Graaf (hlm. 19): kemerdekaannya berakhir ketika Mataram menaklukkan Blambangan pada 1639."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 18-19 dan 48 (PDF 28-29 dan 58)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "end"
+     ]
+    },
+    {
+     "id": "src:margana-blambangan",
+     "citation": "Sri Margana, Java's Last Frontier: The Struggle for Hegemony of Blambangan, c. 1763-1813, disertasi, Universiteit Leiden, 2007, bab 1, 2, dan 3.",
+     "url": "https://hdl.handle.net/1887/12547",
+     "locator": "Hlm. 25 (berkas bab 1)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name"
+     ]
+    }
+   ],
+   "gaps": [
+    "type",
+    "start"
+   ],
+   "notes": "Negeri Hindu yang gagal ditaklukkan Demak pada 1546. Status `limited` karena kedudukannya terhadap Blambangan tidak jelas: pada awal abad ke-16 ditaklukkan raja Blambangan, dan Margana (hlm. 25) menyebutnya ibu kota Blambangan pada 1631.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:malang-lumajang",
+   "level": 1,
+   "name": "Malang-Lumajang (keluarga Surapati)",
+   "names": [
+    {
+     "text": "Malang and Lumajang",
+     "lang": "en",
+     "source": "src:margana-blambangan"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "principality",
+   "type_notes": "Margana menyebutnya 'virtually independent polity'; para penguasanya disebut bupati (Regent).",
+   "evidence_status": "confirmed",
+   "start": {
+    "earliest": 1686,
+    "latest": 1687,
+    "precision": "range",
+    "source": "src:graaf-pigeaud",
+    "note": "Pigeaud dan De Graaf (hlm. 100): sesudah peristiwa Kartasura pada 1686 Surapati mendirikan keraton di Pasuruan; pada 1687 ia sudah menghadap raja Mataram sebagai penguasa di sana."
+   },
+   "end": {
+    "earliest": 1767,
+    "latest": 1768,
+    "precision": "range",
+    "source": "src:margana-blambangan",
+    "note": "Margana: VOC menaklukkan Malang dan Lumajang pada 1767-1768 (hlm. 53); Lumajang jatuh pada akhir Juni 1767 (hlm. 60)."
+   },
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:margana-blambangan",
+     "citation": "Sri Margana, Java's Last Frontier: The Struggle for Hegemony of Blambangan, c. 1763-1813, disertasi, Universiteit Leiden, 2007, bab 1, 2, dan 3.",
+     "url": "https://hdl.handle.net/1887/12547",
+     "locator": "Hlm. 31 (berkas bab 1); 53, 56, dan 60 (berkas bab 2)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type",
+      "end"
+     ]
+    },
+    {
+     "id": "src:graaf-pigeaud",
+     "citation": "Theodore G.Th. Pigeaud dan H.J. de Graaf, Islamic States in Java 1500-1700: Eight Dutch Books and Articles by Dr H.J. de Graaf, Verhandelingen KITLV 70, Martinus Nijhoff, 1976 (akses terbuka).",
+     "url": "https://library.oapen.org/handle/20.500.12657/32288",
+     "locator": "Hlm. 100 (PDF 110)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "region",
+      "type",
+      "start"
+     ]
+    }
+   ],
+   "gaps": [],
+   "notes": "Didirikan Surapati dengan pusat di Pasuruan. Sesudah ia meninggal pada 1705, Mataram merebut kembali Pasuruan dan Probolinggo, tetapi keturunannya bertahan di Malang dan Lumajang (Margana, hlm. 31). Nama entri ini memakai wilayah yang paling lama mereka kuasai.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:wengker",
+   "level": 1,
+   "name": "Wengker",
+   "names": [
+    {
+     "text": "Wengker",
+     "lang": "id",
+     "source": "src:pradipta"
+    },
+    {
+     "text": "Wengker",
+     "lang": "en",
+     "source": "src:kubontubuh-carey"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "confirmed",
+   "start": null,
+   "end": null,
+   "external_ids": {
+    "wikidata": "Q56392646"
+   },
+   "sources": [
+    {
+     "id": "src:pradipta",
+     "citation": "Galang Adhi Pradipta, \"Alegori Politik 'Kakawin Arjunawiwāha': Penokohan Arjuna sebagai Representasi Raja Airlangga\", Purbawidya 15(1), 2026, hlm. 170-193, doi:10.55981/purbawidya.2026.15201.",
+     "url": "https://ejournal.brin.go.id/purbawidya/article/download/15201/12306",
+     "locator": "Hlm. 185-186 (PDF 16-17)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "type"
+     ]
+    },
+    {
+     "id": "src:kubontubuh-carey",
+     "citation": "Catrini Kubontubuh dan Peter Carey (ed.), Majapahit: Inspiration for the World, Yayasan Arsari Djojohadikusumo, 2014 (bab Peter Carey dan John N. Miksic).",
+     "url": "https://direktorimajapahit.id/yad/berkas/buku/a5105e5cbdc506e8694c618f2932ef7f2.pdf",
+     "locator": "Hlm. 56 (PDF 70), bab Adrian Vickers",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region"
+     ]
+    },
+    {
+     "id": "src:sofiana-ponorogo",
+     "citation": "Neng Eri Sofiana, \"Raden Batoro Katong dan Model Rekonsiliasi Hibrida dalam Merintis Kabupaten Ponorogo\", Besari: Journal of Social and Cultural Studies, 2025.",
+     "url": "https://ojisnu.isnuponorogo.org/index.php/besari/article/download/94/114",
+     "locator": "Hlm. 22 (PDF 2)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Di sekitar Ponorogo. Prasasti Pucangan (1041) menyebut Raja Wijaya dari Wengker, yang dikalahkan Airlangga. Pada masa Majapahit Wengker menjadi daerah anggota keluarga raja, dan Vickers mencatat sebutan raja timur Majapahit di Wengker. Belum jelas apakah keduanya kerajaan yang sama tanpa putus, jadi awal dan akhirnya dikosongkan.",
+   "audited": "2026-12-26"
+  },
+  {
+   "id": "pol:timbanganten",
+   "level": 1,
+   "name": "Timbanganten",
+   "names": [
+    {
+     "text": "Kerajaan Timbanganten",
+     "lang": "id",
+     "source": "src:lasmiyati-ukur"
+    }
+   ],
+   "region": "jawa",
+   "other_regions": [],
+   "scope": "core",
+   "type": "kingdom",
+   "type_notes": null,
+   "evidence_status": "limited",
+   "start": null,
+   "end": null,
+   "external_ids": {},
+   "sources": [
+    {
+     "id": "src:lasmiyati-ukur",
+     "citation": "Lasmiyati, \"Dipati Ukur dan Jejak Peninggalannya di Kecamatan Ciparay Kabupaten Bandung (1627-1633)\", Patanjala 8(3), 2016, hlm. 381-396.",
+     "url": "https://web.archive.org/web/2023id_/http://ejurnalpatanjala.kemdikbud.go.id/patanjala/index.php/patanjala/article/download/15/6",
+     "locator": "Hlm. 385 (PDF 5)",
+     "accessed": "2026-12-26",
+     "kind": "academic",
+     "supports": [
+      "name",
+      "region",
+      "type"
+     ]
+    }
+   ],
+   "gaps": [
+    "start",
+    "end"
+   ],
+   "notes": "Di daerah Bandung sekarang, beribu kota di Tegalluar menurut naskah Sadjarah Bandung. Pada pertengahan abad ke-15 diperintah Prabu Pandaan Ukur dan penerusnya; wilayah Ukur jatuh ke tangan Mataram pada 1620 (hlm. 386). Status `limited` karena hanya satu artikel yang membahasnya, berdasarkan naskah.",
    "audited": "2026-12-26"
   }
  ]

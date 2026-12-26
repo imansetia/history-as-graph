@@ -690,10 +690,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:gresik",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:haitimuk",
@@ -1317,10 +1317,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:kudus",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:kulawi",
@@ -1691,10 +1691,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:madura-barat",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:majene",
@@ -1770,10 +1770,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:malang-lumajang",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:malusetasi",
@@ -2244,10 +2244,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:pamekasan",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:panai-labuhanbilik",
@@ -2302,10 +2302,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:panarukan",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:pane",
@@ -2356,10 +2356,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:pasuruan",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:peureulak",
@@ -3181,10 +3181,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q12488403",
+   "status_reason": "benih D-28 yang sama; item Wikidatanya baru ditemukan saat fetch ulang",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:sungai-lemau",
@@ -3495,10 +3495,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:timbanganten",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:togean",
@@ -3632,10 +3632,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:tuban",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:ugar-fakfak",
@@ -3788,10 +3788,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status": "duplicate",
+   "status_ref": "wd:Q56392646",
+   "status_reason": "benih D-28 yang sama; item Wikidatanya baru ditemukan saat fetch ulang",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "seed:wertuar",
@@ -9420,10 +9420,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:sumenep",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q12490901",
@@ -13278,9 +13278,9 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": "Palakaran adalah kediaman penguasa Madura Barat (Pigeaud dan De Graaf, indeks hlm. 179); diputuskan bersama usulan benih Madura Barat (Q-28)",
+   "status": "duplicate",
+   "status_ref": "seed:madura-barat",
+   "status_reason": "Palakaran adalah kediaman raja Madura Barat, bukan kerajaan lain (Pigeaud dan De Graaf, indeks hlm. 179)",
    "reviewed": "2026-12-26"
   },
   {
@@ -13760,10 +13760,10 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
+   "status": "promoted",
+   "status_ref": "pol:wengker",
    "status_reason": null,
-   "reviewed": null
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q56393926",
@@ -15905,14 +15905,14 @@
     "wikidata:name"
    ],
    "seed_refs": [],
-   "region_guess": null,
+   "region_guess": "jawa",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
+   "status": "rejected",
    "status_ref": null,
-   "status_reason": null,
-   "reviewed": null
+   "status_reason": "bukan polity: dialek Pamekasan dari bahasa Madura; terjaring lewat nama benih Pamekasan",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q141804637",

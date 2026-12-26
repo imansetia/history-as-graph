@@ -7,7 +7,7 @@ Tanggal: 2026-12-26. Lingkup: kandidat tanpa wilayah yang terletak di Jawa dan t
 | Naik ke Tingkat 1 | 23 |
 | Duplikat | 5 |
 | Ditolak | 1 |
-| Belum cukup sumber | 12 |
+| Belum cukup sumber | 12 (Plakaran diselesaikan di putaran ketiga) |
 
 3 dari 23 entri punya rentang tanggal lengkap; 6 berstatus `limited`, 3 `tradition`, dan 1 `conjecture`.
 
@@ -53,7 +53,7 @@ Tabel ini sudah memuat perbaikan audit R2-13 (26 Des 2026).
 | Kerajaan Cirebon Larang (`wd:Q56393926`) | ditolak | bukan polity tersendiri: Caruban Larang adalah nama kawasan pesisir yang menjadi daerah bawahan Pajajaran sebelum Cirebon berdiri (Hernawan, hlm. 296-297) |
 | Kadipaten Bagelen (`wd:Q56228967`) | belum cukup sumber | Pigeaud dan De Graaf hanya menyebut Bagelen sebagai distrik di sebelah barat Mataram (hlm. 74 dan 88) |
 | Kadipaten Tegal (`wd:Q56228971`) | belum cukup sumber | Pigeaud dan De Graaf hanya menyebut Tegal sebagai daerah yang diperintah gubernur Mataram (hlm. 47) |
-| Kerajaan Plakaran (`wd:Q56228999`) | belum cukup sumber | Palakaran adalah kediaman penguasa Madura Barat (Pigeaud dan De Graaf, indeks hlm. 179); diputuskan bersama usulan benih Madura Barat (Q-28) |
+| Kerajaan Plakaran (`wd:Q56228999`) | diselesaikan di putaran ketiga | duplikat dari Madura Barat; lihat `docs/triage/jawa-3.md` |
 | Hē Luó Dàn Kingdom (`wd:Q134600581`) | belum cukup sumber | hanya Wikipedia yang ditemukan; sumbernya ensiklopedia Tiongkok dari masa Song |
 | Kadipaten Pesantenan (`wd:Q12488402`) | belum cukup sumber | belum ada sumber akademik terbaca yang membahasnya sebagai kerajaan |
 | Kadipaten Carangsoka (`wd:Q56228968`) | belum cukup sumber | belum ada sumber akademik terbaca yang membahasnya sebagai kerajaan |
