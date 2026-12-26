@@ -43,3 +43,5 @@
 - ~~Q-21 Benih baru Sulawesi putaran keempat.~~ **Terjawab (pemilik, 26 Des 2026): D-21.**
 - ~~Q-22 Benih baru Bali–Nusa Tenggara putaran ketiga.~~ **Terjawab (pemilik, 26 Des 2026): D-22.**
 - ~~Q-23 Tahun akhir delapan kerajaan Bali.~~ **Terjawab (pemilik, 26 Des 2026): D-23.**
+- Q-24 Benih baru Maluku–Papua: 16 polity dan 2 kelompok (daftar di `docs/triage/maluku-papua.md`), ditambah pemisahan `seed:aru` (Maluku) yang sekarang
+  menempel ke Kerajaan Haru di Sumatra. Usul eksekutor: tambahkan semuanya, dan ganti nama benih itu menjadi "Aru (Maluku)". Tidak menghambat.
