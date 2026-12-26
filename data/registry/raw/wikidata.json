@@ -1,9 +1,8 @@
 {
  "meta": {
-  "fetched_at": "2026-12-25",
+  "fetched_at": "2026-12-26",
   "endpoints": [
    "https://qlever.cs.uni-freiburg.de/api/wikidata",
-   "https://query.wikidata.org/sparql",
    "https://www.wikidata.org/w/api.php"
   ],
   "query_version": 2,
@@ -16,9 +15,9 @@
   "license": "CC0",
   "counts": {
    "class": 207,
-   "name": 1014,
+   "name": 1036,
    "excluded": 53,
-   "items": 1170
+   "items": 1192
   }
  },
  "items": [
@@ -3958,6 +3957,29 @@
    ]
   },
   {
+   "qid": "Q131891",
+   "redirected_from": [],
+   "labels": {
+    "en": "Rasbora",
+    "id": "Seluang"
+   },
+   "aliases": {
+    "id": [
+     "Rasbora"
+    ]
+   },
+   "p31": [
+    "Q16521"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:nyalian"
+   ]
+  },
+  {
    "qid": "Q134712",
    "redirected_from": [],
    "labels": {
@@ -5357,6 +5379,24 @@
    ]
   },
   {
+   "qid": "Q470467",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Amfoang"
+   },
+   "aliases": {},
+   "p31": [
+    "Q1642488"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:amfoan"
+   ]
+  },
+  {
    "qid": "Q516350",
    "redirected_from": [],
    "labels": {
@@ -6279,6 +6319,38 @@
    ]
   },
   {
+   "qid": "Q860639",
+   "redirected_from": [],
+   "labels": {
+    "en": "Oe-Cusse Ambeno",
+    "id": "Oe-Cusse Ambeno"
+   },
+   "aliases": {
+    "en": [
+     "Oecussi-Ambeno",
+     "Oecusse"
+    ],
+    "id": [
+     "Oekussi-Ambeno",
+     "Ocussi-Ambeno"
+    ]
+   },
+   "p31": [
+    "Q111127635",
+    "Q933394"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.3,
+    -9.35
+   ],
+   "found_by": [
+    "name:seed:ambeno"
+   ]
+  },
+  {
    "qid": "Q887803",
    "redirected_from": [],
    "labels": {
@@ -6708,6 +6780,24 @@
    ],
    "found_by": [
     "name:seed:berau"
+   ]
+  },
+  {
+   "qid": "Q1102613",
+   "redirected_from": [],
+   "labels": {
+    "en": "Rasbora borneensis"
+   },
+   "aliases": {},
+   "p31": [
+    "Q16521"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:nyalian"
    ]
   },
   {
@@ -7803,6 +7893,33 @@
    ],
    "found_by": [
     "name:seed:sambas"
+   ]
+  },
+  {
+   "qid": "Q1937949",
+   "redirected_from": [],
+   "labels": {
+    "en": "Silver rasbora",
+    "id": "Lunjar padi"
+   },
+   "aliases": {
+    "en": [
+     "Rasbora argyrotaenia"
+    ],
+    "id": [
+     "Rasbora argyrotaenia",
+     "Paray"
+    ]
+   },
+   "p31": [
+    "Q16521"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:nyalian"
    ]
   },
   {
@@ -9940,6 +10057,25 @@
    ]
   },
   {
+   "qid": "Q3316934",
+   "redirected_from": [],
+   "labels": {
+    "en": "Rasbora baliensis",
+    "id": "Nyalian buluh"
+   },
+   "aliases": {},
+   "p31": [
+    "Q16521"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:nyalian"
+   ]
+  },
+  {
    "qid": "Q3403538",
    "redirected_from": [],
    "labels": {
@@ -10527,6 +10663,32 @@
    ]
   },
   {
+   "qid": "Q4064027",
+   "redirected_from": [],
+   "labels": {
+    "en": "ambenonium"
+   },
+   "aliases": {
+    "en": [
+     "Mytelase",
+     "ambenonium dichloride",
+     "Ambenonum",
+     "Ambenonium base",
+     "Ambenonium"
+    ]
+   },
+   "p31": [
+    "Q113145171"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:ambeno"
+   ]
+  },
+  {
    "qid": "Q4069046",
    "redirected_from": [],
    "labels": {
@@ -10866,6 +11028,130 @@
    ],
    "found_by": [
     "name:seed:sumbawa"
+   ]
+  },
+  {
+   "qid": "Q4193211",
+   "redirected_from": [],
+   "labels": {
+    "en": "North Amfoang",
+    "id": "Amfoang Utara"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Amfoang Utara",
+     "North Amfoang District"
+    ],
+    "id": [
+     "Amfoang Utara, Kupang",
+     "Kecamatan Amfoang Utara"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    123.8266615648204,
+    -9.497613766549662
+   ],
+   "found_by": [
+    "name:seed:amfoan"
+   ]
+  },
+  {
+   "qid": "Q4193354",
+   "redirected_from": [],
+   "labels": {
+    "en": "South West Amfoang",
+    "id": "Amfoang Barat Daya"
+   },
+   "aliases": {
+    "en": [
+     "Southwest Amfoang District",
+     "Southwest Amfoang",
+     "South West Amfoang District"
+    ],
+    "id": [
+     "Amfoang Barat Daya, Kupang",
+     "Kecamatan Amfoang Barat Daya"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    123.68132774931448,
+    -9.670191264772
+   ],
+   "found_by": [
+    "name:seed:amfoan"
+   ]
+  },
+  {
+   "qid": "Q4193543",
+   "redirected_from": [],
+   "labels": {
+    "en": "South Amfoang",
+    "id": "Amfoang Selatan"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Amfoang Selatan",
+     "South Amfoang District"
+    ],
+    "id": [
+     "Amfoang Selatan, Kupang",
+     "Kecamatan Amfoang Selatan"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    123.97527777778,
+    -9.6872222222222
+   ],
+   "found_by": [
+    "name:seed:amfoan"
+   ]
+  },
+  {
+   "qid": "Q4193595",
+   "redirected_from": [],
+   "labels": {
+    "en": "Amfoang Barat Laut",
+    "id": "Amfoang Barat Laut"
+   },
+   "aliases": {
+    "en": [
+     "Amfoang Barat Laut District"
+    ],
+    "id": [
+     "Amfoang Barat Laut, Kupang",
+     "Kecamatan Amfoang Barat Laut"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    123.7632564,
+    -9.6183117
+   ],
+   "found_by": [
+    "name:seed:amfoan"
    ]
   },
   {
@@ -13066,6 +13352,25 @@
    "found_by": [
     "candidate",
     "name:seed:amanatun"
+   ]
+  },
+  {
+   "qid": "Q4741201",
+   "redirected_from": [],
+   "labels": {
+    "en": "Ambeno"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.34722222,
+    -9.27388889
+   ],
+   "found_by": [
+    "name:seed:ambeno"
    ]
   },
   {
@@ -16980,6 +17285,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:siang-pangkep"
    ]
   },
@@ -18883,6 +19189,40 @@
    ]
   },
   {
+   "qid": "Q12518827",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tamanbali",
+    "id": "Tamanbali"
+   },
+   "aliases": {
+    "en": [
+     "Taman Bali",
+     "Desa Tamanbali"
+    ],
+    "id": [
+     "Tamanbali, Bangli, Bangli",
+     "Desa Tamanbali",
+     "Taman Bali, Bangli, Bangli",
+     "Taman Bali",
+     "Desa Taman Bali"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.349049,
+    -8.501677
+   ],
+   "found_by": [
+    "name:seed:tamanbali"
+   ]
+  },
+  {
    "qid": "Q12519239",
    "redirected_from": [],
    "labels": {
@@ -20719,6 +21059,37 @@
    ]
   },
   {
+   "qid": "Q14647583",
+   "redirected_from": [],
+   "labels": {
+    "en": "Nyalian",
+    "id": "Nyalian"
+   },
+   "aliases": {
+    "en": [
+     "Desa Nyalian"
+    ],
+    "id": [
+     "Desa Nyalian",
+     "Nyalian, Banjar Angkan, Klungkung",
+     "Nyalian, Banjarangkan, Klungkung"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.367299,
+    -8.49936
+   ],
+   "found_by": [
+    "name:seed:nyalian"
+   ]
+  },
+  {
    "qid": "Q14652375",
    "redirected_from": [],
    "labels": {
@@ -21751,6 +22122,28 @@
    ]
   },
   {
+   "qid": "Q17998054",
+   "redirected_from": [],
+   "labels": {
+    "id": "Ambeno"
+   },
+   "aliases": {
+    "id": [
+     "Kabupaten Ambeno"
+    ]
+   },
+   "p31": [
+    "Q19953632"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:ambeno"
+   ]
+  },
+  {
    "qid": "Q18211076",
    "redirected_from": [],
    "labels": {
@@ -22733,6 +23126,24 @@
    ]
   },
   {
+   "qid": "Q19986064",
+   "redirected_from": [],
+   "labels": {
+    "en": "Ambenus mons (Pauly-Wissowa)"
+   },
+   "aliases": {},
+   "p31": [
+    "Q13433827"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:ambeno"
+   ]
+  },
+  {
    "qid": "Q19998595",
    "redirected_from": [],
    "labels": {
@@ -23577,6 +23988,66 @@
    ],
    "found_by": [
     "name:seed:amabi"
+   ]
+  },
+  {
+   "qid": "Q24574602",
+   "redirected_from": [],
+   "labels": {
+    "en": "East Amfoang",
+    "id": "Amfoang Timur"
+   },
+   "aliases": {
+    "en": [
+     "East Amfoang District"
+    ],
+    "id": [
+     "Amfoang Timur, Kupang",
+     "Kecamatan Amfoang Timur"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    123.99299700491754,
+    -9.347824097489843
+   ],
+   "found_by": [
+    "name:seed:amfoan"
+   ]
+  },
+  {
+   "qid": "Q24574633",
+   "redirected_from": [],
+   "labels": {
+    "en": "Amfoang Tengah",
+    "id": "Amfoang Tengah"
+   },
+   "aliases": {
+    "en": [
+     "Amfoang Tengah District"
+    ],
+    "id": [
+     "Amfoang Tengah, Kupang",
+     "Kecamatan Amfoang Tengah"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    124.00140702299552,
+    -9.67456113206379
+   ],
+   "found_by": [
+    "name:seed:amfoan"
    ]
   },
   {
@@ -26314,6 +26785,31 @@
    ]
   },
   {
+   "qid": "Q27105751",
+   "redirected_from": [],
+   "labels": {
+    "en": "ambenonium chloride"
+   },
+   "aliases": {
+    "en": [
+     "N,N'-Bis(2-diethylaminoethyl)oxamide bis(2-chlorobenzyl chloride)",
+     "Ambestigmin chloride",
+     "Ambenonium dichloride",
+     "(Oxalylbis(iminoethylene))bis((o-chlorobenzyl)diethylammonium) dichloride"
+    ]
+   },
+   "p31": [
+    "Q113145171"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:ambeno"
+   ]
+  },
+  {
    "qid": "Q27258383",
    "redirected_from": [],
    "labels": {
@@ -28083,6 +28579,22 @@
    "coord": null,
    "found_by": [
     "name:seed:lidak"
+   ]
+  },
+  {
+   "qid": "Q56389228",
+   "redirected_from": [],
+   "labels": {
+    "id": "Taman Bali"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:tamanbali"
    ]
   },
   {
@@ -30098,6 +30610,37 @@
    ]
   },
   {
+   "qid": "Q110976479",
+   "redirected_from": [],
+   "labels": {
+    "en": "Taman Agung Hotel"
+   },
+   "aliases": {
+    "en": [
+     "Taman Agung Hotel Hotel",
+     "Taman Agung Denpasar",
+     "Taman Agung Hotel Hotel Denpasar",
+     "Taman Agung Hotel Sanur, Bali",
+     "Taman Agung Hotel Denpasar",
+     "Taman Agung",
+     "taman bali sanur"
+    ]
+   },
+   "p31": [
+    "Q27686"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    115.263123,
+    -8.697734
+   ],
+   "found_by": [
+    "name:seed:tamanbali"
+   ]
+  },
+  {
    "qid": "Q110978455",
    "redirected_from": [],
    "labels": {
@@ -31632,6 +32175,31 @@
    "found_by": [
     "candidate",
     "class"
+   ]
+  },
+  {
+   "qid": "Q136803482",
+   "redirected_from": [],
+   "labels": {
+    "id": "Taman Balita Binjai"
+   },
+   "aliases": {
+    "id": [
+     "Taman Balita Kota Binjai"
+    ]
+   },
+   "p31": [
+    "Q1107656"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    98.48073235966038,
+    3.6037444172132806
+   ],
+   "found_by": [
+    "name:seed:tamanbali"
    ]
   },
   {

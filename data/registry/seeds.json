@@ -1,6 +1,6 @@
 {
  "meta": {
-  "origin": "Dokumen pemilik: Registri Lengkap Kerajaan dan Polity Nusantara, bagian 5 (22 Des 2026); 31 benih Bali–Nusa Tenggara dari docs/triage/bali-nusa-tenggara.md (D-14, D-15); 35 benih Sulawesi dan kelompok Talaud dari docs/triage/sulawesi.md (D-16); 20 benih Kalimantan dari docs/triage/kalimantan.md (D-18); 17 benih Sulawesi dari docs/triage/sulawesi-2.md (D-19); 6 benih Kalimantan dari docs/triage/kalimantan-2.md (D-20); 7 benih Sulawesi dari docs/triage/sulawesi-3.md (D-21)",
+  "origin": "Dokumen pemilik: Registri Lengkap Kerajaan dan Polity Nusantara, bagian 5 (22 Des 2026); 31 benih Bali–Nusa Tenggara dari docs/triage/bali-nusa-tenggara.md (D-14, D-15); 35 benih Sulawesi dan kelompok Talaud dari docs/triage/sulawesi.md (D-16); 20 benih Kalimantan dari docs/triage/kalimantan.md (D-18); 17 benih Sulawesi dari docs/triage/sulawesi-2.md (D-19); 6 benih Kalimantan dari docs/triage/kalimantan-2.md (D-20); 7 benih Sulawesi dari docs/triage/sulawesi-3.md (D-21); 8 benih Bali–Nusa Tenggara dan perbatasan dari docs/triage/bali-nusa-tenggara-2.md (D-22)",
   "note": "Benih audit, bukan daftar final dan bukan klaim terverifikasi"
  },
  "seeds": [
@@ -615,6 +615,68 @@
    "kind": "polity",
    "name": "Belu Tasifeto",
    "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:nyalian",
+   "kind": "polity",
+   "name": "Nyalian",
+   "variants": [],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:sukawati-bali",
+   "kind": "polity",
+   "name": "Sukawati (Bali)",
+   "variants": [
+    "Kerajaan Sukawati"
+   ],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:tamanbali",
+   "kind": "polity",
+   "name": "Tamanbali",
+   "variants": [
+    "Taman Bali"
+   ],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:karangasem-lombok",
+   "kind": "polity",
+   "name": "Karangasem-Lombok",
+   "variants": [
+    "Karangasem Lombok"
+   ],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:kupang-helong",
+   "kind": "polity",
+   "name": "Kupang (Helong)",
+   "variants": [
+    "Kerajaan Kupang"
+   ],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:amfoan",
+   "kind": "polity",
+   "name": "Amfoan",
+   "variants": [
+    "Amfoang"
+   ],
+   "region": "bali-nusa-tenggara"
+  },
+  {
+   "id": "seed:nenometa-anas",
+   "kind": "polity",
+   "name": "Nenometa (Anas)",
+   "variants": [
+    "Nenometa",
+    "Kerajaan Anas"
+   ],
    "region": "bali-nusa-tenggara"
   },
   {
@@ -1637,6 +1699,15 @@
    "kind": "polity",
    "name": "Patani",
    "variants": [],
+   "region": "perbatasan"
+  },
+  {
+   "id": "seed:ambeno",
+   "kind": "polity",
+   "name": "Ambeno",
+   "variants": [
+    "Ambenu"
+   ],
    "region": "perbatasan"
   },
   {

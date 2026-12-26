@@ -39,8 +39,8 @@ Entri lama yang ikut diperbarui: `pol:pagesangan` mendapat tahun mulai 1691–17
 | Sorbian (`seed:sorbian`) | ditolak | bukan polity: Hägerdal (hlm. 206) menyebut Sorbian istilah geografis, sedangkan nama dinastinya Amfoan |
 | Noimuti (`wd:Q1995514`) | belum cukup sumber | Hägerdal (hlm. 356 dan 370): semula bawahan Sonbai, lalu permukiman kubu anti-Belanda setelah 1749. Therik (hlm. 25): kantong Portugis yang diserahkan ke Belanda pada 1916 dan masuk swapraja Miomafo. Belum jelas apakah polity tersendiri |
 
-## Usulan benih baru
-Disebut sumber yang dibaca, tetapi belum ada di registri. **Belum ditambahkan; menunggu pemilik (Q-22).**
+## Benih baru
+Disebut sumber yang dibaca, tetapi belum ada di registri. **Ditambahkan ke antrean atas persetujuan pemilik (D-22); belum ditriase.**
 
 | Wilayah | Usulan | Sumber |
 |---|---|---|

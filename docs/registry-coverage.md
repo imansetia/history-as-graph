@@ -1,16 +1,16 @@
 # Cakupan registri polity Nusantara
 
-Dihasilkan oleh `python -m hag.registry.coverage`; jangan diedit tangan. Data mentah per 2026-12-25; keputusan terakhir 2026-12-26.
+Dihasilkan oleh `python -m hag.registry.coverage`; jangan diedit tangan. Data mentah per 2026-12-26; keputusan terakhir 2026-12-26.
 
 **Sel menghitung kemungkinan keberadaan. Satu polity bisa muncul di banyak abad, jadi sel tidak boleh dijumlahkan.**
 
 - Entri terverifikasi: 188, termasuk 129 tanpa rentang tanggal lengkap.
-- Kandidat belum diputuskan: 171, termasuk 106 tanpa rentang tanggal lengkap.
+- Kandidat belum diputuskan: 179, termasuk 114 tanpa rentang tanggal lengkap.
 
 ## Status kandidat
 | Status | Jumlah |
 | --- | --- |
-| `unreviewed` | 171 |
+| `unreviewed` | 179 |
 | `promoted` | 188 |
 | `duplicate` | 14 |
 | `rejected` | 41 |
@@ -19,7 +19,7 @@ Dihasilkan oleh `python -m hag.registry.coverage`; jangan diedit tangan. Data me
 ## Tingkat kedalaman
 | Tingkat | Jumlah |
 | --- | --- |
-| 0 (kandidat belum diputuskan) | 171 |
+| 0 (kandidat belum diputuskan) | 179 |
 | 1 | 188 |
 
 ## Matriks wilayah × abad
@@ -29,25 +29,30 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | sumatra | · | · | · | · | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 1 | 1 / 2 | 1 / 3 | 0 / 5 | 0 / 6 | 0 / 6 | 1 / 7 | 1 / 8 | 1 / 9 | 1 / 7 | 0 / 6 |
 | jawa | · | · | 0 / 1 | 0 / 1 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 6 | 0 / 4 | 1 / 4 | 1 / 2 | 1 / 4 | 1 / 6 | 0 / 3 | 0 / 5 | 0 / 4 | 0 / 3 | 0 / 4 |
-| bali-nusa-tenggara | · | · | · | · | · | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 2 / 0 | 2 / 0 | 1 / 0 | 1 / 0 | 5 / 0 | 5 / 0 | 5 / 0 | 2 / 0 | 45 / 1 |
+| bali-nusa-tenggara | · | · | · | · | · | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 1 / 0 | 2 / 0 | 2 / 0 | 1 / 0 | 1 / 0 | 5 / 0 | 5 / 0 | 5 / 0 | 2 / 0 | 45 / 8 |
 | kalimantan | · | · | · | · | · | · | · | · | · | · | 1 / 0 | 2 / 0 | 2 / 0 | 4 / 0 | 6 / 0 | 18 / 0 | 23 / 0 | 17 / 0 | 25 / 8 |
 | sulawesi | · | · | · | · | · | · | · | · | · | · | 2 / 0 | 7 / 0 | 9 / 0 | 16 / 0 | 18 / 0 | 20 / 0 | 22 / 0 | 19 / 0 | 57 / 9 |
 | maluku-papua | · | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 2 | 0 / 1 | 2 / 11 |
-| perbatasan | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 3 | 0 / 5 | 0 / 4 | 0 / 4 | 0 / 4 | 0 / 3 | · |
+| perbatasan | · | · | · | · | · | · | · | · | · | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 3 | 0 / 5 | 0 / 4 | 0 / 4 | 0 / 4 | 0 / 3 | 0 / 1 |
 | belum ditentukan | 0 / 1 | 0 / 1 | 0 / 2 | 0 / 4 | 0 / 4 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 0 / 5 | 0 / 6 | 0 / 6 | 0 / 6 | 0 / 9 | 0 / 13 | 0 / 14 | 0 / 14 | 0 / 67 |
 
 ## Benih yang belum ditemukan di Wikidata atau Cliopatria
+- Amfoan (`seed:amfoan`, bali-nusa-tenggara)
 - Banda (`seed:banda`, maluku-papua)
 - Bulo-Bulo (Sinjai) (`seed:bulo-bulo-sinjai`, sulawesi)
 - Hulu Aik (`seed:hulu-aik`, kalimantan)
 - Kabaena (Moronene) (`seed:kabaena-moronene`, sulawesi)
 - Kampar (`seed:kampar`, sumatra)
 - Kapuas Hulu (neo-swapraja) (`seed:kapuas-hulu-neo-swapraja`, kalimantan)
+- Karangasem-Lombok (`seed:karangasem-lombok`, bali-nusa-tenggara)
 - Kei (`seed:kei`, maluku-papua)
+- Kupang (Helong) (`seed:kupang-helong`, bali-nusa-tenggara)
 - Lamatti (`seed:lamatti`, sulawesi)
 - Mandul (Tidung) (`seed:mandul-tidung`, kalimantan)
 - Medang (`seed:medang`, jawa)
 - Misool (`seed:misool`, maluku-papua)
+- Nenometa (Anas) (`seed:nenometa-anas`, bali-nusa-tenggara)
+- Nyalian (`seed:nyalian`, bali-nusa-tenggara)
 - Obi (`seed:obi`, maluku-papua)
 - Onin (`seed:onin-fakfak`, maluku-papua)
 - Pane (`seed:pane`, sumatra)
@@ -58,6 +63,7 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 - Sembawang (Tidung) (`seed:sembawang-tidung`, kalimantan)
 - Seram (`seed:seram`, maluku-papua)
 - Sesayap (Tidung) (`seed:sesayap-tidung`, kalimantan)
+- Sukawati (Bali) (`seed:sukawati-bali`, bali-nusa-tenggara)
 - Tondong (Sinjai) (`seed:tondong-sinjai`, sulawesi)
 - Waigeo (`seed:waigeo`, maluku-papua)
 

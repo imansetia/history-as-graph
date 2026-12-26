@@ -51,6 +51,35 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "seed:amfoan",
+   "names": [
+    {
+     "text": "Amfoan",
+     "lang": "id"
+    },
+    {
+     "text": "Amfoang",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:amfoan"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:atinggola",
    "names": [
     {
@@ -821,6 +850,35 @@
    "reviewed": null
   },
   {
+   "id": "seed:karangasem-lombok",
+   "names": [
+    {
+     "text": "Karangasem-Lombok",
+     "lang": "id"
+    },
+    {
+     "text": "Karangasem Lombok",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:karangasem-lombok"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:kei",
    "names": [
     {
@@ -944,6 +1002,35 @@
    "status_ref": "pol:kulawi",
    "status_reason": null,
    "reviewed": "2026-12-25"
+  },
+  {
+   "id": "seed:kupang-helong",
+   "names": [
+    {
+     "text": "Kupang (Helong)",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Kupang",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:kupang-helong"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "seed:kutai-kertanegara",
@@ -1446,6 +1533,39 @@
    "reviewed": "2026-12-26"
   },
   {
+   "id": "seed:nenometa-anas",
+   "names": [
+    {
+     "text": "Nenometa (Anas)",
+     "lang": "id"
+    },
+    {
+     "text": "Nenometa",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Anas",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:nenometa-anas"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:nepo-barru",
    "names": [
     {
@@ -1469,6 +1589,31 @@
    "status_ref": "pol:nepo-barru",
    "status_reason": null,
    "reviewed": "2026-12-26"
+  },
+  {
+   "id": "seed:nyalian",
+   "names": [
+    {
+     "text": "Nyalian",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:nyalian"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "seed:obi",
@@ -2158,6 +2303,35 @@
    "status_ref": "pol:sukadana",
    "status_reason": null,
    "reviewed": "2026-12-26"
+  },
+  {
+   "id": "seed:sukawati-bali",
+   "names": [
+    {
+     "text": "Sukawati (Bali)",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Sukawati",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:sukawati-bali"
+   ],
+   "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "seed:tabanan",
@@ -7111,6 +7285,35 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "wd:Q4741201",
+   "names": [
+    {
+     "text": "Ambeno",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q4741201",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:ambeno"
+   ],
+   "region_guess": "perbatasan",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": [
+    124.34722222,
+    -9.27388889
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "wd:Q5269336",
    "names": [
     {
@@ -11994,6 +12197,32 @@
    ],
    "seed_refs": [],
    "region_guess": null,
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q56389228",
+   "names": [
+    {
+     "text": "Taman Bali",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q56389228",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:tamanbali"
+   ],
+   "region_guess": "bali-nusa-tenggara",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
