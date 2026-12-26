@@ -3,7 +3,6 @@
   "fetched_at": "2026-12-26",
   "endpoints": [
    "https://qlever.cs.uni-freiburg.de/api/wikidata",
-   "https://query.wikidata.org/sparql",
    "https://www.wikidata.org/w/api.php"
   ],
   "query_version": 2,
@@ -16,9 +15,9 @@
   "license": "CC0",
   "counts": {
    "class": 207,
-   "name": 1129,
-   "excluded": 54,
-   "items": 1285
+   "name": 1177,
+   "excluded": 57,
+   "items": 1333
   }
  },
  "items": [
@@ -10301,6 +10300,38 @@
    ]
   },
   {
+   "qid": "Q3298298",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kuala Batee",
+    "id": "Kuala Batee"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Kuala Batee",
+     "Kuala Batee District"
+    ],
+    "id": [
+     "Kuala Batee, Aceh Barat Daya",
+     "Kecamatan Aceh Barat Daya",
+     "Kecamatan Kuala Batee"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    96.766666666667,
+    3.9
+   ],
+   "found_by": [
+    "name:seed:kuala-batee"
+   ]
+  },
+  {
    "qid": "Q3304827",
    "redirected_from": [],
    "labels": {
@@ -14384,6 +14415,55 @@
    ]
   },
   {
+   "qid": "Q6359502",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kota Putera"
+   },
+   "aliases": {
+    "en": [
+     "Kampung Raja"
+    ]
+   },
+   "p31": [
+    "Q3957"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    102.563529,
+    5.795660694444445
+   ],
+   "found_by": [
+    "name:seed:kampung-raja"
+   ]
+  },
+  {
+   "qid": "Q6359504",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kampung Raja Uda Komuter station"
+   },
+   "aliases": {},
+   "p31": [
+    "Q55488"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+1995-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "end": null,
+   "coord": [
+    101.410278,
+    3.020278
+   ],
+   "found_by": [
+    "name:seed:kampung-raja"
+   ]
+  },
+  {
    "qid": "Q6382511",
    "redirected_from": [],
    "labels": {
@@ -14484,6 +14564,224 @@
    ],
    "found_by": [
     "name:seed:kisar"
+   ]
+  },
+  {
+   "qid": "Q6424622",
+   "redirected_from": [],
+   "labels": {
+    "en": "Rokan IV Koto",
+    "id": "Rokan IV Koto"
+   },
+   "aliases": {
+    "en": [
+     "Rokankoto",
+     "Kecamatan Rokankoto",
+     "Rokan 4 Koto",
+     "Rokan IV Koto District"
+    ],
+    "id": [
+     "Rokan IV Koto, Rokan Hulu",
+     "Kecamatan Rokan IV Koto"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    100.4225946,
+    0.5599413
+   ],
+   "found_by": [
+    "name:seed:rokan-iv-koto"
+   ]
+  },
+  {
+   "qid": "Q6424645",
+   "redirected_from": [],
+   "labels": {
+    "en": "Rambah",
+    "id": "Rambah"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Rambah",
+     "Rambah District"
+    ],
+    "id": [
+     "Rambah, Rokan Hulu",
+     "Kecamatan Rambah"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    100.34361111111,
+    0.88555555555556
+   ],
+   "found_by": [
+    "name:seed:rambah"
+   ]
+  },
+  {
+   "qid": "Q6424661",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kepenuhan",
+    "id": "Kepenuhan"
+   },
+   "aliases": {
+    "en": [
+     "Kepenuhan District"
+    ],
+    "id": [
+     "Kepenuhan, Rokan Hulu",
+     "Kecamatan Kepenuhan"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    100.61694444444,
+    1.1180555555556
+   ],
+   "found_by": [
+    "name:seed:kepenuhan"
+   ]
+  },
+  {
+   "qid": "Q6424685",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kepenuhan Hulu",
+    "id": "Kepenuhan Hulu"
+   },
+   "aliases": {
+    "en": [
+     "Kepenuhan Hulu District"
+    ],
+    "id": [
+     "Kepenuhan Hulu, Rokan Hulu",
+     "Kecamatan Kepenuhan Hulu"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+2007-04-30T00:00:00Z",
+    "precision": 11
+   },
+   "end": null,
+   "coord": [
+    100.46890380358343,
+    1.026088439282146
+   ],
+   "found_by": [
+    "name:seed:kepenuhan"
+   ]
+  },
+  {
+   "qid": "Q6424691",
+   "redirected_from": [],
+   "labels": {
+    "en": "Rambah Hilir",
+    "id": "Rambah Hilir"
+   },
+   "aliases": {
+    "en": [
+     "Rambah Hilir District"
+    ],
+    "id": [
+     "Rambah Hilir, Rokan Hulu",
+     "Kecamatan Rambah Hilir"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    100.37911275138401,
+    0.9523788993909353
+   ],
+   "found_by": [
+    "name:seed:rambah"
+   ]
+  },
+  {
+   "qid": "Q6424698",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kunto Darussalam",
+    "id": "Kunto Darussalam"
+   },
+   "aliases": {
+    "en": [
+     "Kuntodarusalam",
+     "Kunto Darussalam District"
+    ],
+    "id": [
+     "Kunto Darussalam, Rokan Hulu",
+     "Kecamatan Kunto Darussalam"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    100.83194444444,
+    1.1175
+   ],
+   "found_by": [
+    "name:seed:kunto-darussalam"
+   ]
+  },
+  {
+   "qid": "Q6424702",
+   "redirected_from": [],
+   "labels": {
+    "en": "Rambah Samo",
+    "id": "Rambah Samo"
+   },
+   "aliases": {
+    "en": [
+     "Rambah Samo District"
+    ],
+    "id": [
+     "Rambah Samo, Rokan Hulu",
+     "Kecamatan Rambah Samo"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    100.36791805812716,
+    0.8322400432892718
+   ],
+   "found_by": [
+    "name:seed:rambah"
    ]
   },
   {
@@ -15022,6 +15320,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:peureulak"
    ]
   },
@@ -15192,6 +15491,34 @@
    "coord": null,
    "found_by": [
     "candidate"
+   ]
+  },
+  {
+   "qid": "Q7649152",
+   "redirected_from": [],
+   "labels": {
+    "en": "Susobana Dam"
+   },
+   "aliases": {
+    "en": [
+     "Susohana-damu"
+    ]
+   },
+   "p31": [
+    "Q890545"
+   ],
+   "is_polity_class": false,
+   "start": {
+    "time": "+1969-00-00T00:00:00Z",
+    "precision": 9
+   },
+   "end": null,
+   "coord": [
+    138.12,
+    36.668333333333
+   ],
+   "found_by": [
+    "name:seed:susoh"
    ]
   },
   {
@@ -15503,6 +15830,38 @@
    ],
    "found_by": [
     "name:seed:tallo"
+   ]
+  },
+  {
+   "qid": "Q9384858",
+   "redirected_from": [],
+   "labels": {
+    "en": "Susoh",
+    "id": "Susoh"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Susoh",
+     "Susoh District",
+     "Soosoo"
+    ],
+    "id": [
+     "Kecamatan Susoh",
+     "Susoh, Aceh Barat Daya"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    96.833333333333,
+    3.7166666666667
+   ],
+   "found_by": [
+    "name:seed:susoh"
    ]
   },
   {
@@ -16087,6 +16446,28 @@
    ]
   },
   {
+   "qid": "Q11626950",
+   "redirected_from": [],
+   "labels": {
+    "en": "Susoharai"
+   },
+   "aliases": {
+    "en": [
+     "rear foot sweep"
+    ]
+   },
+   "p31": [
+    "Q2004969"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:susoh"
+   ]
+  },
+  {
    "qid": "Q11732388",
    "redirected_from": [],
    "labels": {
@@ -16136,6 +16517,27 @@
    ],
    "found_by": [
     "name:seed:hitu"
+   ]
+  },
+  {
+   "qid": "Q11931935",
+   "redirected_from": [],
+   "labels": {
+    "ca": "Lima Laras"
+   },
+   "aliases": {},
+   "p31": [
+    "Q208500"
+   ],
+   "is_polity_class": true,
+   "start": null,
+   "end": null,
+   "coord": [
+    99.602963,
+    3.174414
+   ],
+   "found_by": [
+    "name:seed:lima-laras"
    ]
   },
   {
@@ -16264,6 +16666,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:trumon"
    ]
   },
@@ -17553,6 +17956,71 @@
    ]
   },
   {
+   "qid": "Q12489026",
+   "redirected_from": [],
+   "labels": {
+    "en": "Raja",
+    "id": "Raja"
+   },
+   "aliases": {
+    "en": [
+     "Raja Village"
+    ],
+    "id": [
+     "Raja, Bendahara, Aceh Tamiang",
+     "Kampung Raja, Bendahara, Aceh Tamiang",
+     "Gampong Raja",
+     "Raja"
+    ]
+   },
+   "p31": [
+    "Q4285979"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    98.169,
+    4.38
+   ],
+   "found_by": [
+    "name:seed:kampung-raja"
+   ]
+  },
+  {
+   "qid": "Q12489027",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kampung Raja",
+    "id": "Kampung Raja"
+   },
+   "aliases": {
+    "en": [
+     "Kampung Raja Village"
+    ],
+    "id": [
+     "Kampung Raja, Babussalam, Aceh Tenggara",
+     "Gampong Kampung Raja",
+     "Kampung Raja, Dese, Babussalam, Aceh Tenggara",
+     "Kampung Raja"
+    ]
+   },
+   "p31": [
+    "Q138798161",
+    "Q4285979"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    97.806,
+    3.499
+   ],
+   "found_by": [
+    "name:seed:kampung-raja"
+   ]
+  },
+  {
    "qid": "Q12489239",
    "redirected_from": [],
    "labels": {
@@ -17709,6 +18177,87 @@
    "found_by": [
     "candidate",
     "class"
+   ]
+  },
+  {
+   "qid": "Q12490933",
+   "redirected_from": [],
+   "labels": {
+    "en": "West Kepenuhan",
+    "id": "Kepenuhan Barat"
+   },
+   "aliases": {
+    "id": [
+     "Desa Kepenuhan Barat",
+     "Kepenuhan Barat, Kepenuhan, Rokan Hulu"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    100.547,
+    1.093
+   ],
+   "found_by": [
+    "name:seed:kepenuhan"
+   ]
+  },
+  {
+   "qid": "Q12490934",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kepenuhan Hilir",
+    "id": "Kepenuhan Hilir"
+   },
+   "aliases": {
+    "id": [
+     "Desa Kepenuhan Hilir",
+     "Kepenuhan Hilir, Kepenuhan, Rokan Hulu"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    100.679,
+    1.153
+   ],
+   "found_by": [
+    "name:seed:kepenuhan"
+   ]
+  },
+  {
+   "qid": "Q12490937",
+   "redirected_from": [],
+   "labels": {
+    "en": "East Kepenuhan",
+    "id": "Kepenuhan Timur"
+   },
+   "aliases": {
+    "id": [
+     "Kepenuhan Timur, Kepenuhan, Rokan Hulu",
+     "Desa Kepenuhan Timur"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    100.638,
+    1.127
+   ],
+   "found_by": [
+    "name:seed:kepenuhan"
    ]
   },
   {
@@ -18597,6 +19146,36 @@
    ]
   },
   {
+   "qid": "Q12492640",
+   "redirected_from": [],
+   "labels": {
+    "en": "Krueng Batee",
+    "id": "Krueng Batee"
+   },
+   "aliases": {
+    "en": [
+     "Krueng Batee Village"
+    ],
+    "id": [
+     "Gampong Krueng Batee",
+     "Krueng Batee, Kuala Batee, Aceh Barat Daya"
+    ]
+   },
+   "p31": [
+    "Q4285979"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    96.786,
+    3.782
+   ],
+   "found_by": [
+    "name:seed:kuala-batee"
+   ]
+  },
+  {
    "qid": "Q12492798",
    "redirected_from": [],
    "labels": {
@@ -18907,6 +19486,34 @@
    ]
   },
   {
+   "qid": "Q12494864",
+   "redirected_from": [],
+   "labels": {
+    "en": "Lima Laras",
+    "id": "Lima Laras"
+   },
+   "aliases": {
+    "id": [
+     "Lima Laras, Nibung Hangus, Batu Bara",
+     "Desa Lima Laras",
+     "Lima Laras, Tanjung Tiram, Batu Bara"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    99.614,
+    3.203
+   ],
+   "found_by": [
+    "name:seed:lima-laras"
+   ]
+  },
+  {
    "qid": "Q12494922",
    "redirected_from": [],
    "labels": {
@@ -18994,6 +19601,35 @@
    ],
    "found_by": [
     "name:seed:majapahit"
+   ]
+  },
+  {
+   "qid": "Q12496757",
+   "redirected_from": [],
+   "labels": {
+    "en": "Manjunto Jaya",
+    "id": "Manjunto Jaya"
+   },
+   "aliases": {
+    "id": [
+     "Manjunto Jaya, Air Majunto, Muko Muko",
+     "Desa Manjunto Jaya",
+     "Manjunto Jaya, Air Manjunto, Mukomuko",
+     "Manjunto Jaya, Air Manjuto, Mukomuko"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    101.1977179,
+    -2.4766223
+   ],
+   "found_by": [
+    "name:seed:manjuto"
    ]
   },
   {
@@ -19708,6 +20344,96 @@
    ]
   },
   {
+   "qid": "Q12507755",
+   "redirected_from": [],
+   "labels": {
+    "en": "Rajawali",
+    "id": "Rajawali"
+   },
+   "aliases": {
+    "en": [
+     "Raja Wali"
+    ],
+    "id": [
+     "Rajawali, Bandar Surabaya, Lampung Tengah",
+     "Kampung Rajawali",
+     "Raja Wali",
+     "Desa Rajawali",
+     "Raja Wali, Bandar Surabaya, Lampung Tengah"
+    ]
+   },
+   "p31": [
+    "Q12488911"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    105.70237208703047,
+    -4.717183489667212
+   ],
+   "found_by": [
+    "name:seed:kampung-raja"
+   ]
+  },
+  {
+   "qid": "Q12507795",
+   "redirected_from": [],
+   "labels": {
+    "en": "Ramba",
+    "id": "Ramba"
+   },
+   "aliases": {
+    "id": [
+     "Ramba, sosa, padang lawas",
+     "Desa Ramba",
+     "Ramba, Sosa, Padang Lawas",
+     "Ramba, Sosa Julu, Padang Lawas",
+     "Ramba"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    99.974,
+    1.029
+   ],
+   "found_by": [
+    "name:seed:rambah"
+   ]
+  },
+  {
+   "qid": "Q12507796",
+   "redirected_from": [],
+   "labels": {
+    "en": "Rambah",
+    "id": "Rambah"
+   },
+   "aliases": {
+    "id": [
+     "Rambah, Rambah Hilir, Rokan Hulu",
+     "Desa Rambah"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    100.327,
+    0.956
+   ],
+   "found_by": [
+    "name:seed:rambah"
+   ]
+  },
+  {
    "qid": "Q12511383",
    "redirected_from": [],
    "labels": {
@@ -20076,6 +20802,36 @@
    ],
    "found_by": [
     "name:seed:sriwijaya"
+   ]
+  },
+  {
+   "qid": "Q12517972",
+   "redirected_from": [],
+   "labels": {
+    "en": "Sungai Serut",
+    "id": "Sungai Serut"
+   },
+   "aliases": {
+    "en": [
+     "Sungai Serut District"
+    ],
+    "id": [
+     "Sungai Serut, Bengkulu",
+     "Kecamatan Sungai Serut"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    102.32519922663553,
+    -3.790652992555298
+   ],
+   "found_by": [
+    "name:seed:sungai-serut"
    ]
   },
   {
@@ -21613,6 +22369,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:linge"
    ]
   },
@@ -21697,6 +22454,35 @@
    ],
    "found_by": [
     "name:seed:bunut"
+   ]
+  },
+  {
+   "qid": "Q13544899",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kepenuhan Tengah",
+    "id": "Kepenuhan Tengah"
+   },
+   "aliases": {
+    "id": [
+     "Kelurahan Kepenuhan Tengah",
+     "KepenuhanTengah, Kepenuhan, Rokan Hulu",
+     "KepenuhanTengah",
+     "Kepenuhan Tengah, Kepenuhan, Rokan Hulu"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    100.629,
+    1.09
+   ],
+   "found_by": [
+    "name:seed:kepenuhan"
    ]
   },
   {
@@ -22416,6 +23202,34 @@
    ],
    "found_by": [
     "name:seed:peureulak"
+   ]
+  },
+  {
+   "qid": "Q14677893",
+   "redirected_from": [],
+   "labels": {
+    "en": "Rambah",
+    "id": "Rambah"
+   },
+   "aliases": {
+    "id": [
+     "Desa Rambah",
+     "Rambah, Tanah Tumbuh, Bungo",
+     "Dusun Rambah"
+    ]
+   },
+   "p31": [
+    "Q23308490"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    101.8675033,
+    -1.4556662
+   ],
+   "found_by": [
+    "name:seed:rambah"
    ]
   },
   {
@@ -23617,6 +24431,41 @@
    ]
   },
   {
+   "qid": "Q18709607",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kepenuhan Barat Sungai Rokan Jaya",
+    "id": "Kepenuhan Barat Sungai Rokan Jaya"
+   },
+   "aliases": {
+    "en": [
+     "Kepenuhan Barat Sei Rokan Jaya",
+     "Kepenuhan Barat Sungai Rokan"
+    ],
+    "id": [
+     "Kepenuhan Barat Sei Rokan Jaya, Kepenuhan, Rokan Hulu",
+     "Desa Kepenuhan Barat Sei Rokan Jaya",
+     "Kepenuhan Barat Sungai Rokan Jaya, Kepenuhan, Rokan Hulu",
+     "Desa Kepenuhan Barat Sungai Rokan Jaya",
+     "Kepenuhan Barat Sei Rokan Jaya",
+     "Kepenuhan Barat Sungai Rokan Jaya"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    100.61,
+    1.053
+   ],
+   "found_by": [
+    "name:seed:kepenuhan"
+   ]
+  },
+  {
    "qid": "Q18709980",
    "redirected_from": [],
    "labels": {
@@ -24700,6 +25549,24 @@
    "found_by": [
     "candidate",
     "name:seed:sumbawa"
+   ]
+  },
+  {
+   "qid": "Q20461469",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kampung Raja (Pahang)"
+   },
+   "aliases": {},
+   "p31": [
+    "Q532"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:kampung-raja"
    ]
   },
   {
@@ -25888,6 +26755,50 @@
    ]
   },
   {
+   "qid": "Q24821229",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kuala Batee",
+    "id": "Kuala Batee"
+   },
+   "aliases": {},
+   "p31": [
+    "Q1233637"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    96.774444444444,
+    3.7325
+   ],
+   "found_by": [
+    "name:seed:kuala-batee"
+   ]
+  },
+  {
+   "qid": "Q24821231",
+   "redirected_from": [],
+   "labels": {
+    "en": "Susoh",
+    "id": "Susoh"
+   },
+   "aliases": {},
+   "p31": [
+    "Q8502"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    96.83917,
+    3.81333
+   ],
+   "found_by": [
+    "name:seed:susoh"
+   ]
+  },
+  {
    "qid": "Q24821261",
    "redirected_from": [],
    "labels": {
@@ -25915,6 +26826,60 @@
    ],
    "found_by": [
     "name:seed:trumon"
+   ]
+  },
+  {
+   "qid": "Q24821740",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kuala Batubara",
+    "id": "Kuala Batubara"
+   },
+   "aliases": {
+    "en": [
+     "Batoe Bara Rivier"
+    ],
+    "id": [
+     "Reede Tandjoeng Tiram",
+     "Sungi Batu Bara",
+     "Koeala Batoebara"
+    ]
+   },
+   "p31": [
+    "Q47053"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    99.587222222222,
+    3.2322222222222
+   ],
+   "found_by": [
+    "name:seed:kuala-batee"
+   ]
+  },
+  {
+   "qid": "Q24822142",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kualabatee",
+    "id": "Kualabatee"
+   },
+   "aliases": {},
+   "p31": [
+    "Q54050",
+    "Q8502"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    96.7,
+    3.8908
+   ],
+   "found_by": [
+    "name:seed:kuala-batee"
    ]
   },
   {
@@ -26191,6 +27156,41 @@
    ]
   },
   {
+   "qid": "Q24878246",
+   "redirected_from": [],
+   "labels": {
+    "en": "Majunto River",
+    "id": "Batang Majunto"
+   },
+   "aliases": {
+    "en": [
+     "Manjuto",
+     "Menjuto",
+     "Manjunto"
+    ],
+    "id": [
+     "Batang Air Menjuto",
+     "Batang Air Mendjuto",
+     "Sungai Mendjuto",
+     "Sungai Menjuto",
+     "Batang Air Mendjoeto"
+    ]
+   },
+   "p31": [
+    "Q4022"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    101.054644,
+    -2.5159453
+   ],
+   "found_by": [
+    "name:seed:manjuto"
+   ]
+  },
+  {
    "qid": "Q24878376",
    "redirected_from": [],
    "labels": {
@@ -26345,6 +27345,32 @@
    ]
   },
   {
+   "qid": "Q25005261",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kuala Batula",
+    "id": "Kuala Batula"
+   },
+   "aliases": {
+    "id": [
+     "Koeala Batoela"
+    ]
+   },
+   "p31": [
+    "Q4022"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    127.7,
+    -0.016666666666667
+   ],
+   "found_by": [
+    "name:seed:kuala-batee"
+   ]
+  },
+  {
    "qid": "Q25019247",
    "redirected_from": [],
    "labels": {
@@ -26451,6 +27477,32 @@
    ],
    "found_by": [
     "name:seed:tawaeli"
+   ]
+  },
+  {
+   "qid": "Q25069198",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kuala Batu",
+    "id": "Kuala Batu"
+   },
+   "aliases": {
+    "id": [
+     "Kali Batu"
+    ]
+   },
+   "p31": [
+    "Q4022"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    125.04111111111,
+    1.675
+   ],
+   "found_by": [
+    "name:seed:kuala-batee"
    ]
   },
   {
@@ -26677,6 +27729,54 @@
    ]
   },
   {
+   "qid": "Q25222334",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kali Batuputih",
+    "id": "Kali Batuputih"
+   },
+   "aliases": {
+    "id": [
+     "Kuala Batuputih"
+    ]
+   },
+   "p31": [
+    "Q4022"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    125.15611111111,
+    1.5775
+   ],
+   "found_by": [
+    "name:seed:kuala-batee"
+   ]
+  },
+  {
+   "qid": "Q25222443",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kuala Batu Woka",
+    "id": "Kuala Batu Woka"
+   },
+   "aliases": {},
+   "p31": [
+    "Q4022"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    125.04444444444,
+    1.6694444444444
+   ],
+   "found_by": [
+    "name:seed:kuala-batee"
+   ]
+  },
+  {
    "qid": "Q25259708",
    "redirected_from": [],
    "labels": {
@@ -26736,6 +27836,28 @@
    ],
    "found_by": [
     "name:seed:badung"
+   ]
+  },
+  {
+   "qid": "Q25270727",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kuala Batusuya",
+    "id": "Kuala Batusuya"
+   },
+   "aliases": {},
+   "p31": [
+    "Q4022"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    119.76222222222,
+    -0.4075
+   ],
+   "found_by": [
+    "name:seed:kuala-batee"
    ]
   },
   {
@@ -26989,6 +28111,22 @@
    "coord": null,
    "found_by": [
     "name:seed:namatota"
+   ]
+  },
+  {
+   "qid": "Q25459183",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Kuala Batee"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:kuala-batee"
    ]
   },
   {
@@ -27305,6 +28443,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:tamiang"
    ]
   },
@@ -29292,6 +30431,27 @@
    ]
   },
   {
+   "qid": "Q33135894",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kuala Batee"
+   },
+   "aliases": {},
+   "p31": [
+    "Q47053"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    95.911944444444,
+    5.4302777777778
+   ],
+   "found_by": [
+    "name:seed:kuala-batee"
+   ]
+  },
+  {
    "qid": "Q36912391",
    "redirected_from": [],
    "labels": {
@@ -29617,6 +30777,31 @@
    "coord": null,
    "found_by": [
     "name:seed:amabi"
+   ]
+  },
+  {
+   "qid": "Q55474743",
+   "redirected_from": [],
+   "labels": {
+    "en": "Līdaku Street"
+   },
+   "aliases": {
+    "en": [
+     "Līdaku iela"
+    ]
+   },
+   "p31": [
+    "Q79007"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    23.62056053265,
+    56.960991214057
+   ],
+   "found_by": [
+    "name:seed:lidak"
    ]
   },
   {
@@ -30789,6 +31974,46 @@
    ]
   },
   {
+   "qid": "Q61085158",
+   "redirected_from": [],
+   "labels": {
+    "en": "Rambah"
+   },
+   "aliases": {},
+   "p31": [
+    "Q3957",
+    "Q56061"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    103.43077777777778,
+    1.4415833333333334
+   ],
+   "found_by": [
+    "name:seed:rambah"
+   ]
+  },
+  {
+   "qid": "Q61101251",
+   "redirected_from": [],
+   "labels": {
+    "en": "Kampung Raja (Besut)"
+   },
+   "aliases": {},
+   "p31": [
+    "Q532"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:kampung-raja"
+   ]
+  },
+  {
    "qid": "Q61118436",
    "redirected_from": [],
    "labels": {
@@ -30801,6 +32026,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:daya-aceh"
    ]
   },
@@ -32174,31 +33400,6 @@
    ]
   },
   {
-   "qid": "Q106676637",
-   "redirected_from": [],
-   "labels": {
-    "en": "Līdaku Street"
-   },
-   "aliases": {
-    "en": [
-     "Līdaku iela"
-    ]
-   },
-   "p31": [
-    "Q79007"
-   ],
-   "is_polity_class": false,
-   "start": null,
-   "end": null,
-   "coord": [
-    24.06372,
-    56.92591
-   ],
-   "found_by": [
-    "name:seed:lidak"
-   ]
-  },
-  {
    "qid": "Q106840639",
    "redirected_from": [],
    "labels": {
@@ -32435,6 +33636,22 @@
    "found_by": [
     "candidate",
     "name:seed:kampar"
+   ]
+  },
+  {
+   "qid": "Q109438076",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Rokan IV Koto"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:rokan-iv-koto"
    ]
   },
   {
@@ -33122,32 +34339,6 @@
    ]
   },
   {
-   "qid": "Q115372964",
-   "redirected_from": [],
-   "labels": {
-    "en": "Pontianak Island",
-    "id": "Pulau Pontianak"
-   },
-   "aliases": {
-    "id": [
-     "Pontianak"
-    ]
-   },
-   "p31": [
-    "Q207524"
-   ],
-   "is_polity_class": false,
-   "start": null,
-   "end": null,
-   "coord": [
-    104.0915417,
-    0.963425
-   ],
-   "found_by": [
-    "name:seed:pontianak"
-   ]
-  },
-  {
    "qid": "Q115373760",
    "redirected_from": [],
    "labels": {
@@ -33171,6 +34362,32 @@
    ],
    "found_by": [
     "name:seed:sanggar"
+   ]
+  },
+  {
+   "qid": "Q115404454",
+   "redirected_from": [],
+   "labels": {
+    "en": "Pontianak Island",
+    "id": "Pulau Pontianak"
+   },
+   "aliases": {
+    "id": [
+     "Pontianak"
+    ]
+   },
+   "p31": [
+    "Q207524"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    121.9236111,
+    -0.4905556
+   ],
+   "found_by": [
+    "name:seed:pontianak"
    ]
   },
   {
@@ -34000,6 +35217,28 @@
    ]
   },
   {
+   "qid": "Q127998181",
+   "redirected_from": [],
+   "labels": {
+    "en": "Serut River",
+    "id": "Sungai Serut"
+   },
+   "aliases": {},
+   "p31": [
+    "Q4022"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    102.9619,
+    -3.2747
+   ],
+   "found_by": [
+    "name:seed:sungai-serut"
+   ]
+  },
+  {
    "qid": "Q127998464",
    "redirected_from": [],
    "labels": {
@@ -34116,6 +35355,24 @@
    "coord": null,
    "found_by": [
     "name:seed:asahan"
+   ]
+  },
+  {
+   "qid": "Q130760276",
+   "redirected_from": [],
+   "labels": {
+    "en": "Susoho"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:susoh"
    ]
   },
   {
@@ -34717,6 +35974,26 @@
    "coord": null,
    "found_by": [
     "name:seed:aru-haru"
+   ]
+  },
+  {
+   "qid": "Q138047657",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Sungai Serut"
+   },
+   "aliases": {
+    "id": [
+     "Sungai Serut"
+    ]
+   },
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:sungai-serut"
    ]
   },
   {

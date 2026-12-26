@@ -966,6 +966,35 @@
    "reviewed": "2026-12-26"
   },
   {
+   "id": "seed:kampung-raja",
+   "names": [
+    {
+     "text": "Kampung Raja",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Kampung Raja",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:kampung-raja"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:kapuas-hulu-neo-swapraja",
    "names": [
     {
@@ -1095,6 +1124,35 @@
    "reviewed": "2026-12-26"
   },
   {
+   "id": "seed:kepenuhan",
+   "names": [
+    {
+     "text": "Kepenuhan",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Kepenuhan",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:kepenuhan"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:kisar",
    "names": [
     {
@@ -1168,6 +1226,31 @@
    "status_ref": "pol:kulawi",
    "status_reason": null,
    "reviewed": "2026-12-25"
+  },
+  {
+   "id": "seed:kunto-darussalam",
+   "names": [
+    {
+     "text": "Kunto Darussalam",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:kunto-darussalam"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "seed:kupang-helong",
@@ -1607,6 +1690,39 @@
    "reviewed": null
   },
   {
+   "id": "seed:manjuto",
+   "names": [
+    {
+     "text": "Manjuto",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Manjuto",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Mukomuko",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:manjuto"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:mataram-lombok",
    "names": [
     {
@@ -1919,6 +2035,35 @@
    "reviewed": "2026-12-25"
   },
   {
+   "id": "seed:panai-labuhanbilik",
+   "names": [
+    {
+     "text": "Panai (Labuhanbilik)",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan Panai Labuhanbatu",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:panai-labuhanbilik"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:pane",
    "names": [
     {
@@ -2104,6 +2249,35 @@
    "status_ref": null,
    "status_reason": "bukan satu polity: Widjojo (hlm. 115) menyebutnya empat kerajaan dengan raja masing-masing, yaitu Salawati, Waigeo, Misool, dan Waigama",
    "reviewed": "2026-12-26"
+  },
+  {
+   "id": "seed:rambah",
+   "names": [
+    {
+     "text": "Rambah",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Rambah",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:rambah"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "seed:rumbati",
@@ -2366,6 +2540,35 @@
    "reviewed": "2026-12-26"
   },
   {
+   "id": "seed:sepuluh-dua-kuta",
+   "names": [
+    {
+     "text": "Sepuluh Dua Kuta",
+     "lang": "id"
+    },
+    {
+     "text": "Urung Sepuluh Dua Kuta",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:sepuluh-dua-kuta"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "seed:seram",
    "names": [
     {
@@ -2389,6 +2592,35 @@
    "status_ref": null,
    "status_reason": "bukan satu polity: nama pulau; Taniputera (hlm. 847) mendaftar banyak negeri dengan raja masing-masing. Kerajaan Seram 1826-1832 adalah lanjutan Jailolo (hlm. 835)",
    "reviewed": "2026-12-26"
+  },
+  {
+   "id": "seed:serbanyaman",
+   "names": [
+    {
+     "text": "Serbanyaman",
+     "lang": "id"
+    },
+    {
+     "text": "Sunggal Serbanyaman",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:serbanyaman"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
   },
   {
    "id": "seed:sesayap-tidung",
@@ -2611,6 +2843,64 @@
     "seed:sukawati-bali"
    ],
    "region_guess": "bali-nusa-tenggara",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:sungai-lemau",
+   "names": [
+    {
+     "text": "Sungai Lemau",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Sungai Lemau",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:sungai-lemau"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "seed:susoh",
+   "names": [
+    {
+     "text": "Susoh",
+     "lang": "id"
+    },
+    {
+     "text": "Kerajaan Susoh",
+     "lang": "id"
+    }
+   ],
+   "qid": null,
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed"
+   ],
+   "seed_refs": [
+    "seed:susoh"
+   ],
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,
@@ -8424,6 +8714,35 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "wd:Q11931935",
+   "names": [
+    {
+     "text": "Lima Laras",
+     "lang": "ca"
+    }
+   ],
+   "qid": "Q11931935",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:lima-laras"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": [
+    99.602963,
+    3.174414
+   ],
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "wd:Q11931938",
    "names": [
     {
@@ -11145,6 +11464,32 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "wd:Q25459183",
+   "names": [
+    {
+     "text": "Kerajaan Kuala Batee",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q25459183",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:kuala-batee"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "wd:Q25459946",
    "names": [
     {
@@ -13754,6 +14099,32 @@
    "reviewed": "2026-12-26"
   },
   {
+   "id": "wd:Q109438076",
+   "names": [
+    {
+     "text": "Kerajaan Rokan IV Koto",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q109438076",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:rokan-iv-koto"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
    "id": "wd:Q109439274",
    "names": [
     {
@@ -14856,6 +15227,36 @@
     "seed:namatota"
    ],
    "region_guess": "maluku-papua",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": null,
+   "reviewed": null
+  },
+  {
+   "id": "wd:Q138047657",
+   "names": [
+    {
+     "text": "Kerajaan Sungai Serut",
+     "lang": "id"
+    },
+    {
+     "text": "Sungai Serut",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q138047657",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:sungai-serut"
+   ],
+   "region_guess": "sumatra",
    "start_raw": null,
    "end_raw": null,
    "coord": null,

@@ -64,8 +64,8 @@ Kelima benih Aceh kemudian cocok dengan item Wikidata, jadi benihnya ditandai du
 
 Pannai (`wd:Q11939974`) dan Zabag (`wd:Q8063424`) masih tertahan dari putaran pertama.
 
-## Usulan benih baru
-Disebut sumber yang dibaca, tetapi belum ada di registri. **Belum ditambahkan; menunggu pemilik (Q-26).**
+## Benih baru
+Disebut sumber yang dibaca, tetapi belum ada di registri. **Ditambahkan ke antrean atas persetujuan pemilik (D-26); belum ditriase.**
 
 | Wilayah | Usulan | Sumber |
 |---|---|---|

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "origin": "Dokumen pemilik: Registri Lengkap Kerajaan dan Polity Nusantara, bagian 5 (22 Des 2026); 31 benih Bali–Nusa Tenggara dari docs/triage/bali-nusa-tenggara.md (D-14, D-15); 35 benih Sulawesi dan kelompok Talaud dari docs/triage/sulawesi.md (D-16); 20 benih Kalimantan dari docs/triage/kalimantan.md (D-18); 17 benih Sulawesi dari docs/triage/sulawesi-2.md (D-19); 6 benih Kalimantan dari docs/triage/kalimantan-2.md (D-20); 7 benih Sulawesi dari docs/triage/sulawesi-3.md (D-21); 8 benih Bali–Nusa Tenggara dan perbatasan dari docs/triage/bali-nusa-tenggara-2.md (D-22); 16 benih dan 2 kelompok Maluku–Papua dari docs/triage/maluku-papua.md (D-24); 5 benih Aceh dari docs/triage/sumatra.md (D-25)",
+  "origin": "Dokumen pemilik: Registri Lengkap Kerajaan dan Polity Nusantara, bagian 5 (22 Des 2026); 31 benih Bali–Nusa Tenggara dari docs/triage/bali-nusa-tenggara.md (D-14, D-15); 35 benih Sulawesi dan kelompok Talaud dari docs/triage/sulawesi.md (D-16); 20 benih Kalimantan dari docs/triage/kalimantan.md (D-18); 17 benih Sulawesi dari docs/triage/sulawesi-2.md (D-19); 6 benih Kalimantan dari docs/triage/kalimantan-2.md (D-20); 7 benih Sulawesi dari docs/triage/sulawesi-3.md (D-21); 8 benih Bali–Nusa Tenggara dan perbatasan dari docs/triage/bali-nusa-tenggara-2.md (D-22); 16 benih dan 2 kelompok Maluku–Papua dari docs/triage/maluku-papua.md (D-24); 5 benih Aceh dari docs/triage/sumatra.md (D-25); 14 benih Sumatra dari docs/triage/sumatra-2.md (D-26)",
   "note": "Benih audit, bukan daftar final dan bukan klaim terverifikasi"
  },
  "seeds": [
@@ -185,6 +185,131 @@
    "name": "Trumon",
    "variants": [
     "Kerajaan Trumon"
+   ],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:kuala-batee",
+   "kind": "polity",
+   "name": "Kuala Batee",
+   "variants": [
+    "Kuala Batu"
+   ],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:susoh",
+   "kind": "polity",
+   "name": "Susoh",
+   "variants": [
+    "Kerajaan Susoh"
+   ],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:panai-labuhanbilik",
+   "kind": "polity",
+   "name": "Panai (Labuhanbilik)",
+   "variants": [
+    "Kesultanan Panai Labuhanbatu"
+   ],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:kampung-raja",
+   "kind": "polity",
+   "name": "Kampung Raja",
+   "variants": [
+    "Kerajaan Kampung Raja"
+   ],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:lima-laras",
+   "kind": "polity",
+   "name": "Lima Laras",
+   "variants": [
+    "Kerajaan Lima Laras"
+   ],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:serbanyaman",
+   "kind": "polity",
+   "name": "Serbanyaman",
+   "variants": [
+    "Sunggal Serbanyaman"
+   ],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:sepuluh-dua-kuta",
+   "kind": "polity",
+   "name": "Sepuluh Dua Kuta",
+   "variants": [
+    "Urung Sepuluh Dua Kuta"
+   ],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:rambah",
+   "kind": "polity",
+   "name": "Rambah",
+   "variants": [
+    "Kerajaan Rambah"
+   ],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:kepenuhan",
+   "kind": "polity",
+   "name": "Kepenuhan",
+   "variants": [
+    "Kerajaan Kepenuhan"
+   ],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:rokan-iv-koto",
+   "kind": "polity",
+   "name": "Rokan IV Koto",
+   "variants": [
+    "Kerajaan Rokan IV Koto"
+   ],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:kunto-darussalam",
+   "kind": "polity",
+   "name": "Kunto Darussalam",
+   "variants": [],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:sungai-serut",
+   "kind": "polity",
+   "name": "Sungai Serut",
+   "variants": [
+    "Kerajaan Sungai Serut"
+   ],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:sungai-lemau",
+   "kind": "polity",
+   "name": "Sungai Lemau",
+   "variants": [
+    "Kerajaan Sungai Lemau"
+   ],
+   "region": "sumatra"
+  },
+  {
+   "id": "seed:manjuto",
+   "kind": "polity",
+   "name": "Manjuto",
+   "variants": [
+    "Kerajaan Manjuto",
+    "Kerajaan Mukomuko"
    ],
    "region": "sumatra"
   },
