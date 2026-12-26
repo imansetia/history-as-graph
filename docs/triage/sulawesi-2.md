@@ -39,7 +39,7 @@ Tanggal: 2026-12-25. Lingkup: 35 benih yang ditambahkan lewat D-16, yang menghas
 | Barru (`pol:barru`) | `kingdom` | – | 1959–1960 | `confirmed` | taniputera, uu29 |
 | Tanete (`pol:tanete`) | `kingdom` | 1501–1600 | 1959–1960 | `confirmed` | taniputera, hadrayani, uu29 |
 | Soppengriaja (`pol:soppengriaja`) | `kingdom` | 1905 | 1959 | `confirmed` | taniputera, uu29 |
-| Mallusetasi (`pol:malusetasi`) | `federation` | 1906 | 1957–1959 | `confirmed` | taniputera, uu29 |
+| Mallusetasi (`pol:malusetasi`) | `federation` | 1906 | 1957–1959 | `confirmed` | taniputera, uu29, ibrahim-nepo |
 | Cina (Sulawesi Selatan) (`pol:cina-sulawesi-selatan`) | `kingdom` | – | 1501–1625 | `confirmed` | caldwell-wellen, taniputera |
 | Banggae (Majene) (`pol:majene`) | `kingdom` | – | 1959 | `confirmed` | taniputera, uu29 |
 | Balanipa (`pol:balanipa`) | `kingdom` | – | 1959 | `confirmed` | taniputera, uu29 |

@@ -9,14 +9,14 @@ Tanggal: 2026-12-24. Kandidat diperiksa: 39. Gowa sudah diproses di R1-05; tahun
 | Ditolak | 4 |
 | Belum cukup sumber | 1 |
 
-17 dari 30 entri baru punya rentang tanggal lengkap, terutama berkat UU No. 29 Tahun 1959 yang membubarkan semua swapraja di Sulawesi.
+14 dari 30 entri baru punya rentang tanggal lengkap, terutama berkat UU No. 29 Tahun 1959 yang membubarkan semua swapraja di Sulawesi.
 
 ## Naik ke Tingkat 1
 | Polity | Tipe | Mulai | Akhir | Status bukti | Sumber |
 |---|---|---|---|---|---|
-| Bone (`pol:bone`) | `kingdom` | 1398 | 1959 | `confirmed` | zainal, uu29 |
-| Wajo (`pol:wajo`) | `kingdom` | 1401–1500 | 1959 | `confirmed` | zainal, uu29 |
-| Soppeng (`pol:soppeng`) | `kingdom` | 1300–1560 | 1957–1959 | `confirmed` | caldwell-wellen, zainal, rahmada, uu29 |
+| Bone (`pol:bone`) | `kingdom` | – | 1959 | `confirmed` | zainal, uu29 |
+| Wajo (`pol:wajo`) | `kingdom` | – | 1959 | `confirmed` | zainal, uu29 |
+| Soppeng (`pol:soppeng`) | `kingdom` | 1541–1560 | 1957–1959 | `confirmed` | caldwell-wellen, zainal, rahmada, uu29 |
 | Luwu (`pol:luwu`) | `kingdom` | 1201–1300 | 1959 | `confirmed` | zainal, caldwell-wellen, uu29 |
 | Tallo (`pol:tallo`) | `kingdom` | 1495–1505 | – | `confirmed` | bulbeck |
 | Sidenreng (`pol:sidenreng`) | `kingdom` | – | 1959 | `confirmed` | druce, uu29 |
@@ -42,7 +42,7 @@ Tanggal: 2026-12-24. Kandidat diperiksa: 39. Gowa sudah diproses di R1-05; tahun
 | Bungku (`pol:bungku`) | `kingdom` | – | 1959–1961 | `confirmed` | fatma, velthoen, uu29 |
 | Mori (`pol:mori`) | `kingdom` | 1551–1620 | 1959 | `confirmed` | poelinggomang, uu29 |
 | Poso (`pol:poso`) | `kingdom` | – | 1959 | `limited` | uu29, poelinggomang |
-| Palu (`pol:palu`) | `kingdom` | 1796 | 1959–1960 | `confirmed` | nadjamuddin, wiki-palu, uu29, palukota |
+| Palu (`pol:palu`) | `kingdom` | – | 1959–1960 | `confirmed` | nadjamuddin, wiki-palu, uu29, palukota |
 | Moutong (`pol:moutong`) | `kingdom` | 1751–1900 | – | `confirmed` | henley-caldwell, nourse |
 
 `–` berarti belum bersumber dan tercatat di `gaps`. Sitasi lengkap ada di `data/registry/polities.json`.

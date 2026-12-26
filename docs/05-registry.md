@@ -210,6 +210,9 @@ Wikidata ber-QID sama; benih cocok dengan kandidat lama; dua polity bernama sama
     penopangnya hanya `wiki`, maksimal `limited`. `other` hanya pelengkap; sendirian tidak cukup untuk Tingkat 1.
   - Awal daftar raja atau masa pemerintahan bukan tahun berdiri, kecuali sumber menyebut raja itu pendirinya dan memberi tahunnya secara
     wajar. Tahun bulat yang berurutan, atau tahun yang bertentangan di sumber yang sama, masuk `notes`.
+    Begitu juga usia prasasti, pergantian dinasti atau gelar, dan pemindahan ibu kota.
+  - Sebaliknya, akhir pemerintahan seorang raja, tahun perlawanan, atau perubahan status di bawah penjajah bukan tahun akhir, kecuali
+    sumber menyatakan polity-nya bubar, digabung, atau diturunkan menjadi distrik.
   - `evidence_status` menilai keberadaan polity, namanya, dan satu kolom lain, **bukan** ketepatan tahunnya. Keraguan atas tahun ditulis di
     `note`. Pakai `limited` bila satu-satunya sumber adalah satu ensiklopedia, atau bila keberadaannya sebagai polity tersendiri masih lemah:
     misalnya hampir selalu diperintah bersama tetangganya (Manunggul), atau sumber lain hanya menyebutnya swapraja atau kewedanaan tanpa

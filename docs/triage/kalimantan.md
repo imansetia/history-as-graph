@@ -9,12 +9,12 @@ Tanggal: 2026-12-24. Kandidat diperiksa: 36, termasuk 4 yang sudah diputuskan di
 | Ditolak | 2 |
 | Belum cukup sumber | 2 |
 
-16 dari 27 entri baru punya rentang tanggal lengkap. Tahun akhir banyak bersandar pada UU No. 27 Tahun 1959.
+12 dari 27 entri baru punya rentang tanggal lengkap. Tahun akhir banyak bersandar pada UU No. 27 Tahun 1959.
 
 ## Naik ke Tingkat 1
 | Polity | Tipe | Mulai | Akhir | Status bukti | Sumber |
 |---|---|---|---|---|---|
-| Kutai Martadipura (`pol:kutai-martadipura`) | `kingdom` | 351–500 | 1635 | `confirmed` | anu-kutai, sarip |
+| Kutai Martadipura (`pol:kutai-martadipura`) | `kingdom` | – | 1635 | `confirmed` | anu-kutai, sarip |
 | Negara Dipa (Negara Daha) (`pol:negara-dipa`) | `kingdom` | – | 1526 | `confirmed` | damayanti, hikayat-banjar, taniputera |
 | Kesultanan Banjar (`pol:banjar`) | `sultanate` | 1526 | 1860 | `confirmed` | damayanti, sahriansyah, taniputera |
 | Tanjungpura (Sukadana, Matan) (`pol:tanjungpura`) | `kingdom` | – | 1959–1960 | `confirmed` | yogi, taniputera, uu27 |
@@ -22,7 +22,7 @@ Tanggal: 2026-12-24. Kandidat diperiksa: 36, termasuk 4 yang sudah diputuskan di
 | Landak (`pol:landak`) | `kingdom` | – | 1959 | `confirmed` | taniputera, heidhues98, uu27 |
 | Kerajaan Sambas (sebelum kesultanan) (`pol:sambas-kuno`) | `kingdom` | – | – | `limited` | taniputera |
 | Kesultanan Sambas (`pol:sambas`) | `sultanate` | – | 1959 | `confirmed` | taniputera, heidhues98, uu27 |
-| Mempawah (`pol:mempawah`) | `kingdom` | 1610–1740 | 1959 | `confirmed` | taniputera, heidhues98, uu27 |
+| Mempawah (`pol:mempawah`) | `kingdom` | – | 1959 | `confirmed` | taniputera, heidhues98, uu27 |
 | Kesultanan Pontianak (`pol:pontianak`) | `sultanate` | 1771–1778 | 1959 | `confirmed` | taniputera, heidhues98, uu27 |
 | Kubu (`pol:kubu`) | `kingdom` | 1775 | 1958–1959 | `confirmed` | taniputera, uu27 |
 | Ambawang (`pol:ambawang`) | `kingdom` | – | 1837 | `limited` | taniputera |
@@ -36,8 +36,8 @@ Tanggal: 2026-12-24. Kandidat diperiksa: 36, termasuk 4 yang sudah diputuskan di
 | Berau (`pol:berau`) | `kingdom` | 1301–1400 | 1800–1834 | `confirmed` | taniputera, risfiana |
 | Gunung Tabur (`pol:gunung-tabur`) | `sultanate` | 1800–1834 | 1959–1960 | `confirmed` | taniputera, risfiana, uu27 |
 | Sambaliung (`pol:sambaliung`) | `sultanate` | 1800–1830 | 1959–1960 | `confirmed` | risfiana, taniputera, uu27 |
-| Kesultanan Bulungan (`pol:bulungan`) | `sultanate` | 1555–1731 | 1958–1959 | `confirmed` | taniputera, uu27 |
-| Tidung (Tarakan) (`pol:tidung`) | `kingdom` | 1076–1557 | 1916 | `limited` | taniputera |
+| Kesultanan Bulungan (`pol:bulungan`) | `sultanate` | – | 1958–1959 | `confirmed` | taniputera, uu27 |
+| Tidung (Tarakan) (`pol:tidung`) | `kingdom` | – | 1916 | `limited` | taniputera |
 | Tanah Bumbu (Bangkalaan) (`pol:tanah-bumbu`) | `kingdom` | 1660–1669 | 1903–1905 | `confirmed` | taniputera, effendi |
 | Pagatan (`pol:pagatan`) | `kingdom` | 1734–1800 | 1908–1912 | `confirmed` | hendraswati, taniputera |
 | Lanfang (`pol:lanfang`) | `other` | 1777 | 1884 | `confirmed` | kustedja, heidhues03, taniputera |

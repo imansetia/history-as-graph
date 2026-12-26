@@ -21,10 +21,10 @@ Tanggal: 2026-12-26. Lingkup: 20 benih yang ditambahkan lewat D-18, yang menghas
 | Selimbau (`pol:selimbau`) | `kingdom` | – | 1917–1923 | `confirmed` | taniputera, suprianto, rahmayani |
 | Silat (`pol:silat`) | `kingdom` | – | 1910–1916 | `confirmed` | taniputera, rahmayani, suprianto |
 | Suhaid (`pol:suhaid`) | `kingdom` | – | 1910–1916 | `confirmed` | taniputera, suprianto, rahmayani |
-| Heshun (`pol:heshun`) | `federation` | 1776 | 1854 | `confirmed` | yuan1, yuan6, ji, taniputera |
-| Santiaogou (`pol:santiaogou`) | `other` | 1819–1822 | 1850 | `confirmed` | yuan2, yuan4, ji, taniputera |
+| Heshun (`pol:heshun`) | `federation` | 1776 | 1854 | `confirmed` | yuan1, yuan6, ji, taniputera, yuan5 |
+| Santiaogou (`pol:santiaogou`) | `other` | 1819–1822 | 1850 | `confirmed` | yuan2, yuan4, ji, taniputera, yuan5 |
 | Cantung (`pol:cantung`) | `kingdom` | 1780–1825 | 1903–1905 | `confirmed` | effendi, taniputera |
-| Batulicin (`pol:batulicin`) | `kingdom` | 1780–1825 | 1903–1905 | `confirmed` | effendi, taniputera |
+| Batulicin (`pol:batulicin`) | `kingdom` | 1780–1825 | 1903–1905 | `confirmed` | effendi, taniputera, mansyur |
 | Buntar Laut (`pol:buntar-laut`) | `kingdom` | 1780–1789 | 1846 | `confirmed` | effendi, taniputera |
 | Cingal (`pol:cingal`) | `kingdom` | 1800 | 1903–1905 | `confirmed` | effendi, taniputera, mansyur |
 | Manunggul (`pol:manunggul`) | `kingdom` | – | 1903–1905 | `limited` | effendi, taniputera, mansyur |
