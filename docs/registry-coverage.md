@@ -12,7 +12,7 @@ Dihasilkan oleh `python -m hag.registry.coverage`; jangan diedit tangan. Data me
 | --- | --- |
 | `unreviewed` | 133 |
 | `promoted` | 242 |
-| `duplicate` | 20 |
+| `duplicate` | 25 |
 | `rejected` | 49 |
 | `reference` | 5 |
 
@@ -62,7 +62,6 @@ Isi sel: terverifikasi / kandidat. `·` = belum ditemukan atau belum diaudit, bu
 - Sembawang (Tidung) (`seed:sembawang-tidung`, kalimantan)
 - Sesayap (Tidung) (`seed:sesayap-tidung`, kalimantan)
 - Sukawati (Bali) (`seed:sukawati-bali`, bali-nusa-tenggara)
-- Tamiang (`seed:tamiang`, sumatra)
 - Tondong (Sinjai) (`seed:tondong-sinjai`, sulawesi)
 - Ugar (Fakfak) (`seed:ugar-fakfak`, maluku-papua)
 - Waigama (`seed:waigama`, maluku-papua)

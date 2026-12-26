@@ -586,9 +586,9 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "promoted",
-   "status_ref": "pol:daya-aceh",
-   "status_reason": null,
+   "status": "duplicate",
+   "status_ref": "wd:Q61118436",
+   "status_reason": "benih dan item Wikidata untuk kerajaan yang sama",
    "reviewed": "2026-12-26"
   },
   {
@@ -1451,9 +1451,9 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "promoted",
-   "status_ref": "pol:linge",
-   "status_reason": null,
+   "status": "duplicate",
+   "status_ref": "wd:Q13408078",
+   "status_reason": "benih dan item Wikidata untuk kerajaan yang sama",
    "reviewed": "2026-12-26"
   },
   {
@@ -1971,9 +1971,9 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "promoted",
-   "status_ref": "pol:peureulak",
-   "status_reason": null,
+   "status": "duplicate",
+   "status_ref": "wd:Q7362320",
+   "status_reason": "benih dan item Wikidata untuk kerajaan yang sama",
    "reviewed": "2026-12-26"
   },
   {
@@ -2766,9 +2766,9 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "unreviewed",
-   "status_ref": null,
-   "status_reason": "Hadi (hlm. 10) menyebutnya bagian persekutuan Pasai, sedangkan artikel arsitektur (Jurnal Mesil 2024) menyebut empat kerajaan di Tamiang: Karang, Benua Raja, Bendahara, dan Seruway. Belum jelas apakah satu polity",
+   "status": "duplicate",
+   "status_ref": "wd:Q25688484",
+   "status_reason": "benih dan item Wikidata untuk kerajaan yang sama",
    "reviewed": "2026-12-26"
   },
   {
@@ -2949,9 +2949,9 @@
    "start_raw": null,
    "end_raw": null,
    "coord": null,
-   "status": "promoted",
-   "status_ref": "pol:trumon",
-   "status_reason": null,
+   "status": "duplicate",
+   "status_ref": "wd:Q11953238",
+   "status_reason": "benih dan item Wikidata untuk kerajaan yang sama",
    "reviewed": "2026-12-26"
   },
   {
@@ -8134,6 +8134,40 @@
    "reviewed": "2026-12-24"
   },
   {
+   "id": "wd:Q7362320",
+   "names": [
+    {
+     "text": "Peureulak",
+     "lang": "en"
+    },
+    {
+     "text": "Kesultanan Perlak",
+     "lang": "id"
+    },
+    {
+     "text": "Peureulak Sultanate",
+     "lang": "en"
+    }
+   ],
+   "qid": "Q7362320",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:peureulak"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "promoted",
+   "status_ref": "pol:peureulak",
+   "status_reason": null,
+   "reviewed": "2026-12-26"
+  },
+  {
    "id": "wd:Q7636765",
    "names": [
     {
@@ -8514,6 +8548,40 @@
    "coord": null,
    "status": "promoted",
    "status_ref": "pol:kota-pinang",
+   "status_reason": null,
+   "reviewed": "2026-12-26"
+  },
+  {
+   "id": "wd:Q11953238",
+   "names": [
+    {
+     "text": "Kesultanan Trumon",
+     "lang": "id"
+    },
+    {
+     "text": "Trumon",
+     "lang": "id"
+    },
+    {
+     "text": "Kesultanan trumon",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q11953238",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:trumon"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "promoted",
+   "status_ref": "pol:trumon",
    "status_reason": null,
    "reviewed": "2026-12-26"
   },
@@ -9937,6 +10005,32 @@
    "status_ref": null,
    "status_reason": null,
    "reviewed": null
+  },
+  {
+   "id": "wd:Q13408078",
+   "names": [
+    {
+     "text": "Kerajaan Linge",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q13408078",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:linge"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "promoted",
+   "status_ref": "pol:linge",
+   "status_reason": null,
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q15243157",
@@ -11399,6 +11493,32 @@
    "status_ref": "pol:tawaeli",
    "status_reason": null,
    "reviewed": "2026-12-25"
+  },
+  {
+   "id": "wd:Q25688484",
+   "names": [
+    {
+     "text": "Kerajaan Tamiang",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q25688484",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:tamiang"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "unreviewed",
+   "status_ref": null,
+   "status_reason": "Hadi (hlm. 10) menyebutnya bagian persekutuan Pasai, sedangkan artikel arsitektur (Jurnal Mesil 2024) menyebut empat kerajaan di Tamiang: Karang, Benua Raja, Bendahara, dan Seruway. Belum jelas apakah satu polity",
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q26726727",
@@ -12896,6 +13016,32 @@
    "status_ref": "pol:naitimu",
    "status_reason": null,
    "reviewed": "2026-12-24"
+  },
+  {
+   "id": "wd:Q61118436",
+   "names": [
+    {
+     "text": "Kerajaan Daya",
+     "lang": "id"
+    }
+   ],
+   "qid": "Q61118436",
+   "qid_aliases": [],
+   "discovered_via": [
+    "seed",
+    "wikidata:name"
+   ],
+   "seed_refs": [
+    "seed:daya-aceh"
+   ],
+   "region_guess": "sumatra",
+   "start_raw": null,
+   "end_raw": null,
+   "coord": null,
+   "status": "promoted",
+   "status_ref": "pol:daya-aceh",
+   "status_reason": null,
+   "reviewed": "2026-12-26"
   },
   {
    "id": "wd:Q65204408",

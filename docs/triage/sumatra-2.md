@@ -52,11 +52,13 @@ Tanggal: 2026-12-26. Lingkup: kandidat tanpa wilayah yang terletak di Sumatra, l
 | Kepaksian Nyekhupa (`wd:Q56228974`) | ditolak | bukan polity tersendiri: satu dari empat kepaksian yang bersama-sama memerintah Sekala Brak (Chandra dkk., hlm. 7) |
 | Kerajaan Swarnabhumi (`wd:Q56229011`) | ditolak | bukan polity: Suwarnabhumi adalah nama untuk Sumatra, seperti dalam prasasti 1286 (Rajani, hlm. 238); kerajaannya adalah Melayu (wd:Q3112053) |
 | Meulaboh (`wd:Q1026402`) | belum cukup sumber | Hadi (hlm. 10) mencatat Meulaboh di antara kerajaan yang disebut Tome Pires, tetapi menulis bahwa keterangannya tidak cukup |
-| Tamiang (`seed:tamiang`) | belum cukup sumber | Hadi (hlm. 10) menyebutnya bagian persekutuan Pasai, sedangkan artikel arsitektur (Jurnal Mesil 2024) menyebut empat kerajaan di Tamiang: Karang, Benua Raja, Bendahara, dan Seruway. Belum jelas apakah satu polity |
+| Tamiang (`wd:Q25688484`) | belum cukup sumber | Hadi (hlm. 10) menyebutnya bagian persekutuan Pasai, sedangkan artikel arsitektur (Jurnal Mesil 2024) menyebut empat kerajaan di Tamiang: Karang, Benua Raja, Bendahara, dan Seruway. Belum jelas apakah satu polity |
 | Royaume de Keritang (`wd:Q20465038`) | belum cukup sumber | skripsi UNJA 2022 menghubungkannya dengan awal Kesultanan Indragiri, tetapi berkasnya gagal diunduh; mungkin duplikat dari wd:Q2040947 |
 | Bentan (`wd:Q135184658`) | belum cukup sumber | kerajaan di Bintan dalam Sejarah Melayu; belum ada sumber akademik terbaca |
 | Kerajaan Bungo Satangkai (`wd:Q12491031`) | belum cukup sumber | belum ada sumber akademik terbaca (OpenAlex dan Firecrawl) |
 | Kerajaan Baringin (`wd:Q56228977`) | belum cukup sumber | belum ada sumber akademik terbaca; letaknya pun belum dipastikan |
+
+Kelima benih Aceh kemudian cocok dengan item Wikidata, jadi benihnya ditandai duplikat dari item itu: Peureulak (`wd:Q7362320`), Trumon (`wd:Q11953238`), Linge (`wd:Q13408078`), Tamiang (`wd:Q25688484`), dan Daya (`wd:Q61118436`). Kelimanya tidak dihitung di tabel jumlah.
 
 Pannai (`wd:Q11939974`) dan Zabag (`wd:Q8063424`) masih tertahan dari putaran pertama.
 

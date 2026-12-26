@@ -15133,7 +15133,9 @@
     "source": "src:hadi",
     "note": "Hadi: direbut Ibrahim, saudara Sultan Aceh, pada 1520."
    },
-   "external_ids": {},
+   "external_ids": {
+    "wikidata": "Q61118436"
+   },
    "sources": [
     {
      "id": "src:hadi",
@@ -15186,7 +15188,9 @@
     "source": "src:rahman-perlak",
     "note": "Rahman dkk.: setelah sultan terakhir wafat pada 1292, Perlak disatukan dengan Samudra Pasai."
    },
-   "external_ids": {},
+   "external_ids": {
+    "wikidata": "Q7362320"
+   },
    "sources": [
     {
      "id": "src:rahman-perlak",
@@ -15245,7 +15249,9 @@
    "evidence_status": "limited",
    "start": null,
    "end": null,
-   "external_ids": {},
+   "external_ids": {
+    "wikidata": "Q13408078"
+   },
    "sources": [
     {
      "id": "src:prasetiya",
@@ -15305,7 +15311,9 @@
     "note": "Inayatillah dkk.: peristiwa pada 1778 menandai berdirinya Kuala Batee dan Trumon sebagai kerajaan merdeka."
    },
    "end": null,
-   "external_ids": {},
+   "external_ids": {
+    "wikidata": "Q11953238"
+   },
    "sources": [
     {
      "id": "src:inayatillah",

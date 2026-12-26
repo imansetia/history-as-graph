@@ -2,8 +2,8 @@
  "meta": {
   "fetched_at": "2026-12-26",
   "endpoints": [
-   "https://query.wikidata.org/sparql",
    "https://qlever.cs.uni-freiburg.de/api/wikidata",
+   "https://query.wikidata.org/sparql",
    "https://www.wikidata.org/w/api.php"
   ],
   "query_version": 2,
@@ -16,9 +16,9 @@
   "license": "CC0",
   "counts": {
    "class": 207,
-   "name": 1098,
-   "excluded": 53,
-   "items": 1254
+   "name": 1129,
+   "excluded": 54,
+   "items": 1285
   }
  },
  "items": [
@@ -606,6 +606,37 @@
    ],
    "found_by": [
     "name:seed:yogyakarta"
+   ]
+  },
+  {
+   "qid": "Q4185",
+   "redirected_from": [],
+   "labels": {
+    "en": "Lingen",
+    "id": "Lingen"
+   },
+   "aliases": {
+    "en": [
+     "Lingen/Ems"
+    ],
+    "id": [
+     "Lingen/Ems"
+    ]
+   },
+   "p31": [
+    "Q133997300",
+    "Q1548525",
+    "Q42744322"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    7.3172222222222,
+    52.523333333333
+   ],
+   "found_by": [
+    "name:seed:linge"
    ]
   },
   {
@@ -6958,6 +6989,28 @@
    ]
   },
   {
+   "qid": "Q1137578",
+   "redirected_from": [],
+   "labels": {
+    "en": "Lingé",
+    "id": "Lingé"
+   },
+   "aliases": {},
+   "p31": [
+    "Q484170"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    1.0838888888889,
+    46.755
+   ],
+   "found_by": [
+    "name:seed:linge"
+   ]
+  },
+  {
    "qid": "Q1143903",
    "redirected_from": [],
    "labels": {
@@ -7962,6 +8015,28 @@
     "candidate",
     "class",
     "name:seed:kutai-martadipura"
+   ]
+  },
+  {
+   "qid": "Q1826501",
+   "redirected_from": [],
+   "labels": {
+    "en": "Linge",
+    "id": "Linge"
+   },
+   "aliases": {},
+   "p31": [
+    "Q253019"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    7.55528,
+    51.0981
+   ],
+   "found_by": [
+    "name:seed:linge"
    ]
   },
   {
@@ -11052,6 +11127,38 @@
    ]
   },
   {
+   "qid": "Q4191717",
+   "redirected_from": [],
+   "labels": {
+    "en": "Peureulak",
+    "id": "Peureulak"
+   },
+   "aliases": {
+    "en": [
+     "Perlak",
+     "Kecamatan Peureulak",
+     "Peureulak District"
+    ],
+    "id": [
+     "Peureulak, Aceh Timur",
+     "Kecamatan Peureulak"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    97.833333333333,
+    4.7666666666667
+   ],
+   "found_by": [
+    "name:seed:peureulak"
+   ]
+  },
+  {
    "qid": "Q4192070",
    "redirected_from": [],
    "labels": {
@@ -13046,6 +13153,34 @@
    ]
   },
   {
+   "qid": "Q4213675",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tamiang",
+    "id": "Tamiang"
+   },
+   "aliases": {
+    "id": [
+     "Desa Tamiang",
+     "Tamiang, Pamukan Utara, Kotabaru",
+     "Tamiang, Pamukan Utara, Kota Baru"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    116.30678785227762,
+    -2.426602312828425
+   ],
+   "found_by": [
+    "name:seed:tamiang"
+   ]
+  },
+  {
    "qid": "Q4214133",
    "redirected_from": [],
    "labels": {
@@ -14867,6 +15002,30 @@
    ]
   },
   {
+   "qid": "Q7362320",
+   "redirected_from": [],
+   "labels": {
+    "en": "Peureulak",
+    "id": "Kesultanan Perlak"
+   },
+   "aliases": {
+    "en": [
+     "Peureulak Sultanate"
+    ]
+   },
+   "p31": [
+    "Q12759805",
+    "Q3024240"
+   ],
+   "is_polity_class": true,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:peureulak"
+   ]
+  },
+  {
    "qid": "Q7367969",
    "redirected_from": [],
    "labels": {
@@ -15344,6 +15503,99 @@
    ],
    "found_by": [
     "name:seed:tallo"
+   ]
+  },
+  {
+   "qid": "Q9635504",
+   "redirected_from": [],
+   "labels": {
+    "en": "East Peureulak",
+    "id": "Peureulak Timur"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Peureulak Timur",
+     "East Peureulak District"
+    ],
+    "id": [
+     "Peureulak Timur, Aceh Timur",
+     "Kecamatan Peureulak Timur"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    97.9,
+    4.7333333333333
+   ],
+   "found_by": [
+    "name:seed:peureulak"
+   ]
+  },
+  {
+   "qid": "Q9636587",
+   "redirected_from": [],
+   "labels": {
+    "en": "Linge",
+    "id": "Linge"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Linge",
+     "Linge District"
+    ],
+    "id": [
+     "Linge, Aceh Tengah",
+     "Kecamatan Linge"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    97,
+    4.3833333333333
+   ],
+   "found_by": [
+    "name:seed:linge"
+   ]
+  },
+  {
+   "qid": "Q9638535",
+   "redirected_from": [],
+   "labels": {
+    "en": "East Trumon",
+    "id": "Trumon Timur"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Trumon Timur",
+     "East Trumon District"
+    ],
+    "id": [
+     "Trumon Timur, Aceh Selatan",
+     "Kecamatan Trumon Timur"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    97.783333333333,
+    2.8833333333333
+   ],
+   "found_by": [
+    "name:seed:trumon"
    ]
   },
   {
@@ -15990,6 +16242,29 @@
    "found_by": [
     "candidate",
     "class"
+   ]
+  },
+  {
+   "qid": "Q11953238",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kesultanan Trumon"
+   },
+   "aliases": {
+    "id": [
+     "Trumon",
+     "Kesultanan trumon"
+    ]
+   },
+   "p31": [
+    "Q208500"
+   ],
+   "is_polity_class": true,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:trumon"
    ]
   },
   {
@@ -17925,6 +18200,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:hitu"
    ]
   },
@@ -18628,6 +18904,37 @@
    ],
    "found_by": [
     "name:seed:letta"
+   ]
+  },
+  {
+   "qid": "Q12494922",
+   "redirected_from": [],
+   "labels": {
+    "en": "Linge",
+    "id": "Linge"
+   },
+   "aliases": {
+    "en": [
+     "Linge Village"
+    ],
+    "id": [
+     "Gampong Linge",
+     "Linge, Linge, Aceh Tengah"
+    ]
+   },
+   "p31": [
+    "Q141165451",
+    "Q4285979"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    97.181,
+    4.397
+   ],
+   "found_by": [
+    "name:seed:linge"
    ]
   },
   {
@@ -19953,6 +20260,93 @@
    ]
   },
   {
+   "qid": "Q12519051",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tamiang",
+    "id": "Tamiang"
+   },
+   "aliases": {
+    "id": [
+     "Desa Tamiang",
+     "Desa Tamiang, Batang Lubu Sutam",
+     "Tamiang, Batang Lubu Sutam, Padang Lawas"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    99.97397907491194,
+    0.933806119907571
+   ],
+   "found_by": [
+    "name:seed:tamiang"
+   ]
+  },
+  {
+   "qid": "Q12519054",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tamiang",
+    "id": "Tamiang"
+   },
+   "aliases": {
+    "id": [
+     "Tamiang, Kotanopan, Mandailing Natal",
+     "Kelurahan Tamiang"
+    ]
+   },
+   "p31": [
+    "Q965568"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    99.764,
+    0.672
+   ],
+   "found_by": [
+    "name:seed:tamiang"
+   ]
+  },
+  {
+   "qid": "Q12519055",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tamiang Hulu",
+    "id": "Tamiang Hulu"
+   },
+   "aliases": {
+    "en": [
+     "Tamiang",
+     "Kecamatan Tamiang",
+     "Tamiang Hulu District"
+    ],
+    "id": [
+     "Tamiang Hulu, Aceh Tamiang",
+     "Kecamatan Tamiang Hulu"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    97.866666666667,
+    4.1666666666667
+   ],
+   "found_by": [
+    "name:seed:tamiang"
+   ]
+  },
+  {
    "qid": "Q12519239",
    "redirected_from": [],
    "labels": {
@@ -20165,6 +20559,37 @@
    ],
    "found_by": [
     "name:seed:tolitoli"
+   ]
+  },
+  {
+   "qid": "Q12522408",
+   "redirected_from": [],
+   "labels": {
+    "en": "Trumon",
+    "id": "Trumon"
+   },
+   "aliases": {
+    "en": [
+     "Kecamatan Trumon",
+     "Trumon District"
+    ],
+    "id": [
+     "Trumon, Aceh Selatan",
+     "Kecamatan Trumon"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    97.716666666667,
+    2.7
+   ],
+   "found_by": [
+    "name:seed:trumon"
    ]
   },
   {
@@ -21176,6 +21601,22 @@
    ]
   },
   {
+   "qid": "Q13408078",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Linge"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:linge"
+   ]
+  },
+  {
    "qid": "Q13490892",
    "redirected_from": [],
    "labels": {
@@ -21426,6 +21867,37 @@
    "coord": null,
    "found_by": [
     "name:seed:heshun"
+   ]
+  },
+  {
+   "qid": "Q14039001",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tamiang",
+    "id": "Tamiang"
+   },
+   "aliases": {
+    "en": [
+     "Desa Tamiang"
+    ],
+    "id": [
+     "Tamiang, Gunung Sari, Serang",
+     "Tamiang, Gunungsari, Serang",
+     "Desa Tamiang"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    106.06777777778,
+    -6.1461111111111
+   ],
+   "found_by": [
+    "name:seed:tamiang"
    ]
   },
   {
@@ -21885,6 +22357,68 @@
    ]
   },
   {
+   "qid": "Q14656718",
+   "redirected_from": [],
+   "labels": {
+    "en": "Perlak Peudaya",
+    "id": "Perlak Peudaya"
+   },
+   "aliases": {
+    "en": [
+     "Perlak Peudaya Village"
+    ],
+    "id": [
+     "Perlak Peudaya, Padang Tiji, Pidie",
+     "Gampong Perlak Peudaya",
+     "Perlak, Padang Tiji, Pidie",
+     "Gampong Perlak"
+    ]
+   },
+   "p31": [
+    "Q4285979"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    95.859,
+    5.356
+   ],
+   "found_by": [
+    "name:seed:peureulak"
+   ]
+  },
+  {
+   "qid": "Q14658865",
+   "redirected_from": [],
+   "labels": {
+    "en": "Peureulak",
+    "id": "Peureulak"
+   },
+   "aliases": {
+    "en": [
+     "Peureulak Village"
+    ],
+    "id": [
+     "Peureulak, Mutiara, Pidie",
+     "Gampong Peureulak"
+    ]
+   },
+   "p31": [
+    "Q4285979"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    95.947,
+    5.282
+   ],
+   "found_by": [
+    "name:seed:peureulak"
+   ]
+  },
+  {
    "qid": "Q14696280",
    "redirected_from": [],
    "labels": {
@@ -22022,6 +22556,33 @@
    ],
    "found_by": [
     "name:seed:tambora"
+   ]
+  },
+  {
+   "qid": "Q14750387",
+   "redirected_from": [],
+   "labels": {
+    "en": "Tamiang",
+    "id": "Tamiang"
+   },
+   "aliases": {
+    "id": [
+     "Desa Tamiang",
+     "Tamiang, Gunung Kaler, Tangerang"
+    ]
+   },
+   "p31": [
+    "Q26211545"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    106.39804302883009,
+    -6.10758990521513
+   ],
+   "found_by": [
+    "name:seed:tamiang"
    ]
   },
   {
@@ -23056,6 +23617,100 @@
    ]
   },
   {
+   "qid": "Q18709980",
+   "redirected_from": [],
+   "labels": {
+    "en": "Perlak",
+    "id": "Perlak"
+   },
+   "aliases": {
+    "en": [
+     "Perlak Village"
+    ],
+    "id": [
+     "Perlak, Teripe Jaya, Gayo Lues",
+     "Perlak, Tripe Jaya, Gayo Lues",
+     "Gampong Perlak",
+     "Perlak"
+    ]
+   },
+   "p31": [
+    "Q4285979"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    96.88,
+    4.186
+   ],
+   "found_by": [
+    "name:seed:peureulak"
+   ]
+  },
+  {
+   "qid": "Q18709983",
+   "redirected_from": [],
+   "labels": {
+    "en": "Perlak Baroh",
+    "id": "Perlak Baroh"
+   },
+   "aliases": {
+    "en": [
+     "Perlak Baroh Village"
+    ],
+    "id": [
+     "Perlak Baroh, Sakti, Pidie",
+     "Gampong Perlak Baroh",
+     "Perlak Baroh"
+    ]
+   },
+   "p31": [
+    "Q4285979"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    95.959,
+    5.254
+   ],
+   "found_by": [
+    "name:seed:peureulak"
+   ]
+  },
+  {
+   "qid": "Q18709996",
+   "redirected_from": [],
+   "labels": {
+    "en": "Peureulak",
+    "id": "Peureulak"
+   },
+   "aliases": {
+    "en": [
+     "Peureulak Village"
+    ],
+    "id": [
+     "Peureulak, Seunagan, Nagan Raya",
+     "Gampong Peureulak",
+     "Peureulak"
+    ]
+   },
+   "p31": [
+    "Q4285979"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    96.312,
+    4.244
+   ],
+   "found_by": [
+    "name:seed:peureulak"
+   ]
+  },
+  {
    "qid": "Q19646273",
    "redirected_from": [],
    "labels": {
@@ -23715,6 +24370,36 @@
    ]
   },
   {
+   "qid": "Q19749059",
+   "redirected_from": [],
+   "labels": {
+    "en": "Trumon Tengah",
+    "id": "Trumon Tengah"
+   },
+   "aliases": {
+    "en": [
+     "Trumon Tengah District"
+    ],
+    "id": [
+     "Trumon Tengah, Aceh Selatan",
+     "Kecamatan Trumon Tengah"
+    ]
+   },
+   "p31": [
+    "Q3700011"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    97.66371989925072,
+    2.891615368078946
+   ],
+   "found_by": [
+    "name:seed:trumon"
+   ]
+  },
+  {
    "qid": "Q19752216",
    "redirected_from": [],
    "labels": {
@@ -24355,6 +25040,28 @@
    "coord": null,
    "found_by": [
     "name:seed:pahang"
+   ]
+  },
+  {
+   "qid": "Q23864307",
+   "redirected_from": [],
+   "labels": {
+    "ast": "Perlak",
+    "ca": "Perlak",
+    "cs": "Perlak",
+    "fr": "Perlak",
+    "mul": "Perlak"
+   },
+   "aliases": {},
+   "p31": [
+    "Q13433827"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:peureulak"
    ]
   },
   {
@@ -25178,6 +25885,36 @@
    ],
    "found_by": [
     "name:seed:salawati"
+   ]
+  },
+  {
+   "qid": "Q24821261",
+   "redirected_from": [],
+   "labels": {
+    "en": "Trumon Island",
+    "id": "Pulau Trumon"
+   },
+   "aliases": {
+    "en": [
+     "Trumon"
+    ],
+    "id": [
+     "Trumon",
+     "Pulau Trumon"
+    ]
+   },
+   "p31": [
+    "Q23442"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": [
+    97.593475,
+    2.8096305555555556
+   ],
+   "found_by": [
+    "name:seed:trumon"
    ]
   },
   {
@@ -26553,6 +27290,22 @@
    ],
    "found_by": [
     "name:seed:makir"
+   ]
+  },
+  {
+   "qid": "Q25688484",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Tamiang"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:tamiang"
    ]
   },
   {
@@ -28263,6 +29016,25 @@
    ]
   },
   {
+   "qid": "Q30415241",
+   "redirected_from": [],
+   "labels": {
+    "en": "Linge",
+    "id": "Linge"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:linge"
+   ]
+  },
+  {
    "qid": "Q30592233",
    "redirected_from": [],
    "labels": {
@@ -28325,6 +29097,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:hoamoal"
    ]
   },
@@ -30016,6 +30789,22 @@
    ]
   },
   {
+   "qid": "Q61118436",
+   "redirected_from": [],
+   "labels": {
+    "id": "Kerajaan Daya"
+   },
+   "aliases": {},
+   "p31": [],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:daya-aceh"
+   ]
+  },
+  {
    "qid": "Q62340422",
    "redirected_from": [],
    "labels": {
@@ -31025,6 +31814,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:soya-ambon"
    ]
   },
@@ -31477,6 +32267,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:fatagar"
    ]
   },
@@ -31763,6 +32554,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:moro-halmahera"
    ]
   },
@@ -31780,6 +32572,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:loloda"
    ]
   },
@@ -32548,6 +33341,24 @@
    ]
   },
   {
+   "qid": "Q118057924",
+   "redirected_from": [],
+   "labels": {
+    "en": "Perlak"
+   },
+   "aliases": {},
+   "p31": [
+    "Q101352"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:peureulak"
+   ]
+  },
+  {
    "qid": "Q118060797",
    "redirected_from": [],
    "labels": {
@@ -33211,6 +34022,24 @@
    ]
   },
   {
+   "qid": "Q128413085",
+   "redirected_from": [],
+   "labels": {
+    "en": "KESULTANAN PEUREULAK DAN DISKURSUS TITIK NOL PERADABAN ISLAM NUSANTARA"
+   },
+   "aliases": {},
+   "p31": [
+    "Q13442814"
+   ],
+   "is_polity_class": false,
+   "start": null,
+   "end": null,
+   "coord": null,
+   "found_by": [
+    "name:seed:peureulak"
+   ]
+  },
+  {
    "qid": "Q129003451",
    "redirected_from": [],
    "labels": {
@@ -33692,6 +34521,7 @@
    "end": null,
    "coord": null,
    "found_by": [
+    "candidate",
     "name:seed:namatota"
    ]
   },
