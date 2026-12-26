@@ -45,5 +45,5 @@
 - ~~Q-23 Tahun akhir delapan kerajaan Bali.~~ **Terjawab (pemilik, 26 Des 2026): D-23.**
 - ~~Q-24 Benih baru Maluku–Papua dan pemisahan `seed:aru`.~~ **Terjawab (pemilik, 26 Des 2026): D-24.**
 - ~~Q-25 Lima benih baru Aceh.~~ **Terjawab (pemilik, 26 Des 2026): D-25.**
-- Q-26 14 benih baru Sumatra (daftar di `docs/triage/sumatra-2.md`): Kuala Batee, Susoh, Panai, Kampung Raja, Lima Laras, Serbanyaman, Sepuluh Dua Kuta,
+- Q-26 14 benih baru Sumatra (daftar di `docs/triage/sumatra-2.md`): Kuala Batee, Susoh, Panai (Labuhanbilik), Kampung Raja, Lima Laras, Serbanyaman, Sepuluh Dua Kuta,
   Rambah, Kepenuhan, Rokan IV Koto, Kunto Darussalam, Sungai Serut, Sungai Lemau, dan Manjuto. Usul eksekutor: tambahkan. Tidak menghambat.
