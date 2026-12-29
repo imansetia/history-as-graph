@@ -1,0 +1,17 @@
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+
+SELECT DISTINCT ?p WHERE {
+  VALUES ?r { __PERSONS__ }
+  {
+    ?r wdt:P22|wdt:P25 ?p .
+  } UNION {
+    ?r (wdt:P22|wdt:P25)/(wdt:P22|wdt:P25) ?p .
+  } UNION {
+    ?r wdt:P26 ?p .
+  } UNION {
+    ?r wdt:P40 ?p .
+  }
+  ?p wdt:P31 wd:Q5 .
+}
+ORDER BY ?p

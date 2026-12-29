@@ -1,0 +1,81 @@
+{
+ "conflicts": [
+  {
+   "id": "cf:kepergian-mangkubumi",
+   "target": "evt:kepergian-mangkubumi HAPPENED",
+   "aspect": "date",
+   "claims": [
+    "clm:mataram-0003",
+    "clm:mataram-0004"
+   ],
+   "chosen": "clm:mataram-0003",
+   "reason": "Ricklefs memberi tanggal lengkap dari kajian yang membandingkan babad dengan arsip VOC. clm:mataram-0004 dihitung dari nama hari di babad dan perlu diuji dengan catatan perjalanan Van Imhoff.",
+   "incompatible_with": []
+  },
+  {
+   "id": "cf:takhta-mangkubumi",
+   "target": "per:mangkubumi CLAIMED_THRONE",
+   "aspect": "date",
+   "claims": [
+    "clm:mataram-0056",
+    "clm:mataram-0057"
+   ],
+   "chosen": "clm:mataram-0057",
+   "reason": "Ricklefs menyatakan 12 Desember 1749 = 1 Sura AJ 1675, dan babad menyebut hari Jumat, yang cocok. clm:mataram-0056 hanya bersandar pada pengantar De Jonge, yang juga keliru satu tanggal lain pada halaman sebelumnya.",
+   "incompatible_with": []
+  },
+  {
+   "id": "cf:serangan-surakarta-1750",
+   "target": "evt:serangan-surakarta-1750 HAPPENED",
+   "aspect": "date",
+   "claims": [
+    "clm:mataram-0008",
+    "clm:mataram-0009"
+   ],
+   "chosen": "clm:mataram-0009",
+   "reason": "Tiap sumber hanya mengenal satu serangan Mas Said ke Surakarta pada akhir Juli 1750, tetapi harinya berbeda. Tanggal Kumar berasal dari kajian Louw atas laporan perang VOC, sedangkan clm:mataram-0008 berasal dari babad saja.",
+   "incompatible_with": []
+  },
+  {
+   "id": "cf:nikah-mas-said",
+   "target": "evt:pernikahan-mas-said HAPPENED",
+   "aspect": "date",
+   "claims": [
+    "clm:mataram-0131",
+    "clm:mataram-0132",
+    "clm:mataram-0133"
+   ],
+   "chosen": "clm:mataram-0131",
+   "reason": "Babad memberi bulan dan sengkala, dan surat Mas Said menempatkannya tak lama sesudah Mangkubumi bergabung. clm:mataram-0132 dan clm:mataram-0133 tidak memberi hari atau rujukan. Ketiganya tentang pernikahan yang mengikat persekutuan dengan Mangkubumi.",
+   "incompatible_with": []
+  },
+  {
+   "id": "cf:kartasura-akhir",
+   "target": "pol:mataram-islam CAPITAL_AT",
+   "aspect": "date",
+   "claims": [
+    "clm:mataram-0076",
+    "clm:mataram-0077"
+   ],
+   "chosen": "clm:mataram-0077",
+   "reason": "Ricklefs membahas kesalahan baca sengkala secara khusus, dan 9 Februari 1746 memang hari Rabu. clm:mataram-0076 hanya menyebut tahun. Pilihan ini berpasangan dengan awal Surakarta pada clm:mataram-0079; versi 1745 terdiri atas clm:mataram-0076 dan clm:mataram-0078.",
+   "incompatible_with": [
+    "clm:mataram-0078"
+   ]
+  },
+  {
+   "id": "cf:surakarta-awal",
+   "target": "pol:mataram-islam CAPITAL_AT",
+   "aspect": "date",
+   "claims": [
+    "clm:mataram-0078",
+    "clm:mataram-0079"
+   ],
+   "chosen": "clm:mataram-0079",
+   "reason": "Alasannya sama dengan akhir Kartasura: Ricklefs menunjukkan bahwa clm:mataram-0078 berasal dari sengkala yang salah baca. Pilihan ini berpasangan dengan akhir Kartasura pada clm:mataram-0077.",
+   "incompatible_with": [
+    "clm:mataram-0076"
+   ]
+  }
+ ]
+}

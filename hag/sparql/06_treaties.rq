@@ -1,0 +1,50 @@
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX p: <http://www.wikidata.org/prop/>
+PREFIX psv: <http://www.wikidata.org/prop/statement/value/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+
+SELECT ?treaty ?label ?dateProp ?dateVal ?datePrec ?signatory WHERE {
+  VALUES ?treaty { __TREATIES__ }
+  OPTIONAL {
+    ?treaty rdfs:label ?label .
+    FILTER(LANG(?label) = "en")
+  }
+  OPTIONAL {
+    {
+      ?treaty p:P585 ?stmt .
+      ?stmt wikibase:rank ?rank ; psv:P585 ?node .
+      FILTER(?rank != wikibase:DeprecatedRank)
+      ?node wikibase:timeValue ?dateVal ; wikibase:timePrecision ?datePrec .
+      BIND("P585" AS ?dateProp)
+    } UNION {
+      ?treaty p:P580 ?stmt .
+      ?stmt wikibase:rank ?rank ; psv:P580 ?node .
+      FILTER(?rank != wikibase:DeprecatedRank)
+      ?node wikibase:timeValue ?dateVal ; wikibase:timePrecision ?datePrec .
+      BIND("P580" AS ?dateProp)
+    } UNION {
+      ?treaty p:P571 ?stmt .
+      ?stmt wikibase:rank ?rank ; psv:P571 ?node .
+      FILTER(?rank != wikibase:DeprecatedRank)
+      ?node wikibase:timeValue ?dateVal ; wikibase:timePrecision ?datePrec .
+      BIND("P571" AS ?dateProp)
+    } UNION {
+      ?treaty p:P576 ?stmt .
+      ?stmt wikibase:rank ?rank ; psv:P576 ?node .
+      FILTER(?rank != wikibase:DeprecatedRank)
+      ?node wikibase:timeValue ?dateVal ; wikibase:timePrecision ?datePrec .
+      BIND("P576" AS ?dateProp)
+    } UNION {
+      ?treaty p:P582 ?stmt .
+      ?stmt wikibase:rank ?rank ; psv:P582 ?node .
+      FILTER(?rank != wikibase:DeprecatedRank)
+      ?node wikibase:timeValue ?dateVal ; wikibase:timePrecision ?datePrec .
+      BIND("P582" AS ?dateProp)
+    }
+  }
+  OPTIONAL {
+    ?treaty wdt:P1891 ?signatory .
+  }
+}

@@ -1,0 +1,583 @@
+{
+ "gaps": [
+  {
+   "id": "gap:mataram-ibu-mas-said",
+   "target": "per:mas-said",
+   "aspect": "CHILD_OF:mother",
+   "from": 1746,
+   "to": 1757,
+   "searched": [
+    {
+     "source": "src:babad-giyanti",
+     "part": "jilid 2, hlm. 65, dan jilid 21, hlm. 22",
+     "result": "partial"
+    },
+    {
+     "source": "src:kumar-lady-soldier-1",
+     "part": "hlm. 9-12",
+     "result": "none"
+    },
+    {
+     "source": "src:carey-prophecy",
+     "part": "indeks Mangkunagara I",
+     "result": "none"
+    }
+   ],
+   "status": "open",
+   "note": "Babad hanya menyebut ibunya putri Pangeran Balitar dan Raden Ayu Sanawati, tanpa nama."
+  },
+  {
+   "id": "gap:mataram-ibu-pb-iii",
+   "target": "per:pakubuwono-iii",
+   "aspect": "CHILD_OF:mother",
+   "from": 1746,
+   "to": 1757,
+   "searched": [
+    {
+     "source": "src:babad-giyanti",
+     "part": "jilid 6, hlm. 23-37",
+     "result": "none"
+    },
+    {
+     "source": "src:corpus-diplomaticum-5",
+     "part": "hlm. 494-500",
+     "result": "none"
+    },
+    {
+     "source": "src:carey-prophecy",
+     "part": "indeks Pakubuwana III",
+     "result": "none"
+    }
+   ],
+   "status": "open",
+   "note": null
+  },
+  {
+   "id": "gap:mataram-ibu-pb-ii",
+   "target": "per:pakubuwono-ii",
+   "aspect": "CHILD_OF:mother",
+   "from": 1746,
+   "to": 1757,
+   "searched": [
+    {
+     "source": "src:carey-prophecy",
+     "part": "hlm. 757 dan indeks",
+     "result": "partial"
+    },
+    {
+     "source": "src:babad-giyanti",
+     "part": "jilid 3, hlm. 16",
+     "result": "partial"
+    }
+   ],
+   "status": "open",
+   "note": "Carey menyebut ibu suri Ratu Pakubuwana (wafat 1732), yang tidak terbukti sebagai ibu Pakubuwono II. Babad menyebut 'kangjeng ratu ibu' wafat pada masa perang."
+  },
+  {
+   "id": "gap:mataram-ibu-ratu-bendara",
+   "target": "per:ratu-bendara",
+   "aspect": "CHILD_OF:mother",
+   "from": 1746,
+   "to": 1757,
+   "searched": [
+    {
+     "source": "src:carey-prophecy",
+     "part": "hlm. 75, 369, dan lampiran silsilah hlm. 760-761",
+     "result": "none"
+    },
+    {
+     "source": "src:babad-giyanti",
+     "part": "jilid 3, hlm. 48-49, dan jilid 19, hlm. 57",
+     "result": "none"
+    }
+   ],
+   "status": "open",
+   "note": null
+  },
+  {
+   "id": "gap:mataram-istri-pb-ii",
+   "target": "per:pakubuwono-ii",
+   "aspect": "MARRIED",
+   "from": 1746,
+   "to": 1757,
+   "searched": [
+    {
+     "source": "src:babad-giyanti",
+     "part": "jilid 1, hlm. 10-13, dan jilid 6, hlm. 20-37",
+     "result": "partial"
+    },
+    {
+     "source": "src:carey-prophecy",
+     "part": "hlm. 760-761",
+     "result": "none"
+    }
+   ],
+   "status": "open",
+   "note": "Babad menyebut 'prameswari' tanpa nama."
+  },
+  {
+   "id": "gap:mataram-nama-kecil-mangkubumi",
+   "target": "per:mangkubumi",
+   "aspect": "NAMED:birth",
+   "from": 1746,
+   "to": 1757,
+   "searched": [
+    {
+     "source": "src:ricklefs-giyanti",
+     "part": "hlm. 17-22",
+     "result": "none"
+    },
+    {
+     "source": "src:carey-prophecy",
+     "part": "hlm. 72, 444, dan lampiran silsilah hlm. 760",
+     "result": "none"
+    },
+    {
+     "source": "src:de-jonge-10",
+     "part": "hlm. XL-XLII",
+     "result": "none"
+    },
+    {
+     "source": "src:babad-giyanti",
+     "part": "jilid 1, hlm. 32-52; jilid 20, bab 131",
+     "result": "none"
+    }
+   ],
+   "status": "open",
+   "note": null
+  },
+  {
+   "id": "gap:mataram-ttd-giyanti",
+   "target": "trt:giyanti",
+   "aspect": "SIGNED",
+   "from": 1746,
+   "to": 1757,
+   "searched": [
+    {
+     "source": "src:corpus-diplomaticum-6",
+     "part": "hlm. 41-49, bagian penutup",
+     "result": "partial"
+    },
+    {
+     "source": "src:de-jonge-10",
+     "part": "hlm. 303",
+     "result": "partial"
+    },
+    {
+     "source": "src:babad-giyanti",
+     "part": "jilid 17, hlm. 44-53",
+     "result": "none"
+    }
+   ],
+   "status": "open",
+   "note": "Lima segel dengan aksara Jawa tidak disebut pemiliknya. Tanda tangan Mangkubumi dan Pakubuwono III karena itu belum terbukti."
+  },
+  {
+   "id": "gap:mataram-ttd-salatiga",
+   "target": "trt:salatiga",
+   "aspect": "SIGNED",
+   "from": 1746,
+   "to": 1757,
+   "searched": [
+    {
+     "source": "src:babad-giyanti",
+     "part": "jilid 21, hlm. 33-40",
+     "result": "none"
+    },
+    {
+     "source": "src:de-jonge-10",
+     "part": "hlm. LXXVIII-LXXIX",
+     "result": "none"
+    },
+    {
+     "source": "src:kumar-lady-soldier-1",
+     "part": "hlm. 26",
+     "result": "partial"
+    },
+    {
+     "source": "src:wasino-mangkunegaran",
+     "part": "hlm. 258",
+     "result": "partial"
+    },
+    {
+     "source": "src:corpus-diplomaticum-6",
+     "part": "daftar isi dan hlm. 710",
+     "result": "partial"
+    }
+   ],
+   "status": "open",
+   "note": "Kumar: tidak ada kontrak terpisah dan piagam Sunan tampaknya hilang. Wasino, mengutip Houben: persetujuan bermeterai Sunan dan Mangkunagara. Kontrak 31 Agustus 1797 merujuk 'kontrak-kontrak yang dibuat di Salatiga'."
+  },
+  {
+   "id": "gap:mataram-tanggal-16-maret",
+   "target": "trt:salatiga",
+   "aspect": "HAPPENED",
+   "from": 1746,
+   "to": 1757,
+   "searched": [
+    {
+     "source": "src:babad-giyanti",
+     "part": "jilid 21, hlm. 28-39",
+     "result": "partial"
+    },
+    {
+     "source": "src:de-jonge-10",
+     "part": "hlm. LXXVIII",
+     "result": "none"
+    },
+    {
+     "source": "src:sutarwinarmo-kingdom",
+     "part": "hlm. 106",
+     "result": "none"
+    },
+    {
+     "source": "src:wasino-mangkunegaran",
+     "part": "hlm. 257-258",
+     "result": "none"
+    }
+   ],
+   "status": "open",
+   "note": "16 Maret (Rabu Pahing) hanya muncul sebagai hari pembicaraan yang direncanakan. Belum ada sumber yang menjadikannya tanggal kesepakatan."
+  },
+  {
+   "id": "gap:mataram-penobatan-13-maret",
+   "target": "per:mangkubumi",
+   "aspect": "RULED",
+   "from": 1746,
+   "to": 1757,
+   "searched": [
+    {
+     "source": "src:corpus-diplomaticum-6",
+     "part": "hlm. 41-49",
+     "result": "none"
+    },
+    {
+     "source": "src:babad-giyanti",
+     "part": "jilid 17, hlm. 40-79, dan jilid 18, hlm. 3-24",
+     "result": "none"
+    },
+    {
+     "source": "src:ricklefs-giyanti",
+     "part": "hlm. 21-22",
+     "result": "none"
+    }
+   ],
+   "status": "open",
+   "note": "Tanggal 3 Februari dan 13 Maret 1755 di data lama tidak ditemukan di sumber yang dibuka."
+  },
+  {
+   "id": "gap:mataram-pusat-yogyakarta-1755",
+   "target": "pol:yogyakarta",
+   "aspect": "CAPITAL_AT",
+   "from": 1746,
+   "to": 1757,
+   "searched": [
+    {
+     "source": "src:babad-giyanti",
+     "part": "jilid 18, hlm. 21-24, dan jilid 19, hlm. 24-30",
+     "result": "partial"
+    },
+    {
+     "source": "src:carey-prophecy",
+     "part": "hlm. 342",
+     "result": "none"
+    }
+   ],
+   "status": "open",
+   "note": "Antara 13 Februari dan 6 November 1755. Babad menyebut pesanggrahan Giyanti dan Gunung Gamping. Carey memberi 6 November sebagai batas, bukan jawaban untuk masa di antaranya."
+  },
+  {
+   "id": "gap:mataram-sikap-pb-iii",
+   "target": "per:pakubuwono-iii",
+   "aspect": "POSITION_ON",
+   "from": 1746,
+   "to": 1757,
+   "searched": [
+    {
+     "source": "src:babad-giyanti",
+     "part": "jilid 6, hlm. 30-38, dan jilid 17, hlm. 74-79",
+     "result": "partial"
+    },
+    {
+     "source": "src:corpus-diplomaticum-5",
+     "part": "hlm. 494-500",
+     "result": "none"
+    },
+    {
+     "source": "src:de-jonge-10",
+     "part": "hlm. XLVI-XLVIII",
+     "result": "none"
+    }
+   ],
+   "status": "open",
+   "note": "Penolakan atas klaim takhta Mangkubumi pada 1749-1750 hanya tercatat dari pihak VOC. Sikap Pakubuwono III sendiri tidak disimpulkan dari situ."
+  },
+  {
+   "id": "gap:mataram-surakarta-lanjutan",
+   "target": "pol:surakarta",
+   "aspect": "SUCCEEDED_BY",
+   "from": 1746,
+   "to": 1757,
+   "searched": [
+    {
+     "source": "src:wasino-mangkunegaran",
+     "part": "hlm. 262",
+     "result": "partial"
+    },
+    {
+     "source": "src:ricklefs-islamisation",
+     "part": "hlm. 7",
+     "result": "none"
+    },
+    {
+     "source": "src:corpus-diplomaticum-6",
+     "part": "hlm. 41-49",
+     "result": "partial"
+    },
+    {
+     "source": "src:de-jonge-10",
+     "part": "hlm. LXXV",
+     "result": "none"
+    },
+    {
+     "source": "src:carey-prophecy",
+     "part": "hlm. 13 dan 444, catatan 21",
+     "result": "partial"
+    },
+    {
+     "source": "src:babad-giyanti",
+     "part": "jilid 1, hlm. 11; jilid 17, hlm. 44-47; jilid 18, hlm. 14",
+     "result": "partial"
+    },
+    {
+     "source": "src:ricklefs-giyanti",
+     "part": "hlm. 21-22",
+     "result": "none"
+    }
+   ],
+   "status": "open",
+   "note": "Belum ada sumber yang merumuskan pendapat itu beserta alasannya. Bahan yang dapat mendukungnya sudah ada sebagai klaim: raja yang sama (clm:mataram-0052 dan 0053), putra Pakubuwono II (0089), keraton yang sama sejak 1746 (0079), dan sebutan 'Susuhunan yang sekarang' di naskah Giyanti (clm:mataram-0141, clm:mataram-0142)."
+  },
+  {
+   "id": "gap:mataram-identitas-inten",
+   "target": "per:raden-ajeng-inten",
+   "aspect": "NAMED:same_person",
+   "from": 1746,
+   "to": 1757,
+   "searched": [
+    {
+     "source": "src:babad-giyanti",
+     "part": "jilid 3, hlm. 48-49; jilid 15, hlm. 72; jilid 19, hlm. 57",
+     "result": "partial"
+    },
+    {
+     "source": "src:carey-prophecy",
+     "part": "hlm. 75, 224, dan 369",
+     "result": "partial"
+    },
+    {
+     "source": "src:sutarwinarmo-kingdom",
+     "part": "hlm. 107",
+     "result": "none"
+    },
+    {
+     "source": "src:kumar-lady-soldier-1",
+     "part": "hlm. 10",
+     "result": "none"
+    }
+   ],
+   "status": "open",
+   "note": "Apakah Raden Ajeng Inten sama dengan Ratu Bendara? Keduanya disebut istri Mas Said dan putri Mangkubumi, tetapi Carey memperkirakan Ratu Bendara lahir sekitar 1750, sesudah pernikahan menurut babad dan Kumar."
+  },
+  {
+   "id": "gap:mataram-ratu-kencana",
+   "target": "per:ratu-kencana-pb-iii",
+   "aspect": "MARRIED",
+   "from": 1746,
+   "to": 1757,
+   "searched": [
+    {
+     "source": "src:babad-giyanti",
+     "part": "jilid 19, hlm. 4-8; jilid 20, hlm. 21 dan 40-47; jilid 21, hlm. 21, 27, dan 43",
+     "result": "partial"
+    },
+    {
+     "source": "src:de-jonge-10",
+     "part": "hlm. 304",
+     "result": "partial"
+    },
+    {
+     "source": "src:carey-prophecy",
+     "part": "indeks Kencana, Ratu",
+     "result": "none"
+    }
+   ],
+   "status": "open",
+   "note": "Babad menyebutnya 'kang rayi' raja (20:40) dan duduk di samping 'raka' (21:27); sebutan itu dapat berarti adik atau istri. Panji Kartayuda dan Kartasari, yang memanggilnya ibu, disebut 'putra' Mangkubumi (19:5, 19:8, 20:21), tetapi surat Panembahan Madura menjelaskan 'anakipun pun kakang', yaitu anak si penulis surat, dan pencerita menyebut mereka 'pepulunan' atau kemenakan (19:6; 20:40). Surat kepada Sunan juga memakai 'putra dalem' untuk keduanya. Karena istri Pakubuwono III berasal dari keluarga Madura, Ratu Kencana mungkin Raden Ajeng Wuku, tetapi itu belum terbukti."
+  },
+  {
+   "id": "gap:mataram-hubungan-yogyakarta-1800",
+   "target": "pol:yogyakarta",
+   "aspect": "VASSAL_OF",
+   "from": 1800,
+   "to": 1811,
+   "searched": [
+    {
+     "source": "src:carey-prophecy",
+     "part": "prakata hlm. xi (urutan PDF 12), 166-168, dan 197-199",
+     "result": "partial"
+    }
+   ],
+   "status": "open",
+   "note": "Sesudah VOC berakhir, Carey menyebut para raja berdaulat secara de facto. Rumusan 'pinjaman dari VOC' ditolak Hamengkubuwono II sejak 1799 (hlm. 199). Kedudukan hukumnya terhadap penerus VOC tidak disebut."
+  },
+  {
+   "id": "gap:mataram-hubungan-surakarta-1800",
+   "target": "pol:surakarta",
+   "aspect": "VASSAL_OF",
+   "from": 1800,
+   "to": 1811,
+   "searched": [
+    {
+     "source": "src:carey-prophecy",
+     "part": "prakata hlm. xi (urutan PDF 12), 166-171, dan 197-199",
+     "result": "partial"
+    }
+   ],
+   "status": "open",
+   "note": "Daendels menyatakan tidak menganggap penghormatan Sunan sebagai sikap vasal kepada tuannya (hlm. 199)."
+  },
+  {
+   "id": "gap:mataram-hubungan-yogyakarta-1812",
+   "target": "pol:yogyakarta",
+   "aspect": "PROTECTORATE_OF",
+   "from": 1812,
+   "to": 1830,
+   "searched": [
+    {
+     "source": "src:carey-prophecy",
+     "part": "hlm. 377-382, 500-501, 507, dan 554",
+     "result": "partial"
+    }
+   ],
+   "status": "open",
+   "note": "Perjanjian 1812 membatasi tentara dan mengambil wilayah, dan tetap berlaku sesudah 1816, tetapi Carey tidak menyebutnya protektorat. Pada 1822 ia menulis kesultanan akan menjadi protektorat de facto seandainya Belanda memegang perwalian (hlm. 507). Teks perjanjiannya belum dibuka."
+  },
+  {
+   "id": "gap:mataram-hubungan-surakarta-1812",
+   "target": "pol:surakarta",
+   "aspect": "PROTECTORATE_OF",
+   "from": 1812,
+   "to": 1830,
+   "searched": [
+    {
+     "source": "src:carey-prophecy",
+     "part": "hlm. 377-382, 500-501, dan 554-555",
+     "result": "partial"
+    }
+   ],
+   "status": "open",
+   "note": "Alasannya sama dengan Yogyakarta. Teks perjanjiannya belum dibuka."
+  },
+  {
+   "id": "gap:mataram-hubungan-mangkunegaran-luar",
+   "target": "pol:mangkunegaran",
+   "aspect": "PROTECTORATE_OF",
+   "from": 1800,
+   "to": 1830,
+   "searched": [
+    {
+     "source": "src:carey-prophecy",
+     "part": "hlm. 183, 332, 382, 394 catatan 133, dan 646",
+     "result": "partial"
+    }
+   ],
+   "status": "open",
+   "note": "Prangwedana memegang jabatan militer dari Belanda dan membantu Inggris, tetapi secara resmi tetap di bawah Sunan sampai 1896."
+  },
+  {
+   "id": "gap:mataram-ttd-1812",
+   "target": "trt:yogyakarta-1812",
+   "aspect": "SIGNED",
+   "from": 1812,
+   "to": 1812,
+   "searched": [
+    {
+     "source": "src:carey-prophecy",
+     "part": "hlm. 377-382",
+     "result": "none"
+    }
+   ],
+   "status": "open",
+   "note": "Berlaku juga untuk trt:surakarta-1812."
+  },
+  {
+   "id": "gap:mataram-takhta-pb-iv",
+   "target": "per:pakubuwono-iv",
+   "aspect": "RULED:date",
+   "from": 1788,
+   "to": 1788,
+   "searched": [
+    {
+     "source": "src:carey-prophecy",
+     "part": "hlm. 36, 163, dan indeks",
+     "result": "none"
+    }
+   ],
+   "status": "open",
+   "note": "Hari wafat Pakubuwono III dan hari naiknya Pakubuwono IV belum ditemukan."
+  },
+  {
+   "id": "gap:mataram-besar-beban-giyanti",
+   "target": "evt:beban-pajak-desa",
+   "aspect": "HAPPENED",
+   "from": 1755,
+   "to": 1830,
+   "searched": [
+    {
+     "source": "src:carey-prophecy",
+     "part": "hlm. 8-18 dan 56-66",
+     "result": "partial"
+    },
+    {
+     "source": "src:sutarwinarmo-kingdom",
+     "part": "hlm. 107-109",
+     "result": "none"
+    }
+   ],
+   "status": "open",
+   "note": "Tidak ada angka pajak per desa sebelum dan sesudah Giyanti, sehingga besar dampaknya tidak bisa dihitung."
+  },
+  {
+   "id": "gap:mataram-garendi-penobatan",
+   "target": "per:garendi",
+   "aspect": "CLAIMED_THRONE:start",
+   "from": 1742,
+   "to": 1742,
+   "searched": [
+    {
+     "source": "src:ricklefs-crisis",
+     "part": "hlm. 281 dan 288 catatan 47",
+     "result": "partial"
+    },
+    {
+     "source": "src:gijsberti-zwerftocht",
+     "part": "hlm. 562-582 dan 597-608",
+     "result": "partial"
+    },
+    {
+     "source": "src:babad-tanah-jawi-winter",
+     "part": "hlm. 370-373",
+     "result": "partial"
+    },
+    {
+     "source": "src:de-jonge-9",
+     "part": "hlm. LXXXV, 413, dan 418",
+     "result": "partial"
+    }
+   ],
+   "status": "open",
+   "note": "Harinya tidak disebut. Kabarnya sampai di Batavia pada 16 April 1742 (De Jonge IX, hlm. 413). Tanggal 6 April beredar di sumber populer, tetapi tidak ada di sumber yang dibuka."
+  }
+ ]
+}

@@ -1,0 +1,251 @@
+{
+  "era": "europe",
+  "nodes": [
+    {
+      "label": "Treaty",
+      "id": "Q567712",
+      "name": "League of the Three Emperors",
+      "signed": "1873-10-11",
+      "signed_precision": "day",
+      "from": "1873-10-11",
+      "from_precision": "day",
+      "to": "1888-01-01",
+      "to_precision": "year",
+      "to_note": "First league 1873-1878; renewed 1881 and 1884, lapsed in 1887 (EN Wikipedia)",
+      "kind": "league",
+      "source": "https://en.wikipedia.org/wiki/League_of_the_Three_Emperors",
+      "certainty": "high"
+    }
+  ],
+  "edges": [
+    {
+      "type": "HEIR_TO",
+      "src": "Q43063",
+      "dst": "Q28513",
+      "from": "1896-05-19",
+      "from_precision": "day",
+      "to": "1914-06-28",
+      "to_precision": "day",
+      "basis": "heir presumptive (eldest son of Archduke Karl Ludwig, brother of Franz Joseph I)",
+      "source": "https://en.wikipedia.org/wiki/Archduke_Franz_Ferdinand_of_Austria",
+      "certainty": "high"
+    },
+    {
+      "type": "HEIR_TO",
+      "src": "Q57621",
+      "dst": "Q43287",
+      "from": "1888-06-15",
+      "from_precision": "day",
+      "to": "1918-11-09",
+      "to_precision": "day",
+      "basis": "heir apparent (eldest son of Wilhelm II)",
+      "source": "https://en.wikipedia.org/wiki/Wilhelm,_German_Crown_Prince",
+      "certainty": "high"
+    },
+    {
+      "type": "HEIR_TO",
+      "src": "Q154045",
+      "dst": "Q34266",
+      "from": "1904-08-12",
+      "from_precision": "day",
+      "to": "1917-03-15",
+      "to_precision": "day",
+      "basis": "heir apparent (only son of Nicholas II)",
+      "source": "https://en.wikipedia.org/wiki/Alexei_Nikolaevich,_Tsarevich_of_Russia",
+      "certainty": "high"
+    },
+    {
+      "type": "HEIR_TO",
+      "src": "Q590227",
+      "dst": "Q174193",
+      "from": "1910-05-06",
+      "from_precision": "day",
+      "to": "1936-01-20",
+      "to_precision": "day",
+      "basis": "heir apparent (eldest son of George V)",
+      "source": "https://en.wikipedia.org/wiki/Edward_VIII",
+      "certainty": "high"
+    },
+    {
+      "type": "HEIR_TO",
+      "src": "Q187149",
+      "dst": "Q172579",
+      "from": "1904-09-15",
+      "from_precision": "day",
+      "to": "1946-05-09",
+      "to_precision": "day",
+      "basis": "heir apparent (only son of Victor Emmanuel III)",
+      "source": "https://en.wikipedia.org/wiki/Umberto_II_of_Italy",
+      "certainty": "high"
+    },
+    {
+      "type": "ALLIED_WITH",
+      "src": "Q43287",
+      "dst": "Q28513",
+      "treaty_id": "Q232388",
+      "from": "1879-10-07",
+      "from_precision": "day",
+      "to": "1919-01-01",
+      "to_precision": "year",
+      "source": "https://en.wikipedia.org/wiki/Dual_Alliance_(1879)",
+      "certainty": "high"
+    },
+    {
+      "type": "ALLIED_WITH",
+      "src": "Q43287",
+      "dst": "Q172579",
+      "treaty_id": "Q153867",
+      "from": "1882-05-20",
+      "from_precision": "day",
+      "to": "1916-01-01",
+      "to_precision": "year",
+      "source": "https://en.wikipedia.org/wiki/Triple_Alliance_(1882)",
+      "certainty": "high"
+    },
+    {
+      "type": "ALLIED_WITH",
+      "src": "Q28513",
+      "dst": "Q172579",
+      "treaty_id": "Q153867",
+      "from": "1882-05-20",
+      "from_precision": "day",
+      "to": "1916-01-01",
+      "to_precision": "year",
+      "source": "https://en.wikipedia.org/wiki/Triple_Alliance_(1882)",
+      "certainty": "high"
+    },
+    {
+      "type": "ALLIED_WITH",
+      "src": "Q70802",
+      "dst": "Q34266",
+      "treaty_id": "Q243799",
+      "from": "1894-01-04",
+      "from_precision": "day",
+      "to": "1918-01-01",
+      "to_precision": "year",
+      "source": "https://en.wikipedia.org/wiki/Franco-Russian_Alliance",
+      "certainty": "high"
+    },
+    {
+      "type": "ALLIED_WITH",
+      "src": "Q174193",
+      "dst": "Q70802",
+      "treaty_id": "Q464399",
+      "from": "1904-04-08",
+      "from_precision": "day",
+      "to": null,
+      "source": "https://en.wikipedia.org/wiki/Entente_Cordiale",
+      "certainty": "high"
+    },
+    {
+      "type": "ALLIED_WITH",
+      "src": "Q174193",
+      "dst": "Q34266",
+      "treaty_id": "Q2996241",
+      "from": "1907-08-31",
+      "from_precision": "day",
+      "to": null,
+      "source": "https://en.wikipedia.org/wiki/Anglo-Russian_Convention",
+      "certainty": "high"
+    },
+    {
+      "type": "SIGNED",
+      "src": "Q43287",
+      "dst": "Q232388",
+      "date": "1879-10-07",
+      "date_precision": "day",
+      "source": "https://en.wikipedia.org/wiki/Dual_Alliance_(1879)",
+      "certainty": "high"
+    },
+    {
+      "type": "SIGNED",
+      "src": "Q28513",
+      "dst": "Q232388",
+      "date": "1879-10-07",
+      "date_precision": "day",
+      "source": "https://en.wikipedia.org/wiki/Dual_Alliance_(1879)",
+      "certainty": "high"
+    },
+    {
+      "type": "SIGNED",
+      "src": "Q43287",
+      "dst": "Q153867",
+      "date": "1882-05-20",
+      "date_precision": "day",
+      "source": "https://en.wikipedia.org/wiki/Triple_Alliance_(1882)",
+      "certainty": "high"
+    },
+    {
+      "type": "SIGNED",
+      "src": "Q28513",
+      "dst": "Q153867",
+      "date": "1882-05-20",
+      "date_precision": "day",
+      "source": "https://en.wikipedia.org/wiki/Triple_Alliance_(1882)",
+      "certainty": "high"
+    },
+    {
+      "type": "SIGNED",
+      "src": "Q172579",
+      "dst": "Q153867",
+      "date": "1882-05-20",
+      "date_precision": "day",
+      "source": "https://en.wikipedia.org/wiki/Triple_Alliance_(1882)",
+      "certainty": "high"
+    },
+    {
+      "type": "SIGNED",
+      "src": "Q174193",
+      "dst": "Q464399",
+      "date": "1904-04-08",
+      "date_precision": "day",
+      "source": "https://en.wikipedia.org/wiki/Entente_Cordiale",
+      "certainty": "high"
+    },
+    {
+      "type": "SIGNED",
+      "src": "Q174193",
+      "dst": "Q2996241",
+      "date": "1907-08-31",
+      "date_precision": "day",
+      "source": "https://en.wikipedia.org/wiki/Anglo-Russian_Convention",
+      "certainty": "high"
+    },
+    {
+      "type": "SIGNED",
+      "src": "Q34266",
+      "dst": "Q2996241",
+      "date": "1907-08-31",
+      "date_precision": "day",
+      "source": "https://en.wikipedia.org/wiki/Anglo-Russian_Convention",
+      "certainty": "high"
+    },
+    {
+      "type": "SIGNED",
+      "src": "Q150652",
+      "dst": "Q567712",
+      "date": "1873-10-11",
+      "date_precision": "day",
+      "source": "https://www.wikidata.org/wiki/Q567712",
+      "certainty": "high"
+    },
+    {
+      "type": "SIGNED",
+      "src": "Q51056",
+      "dst": "Q567712",
+      "date": "1873-10-11",
+      "date_precision": "day",
+      "source": "https://www.wikidata.org/wiki/Q567712",
+      "certainty": "high"
+    },
+    {
+      "type": "SIGNED",
+      "src": "Q83171",
+      "dst": "Q567712",
+      "date": "1873-10-11",
+      "date_precision": "day",
+      "source": "https://www.wikidata.org/wiki/Q567712",
+      "certainty": "high"
+    }
+  ]
+}

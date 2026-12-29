@@ -1,0 +1,148 @@
+{
+ "sources": [
+  {
+   "id": "src:babad-giyanti",
+   "citation": "Babad Giyanti, dikaitkan dengan R.Ng. Yasadipura I, 21 jilid, Balai Pustaka, 1937-1939.",
+   "edition": "Alih aksara sastra.org, jilid 1-21; alamat menunjuk jilid 1. Nomor halaman mengikuti penanda halaman cetak di alih aksara itu; konversi tanggal di catatan kaki berasal dari redaksi Balai Pustaka dan sastra.org.",
+   "url": "https://www.sastra.org/kisah-cerita-dan-kronikal/babad-giyanti/1061-babad-giyanti-balai-pustaka-1937-39-985-jilid-01",
+   "kind": "primary",
+   "perspective": "Babad Jawa dari paruh kedua abad ke-18; condong kepada Mangkubumi, dan penulisnya tidak pasti.",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "src:babad-tanah-jawi-winter",
+   "citation": "Willem Remmelink (ed. dan terj.), Babad Tanah Jawi, The Chronicle of Java: The Revised Prose Version of C.F. Winter Sr. (KITLV Or 8), Leiden University Press, 2022 (akses terbuka).",
+   "edition": "Dibaca dari teks hasil OCR; naskahnya berhenti mendadak pada paruh kedua 1742.",
+   "url": "https://library.oapen.org/handle/20.500.12657/52935",
+   "kind": "primary",
+   "perspective": "Babad keraton dalam prosa abad ke-19; bercerita dari sekitar Pakubuwono II dan jarang memberi tanggal.",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "src:carey-prophecy",
+   "citation": "Peter Carey, The Power of Prophecy: Prince Dipanagara and the End of an Old Order in Java, 1785-1855, KITLV Press, edisi kedua, 2008 (akses terbuka).",
+   "edition": null,
+   "url": "https://library.oapen.org/bitstream/id/7533103e-9bd0-4f8e-b8eb-de2e2756938f/403791.pdf",
+   "kind": "academic",
+   "perspective": "Berpusat pada Yogyakarta dan Dipanagara; masa 1746-1757 hanya latar belakang.",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "src:corpus-diplomaticum-5",
+   "citation": "F.W. Stapel (ed.), Corpus Diplomaticum Neerlando-Indicum, jilid V (1726-1752), Bijdragen tot de Taal-, Land- en Volkenkunde 96, 1938.",
+   "edition": "Teks hasil OCR dari pindaian; ejaan dan angka perlu dicocokkan dengan gambar halaman sebelum dikutip.",
+   "url": "https://archive.org/details/corpusdipolmatic05heer",
+   "kind": "primary",
+   "perspective": "Teks perjanjian versi VOC dalam bahasa Belanda, dengan pengantar dan catatan editor.",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "src:corpus-diplomaticum-6",
+   "citation": "F.W. Stapel (ed.), Corpus Diplomaticum Neerlando-Indicum, jilid VI (1753-1799), Martinus Nijhoff, 1955.",
+   "edition": "Dibaca dari ketikan ulang, bukan pindaian; nomor halaman diambil dari daftar isi dan perlu dicocokkan dengan edisi cetak.",
+   "url": null,
+   "kind": "primary",
+   "perspective": "Teks perjanjian versi VOC dalam bahasa Belanda, dengan pengantar dan catatan editor.",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "src:de-jonge-10",
+   "citation": "J.K.J. de Jonge (ed.), De opkomst van het Nederlandsch gezag in Oost-Indie, jilid X, Martinus Nijhoff, 1878.",
+   "edition": "Teks hasil OCR dari pindaian. Halaman angka Romawi adalah pengantar editor (kajian 1878), halaman angka Arab adalah dokumen.",
+   "url": "https://archive.org/details/deopkomstvanhet00meingoog",
+   "kind": "primary",
+   "perspective": "Surat dan laporan dari arsip VOC, termasuk terjemahan surat Mas Said; pengantar editornya memihak Kompeni.",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "src:de-jonge-9",
+   "citation": "J.K.J. de Jonge (ed.), De opkomst van het Nederlandsch gezag in Oost-Indië, jilid IX, Martinus Nijhoff dan Frederik Muller, 1877.",
+   "edition": "Teks hasil OCR dari pindaian. Halaman angka Romawi adalah pengantar editor, halaman angka Arab adalah dokumen.",
+   "url": "https://cortsfoundation.org/pdf/OPK9.pdf",
+   "kind": "primary",
+   "perspective": "Surat pemerintah VOC di Batavia kepada direksi, dengan pengantar editor yang memihak VOC.",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "src:gijsberti-zwerftocht",
+   "citation": "A.K.A. Gijsberti Hodenpijl, 'De zwerftocht van Sultan Pakoeboewana II, na diens vlucht uit den kraton te Kartasoera, op 30 Juni 1742', Bijdragen tot de Taal-, Land- en Volkenkunde 74, 1918, hlm. 562-614.",
+   "edition": "PDF akses terbuka dari penerbit; teks OCR-nya memuat salah baca kecil.",
+   "url": "https://doi.org/10.1163/22134379-90001664",
+   "kind": "academic",
+   "perspective": "Bersandar pada surat para komisaris VOC dan catatan harian Von Hohendorff; memakai sudut pandang VOC.",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "src:kumar-lady-soldier-1",
+   "citation": "Ann Kumar, \"Javanese Court Society and Politics in the Late Eighteenth Century: The Record of a Lady Soldier. Part I\", Indonesia 29, 1980, hlm. 1-46.",
+   "edition": null,
+   "url": "https://ecommons.cornell.edu/entities/publication/fa3acd57-76b2-4a6b-838f-b95069fb9166",
+   "kind": "academic",
+   "perspective": "Memakai buku harian seorang prajurit estri Mangkunegaran (1781-1791) dan arsip VOC; bagian perang 1746-1757 banyak bersandar pada Louw (1889).",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "src:resink-verbond",
+   "citation": "G.J. Resink, \"Het verbond tussen Sultan Mangkubumi en de V.O.C.\", Bijdragen tot de Taal-, Land- en Volkenkunde 135(2/3), 1979, hlm. 357-359.",
+   "edition": null,
+   "url": "https://doi.org/10.1163/22134379-90002563",
+   "kind": "academic",
+   "perspective": "Tafsir hukum antarbangsa atas Perjanjian Giyanti; menanggapi Ricklefs (1974).",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "src:ricklefs-crisis",
+   "citation": "M.C. Ricklefs, 'The crisis of 1740-1 in Java: the Javanese, Chinese, Madurese and Dutch, and the fall of the court of Kartasura', Bijdragen tot de Taal-, Land- en Volkenkunde 139 (2/3), 1983, hlm. 268-290.",
+   "edition": "PDF akses terbuka dari penerbit; teks OCR-nya memuat salah baca kecil.",
+   "url": "https://doi.org/10.1163/22134379-90003445",
+   "kind": "academic",
+   "perspective": "Membandingkan babad keraton Surakarta dengan arsip VOC; menilai Pakubuwono II sangat rendah.",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "src:ricklefs-giyanti",
+   "citation": "M.C. Ricklefs, \"Babad Giyanti: Sumber Sejarah dan Karya Agung Sastra Jawa\", Jumantara 5(2), 2014, hlm. 11-25.",
+   "edition": null,
+   "url": "https://ejournal.perpusnas.go.id/jm/article/view/005002201402",
+   "kind": "academic",
+   "perspective": "Membandingkan babad dengan arsip VOC; penulis menyatakan belum membaca seluruh 21 jilid.",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "src:ricklefs-islamisation",
+   "citation": "M.C. Ricklefs, Islamisation and Its Opponents in Java: A Political, Social, Cultural and Religious History, c. 1930 to the Present, NUS Press, 2012 (akses terbuka).",
+   "edition": null,
+   "url": "https://openresearchlibrary.org/ext/api/media/954e8fb6-ced5-4ee2-b54a-ea1189c7f798/assets/external_content.pdf",
+   "kind": "academic",
+   "perspective": "Hanya ringkasan singkat untuk abad ke-18.",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "src:ricklefs-samber-nyawa",
+   "citation": "M.C. Ricklefs, \"The Origin of Prince Mangkunagara I's Appellation as the Catcher of Souls\", Bijdragen tot de Taal-, Land- en Volkenkunde 171(4), 2015, hlm. 543-548 (akses terbuka).",
+   "edition": null,
+   "url": "https://doi.org/10.1163/22134379-17104003",
+   "kind": "academic",
+   "perspective": "Memakai Serat Babad Pakunegaran, karya Mangkunegara I sendiri.",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "src:sutarwinarmo-kingdom",
+   "citation": "Sutarwinarmo, Agustinus Supriyono, dan Dhanang Respati Puguh, \"Confirming the Existence of the Kingdom: The Efforts of Territorial Consolidation and Formation of Cultural Identity During the Reign of Hamengku Buwana I, 1755-1792\", Indonesian Historical Studies 1(2), 2017, hlm. 103-116.",
+   "edition": null,
+   "url": "https://ejournal2.undip.ac.id/index.php/ihis/article/view/1928",
+   "kind": "academic",
+   "perspective": "Memakai arsip VOC di ANRI dan naskah Jawa dari Yogyakarta.",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "src:wasino-mangkunegaran",
+   "citation": "Wasino, \"Modernisasi Budaya Politik Mangkunegaran\", Sejarah dan Budaya 9(2), 2015, hlm. 257-263.",
+   "edition": null,
+   "url": "https://journal2.um.ac.id/index.php/sejarah-dan-budaya/article/view/1547",
+   "kind": "academic",
+   "perspective": "Kajian budaya politik abad ke-19 dan ke-20; keliru menyebut Pakubuwono II sebagai pihak pada 1757, jadi tidak dipakai sebagai penopang tunggal.",
+   "accessed": "2026-12-28"
+  }
+ ]
+}

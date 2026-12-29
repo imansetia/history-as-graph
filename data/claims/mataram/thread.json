@@ -1,0 +1,1327 @@
+{
+ "id": "thr:mataram",
+ "title": "Mataram, 1740–1830",
+ "from": 1740,
+ "to": 1830,
+ "status": "published",
+ "branches": [
+  {
+   "id": "br:mataram",
+   "polity": "pol:mataram-islam"
+  },
+  {
+   "id": "br:surakarta",
+   "polity": "pol:surakarta"
+  },
+  {
+   "id": "br:yogyakarta",
+   "polity": "pol:yogyakarta"
+  },
+  {
+   "id": "br:mangkunegaran",
+   "polity": "pol:mangkunegaran"
+  },
+  {
+   "id": "br:pakualaman",
+   "polity": "pol:pakualaman"
+  }
+ ],
+ "steps": [
+  {
+   "id": "st:mataram-010",
+   "title": "Pembantaian di Batavia",
+   "branches": [
+    "br:mataram"
+   ],
+   "anchor": "clm:mataram-0295",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Pada 9 Oktober 1740 dan hari-hari berikutnya, orang Tionghoa di Batavia dibantai.",
+     "claims": [
+      "clm:mataram-0295"
+     ]
+    },
+    {
+     "text": "Yang selamat bergerak ke timur, membawa kabar itu, dan menghimpun pasukan untuk membalas. Perang pun menjalar di Jawa.",
+     "claims": [
+      "clm:mataram-0296",
+      "clm:mataram-0335"
+     ]
+    },
+    {
+     "text": "Satu babad menyebutnya prang pacinan; dalam kajian berbahasa Inggris namanya Chinese War.",
+     "claims": [
+      "clm:mataram-0312",
+      "clm:mataram-0311"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-020",
+   "title": "Raja memihak laskar Tionghoa",
+   "branches": [
+    "br:mataram"
+   ],
+   "anchor": "clm:mataram-0297",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Raja Mataram, Pakubuwono II, mula-mula diam-diam memihak laskar Tionghoa.",
+     "claims": [
+      "clm:mataram-0051",
+      "clm:mataram-0317"
+     ]
+    },
+    {
+     "text": "Pada 9 Juli 1741 Pangeran Tepasana dibunuh di keraton.",
+     "claims": [
+      "clm:mataram-0346"
+     ]
+    },
+    {
+     "text": "Sebelas hari kemudian pasukan raja menyerang garnisun VOC di Kartasura.",
+     "claims": [
+      "clm:mataram-0297",
+      "clm:mataram-0336"
+     ]
+    },
+    {
+     "text": "Serangan itu mendorong VOC menerima bantuan Cakraningrat IV dari Madura Barat.",
+     "claims": [
+      "clm:mataram-0319",
+      "clm:mataram-0337"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-030",
+   "title": "Kalah di Semarang, raja berbalik",
+   "branches": [
+    "br:mataram"
+   ],
+   "anchor": "clm:mataram-0299",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Semarang sudah dikepung sejak pertengahan 1741, tetapi VOC mematahkan kepungan itu pada November.",
+     "claims": [
+      "clm:mataram-0298"
+     ]
+    },
+    {
+     "text": "Kekalahan itu membuat raja mengubah sikap dan meminta ampun kepada VOC.",
+     "claims": [
+      "clm:mataram-0299",
+      "clm:mataram-0338"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-040",
+   "title": "Sunan Kuning diangkat",
+   "branches": [
+    "br:mataram"
+   ],
+   "anchor": "clm:mataram-0313",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Perubahan sikap raja membuat pemberontak mengangkat raja lain pada awal 1742: Raden Mas Garendi, putra Tepasana.",
+     "claims": [
+      "clm:mataram-0313",
+      "clm:mataram-0307",
+      "clm:mataram-0339"
+     ]
+    },
+    {
+     "text": "Ia dikenal sebagai Sunan Kuning.",
+     "claims": [
+      "clm:mataram-0309"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-050",
+   "title": "Kartasura jatuh",
+   "branches": [
+    "br:mataram"
+   ],
+   "anchor": "clm:mataram-0300",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Pada 30 Juni 1742 keraton Kartasura direbut, dan Pakubuwono II mengungsi ke Ponorogo.",
+     "claims": [
+      "clm:mataram-0300",
+      "clm:mataram-0322",
+      "clm:mataram-0301"
+     ]
+    },
+    {
+     "text": "Garendi masuk keesokan harinya.",
+     "claims": [
+      "clm:mataram-0321"
+     ]
+    },
+    {
+     "text": "Pemberontak menduduki keraton sampai pasukan Madura datang menjelang akhir tahun.",
+     "claims": [
+      "clm:mataram-0345"
+     ]
+    },
+    {
+     "text": "Dari pengungsian, raja menawarkan pesisir kepada VOC agar takhtanya dipulihkan.",
+     "claims": [
+      "clm:mataram-0330",
+      "clm:mataram-0340"
+     ]
+    },
+    {
+     "text": "Satu babad juga bercerita bahwa putranya dinobatkan di Ponorogo. Cerita ini belum ditemukan di sumber lain.",
+     "claims": [
+      "clm:mataram-0314"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-060",
+   "title": "Raja kembali",
+   "branches": [
+    "br:mataram"
+   ],
+   "anchor": "clm:mataram-0302",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Menjelang akhir 1742 pasukan Cakraningrat IV merebut Kartasura dari pemberontak.",
+     "claims": [
+      "clm:mataram-0302",
+      "clm:mataram-0323"
+     ]
+    },
+    {
+     "text": "Pakubuwono II kembali ke keratonnya pada 21 Desember 1742.",
+     "claims": [
+      "clm:mataram-0303"
+     ]
+    },
+    {
+     "text": "Garendi baru menyerah kepada VOC pada awal Oktober 1743.",
+     "claims": [
+      "clm:mataram-0344"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-070",
+   "title": "Harga pemulihan takhta",
+   "branches": [
+    "br:mataram"
+   ],
+   "anchor": "clm:mataram-0304",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Pada November 1743 VOC dan Pakubuwono II membuat perjanjian baru. VOC mengakuinya kembali sebagai raja.",
+     "claims": [
+      "clm:mataram-0304",
+      "clm:mataram-0315"
+     ]
+    },
+    {
+     "text": "Dalam perjanjian itu raja menyerahkan Madura, ujung timur Jawa, Surabaya, Rembang, dan Jepara.",
+     "claims": [
+      "clm:mataram-0331",
+      "clm:mataram-0332"
+     ]
+    },
+    {
+     "text": "Kecuali Madura, penyerahan itu ditulis sebagai balasan atas pemulihannya di takhta.",
+     "claims": [
+      "clm:mataram-0332",
+      "clm:mataram-0341"
+     ]
+    },
+    {
+     "text": "VOC juga berhak atas jalur di sepanjang pantai dan sungai, tetapi raja masih boleh memakainya selama VOC belum memerlukan.",
+     "claims": [
+      "clm:mataram-0333"
+     ]
+    },
+    {
+     "text": "Pengangkatan patih dan bupati harus disetujui VOC.",
+     "claims": [
+      "clm:mataram-0334"
+     ]
+    },
+    {
+     "text": "Cakraningrat IV tidak mendapat wilayah yang diharapkannya, lalu berperang dengan VOC sampai 1745.",
+     "claims": [
+      "clm:mataram-0342",
+      "clm:mataram-0306"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-080",
+   "title": "Keraton pindah ke Surakarta",
+   "branches": [
+    "br:mataram"
+   ],
+   "anchor": "clm:mataram-0079",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Keraton Kartasura rusak berat dan dianggap kehilangan kesaktiannya, sehingga raja ingin pindah.",
+     "claims": [
+      "clm:mataram-0343",
+      "clm:mataram-0347"
+     ]
+    },
+    {
+     "text": "VOC menyetujui rencana itu pada akhir 1744.",
+     "claims": [
+      "clm:mataram-0305"
+     ]
+    },
+    {
+     "text": "Menurut kajian yang memeriksa ulang penanggalan Jawanya, keraton pindah pada 9 Februari 1746. Sumber lain menyebut 1745.",
+     "claims": [
+      "clm:mataram-0077",
+      "clm:mataram-0079",
+      "clm:mataram-0076",
+      "clm:mataram-0078"
+     ]
+    }
+   ],
+   "alternatives": [
+    "clm:mataram-0076",
+    "clm:mataram-0078"
+   ]
+  },
+  {
+   "id": "st:mataram-090",
+   "title": "Pesisir lepas, Mangkubumi pergi",
+   "branches": [
+    "br:mataram"
+   ],
+   "anchor": "clm:mataram-0001",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Pada 18 Mei 1746 Pakubuwono II menyerahkan sisa pesisir dan hak atas cukai kepada VOC.",
+     "claims": [
+      "clm:mataram-0001",
+      "clm:mataram-0045",
+      "clm:mataram-0046"
+     ]
+    },
+    {
+     "text": "Pada hari-hari itu Van Imhoff, yang menandatangani perjanjian atas nama VOC, menegur Pangeran Mangkubumi di depan keraton, dan tanah Mangkubumi dipotong.",
+     "claims": [
+      "clm:mataram-0002",
+      "clm:mataram-0023"
+     ]
+    },
+    {
+     "text": "Mangkubumi menolak penyerahan pesisir dan merasa dipermalukan, lalu meninggalkan keraton.",
+     "claims": [
+      "clm:mataram-0126",
+      "clm:mataram-0127"
+     ]
+    },
+    {
+     "text": "Tanggal kepergiannya 19 Mei menurut Ricklefs; hitungan dari babad menghasilkan 21 Mei.",
+     "claims": [
+      "clm:mataram-0003",
+      "clm:mataram-0004"
+     ]
+    },
+    {
+     "text": "Naskah Belanda menyebutnya melepaskan diri dari ketaatan, sedangkan babad menyebutnya keluar dari negeri.",
+     "claims": [
+      "clm:mataram-0122",
+      "clm:mataram-0123"
+     ]
+    }
+   ],
+   "alternatives": [
+    "clm:mataram-0004"
+   ]
+  },
+  {
+   "id": "st:mataram-100",
+   "title": "Perang bersama Mas Said",
+   "branches": [
+    "br:mataram"
+   ],
+   "anchor": "clm:mataram-0005",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Mangkubumi mengumpulkan pasukan dan bersekutu dengan kemenakannya, Mas Said, melawan Surakarta dan VOC.",
+     "claims": [
+      "clm:mataram-0005",
+      "clm:mataram-0128",
+      "clm:mataram-0084",
+      "clm:mataram-0090",
+      "clm:mataram-0092",
+      "clm:mataram-0093"
+     ]
+    },
+    {
+     "text": "Mas Said menikahi putri Mangkubumi, kemungkinan pada Desember 1747. Versi lain menyebut 1748 atau Desember 1749.",
+     "claims": [
+      "clm:mataram-0131",
+      "clm:mataram-0132",
+      "clm:mataram-0133"
+     ]
+    },
+    {
+     "text": "Perang ini kemudian disebut Perang Suksesi Jawa III. Carey menyebut perang 1746–1755 sebagai Giyanti War.",
+     "claims": [
+      "clm:mataram-0124",
+      "clm:mataram-0125"
+     ]
+    }
+   ],
+   "alternatives": [
+    "clm:mataram-0132",
+    "clm:mataram-0133"
+   ]
+  },
+  {
+   "id": "st:mataram-110",
+   "title": "Akta di ranjang sakit",
+   "branches": [
+    "br:mataram"
+   ],
+   "anchor": "clm:mataram-0006",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Pada 11 Desember 1749 Pakubuwono II yang sakit berat menandatangani akta yang menyerahkan seluruh kerajaan kepada VOC.",
+     "claims": [
+      "clm:mataram-0006",
+      "clm:mataram-0026",
+      "clm:mataram-0047"
+     ]
+    },
+    {
+     "text": "Menurut tafsir Ricklefs, raja hanya bermaksud menitipkannya untuk sementara.",
+     "claims": [
+      "clm:mataram-0048"
+     ]
+    },
+    {
+     "text": "Putranya, Pakubuwono III, naik takhta pada 15 Desember dengan pengakuan VOC. Ayahnya, Pakubuwono II, wafat lima hari kemudian.",
+     "claims": [
+      "clm:mataram-0052",
+      "clm:mataram-0063",
+      "clm:mataram-0089",
+      "clm:mataram-0110"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-120",
+   "title": "Mangkubumi memakai gelar raja",
+   "branches": [
+    "br:mataram"
+   ],
+   "anchor": "clm:mataram-0057",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Mangkubumi juga memakai gelar Susuhunan: pada 12 Desember 1749, atau sehari sebelumnya menurut De Jonge.",
+     "claims": [
+      "clm:mataram-0057",
+      "clm:mataram-0056"
+     ]
+    },
+    {
+     "text": "Mas Said mengakuinya, sedangkan VOC menolak.",
+     "claims": [
+      "clm:mataram-0064",
+      "clm:mataram-0062"
+     ]
+    },
+    {
+     "text": "Sebaliknya, Mangkubumi menolak Pakubuwono III.",
+     "claims": [
+      "clm:mataram-0065"
+     ]
+    }
+   ],
+   "alternatives": [
+    "clm:mataram-0056"
+   ]
+  },
+  {
+   "id": "st:mataram-130",
+   "title": "Surakarta diserang",
+   "branches": [
+    "br:mataram"
+   ],
+   "anchor": "clm:mataram-0009",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Mas Said menyerang Surakarta pada akhir Juli 1750: tanggal 28 menurut kajian Kumar, tanggal 22 menurut babad.",
+     "claims": [
+      "clm:mataram-0009",
+      "clm:mataram-0008"
+     ]
+    },
+    {
+     "text": "Dalam pertempuran di Jenar pada 12 Desember 1751, seorang mayor VOC tewas.",
+     "claims": [
+      "clm:mataram-0010"
+     ]
+    }
+   ],
+   "alternatives": [
+    "clm:mataram-0008"
+   ]
+  },
+  {
+   "id": "st:mataram-140",
+   "title": "Dua sekutu menjadi lawan",
+   "branches": [
+    "br:mataram"
+   ],
+   "anchor": "clm:mataram-0085",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "VOC mendekati Mas Said sejak 1752. Pendekatan itu menumbuhkan curiga antara mertua dan menantu.",
+     "claims": [
+      "clm:mataram-0011",
+      "clm:mataram-0129"
+     ]
+    },
+    {
+     "text": "Antara akhir 1752 dan pertengahan 1753 Mangkubumi dan Mas Said berbalik saling melawan.",
+     "claims": [
+      "clm:mataram-0085"
+     ]
+    },
+    {
+     "text": "Mas Said lalu mengklaim takhta untuk dirinya sendiri, dan VOC menolaknya.",
+     "claims": [
+      "clm:mataram-0059",
+      "clm:mataram-0066"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-150",
+   "title": "VOC berunding dengan Mangkubumi",
+   "branches": [
+    "br:mataram"
+   ],
+   "anchor": "clm:mataram-0012",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Terdesak oleh Mas Said, Mangkubumi memilih berdamai dengan VOC.",
+     "claims": [
+      "clm:mataram-0130"
+     ]
+    },
+    {
+     "text": "Ia bertemu Hartingh, wakil VOC, di Padagangan pada 22 September 1754.",
+     "claims": [
+      "clm:mataram-0012",
+      "clm:mataram-0033"
+     ]
+    },
+    {
+     "text": "Pada awal November Pakubuwono III mengirim surat persetujuan.",
+     "claims": [
+      "clm:mataram-0013",
+      "clm:mataram-0029"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-160",
+   "title": "Perjanjian Giyanti",
+   "branches": [
+    "br:mataram",
+    "br:surakarta",
+    "br:yogyakarta"
+   ],
+   "anchor": "clm:mataram-0014",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Pada 13 Februari 1755 VOC dan Mangkubumi membuat perjanjian di Giyanti.",
+     "claims": [
+      "clm:mataram-0014",
+      "clm:mataram-0030",
+      "clm:mataram-0031"
+     ]
+    },
+    {
+     "text": "Mangkubumi menerima separuh tanah pedalaman sebagai pinjaman dari VOC yang bisa diwariskan.",
+     "claims": [
+      "clm:mataram-0049"
+     ]
+    },
+    {
+     "text": "Ia memerintah Yogyakarta sebagai Sultan Hamengkubuwono I. Pakubuwono III tetap memerintah di Surakarta.",
+     "claims": [
+      "clm:mataram-0054",
+      "clm:mataram-0115",
+      "clm:mataram-0069",
+      "clm:mataram-0053",
+      "clm:mataram-0070"
+     ]
+    },
+    {
+     "text": "Benang ini memulai Surakarta pada 1755. Satu kajian memandangnya sebagai kelanjutan Mataram, dan pandangan itu disebut juga di sini.",
+     "claims": [
+      "clm:mataram-0070",
+      "clm:mataram-0072"
+     ]
+    }
+   ],
+   "alternatives": [
+    "clm:mataram-0072"
+   ]
+  },
+  {
+   "id": "st:mataram-170",
+   "title": "Dua raja saling mengakui",
+   "branches": [
+    "br:surakarta",
+    "br:yogyakarta"
+   ],
+   "anchor": "clm:mataram-0016",
+   "after": null,
+   "order": 1,
+   "text": [
+    {
+     "text": "Sesudah Giyanti, Pakubuwono III dan Mangkubumi bertemu di Jatisari dan bertukar surat bertanda tangan.",
+     "claims": [
+      "clm:mataram-0016",
+      "clm:mataram-0017",
+      "clm:mataram-0036",
+      "clm:mataram-0037"
+     ]
+    },
+    {
+     "text": "Keduanya saling mengakui sebagai raja.",
+     "claims": [
+      "clm:mataram-0068",
+      "clm:mataram-0142"
+     ]
+    },
+    {
+     "text": "Keraton Yogyakarta ditempati pada 6 November 1755 dan diresmikan pada 1756.",
+     "claims": [
+      "clm:mataram-0081",
+      "clm:mataram-0140"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-180",
+   "title": "Kesepakatan Salatiga",
+   "branches": [
+    "br:surakarta",
+    "br:yogyakarta",
+    "br:mangkunegaran"
+   ],
+   "anchor": "clm:mataram-0020",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Mas Said menghadap Pakubuwono III pada 24 Februari 1757.",
+     "claims": [
+      "clm:mataram-0018"
+     ]
+    },
+    {
+     "text": "Pada 17 Maret 1757 kesepakatan di Salatiga memberinya 4.000 cacah, yaitu satuan tanah yang digarap satu keluarga petani.",
+     "claims": [
+      "clm:mataram-0020",
+      "clm:mataram-0038",
+      "clm:mataram-0039",
+      "clm:mataram-0050"
+     ]
+    },
+    {
+     "text": "Lahirlah Mangkunegaran, yang dipimpin Mas Said sebagai Mangkunegara I dan secara resmi berada di bawah Sunan, raja Surakarta.",
+     "claims": [
+      "clm:mataram-0071",
+      "clm:mataram-0055",
+      "clm:mataram-0075"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-190",
+   "title": "Desa yang dibagi-bagi",
+   "branches": [
+    "br:surakarta",
+    "br:yogyakarta"
+   ],
+   "anchor": "clm:mataram-0196",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Giyanti membagi tanah inti berselang-seling, sampai ke tingkat desa. Surakarta dan Yogyakarta menyepakati daftarnya di Klepu pada 26 September 1757.",
+     "claims": [
+      "clm:mataram-0216",
+      "clm:mataram-0196"
+     ]
+    },
+    {
+     "text": "Perang perbatasan pada 1763 mengaburkan batas, sehingga desa sengketa diatur ulang pada 1768.",
+     "claims": [
+      "clm:mataram-0198",
+      "clm:mataram-0218",
+      "clm:mataram-0199"
+     ]
+    },
+    {
+     "text": "Daftar baru dibuat pada 1773 dan disahkan pada 1774.",
+     "claims": [
+      "clm:mataram-0200",
+      "clm:mataram-0201"
+     ]
+    },
+    {
+     "text": "Menurut Rouffaer, pembagian ini menambah pejabat, sengketa, dan beban pajak di desa.",
+     "claims": [
+      "clm:mataram-0217",
+      "clm:mataram-0213"
+     ]
+    },
+    {
+     "text": "Tanah yang terpencar-pencar masih dilaporkan pada April 1830.",
+     "claims": [
+      "clm:mataram-0212"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-200",
+   "title": "Generasi kedua",
+   "branches": [
+    "br:surakarta",
+    "br:yogyakarta",
+    "br:mangkunegaran"
+   ],
+   "anchor": "clm:mataram-0150",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Pakubuwono IV naik takhta di Surakarta pada 1788.",
+     "claims": [
+      "clm:mataram-0150"
+     ]
+    },
+    {
+     "text": "Hamengkubuwono I wafat pada 24 Maret 1792 dan digantikan putranya, Hamengkubuwono II.",
+     "claims": [
+      "clm:mataram-0179",
+      "clm:mataram-0143",
+      "clm:mataram-0096"
+     ]
+    },
+    {
+     "text": "Mangkunegara II memimpin Mangkunegaran sejak 25 Januari 1796.",
+     "claims": [
+      "clm:mataram-0154"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-210",
+   "title": "VOC berakhir",
+   "branches": [
+    "br:surakarta",
+    "br:yogyakarta"
+   ],
+   "anchor": "clm:mataram-0220",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Pada 1 Januari 1800 VOC bangkrut dan asetnya diambil alih negara Belanda.",
+     "claims": [
+      "clm:mataram-0220"
+     ]
+    },
+    {
+     "text": "Hubungan Yogyakarta dengan VOC, yang di atas kertas berupa pinjaman tanah, dicatat berakhir paling lambat pada hari itu. Bentuk hubungan sesudahnya belum bisa dipastikan.",
+     "claims": [
+      "clm:mataram-0074"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-220",
+   "title": "Ukuran tanah diperkecil",
+   "branches": [
+    "br:yogyakarta"
+   ],
+   "anchor": "clm:mataram-0214",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Pada 1802 Hamengkubuwono II memperkecil ukuran tanah, tetapi pajaknya tetap. Kebijakan ini disebut pancas.",
+     "claims": [
+      "clm:mataram-0214"
+     ]
+    },
+    {
+     "text": "Para pemegang tanah meneruskan beban itu kepada petani.",
+     "claims": [
+      "clm:mataram-0215",
+      "clm:mataram-0219"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-230",
+   "title": "Tekanan Daendels",
+   "branches": [
+    "br:surakarta",
+    "br:yogyakarta",
+    "br:mangkunegaran"
+   ],
+   "anchor": "clm:mataram-0162",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Daendels menjadi gubernur jenderal pada Januari 1808. Ia mengangkat Mangkunegara II sebagai kolonel legiun.",
+     "claims": [
+      "clm:mataram-0162",
+      "clm:mataram-0160"
+     ]
+    },
+    {
+     "text": "Pada 31 Desember 1810 Hamengkubuwono II menyerahkan pemerintahan kepada putra mahkota sebagai wali.",
+     "claims": [
+      "clm:mataram-0143",
+      "clm:mataram-0157"
+     ]
+    },
+    {
+     "text": "Perjanjian Januari 1811 menuntut wilayah dari kedua keraton.",
+     "claims": [
+      "clm:mataram-0221",
+      "clm:mataram-0224",
+      "clm:mataram-0227",
+      "clm:mataram-0228"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-240",
+   "title": "Inggris mengambil alih Jawa",
+   "branches": [
+    "br:surakarta",
+    "br:yogyakarta"
+   ],
+   "anchor": "clm:mataram-0229",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Pemerintah Belanda di Jawa menyerah kepada Inggris pada 18 September 1811.",
+     "claims": [
+      "clm:mataram-0229"
+     ]
+    },
+    {
+     "text": "Hamengkubuwono II merebut kembali kekuasaannya antara akhir September dan awal November.",
+     "claims": [
+      "clm:mataram-0144"
+     ]
+    },
+    {
+     "text": "Letnan Gubernur Raffles mengakuinya dalam perjanjian 28 Desember 1811 dan mengembalikan sebagian besar tanah yang diserahkan pada Januari.",
+     "claims": [
+      "clm:mataram-0161",
+      "clm:mataram-0230",
+      "clm:mataram-0236",
+      "clm:mataram-0235"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-250",
+   "title": "Keraton Yogyakarta direbut",
+   "branches": [
+    "br:yogyakarta",
+    "br:mangkunegaran"
+   ],
+   "anchor": "clm:mataram-0240",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Pada 12 Juni 1812 Inggris membuat kontrak rahasia dengan putra mahkota.",
+     "claims": [
+      "clm:mataram-0237",
+      "clm:mataram-0238"
+     ]
+    },
+    {
+     "text": "Keraton jatuh pada 20 Juni. Legiun Mangkunegaran membantu pihak Inggris.",
+     "claims": [
+      "clm:mataram-0240",
+      "clm:mataram-0243"
+     ]
+    },
+    {
+     "text": "Putra mahkota menjadi Hamengkubuwono III sehari kemudian.",
+     "claims": [
+      "clm:mataram-0146",
+      "clm:mataram-0244"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-260",
+   "title": "Pakualaman dibentuk",
+   "branches": [
+    "br:yogyakarta",
+    "br:pakualaman"
+   ],
+   "anchor": "clm:mataram-0245",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Pada 22 Juni 1812 Raffles mengangkat Pangeran Natakusuma sebagai pangeran merdeka bergelar Pakualam.",
+     "claims": [
+      "clm:mataram-0245",
+      "clm:mataram-0246",
+      "clm:mataram-0155",
+      "clm:mataram-0189"
+     ]
+    },
+    {
+     "text": "Ia hanya tunduk kepada pemerintah Inggris.",
+     "claims": [
+      "clm:mataram-0249"
+     ]
+    },
+    {
+     "text": "Kontrak 17 Maret 1813 menempatkannya di bawah perlindungan Inggris dan memberinya 4.000 cacah dari tanah Sultan.",
+     "claims": [
+      "clm:mataram-0250",
+      "clm:mataram-0253",
+      "clm:mataram-0254"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-270",
+   "title": "Perjanjian 1 Agustus 1812",
+   "branches": [
+    "br:surakarta",
+    "br:yogyakarta"
+   ],
+   "anchor": "clm:mataram-0256",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Surakarta dan Yogyakarta masing-masing membuat perjanjian dengan Inggris pada 1 Agustus 1812.",
+     "claims": [
+      "clm:mataram-0256",
+      "clm:mataram-0259"
+     ]
+    },
+    {
+     "text": "Keduanya menyerahkan bagian mereka di Kedu dan Pacitan, serta beberapa daerah luar.",
+     "claims": [
+      "clm:mataram-0262",
+      "clm:mataram-0263"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-280",
+   "title": "Sultan yang masih anak-anak",
+   "branches": [
+    "br:yogyakarta",
+    "br:pakualaman"
+   ],
+   "anchor": "clm:mataram-0147",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Hamengkubuwono III wafat pada 3 November 1814.",
+     "claims": [
+      "clm:mataram-0181"
+     ]
+    },
+    {
+     "text": "Putranya, yang baru berumur sepuluh tahun, menjadi Hamengkubuwono IV.",
+     "claims": [
+      "clm:mataram-0147",
+      "clm:mataram-0164",
+      "clm:mataram-0174"
+     ]
+    },
+    {
+     "text": "Pakualam I menjadi walinya sampai Januari 1820.",
+     "claims": [
+      "clm:mataram-0158"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-290",
+   "title": "Belanda kembali",
+   "branches": [
+    "br:surakarta",
+    "br:pakualaman"
+   ],
+   "anchor": "clm:mataram-0264",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Inggris menyerahkan Jawa kepada Belanda pada 19 Agustus 1816.",
+     "claims": [
+      "clm:mataram-0264"
+     ]
+    },
+    {
+     "text": "Pada Februari 1820 Pakubuwono IV mencoba membatalkan perjanjian 1812.",
+     "claims": [
+      "clm:mataram-0265",
+      "clm:mataram-0266"
+     ]
+    },
+    {
+     "text": "Ia wafat pada 1 Oktober 1820 dan digantikan Pakubuwono V.",
+     "claims": [
+      "clm:mataram-0183",
+      "clm:mataram-0151"
+     ]
+    },
+    {
+     "text": "Belanda mengesahkan gelar Pangeran Adipati untuk Pakualam I pada 7 Maret 1822.",
+     "claims": [
+      "clm:mataram-0248"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-300",
+   "title": "Tahun-tahun sulit di desa",
+   "branches": [
+    "br:surakarta",
+    "br:yogyakarta"
+   ],
+   "anchor": "clm:mataram-0278",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Gerbang tol sudah lama membebani perdagangan desa.",
+     "claims": [
+      "clm:mataram-0277",
+      "clm:mataram-0285"
+     ]
+    },
+    {
+     "text": "Wabah kolera datang pada 1821.",
+     "claims": [
+      "clm:mataram-0278"
+     ]
+    },
+    {
+     "text": "Gunung Merapi meletus pada akhir Desember 1822.",
+     "claims": [
+      "clm:mataram-0279"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-310",
+   "title": "Wali, sewa tanah, dan rencana aneksasi",
+   "branches": [
+    "br:surakarta",
+    "br:yogyakarta"
+   ],
+   "anchor": "clm:mataram-0148",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Hamengkubuwono IV wafat pada 6 Desember 1822. Putranya yang belum berumur tiga tahun diangkat menjadi Hamengkubuwono V.",
+     "claims": [
+      "clm:mataram-0182",
+      "clm:mataram-0148",
+      "clm:mataram-0165",
+      "clm:mataram-0175"
+     ]
+    },
+    {
+     "text": "Dipanagara menjadi salah satu walinya.",
+     "claims": [
+      "clm:mataram-0159"
+     ]
+    },
+    {
+     "text": "Pada Mei 1823 pemerintah mencabut sewa tanah orang Eropa dan Tionghoa. Pada September pemerintah diam-diam memutuskan mengambil wilayah keraton.",
+     "claims": [
+      "clm:mataram-0280",
+      "clm:mataram-0281"
+     ]
+    },
+    {
+     "text": "Di Surakarta, Pakubuwono VI naik takhta pada bulan yang sama.",
+     "claims": [
+      "clm:mataram-0152"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-320",
+   "title": "Perang Jawa pecah",
+   "branches": [
+    "br:yogyakarta",
+    "br:pakualaman"
+   ],
+   "anchor": "clm:mataram-0282",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Pada 17 Juni 1825 patok jalan dipasang di tepi Tegalreja.",
+     "claims": [
+      "clm:mataram-0282"
+     ]
+    },
+    {
+     "text": "Pematokan tanpa pemberitahuan itu memicu bentrokan pengikut Dipanagara dengan pekerja jalan.",
+     "claims": [
+      "clm:mataram-0291"
+     ]
+    },
+    {
+     "text": "Perang pecah pada 20 atau 21 Juli 1825 dengan Dipanagara sebagai pemimpinnya.",
+     "claims": [
+      "clm:mataram-0273",
+      "clm:mataram-0274"
+     ]
+    },
+    {
+     "text": "Pasukan berkuda Pakualaman membantu pemerintah.",
+     "claims": [
+      "clm:mataram-0276"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-330",
+   "title": "Mengapa perang terjadi",
+   "branches": [
+    "br:surakarta",
+    "br:yogyakarta"
+   ],
+   "anchor": null,
+   "after": "st:mataram-320",
+   "order": 0,
+   "text": [
+    {
+     "text": "Sumber menyebut beberapa sebab yang bisa berlaku bersama.",
+     "claims": [],
+     "fact": false
+    },
+    {
+     "text": "Sebagian berakar lama: pajak yang tidak merata, aneksasi 1812, dan gerbang tol.",
+     "claims": [
+      "clm:mataram-0283",
+      "clm:mataram-0284",
+      "clm:mataram-0285"
+     ]
+    },
+    {
+     "text": "Sebagian datang menjelang perang: wabah dan harga beras, letusan yang dibaca sebagai pertanda, pencabutan sewa tanah, rencana aneksasi, dan pemerintahan di bawah wali.",
+     "claims": [
+      "clm:mataram-0286",
+      "clm:mataram-0287",
+      "clm:mataram-0288",
+      "clm:mataram-0289",
+      "clm:mataram-0290"
+     ]
+    },
+    {
+     "text": "Rouffaer menyalahkan cara pejabat Belanda memperlakukan Dipanagara.",
+     "claims": [
+      "clm:mataram-0292"
+     ]
+    },
+    {
+     "text": "Sebagian pejabat Belanda menyebut ambisi politik Dipanagara. Carey menolak penjelasan itu.",
+     "claims": [
+      "clm:mataram-0293"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-340",
+   "title": "Sultan tua dipulihkan",
+   "branches": [
+    "br:yogyakarta"
+   ],
+   "anchor": "clm:mataram-0268",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Di tengah perang, pada 17 Agustus 1826, Belanda memulihkan Hamengkubuwono II.",
+     "claims": [
+      "clm:mataram-0267",
+      "clm:mataram-0268"
+     ]
+    },
+    {
+     "text": "Ia mulai memerintah lagi pada 22 September dan wafat pada 3 Januari 1828.",
+     "claims": [
+      "clm:mataram-0145",
+      "clm:mataram-0180"
+     ]
+    },
+    {
+     "text": "Sesudah itu Hamengkubuwono V kembali bertakhta.",
+     "claims": [
+      "clm:mataram-0149"
+     ]
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "st:mataram-350",
+   "title": "Akhir perang",
+   "branches": [
+    "br:surakarta",
+    "br:yogyakarta",
+    "br:pakualaman"
+   ],
+   "anchor": "clm:mataram-0153",
+   "after": null,
+   "order": 0,
+   "text": [
+    {
+     "text": "Perang berakhir ketika Dipanagara ditangkap pada 28 Maret 1830.",
+     "claims": [
+      "clm:mataram-0273"
+     ]
+    },
+    {
+     "text": "Di Surakarta, Pakubuwono VI ditangkap pada 6 Juni, dan Pakubuwono VII menggantikannya pada 14 Juni.",
+     "claims": [
+      "clm:mataram-0152",
+      "clm:mataram-0153"
+     ]
+    },
+    {
+     "text": "Di Pakualaman, Pakualam II sudah menggantikan ayahnya sejak 1829.",
+     "claims": [
+      "clm:mataram-0156",
+      "clm:mataram-0172"
+     ]
+    },
+    {
+     "text": "Dipanagara wafat pada 8 Januari 1855.",
+     "claims": [
+      "clm:mataram-0188"
+     ]
+    }
+   ],
+   "alternatives": []
+  }
+ ]
+}

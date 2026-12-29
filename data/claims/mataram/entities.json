@@ -1,0 +1,887 @@
+{
+ "entities": [
+  {
+   "id": "per:pakubuwono-ii",
+   "kind": "person",
+   "label": "Pakubuwono II",
+   "external_ids": {
+    "wikidata": "Q1903767"
+   },
+   "note": null
+  },
+  {
+   "id": "per:pakubuwono-iii",
+   "kind": "person",
+   "label": "Pakubuwono III",
+   "external_ids": {
+    "wikidata": "Q2099707"
+   },
+   "note": null
+  },
+  {
+   "id": "per:mangkubumi",
+   "kind": "person",
+   "label": "Mangkubumi (Hamengkubuwono I)",
+   "external_ids": {
+    "wikidata": "Q1135417"
+   },
+   "note": null
+  },
+  {
+   "id": "per:mas-said",
+   "kind": "person",
+   "label": "Mas Said (Mangkunegara I)",
+   "external_ids": {
+    "wikidata": "Q669258"
+   },
+   "note": null
+  },
+  {
+   "id": "per:amangkurat-iv",
+   "kind": "person",
+   "label": "Amangkurat IV",
+   "external_ids": {
+    "wikidata": "Q748484"
+   },
+   "note": null
+  },
+  {
+   "id": "per:pangeran-arya-mangkunegara",
+   "kind": "person",
+   "label": "Pangeran Arya Mangkunegara, ayah Mas Said",
+   "external_ids": {
+    "wikidata": "Q108104533"
+   },
+   "note": null
+  },
+  {
+   "id": "per:hamengkubuwono-ii",
+   "kind": "person",
+   "label": "Hamengkubuwono II (Raden Mas Sundoro)",
+   "external_ids": {
+    "wikidata": "Q2509252"
+   },
+   "note": null
+  },
+  {
+   "id": "per:nicolaas-hartingh",
+   "kind": "person",
+   "label": "Nicolaas Hartingh",
+   "external_ids": {
+    "wikidata": "Q126894661"
+   },
+   "note": null
+  },
+  {
+   "id": "per:jacob-mossel",
+   "kind": "person",
+   "label": "Jacob Mossel",
+   "external_ids": {
+    "wikidata": "Q2292120"
+   },
+   "note": null
+  },
+  {
+   "id": "per:van-imhoff",
+   "kind": "person",
+   "label": "Gustaaf Willem van Imhoff",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:von-hohendorff",
+   "kind": "person",
+   "label": "Johan Andries von Hohendorff",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:pringgalaya",
+   "kind": "person",
+   "label": "Pringgalaya, patih Surakarta",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:danureja-i",
+   "kind": "person",
+   "label": "Danureja I (Yudanagara)",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:ratu-bendara",
+   "kind": "person",
+   "label": "Ratu Bendara, putri Mangkubumi",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:tejawati",
+   "kind": "person",
+   "label": "Mas Ayu Tejawati",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:ratu-ageng-tegalreja",
+   "kind": "person",
+   "label": "Ratu Ageng Tegalreja (Mas Rara Juwati)",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:ratu-kencana-pb-iii",
+   "kind": "person",
+   "label": "Ratu Kencana (Ratu Mas) di keraton Pakubuwono III",
+   "external_ids": {},
+   "note": "Hubungannya dengan raja belum terbukti; lihat gap:mataram-ratu-kencana."
+  },
+  {
+   "id": "plc:kartasura",
+   "kind": "place",
+   "label": "Kartasura",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "plc:surakarta",
+   "kind": "place",
+   "label": "Surakarta (Sala)",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "plc:yogyakarta",
+   "kind": "place",
+   "label": "Yogyakarta",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "plc:giyanti",
+   "kind": "place",
+   "label": "Giyanti",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "plc:jatisari",
+   "kind": "place",
+   "label": "Jatisari (Lebak, Jatossantun)",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "plc:salatiga",
+   "kind": "place",
+   "label": "Salatiga",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "plc:padagangan",
+   "kind": "place",
+   "label": "Padagangan",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "plc:jenar",
+   "kind": "place",
+   "label": "Jenar",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "trt:kontrak-1746",
+   "kind": "treaty",
+   "label": "Kontrak VOC dan Pakubuwono II, 18 Mei 1746",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "trt:akta-1749",
+   "kind": "treaty",
+   "label": "Akta penyerahan Mataram, 11 Desember 1749",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "trt:akta-pb-iii-1749",
+   "kind": "treaty",
+   "label": "Akta pengakuan Pakubuwono III, 14-15 Desember 1749",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "trt:surat-pb-iii-1754",
+   "kind": "treaty",
+   "label": "Surat persetujuan Pakubuwono III, 4 November 1754",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "trt:giyanti",
+   "kind": "treaty",
+   "label": "Perjanjian Giyanti",
+   "external_ids": {
+    "wikidata": "Q2978493"
+   },
+   "note": null
+  },
+  {
+   "id": "trt:surat-jatisari",
+   "kind": "treaty",
+   "label": "Pertukaran surat pembagian tanah di Jatisari",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "trt:salatiga",
+   "kind": "treaty",
+   "label": "Kesepakatan Salatiga",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:teguran-van-imhoff",
+   "kind": "event",
+   "label": "Teguran Van Imhoff dan pemotongan tanah Mangkubumi",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:kepergian-mangkubumi",
+   "kind": "event",
+   "label": "Mangkubumi meninggalkan keraton Surakarta",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:perang-1746-1757",
+   "kind": "event",
+   "label": "Perang 1746-1757 di Jawa",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:serangan-surakarta-1750",
+   "kind": "event",
+   "label": "Serangan Mas Said ke Surakarta, Juli 1750",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:pertempuran-jenar",
+   "kind": "event",
+   "label": "Pertempuran Jenar",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:perundingan-voc-mas-said",
+   "kind": "event",
+   "label": "Perundingan VOC dengan Mas Said",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:pertemuan-padagangan",
+   "kind": "event",
+   "label": "Pertemuan Hartingh dan Mangkubumi di Padagangan",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:pembacaan-giyanti",
+   "kind": "event",
+   "label": "Pembacaan perjanjian di Giyanti",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:pertemuan-jatisari",
+   "kind": "event",
+   "label": "Pertemuan Pakubuwono III dan Mangkubumi di Jatisari",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:penyerahan-mas-said",
+   "kind": "event",
+   "label": "Mas Said menghadap Pakubuwono III",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:pertemuan-salatiga",
+   "kind": "event",
+   "label": "Pertemuan Salatiga",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "act:voc",
+   "kind": "actor",
+   "label": "Vereenigde Oost-Indische Compagnie (VOC)",
+   "external_ids": {
+    "wikidata": "Q159766"
+   },
+   "note": null
+  },
+  {
+   "id": "per:raden-ajeng-inten",
+   "kind": "person",
+   "label": "Raden Ajeng Inten (Bruwok), putri Mangkubumi",
+   "external_ids": {},
+   "note": "Mempelai Mas Said menurut babad; penyamaan dengan Ratu Bendara belum terbukti."
+  },
+  {
+   "id": "per:raden-ajeng-wuku",
+   "kind": "person",
+   "label": "Raden Ajeng Wuku, istri Pakubuwono III",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:ratu-maduretna",
+   "kind": "person",
+   "label": "Ratu Maduretna, saudari Pakubuwono II",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:pernikahan-mas-said",
+   "kind": "event",
+   "label": "Pernikahan Mas Said dengan putri Mangkubumi",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:peresmian-keraton-yogyakarta",
+   "kind": "event",
+   "label": "Peresmian keraton Yogyakarta",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:hamengkubuwono-iii",
+   "kind": "person",
+   "label": "Hamengkubuwono III (Raja Putra Narendra)",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:hamengkubuwono-iv",
+   "kind": "person",
+   "label": "Hamengkubuwono IV",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:hamengkubuwono-v",
+   "kind": "person",
+   "label": "Hamengkubuwono V",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:pakubuwono-iv",
+   "kind": "person",
+   "label": "Pakubuwono IV",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:pakubuwono-v",
+   "kind": "person",
+   "label": "Pakubuwono V",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:pakubuwono-vi",
+   "kind": "person",
+   "label": "Pakubuwono VI (Raden Mas Saperdan)",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:pakubuwono-vii",
+   "kind": "person",
+   "label": "Pakubuwono VII (Pangeran Purbaya)",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:mangkunegara-ii",
+   "kind": "person",
+   "label": "Mangkunegara II (Pangeran Prangwedana)",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:pakualam-i",
+   "kind": "person",
+   "label": "Pakualam I (Natakusuma)",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:pakualam-ii",
+   "kind": "person",
+   "label": "Pakualam II (Natadiningrat, Suryaningrat)",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:dipanagara",
+   "kind": "person",
+   "label": "Dipanagara",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:raffles",
+   "kind": "person",
+   "label": "Thomas Stamford Raffles",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:daendels",
+   "kind": "person",
+   "label": "Herman Willem Daendels",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "act:pemerintah-belanda-1800-1811",
+   "kind": "actor",
+   "label": "Pemerintah Belanda di Jawa, 1800-1811",
+   "external_ids": {},
+   "note": "Penerus VOC sejak 1 Januari 1800 sampai kapitulasi 18 September 1811. Carey menyebut tahap akhirnya 'Franco-Dutch government'."
+  },
+  {
+   "id": "act:pemerintah-inggris-jawa",
+   "kind": "actor",
+   "label": "Pemerintahan Inggris di Jawa, 1811-1816",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "act:hindia-belanda",
+   "kind": "actor",
+   "label": "Pemerintah Hindia Belanda",
+   "external_ids": {},
+   "note": "Pemerintah Belanda yang kembali sejak 19 Agustus 1816."
+  },
+  {
+   "id": "trt:klepu",
+   "kind": "treaty",
+   "label": "Kesepakatan Klepu, 26 September 1757",
+   "external_ids": {},
+   "note": "Daftar desanya dikenal sebagai Kitab Klepu; Carey menanggalkan penyusunan kitabnya 1756-1757."
+  },
+  {
+   "id": "trt:kontrak-semarang-1768",
+   "kind": "treaty",
+   "label": "Kontrak Semarang tentang desa sengketa, 28 November 1768",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "trt:ebuk-anyar",
+   "kind": "treaty",
+   "label": "Akta Semarang dan daftar tanah baru (Serat Ebuk Anyar), 2 November 1773",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "trt:kontrak-1774",
+   "kind": "treaty",
+   "label": "Kontrak pengesahan daftar tanah, 26 April 1774",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "trt:angger-ageng",
+   "kind": "treaty",
+   "label": "Angger Ageng, hukum bersama Surakarta dan Yogyakarta",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "trt:angger-arubiru",
+   "kind": "treaty",
+   "label": "Angger Arubiru, hukum sengketa tanah bersama",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "trt:surakarta-1811",
+   "kind": "treaty",
+   "label": "Perjanjian Daendels dengan Surakarta, 6 Januari 1811",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "trt:yogyakarta-1811",
+   "kind": "treaty",
+   "label": "Perjanjian Daendels dengan Yogyakarta, 10 Januari 1811",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "trt:yogyakarta-1811-inggris",
+   "kind": "treaty",
+   "label": "Perjanjian Raffles dengan Hamengkubuwono II, 28 Desember 1811",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "trt:rahasia-1812",
+   "kind": "treaty",
+   "label": "Kontrak rahasia Inggris dengan Putra Mahkota Yogyakarta, 12 Juni 1812",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "trt:yogyakarta-1812",
+   "kind": "treaty",
+   "label": "Perjanjian Inggris dengan Yogyakarta, 1 Agustus 1812",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "trt:surakarta-1812",
+   "kind": "treaty",
+   "label": "Perjanjian Inggris dengan Surakarta, 1 Agustus 1812",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "trt:pakualam-1813",
+   "kind": "treaty",
+   "label": "Kontrak Inggris dengan Pakualam I, 17 Maret 1813",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "trt:yogyakarta-1826",
+   "kind": "treaty",
+   "label": "Kontrak pemulihan Hamengkubuwono II, 17 Agustus 1826",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:perang-batas-1763",
+   "kind": "event",
+   "label": "Perang perbatasan Mas Said dan Yogyakarta, 1763",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:tanah-tersebar",
+   "kind": "event",
+   "label": "Tanah dan desa di wilayah inti terpecah antara keraton dan para pemegang tanah jabatan",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:beban-pajak-desa",
+   "kind": "event",
+   "label": "Bertambahnya pejabat bergaji tanah dan beban pajak desa menurut Rouffaer",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:pancas-1802",
+   "kind": "event",
+   "label": "Pancas, pengecilan ukuran tanah pajak oleh Hamengkubuwono II",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:beban-sikep",
+   "kind": "event",
+   "label": "Naiknya beban pajak petani sikep di wilayah Yogyakarta",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:voc-berakhir",
+   "kind": "event",
+   "label": "VOC bangkrut dan asetnya diambil alih negara Belanda",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:kapitulasi-tuntang",
+   "kind": "event",
+   "label": "Kapitulasi Janssens di Kali Tuntang",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:serbuan-keraton-1812",
+   "kind": "event",
+   "label": "Serbuan Inggris ke keraton Yogyakarta, Juni 1812",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:pengangkatan-pakualam",
+   "kind": "event",
+   "label": "Pengangkatan Natakusuma sebagai pangeran merdeka bergelar Pakualam",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:serah-terima-1816",
+   "kind": "event",
+   "label": "Serah terima Jawa dari Inggris kepada Belanda",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:penolakan-pb-iv-1820",
+   "kind": "event",
+   "label": "Pakubuwono IV mencoba membatalkan perjanjian 1812",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:gerbang-tol",
+   "kind": "event",
+   "label": "Penarikan cukai lewat gerbang tol (bandar) di wilayah keraton",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:kolera-1821",
+   "kind": "event",
+   "label": "Wabah kolera di Jawa, 1821",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:merapi-1822",
+   "kind": "event",
+   "label": "Letusan Gunung Merapi, Desember 1822",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:cabut-sewa-tanah",
+   "kind": "event",
+   "label": "Pencabutan sewa tanah Eropa dan Tionghoa di wilayah keraton",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:kebijakan-aneksasi-1823",
+   "kind": "event",
+   "label": "Keputusan rahasia Van der Capellen untuk mengambil wilayah keraton",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:jalan-tegalreja",
+   "kind": "event",
+   "label": "Pematokan jalan di tepi Tegalreja",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:perang-jawa",
+   "kind": "event",
+   "label": "Perang Jawa",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:garendi",
+   "kind": "person",
+   "label": "Raden Mas Garendi (Sunan Kuning)",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:cakraningrat-iv",
+   "kind": "person",
+   "label": "Cakraningrat IV dari Madura Barat",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:natakusuma-patih",
+   "kind": "person",
+   "label": "Natakusuma, patih Kartasura",
+   "external_ids": {},
+   "note": "Bukan Pangeran Natakusuma yang menjadi Pakualam I."
+  },
+  {
+   "id": "per:tepasana",
+   "kind": "person",
+   "label": "Pangeran Tepasana",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:amangkurat-iii",
+   "kind": "person",
+   "label": "Amangkurat III",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:hugo-verijssel",
+   "kind": "person",
+   "label": "Hugo Verijssel",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "per:jan-herman-theling",
+   "kind": "person",
+   "label": "Jan Herman Theling",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "act:laskar-tionghoa",
+   "kind": "actor",
+   "label": "Laskar Tionghoa di Jawa, 1740-1743",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "plc:batavia",
+   "kind": "place",
+   "label": "Batavia",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "plc:semarang",
+   "kind": "place",
+   "label": "Semarang",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "plc:ponorogo",
+   "kind": "place",
+   "label": "Ponorogo (Pranaraga)",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "trt:kontrak-1743",
+   "kind": "treaty",
+   "label": "Perjanjian VOC dan Pakubuwono II, November 1743",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:pembantaian-batavia-1740",
+   "kind": "event",
+   "label": "Pembantaian orang Tionghoa di Batavia, Oktober 1740",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:geger-pacinan",
+   "kind": "event",
+   "label": "Geger Pacinan (Perang Cina di Jawa)",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:serangan-garnisun-1741",
+   "kind": "event",
+   "label": "Serangan ke garnisun VOC di Kartasura, Juli 1741",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:kepungan-semarang-1741",
+   "kind": "event",
+   "label": "Pengepungan Semarang, 1741",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:permintaan-ampun-pb-ii",
+   "kind": "event",
+   "label": "Pakubuwono II meminta ampun kepada VOC",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:jatuhnya-kartasura",
+   "kind": "event",
+   "label": "Jatuhnya keraton Kartasura ke tangan pemberontak",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:pengungsian-pb-ii",
+   "kind": "event",
+   "label": "Pengungsian Pakubuwono II ke Ponorogo",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:pendudukan-madura-kartasura",
+   "kind": "event",
+   "label": "Pasukan Cakraningrat IV merebut Kartasura",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:pemulihan-pb-ii",
+   "kind": "event",
+   "label": "Pakubuwono II kembali ke Kartasura",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:izin-pindah-keraton",
+   "kind": "event",
+   "label": "VOC menyetujui rencana pemindahan keraton",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:perang-cakraningrat",
+   "kind": "event",
+   "label": "Perang VOC dengan Cakraningrat IV",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:penyerahan-garendi",
+   "kind": "event",
+   "label": "Garendi menyerahkan diri kepada VOC",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "plc:surabaya",
+   "kind": "place",
+   "label": "Surabaya",
+   "external_ids": {},
+   "note": null
+  },
+  {
+   "id": "evt:pendudukan-pemberontak-kartasura",
+   "kind": "event",
+   "label": "Pemberontak menduduki keraton Kartasura",
+   "external_ids": {},
+   "note": null
+  }
+ ]
+}

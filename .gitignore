@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+# Relate lock/temp files; the committed store is data/*.rl
+*.rl.lock
